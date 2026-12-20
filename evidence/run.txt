@@ -1,0 +1,54 @@
+=== 1. АВТОТЕСТЫ ШАГА 3 (T02, T03, T04, T04_asym_LR, T19, T21) ===
+  [PASS] T02            | p1=0.961165048544, r^(0)=1.78e-15
+  [PASS] T03            | g_T=1.386294, b_T=-5.55e-17, b_F=0.00e+00
+  [PASS] T04            | b_T=-0.441833, b_F=-0.441833, B_TF=-5.55e-17
+  [PASS] T04_asym_LR    | raw b_T=0.3466, b_T_residual=-1.11e-16
+  [PASS] T19            | b_T=0.0382, band=[-0.2202, 0.3052], in_band=True
+  [PASS] T19_boundary   | logit_reason=boundary, sat_asym=1.0, err_T+=0.1429
+  [PASS] T21            | ranks=(2,4,5,7), 4-arm B_TF var=1.0, m_C=1 corr=2/3, m_C=3 and 4 tie (cost*Var=7.50); m_C=3 uses fewer calls
+
+=== 2. R05: БЕЗОПАСНАЯ РАБОЧАЯ ЗОНА (p0, L) ПРИ ОКРУГЛЕНИИ step=0.05, допуск=0.25 ===
+  p0=0.2, L=2.0 | p_T+=0.333, p_T-=0.111 | |bT_rnd|= 0.022 | b_T_hw=0.35353 | g_T_hw=0.19661 | UNSAFE
+  p0=0.2, L=4.0 | p_T+=0.500, p_T-=0.059 | |bT_rnd|= 0.086 | b_T_hw=0.49477 | g_T_hw=0.33786 | UNSAFE
+  p0=0.2, L=6.0 | p_T+=0.600, p_T-=0.040 | |bT_rnd|= 0.117 | b_T_hw=0.49687 | g_T_hw=0.33995 | UNSAFE
+  p0=0.4, L=2.0 | p_T+=0.571, p_T-=0.250 | |bT_rnd|= 0.044 | b_T_hw=0.22166 | g_T_hw=0.11739 | SAFE
+  p0=0.4, L=4.0 | p_T+=0.727, p_T-=0.143 | |bT_rnd|= 0.087 | b_T_hw=0.26994 | g_T_hw=0.16567 | UNSAFE
+  p0=0.4, L=6.0 | p_T+=0.800, p_T-=0.100 | |bT_rnd|= 0.000 | b_T_hw=0.32433 | g_T_hw=0.22006 | UNSAFE
+  p0=0.5, L=2.0 | p_T+=0.667, p_T-=0.333 | |bT_rnd|= 0.000 | b_T_hw=0.21011 | g_T_hw=0.11003 | SAFE
+  p0=0.5, L=4.0 | p_T+=0.800, p_T-=0.200 | |bT_rnd|= 0.000 | b_T_hw=0.257 | g_T_hw=0.15692 | UNSAFE
+  p0=0.5, L=6.0 | p_T+=0.857, p_T-=0.143 | |bT_rnd|= 0.000 | b_T_hw=0.29774 | g_T_hw=0.19766 | UNSAFE
+  p0=0.6, L=2.0 | p_T+=0.750, p_T-=0.429 | |bT_rnd|= 0.044 | b_T_hw=0.22166 | g_T_hw=0.11739 | SAFE
+  p0=0.6, L=4.0 | p_T+=0.857, p_T-=0.273 | |bT_rnd|= 0.087 | b_T_hw=0.26994 | g_T_hw=0.16567 | UNSAFE
+  p0=0.6, L=6.0 | p_T+=0.900, p_T-=0.200 | |bT_rnd|= 0.000 | b_T_hw=0.32433 | g_T_hw=0.22006 | UNSAFE
+  p0=0.8, L=2.0 | p_T+=0.889, p_T-=0.667 | |bT_rnd|= 0.022 | b_T_hw=0.35353 | g_T_hw=0.19661 | UNSAFE
+  p0=0.8, L=4.0 | p_T+=0.941, p_T-=0.500 | |bT_rnd|= 0.086 | b_T_hw=0.49477 | g_T_hw=0.33786 | UNSAFE
+  p0=0.8, L=6.0 | p_T+=0.960, p_T-=0.400 | |bT_rnd|= 0.117 | b_T_hw=0.49687 | g_T_hw=0.33995 | UNSAFE
+  p0=0.9, L=2.0 | p_T+=0.947, p_T-=0.818 | |bT_rnd|= 0.032 | b_T_hw=0.64947 | g_T_hw=0.36627 | UNSAFE
+  p0=0.9, L=4.0 | p_T+=0.973, p_T-=0.692 | |bT_rnd|= 0.301 | b_T_hw=0.63064 | g_T_hw=0.34744 | UNSAFE
+  p0=0.9, L=6.0 | p_T+=0.982, p_T-=0.600 | |bT_rnd|=   inf | b_T_hw=None | g_T_hw=None | BOUNDARY
+
+=== 3. R05: МОНТЕ-КАРЛО ЛОЖНЫЕ ТРЕВОГИ (шум σ=0.10 + округление step=0.05, m_C=3) ===
+  p0=0.5, L=4.0 | boundary=0.00% | naive_FA=7.68% -> band_FA=1.74% | prob_MAE=0.0061
+  p0=0.6, L=4.0 | boundary=0.00% | naive_FA=6.94% -> band_FA=1.56% | prob_MAE=0.0177
+  p0=0.8, L=4.0 | boundary=0.00% | naive_FA=4.08% -> band_FA=0.12% | prob_MAE=0.0124
+  p0=0.9, L=4.0 | boundary=21.54% | naive_FA=92.45% -> band_FA=0.00% | prob_MAE=0.0208
+
+=== 4. R06: ИДЕНТИФИЦИРУЕМОСТЬ ПОДМНОЖЕСТВ ВЕТВЕЙ ===
+  2-arm (T-, F+)           | rank=2/7 | B_TF=NO  | id=[]
+      ker(X) dim=5: ['- 0.320*theta0 + 0.471*g_T + 0.791*b_T + 0.160*g_F + 0.160*b_F', '- 0.446*theta0 - 0.449*g_T - 0.003*b_T + 0.723*g_F - 0.277*b_F']
+  4-arm (T±, F±)           | rank=4/7 | B_TF=YES | id=['g_T', 'g_F']
+      ker(X) dim=3: ['- 0.577*theta0 + 0.577*b_T + 0.577*b_F', '1.000*s_wish']
+  5-arm (T±, F±, C)        | rank=5/7 | B_TF=YES | id=['theta0', 'g_T', 'b_T', 'g_F', 'b_F']
+      ker(X) dim=2: ['1.000*s_wish', '1.000*b_W']
+  7-arm (T±, F±, W±, C)    | rank=7/7 | B_TF=YES | id=['theta0', 'g_T', 'b_T', 'g_F', 'b_F', 's_wish', 'b_W']
+  8-arm (+ форматный N)    | rank=8/8 | B_TF=YES | id=['theta0', 'g_T', 'b_T', 'g_F', 'b_F', 's_wish', 'b_W', 'b_format']
+
+=== 5. R06: ОПТИМАЛЬНОЕ ЧИСЛО ПОВТОРОВ КОНТРОЛЯ C (m_C = 1..6) ===
+  m_C=1 (calls= 7) | Var(b_T)/σ²=1.500 | Corr(b_T,b_F)=0.667 | cost*Var=10.500
+  m_C=2 (calls= 8) | Var(b_T)/σ²=1.000 | Corr(b_T,b_F)=0.500 | cost*Var=8.000
+  m_C=3 (calls= 9) | Var(b_T)/σ²=0.833 | Corr(b_T,b_F)=0.400 | cost*Var=7.500 <-- OPT
+  m_C=4 (calls=10) | Var(b_T)/σ²=0.750 | Corr(b_T,b_F)=0.333 | cost*Var=7.500
+  m_C=5 (calls=11) | Var(b_T)/σ²=0.700 | Corr(b_T,b_F)=0.286 | cost*Var=7.700
+  m_C=6 (calls=12) | Var(b_T)/σ²=0.667 | Corr(b_T,b_F)=0.250 | cost*Var=8.000
+
+[SAVED] JSON-отчёт записан в logs_step3_r05_r06.json

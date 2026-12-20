@@ -1,0 +1,2 @@
+SymPy: posterior odds identity, exact integer budget tie, §6.2 T10b fixture PASS
+mpmath (70 dps): b_T rounding halfwidth = 0.25700085118810257009815165885144
