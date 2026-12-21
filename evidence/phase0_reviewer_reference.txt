@@ -1,0 +1,5 @@
+----------------------------------------------------------------------
+Ran 59 tests in 10.204s
+
+OK
+50,625 integer-grid OLS cases; nominal-alpha pooled 161/200 vs rare-field -1/2. Synthetic fixtures only.
