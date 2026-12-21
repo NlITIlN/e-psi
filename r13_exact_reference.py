@@ -96,3 +96,13 @@ def fpr_gate(n, cap, true_fpr, *, tail=F(1,20)):
         else:
             hi = mid
     return lo,binomial_tail(n,lo,true_fpr,upper=False)
+
+
+def fpr_missing_verdict_sensitivity(n, observed_fp, unresolved, cap, *, tail=F(1,20)):
+    """Certification sensitivity for genuine unknown verdicts on known negatives."""
+    if (type(n) is not int or type(observed_fp) is not int or type(unresolved) is not int
+            or n <= 0 or min(observed_fp,unresolved) < 0 or observed_fp+unresolved > n):
+        raise ValueError("invalid planned/error/unresolved counts")
+    possible = cp_accepts(n,observed_fp,cap,bound="upper",tail=tail)
+    robust = cp_accepts(n,observed_fp+unresolved,cap,bound="upper",tail=tail)
+    return "robust_pass" if robust else "unresolved" if possible else "criterion_not_met"
