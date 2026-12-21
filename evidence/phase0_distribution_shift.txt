@@ -1,0 +1,5 @@
+----------------------------------------------------------------------
+Ran 57 tests in 8.192s
+
+OK
+Step 3: 7 built-in checks; seeded JSON is byte-identical to reference.
