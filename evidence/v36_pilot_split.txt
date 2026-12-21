@@ -1,0 +1,5 @@
+Parent: c4017375eb4ae91299d1be4b7dfc491b8073f779
+Scope: offline synthetic checks only
+python -B -m unittest -v test_pilot_split_contract: 8 passed
+python -B -m unittest -q: 83 passed
+No new historical tests, live holdout, or model evaluation was run.
