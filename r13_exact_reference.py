@@ -74,3 +74,25 @@ def two_score_risk(n, k, early_p, test_early_p, *, smoothed):
         release += mass
         joint += mass*(q+(1-q)*tie)
     return release, joint, joint/release if release else None
+
+
+def fpr_gate(n, cap, true_fpr, *, tail=F(1,20)):
+    """Return max allowed errors (-1 if no pass possible) and exact pass chance.
+
+    A single preregistered FPR gate, independent negative holdout and fixed
+    policy; true_fpr is an assumed scenario, not an estimate.
+    """
+    cap, true_fpr = F(cap), F(true_fpr)
+    if not 0 < cap < 1 or not 0 <= true_fpr <= 1:
+        raise ValueError("invalid FPR scenario")
+    # Inclusive binomial lower tail grows monotonically with the error count.
+    lo, hi = -1, n
+    if not cp_accepts(n,0,cap,bound="upper",tail=tail):
+        return -1,F(0)
+    while hi-lo > 1:
+        mid = (lo+hi)//2
+        if cp_accepts(n,mid,cap,bound="upper",tail=tail):
+            lo = mid
+        else:
+            hi = mid
+    return lo,binomial_tail(n,lo,true_fpr,upper=False)
