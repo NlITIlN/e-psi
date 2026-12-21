@@ -38,3 +38,19 @@ class ReviewerReference(unittest.TestCase):
         self.assertEqual(alpha(rare), -F(1, 2))
         self.assertGreaterEqual(alpha(common + rare), F(3, 4))
         self.assertLess(alpha(rare), F(3, 4))
+
+    def test_task_a_multiclass_and_triage_reverse_model_ranking(self):
+        def score(matrix):
+            supports = list(map(sum, matrix))
+            if min(supports) == 0:
+                return None
+            macro = sum(F(matrix[i][i], supports[i]) for i in range(4)) / 4
+            specificity = F(matrix[0][0], supports[0])
+            sensitivity = F(sum(sum(row[1:]) for row in matrix[1:]), sum(supports[1:]))
+            return macro, (specificity + sensitivity) / 2
+
+        a = ((2, 0, 0, 0), (0, 2, 0, 0), (0, 2, 0, 0), (0, 2, 0, 0))
+        b = ((1, 1, 0, 0), (0, 2, 0, 0), (0, 0, 2, 0), (0, 0, 0, 2))
+        self.assertEqual(score(a), (F(1, 2), F(1)))
+        self.assertEqual(score(b), (F(7, 8), F(3, 4)))
+        self.assertIsNone(score(b[:-1] + ((0, 0, 0, 0),)))

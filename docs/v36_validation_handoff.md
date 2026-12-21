@@ -5,7 +5,7 @@
 ## Воспроизвести
 
 1. Создать изолированное окружение с Python 3.12. Установить `requirements.txt` и при необходимости `requirements-validation.txt`.
-2. `python -B -m unittest -v`: 59 независимых и регрессионных проверок в одном наборе. Предыдущие 52 из них также прогнаны через pytest, не суммировать. [Журнал 59 проверок](../evidence/phase0_reviewer_reference.txt).
+2. `python -B -m unittest -v`: 60 независимых и регрессионных проверок в одном наборе. Предыдущие 52 из них также прогнаны через pytest, не суммировать. [Журнал 60 проверок](../evidence/phase0_metric_ranking.txt).
 3. `python -I -B step3_r05_r06_suite.py --json reproduced.json --trials 5000 --seed 42`: семь встроенных проверок; сравнить `reproduced.json` с `evidence/logs_step3_r05_r06.json`.
 4. `python -B -m pytest -q check_phase0_stack.py`: четыре дополнительные проверки, включая 150 примеров Hypothesis, 81 пару булевых формул для Z3, строгий синтетический контракт Pydantic и независимый LEFT JOIN DuckDB. Результаты SQLite отдельно: `python -B check_t16_sqlite.py`.
 5. `Rscript --vanilla check_phase0_independent.R`: три отдельные синтетические группы. Скрипт на base R исполнен локально в R 4.6.0 через WebR 0.6.1 (WebAssembly); нативный Rscript на этом компьютере не установлен. Вывод [R](../evidence/phase0_r_reference.txt), [pytest](../evidence/phase0_python_stack.txt).
