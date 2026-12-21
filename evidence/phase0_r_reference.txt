@@ -1,0 +1,6 @@
+WebR 0.6.1 (local Node/WebAssembly)
+R version 4.6.0 (2026-04-24)
+One-sided 95% CP minimum n with zero false positives: 29, 149, 299
+Beta-binomial (n=2, a=2, b=3): 0.4, 0.4, 0.2
+Nominal alpha: 0.50; Do=0.285714286; De=0.571428571; 3/5 pairable items; 7 ratings
+Three independent synthetic check groups passed.
