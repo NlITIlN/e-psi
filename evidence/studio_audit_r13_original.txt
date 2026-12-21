@@ -1,0 +1,17 @@
+[§8.5 check] marginal 10%             | k=271 | exact P(pass FPR)=12.0668%
+[§8.5 check] exceedance r=10%, d=5%   | k=279 | exact P(pass FPR)=50.0000%
+[§8.5 check] marginal 5%              | k=286 | exact P(pass FPR)=88.5772%
+
+[Asymmetric split scan, marginal 5%]
+total=600 | cal=360, hold=240 (x_max=16, 6.67%) | P(pass FPR)=85.1905%
+total=600 | cal=300, hold=300 (x_max=21, 7.00%) | P(pass FPR)=88.5772%
+total=600 | cal=240, hold=360 (x_max=26, 7.22%) | P(pass FPR)=89.8638%
+total=600 | cal=210, hold=390 (x_max=28, 7.18%) | P(pass FPR)=91.1624%
+total=800 | cal=480, hold=320 (x_max=22, 6.88%) | P(pass FPR)=89.7400%
+total=800 | cal=400, hold=400 (x_max=29, 7.25%) | P(pass FPR)=93.0164%
+total=800 | cal=320, hold=480 (x_max=36, 7.50%) | P(pass FPR)=94.1497%
+total=800 | cal=280, hold=520 (x_max=40, 7.69%) | P(pass FPR)=94.7453%
+
+[Discrete ties (5 levels) + 2% early adverse]
+mode=strict   | blocked=0.10% | pass_FPR=99.87% | pass_TPR=68.47% | JOINT=68.43% | mean_TPR=43.87%
+mode=smoothed | blocked=0.10% | pass_FPR=95.13% | pass_TPR=72.60% | JOINT=67.83% | mean_TPR=56.67%

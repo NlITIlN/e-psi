@@ -1,0 +1,8 @@
+----------------------------------------------------------------------
+Ran 69 tests in 9.033s
+
+OK
+Archived R13 T20 replay: 14 early -> finite; 15 early -> blocked.
+Archived §8.5: three SciPy values independently verified by rational beta-binomial.
+Archived defects reproduced: n=9,q=.70 returned rank 4 instead of 3; NaN threshold did not block.
+Independent P0.1 illustration: n=250, joint pass lower bound 80.739675%; assumption only.
