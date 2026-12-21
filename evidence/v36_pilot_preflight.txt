@@ -1,0 +1,11 @@
+test_archive_boundary_is_fail_closed (test_pilot_preflight.TestPilotPreflight.test_archive_boundary_is_fail_closed) ... ok
+test_cluster_replication_cannot_supply_independent_families (test_pilot_preflight.TestPilotPreflight.test_cluster_replication_cannot_supply_independent_families) ... ok
+test_exact_peeking_inflation (test_pilot_preflight.TestPilotPreflight.test_exact_peeking_inflation) ... ok
+test_interim_data_cannot_invoke_gate (test_pilot_preflight.TestPilotPreflight.test_interim_data_cannot_invoke_gate) ... ok
+test_manifest_invariance_and_tampering (test_pilot_preflight.TestPilotPreflight.test_manifest_invariance_and_tampering) ... ok
+test_unknown_stays_in_fixed_denominator (test_pilot_preflight.TestPilotPreflight.test_unknown_stays_in_fixed_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK
