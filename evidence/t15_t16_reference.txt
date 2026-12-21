@@ -1,0 +1,39 @@
+test_arbitrary_early_decisions_with_release_gate (test_epistemic_reference.ReferenceChecks.test_arbitrary_early_decisions_with_release_gate) ... ok
+test_arbitrary_finite_ties_by_exhaustive_enumeration (test_epistemic_reference.ReferenceChecks.test_arbitrary_finite_ties_by_exhaustive_enumeration) ... ok
+test_conditional_risk_exceeds_nominal_in_iid_mixture (test_epistemic_reference.ReferenceChecks.test_conditional_risk_exceeds_nominal_in_iid_mixture) ... ok
+test_exact_tie_at_both_ends (test_epistemic_reference.ReferenceChecks.test_exact_tie_at_both_ends) ... ok
+test_maximum_allowed_early_decisions (test_epistemic_reference.ReferenceChecks.test_maximum_allowed_early_decisions) ... ok
+test_missingness_selection_can_reverse_probability_effect (test_epistemic_reference.ReferenceChecks.test_missingness_selection_can_reverse_probability_effect) ... ok
+test_aggregate_formula_agrees_with_ordered_enumeration (test_r13_exact_reference.R13ReferenceTests.test_aggregate_formula_agrees_with_ordered_enumeration) ... ok
+test_beta_binomial_uniform_predictive_and_asymmetric_fixture (test_r13_exact_reference.R13ReferenceTests.test_beta_binomial_uniform_predictive_and_asymmetric_fixture) ... ok
+test_cp_exact_equality_on_both_bounds (test_r13_exact_reference.R13ReferenceTests.test_cp_exact_equality_on_both_bounds) ... ok
+test_cp_lower_and_degenerate_limits (test_r13_exact_reference.R13ReferenceTests.test_cp_lower_and_degenerate_limits) ... ok
+test_cp_zero_failure_sample_size_both_conventions (test_r13_exact_reference.R13ReferenceTests.test_cp_zero_failure_sample_size_both_conventions) ... ok
+test_joint_and_conditional_not_interchangeable (test_r13_exact_reference.R13ReferenceTests.test_joint_and_conditional_not_interchangeable) ... ok
+test_bayes_identity_and_extremes (test_step3_repairs.RepairRegressions.test_bayes_identity_and_extremes) ... ok
+test_cli_and_deterministic_strict_json (test_step3_repairs.RepairRegressions.test_cli_and_deterministic_strict_json) ... ok
+test_control_boundary_is_not_a_passing_band (test_step3_repairs.RepairRegressions.test_control_boundary_is_not_a_passing_band) ... ok
+test_invalid_predictions_and_lr_do_not_fall_through (test_step3_repairs.RepairRegressions.test_invalid_predictions_and_lr_do_not_fall_through) ... ok
+test_missing_control_is_distinct_from_boundary (test_step3_repairs.RepairRegressions.test_missing_control_is_distinct_from_boundary) ... ok
+test_real_contrast_width_rules_out_false_safe (test_step3_repairs.RepairRegressions.test_real_contrast_width_rules_out_false_safe) ... ok
+test_t21_exact_tie (test_step3_repairs.RepairRegressions.test_t21_exact_tie) ... ok
+test_zero_weight_does_not_invalidate_contrast (test_step3_repairs.RepairRegressions.test_zero_weight_does_not_invalidate_contrast) ... ok
+test_bad_literal_fails_early (test_t05_rules_reference.T05ReferenceTests.test_bad_literal_fails_early) ... ok
+test_budget_not_a_negative_or_unsat (test_t05_rules_reference.T05ReferenceTests.test_budget_not_a_negative_or_unsat) ... ok
+test_conflict_requires_satisfiable_premises (test_t05_rules_reference.T05ReferenceTests.test_conflict_requires_satisfiable_premises) ... ok
+test_empty_formula_and_no_variables (test_t05_rules_reference.T05ReferenceTests.test_empty_formula_and_no_variables) ... ok
+test_underdetermined_has_two_witnesses (test_t05_rules_reference.T05ReferenceTests.test_underdetermined_has_two_witnesses) ... ok
+test_weighted_denominator_and_critical_conflicts (test_t05_rules_reference.T05ReferenceTests.test_weighted_denominator_and_critical_conflicts) ... ok
+test_all_responses_missing_keeps_denominators (test_t15_t16_reference.PlanAndAuditReference.test_all_responses_missing_keeps_denominators) ... ok
+test_corrupt_joins_and_ineligible_fields_fail_closed (test_t15_t16_reference.PlanAndAuditReference.test_corrupt_joins_and_ineligible_fields_fail_closed) ... ok
+test_jsonl_cli_and_strict_parse (test_t15_t16_reference.PlanAndAuditReference.test_jsonl_cli_and_strict_parse) ... ok
+test_left_join_holds_entire_denominator_and_distinguishes_zero (test_t15_t16_reference.PlanAndAuditReference.test_left_join_holds_entire_denominator_and_distinguishes_zero) ... ok
+test_oracle_depends_on_prompt_not_claim_and_matches_exact_formula (test_t15_t16_reference.PlanAndAuditReference.test_oracle_depends_on_prompt_not_claim_and_matches_exact_formula) ... ok
+test_plan_is_repeatable_and_not_derived_from_keys_or_responses (test_t15_t16_reference.PlanAndAuditReference.test_plan_is_repeatable_and_not_derived_from_keys_or_responses) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.681s
+
+OK
+SQLite 3.55.0: 343 independent LEFT JOIN fixtures agreed.
+Step 3: 7 built-in checks passed; output JSON byte-identical to tracked sample (5000 trials, seed 42).
