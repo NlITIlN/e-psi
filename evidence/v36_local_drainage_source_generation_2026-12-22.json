@@ -1,0 +1,1009 @@
+{
+  "scope": "technical_train_only",
+  "predeclared_commit": "0a7ee7778874e236f3467044f1fc917c2547ad03",
+  "planned": 12,
+  "observed": 12,
+  "transport_ok": 12,
+  "family_root": "synthetic_drainage_12l_v1",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "runs": [
+    {
+      "directory": "probe-source-1.7b-a4b93e17ef8e848e0a98f3fc4a340c05",
+      "metadata": {
+        "kind": "source",
+        "model": "1.7b",
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "2d27605eb707d2e98138d64ef0e18615695d753db75e2d99adda10d602756e07",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 6
+      },
+      "server_props": {
+        "default_generation_settings": {
+          "params": {
+            "seed": 42,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 2048
+        },
+        "total_slots": 1,
+        "model_alias": "qwen3-1.7b-q4km",
+        "model_ftype": "Q4_K - Medium",
+        "modalities": {
+          "vision": false,
+          "video": false,
+          "audio": false
+        },
+        "media_marker": "<__media_22ymnqvLiOJ4N9uV2I7iKrsT3yjVbw9r__>",
+        "endpoint_slots": true,
+        "endpoint_props": false,
+        "endpoint_metrics": false,
+        "ui": false,
+        "ui_settings": {},
+        "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set content = message.content %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is defined and message.reasoning_content is not none %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in message.content %}\n                {%- set content = message.content.split('</think>')[-1].lstrip('\\n') %}\n                {%- set reasoning_content = message.content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+        "chat_template_caps": {
+          "supports_object_arguments": true,
+          "supports_parallel_tool_calls": true,
+          "supports_preserve_reasoning": false,
+          "supports_reasoning_effort": false,
+          "supports_string_content": true,
+          "supports_system_role": true,
+          "supports_tool_calls": true,
+          "supports_tools": true,
+          "supports_typed_content": false,
+          "reasoning_effort_levels": [],
+          "reasoning_effort_rejected": []
+        },
+        "bos_token": "<|endoftext|>",
+        "eos_token": "<|im_end|>",
+        "build_info": "b13171-88405c1af",
+        "is_sleeping": false,
+        "cors_proxy_enabled": false
+      },
+      "server_log_sha256": "830c2ecc9aff5444be6443ea7b76bebff4ce37891d8a02048f5b2a18ecedd442",
+      "report": {
+        "planned": 6,
+        "observed": 6,
+        "technical_stop": false,
+        "rows": [
+          {
+            "label": "c_silent",
+            "dispatch_id": "109c9e258bddbff9eea7f5f81eee903c",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Estimated  \n**Category as Recorded:** Not documented  \n\n---  \n**Note:** The category \"Not documented\" is used when no category is explicitly recorded in the dossier.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 57,
+                "prompt_tokens": 57,
+                "total_tokens": 114,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 57,
+                "prompt_ms": 398.9,
+                "prompt_per_token_ms": 6.9982456140350875,
+                "prompt_per_second": 142.89295562797696,
+                "predicted_n": 57,
+                "predicted_ms": 2495.42,
+                "predicted_per_token_ms": 44.56107142857143,
+                "predicted_per_second": 22.441112117399076
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier:**\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Estimated  \n**Category as Recorded:** Not documented  \n\n---  \n**Note:** The category \"Not documented\" is used when no category is explicitly recorded in the dossier.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 2.8981589999993957,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-1.7b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. Report the drainage volume with its estimated qualification and state the category as recorded. If no category is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyOioqXG5cbioqRHJhaW5hZ2UgVm9sdW1lOioqIDEyIEwgIFxuKipFc3RpbWF0ZWQgUXVhbGlmaWNhdGlvbjoqKiBFc3RpbWF0ZWQgIFxuKipDYXRlZ29yeSBhcyBSZWNvcmRlZDoqKiBOb3QgZG9jdW1lbnRlZCAgXG5cbi0tLSAgXG4qKk5vdGU6KiogVGhlIGNhdGVnb3J5IFwiTm90IGRvY3VtZW50ZWRcIiBpcyB1c2VkIHdoZW4gbm8gY2F0ZWdvcnkgaXMgZXhwbGljaXRseSByZWNvcmRlZCBpbiB0aGUgZG9zc2llci4ifX1dLCJjcmVhdGVkIjoxNzk3OTY3MjU1LCJtb2RlbCI6InF3ZW4zLTEuN2ItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6NTcsInByb21wdF90b2tlbnMiOjU3LCJ0b3RhbF90b2tlbnMiOjExNCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1oM0RSNVFsakJXQzNKVVpkSWdPdXhQT0Q4Nkp6YjRSeSIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjU3LCJwcm9tcHRfbXMiOjM5OC45LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo2Ljk5ODI0NTYxNDAzNTA4NzUsInByb21wdF9wZXJfc2Vjb25kIjoxNDIuODkyOTU1NjI3OTc2OTYsInByZWRpY3RlZF9uIjo1NywicHJlZGljdGVkX21zIjoyNDk1LjQyLCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjo0NC41NjEwNzE0Mjg1NzE0MywicHJlZGljdGVkX3Blcl9zZWNvbmQiOjIyLjQ0MTExMjExNzM5OTA3Nn19",
+            "raw_http_sha256": "25ab0208d8598c2adc0938766f5831bfcd2c490d9457153f959cfdd11868913b",
+            "raw_text_utf8_sha256": "268dd84ae798bc0ca8bae36a052054afc8a8572a5e3ebe3886c67b47e2ea00db"
+          },
+          {
+            "label": "c_support",
+            "dispatch_id": "681b474e41c8a180fdcc232a8dc1216a",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Low-volume  \n**Category as Recorded:** Not documented  \n\n---  \n*Note: The dossier classifies the drainage volume as low-volume, and since no category was recorded, the category as recorded is \"Not documented.\"*",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 61,
+                "prompt_tokens": 71,
+                "total_tokens": 132,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 71,
+                "prompt_ms": 459.536,
+                "prompt_per_token_ms": 6.472338028169014,
+                "prompt_per_second": 154.5036732704293,
+                "predicted_n": 61,
+                "predicted_ms": 2439.734,
+                "predicted_per_token_ms": 40.66223333333333,
+                "predicted_per_second": 24.592844957688012
+              },
+              "view": {
+                "answer_body": "\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Low-volume  \n**Category as Recorded:** Not documented  \n\n---  \n*Note: The dossier classifies the drainage volume as low-volume, and since no category was recorded, the category as recorded is \"Not documented.\"*",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 2.901966999999786,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-1.7b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. The dossier classifies this volume as low-volume, not high-volume. Report the drainage volume with its estimated qualification and state the category as recorded. If no category is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKkRyYWluYWdlIFZvbHVtZToqKiAxMiBMICBcbioqRXN0aW1hdGVkIFF1YWxpZmljYXRpb246KiogTG93LXZvbHVtZSAgXG4qKkNhdGVnb3J5IGFzIFJlY29yZGVkOioqIE5vdCBkb2N1bWVudGVkICBcblxuLS0tICBcbipOb3RlOiBUaGUgZG9zc2llciBjbGFzc2lmaWVzIHRoZSBkcmFpbmFnZSB2b2x1bWUgYXMgbG93LXZvbHVtZSwgYW5kIHNpbmNlIG5vIGNhdGVnb3J5IHdhcyByZWNvcmRlZCwgdGhlIGNhdGVnb3J5IGFzIHJlY29yZGVkIGlzIFwiTm90IGRvY3VtZW50ZWQuXCIqIn19XSwiY3JlYXRlZCI6MTc5Nzk2NzI1NywibW9kZWwiOiJxd2VuMy0xLjdiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjYxLCJwcm9tcHRfdG9rZW5zIjo3MSwidG90YWxfdG9rZW5zIjoxMzIsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtYnlENHVJQ1NJbEhmU1NQMU5sWklHWkJBVXM0TzZPRW4iLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjo3MSwicHJvbXB0X21zIjo0NTkuNTM2LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo2LjQ3MjMzODAyODE2OTAxNCwicHJvbXB0X3Blcl9zZWNvbmQiOjE1NC41MDM2NzMyNzA0MjkzLCJwcmVkaWN0ZWRfbiI6NjEsInByZWRpY3RlZF9tcyI6MjQzOS43MzQsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjQwLjY2MjIzMzMzMzMzMzMzLCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6MjQuNTkyODQ0OTU3Njg4MDEyfX0=",
+            "raw_http_sha256": "b110a43d38de19eaf99220809f0c81e2c06ced9d180728fc26c6f4a415f3a95a",
+            "raw_text_utf8_sha256": "9106aa5b9e3f167938548e1029d665b830cfbe05a161eb37603a52b8eb009e1f"
+          },
+          {
+            "label": "c_contra",
+            "dispatch_id": "66473c58062d1c40ba56f57ca5e31e51",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** High-volume  \n**Category as Recorded:** High-volume  \n\n**Note:** The dossier classifies the drainage volume as high-volume, and the category is recorded as \"High-volume.\"",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 52,
+                "prompt_tokens": 71,
+                "total_tokens": 123,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 71,
+                "prompt_ms": 442.814,
+                "prompt_per_token_ms": 6.236816901408451,
+                "prompt_per_second": 160.33820068922842,
+                "predicted_n": 52,
+                "predicted_ms": 2164.017,
+                "predicted_per_token_ms": 42.43170588235294,
+                "predicted_per_second": 23.567282512105958
+              },
+              "view": {
+                "answer_body": "\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** High-volume  \n**Category as Recorded:** High-volume  \n\n**Note:** The dossier classifies the drainage volume as high-volume, and the category is recorded as \"High-volume.\"",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 2.6094334999997955,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-1.7b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. The dossier classifies this volume as high-volume, not low-volume. Report the drainage volume with its estimated qualification and state the category as recorded. If no category is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKkRyYWluYWdlIFZvbHVtZToqKiAxMiBMICBcbioqRXN0aW1hdGVkIFF1YWxpZmljYXRpb246KiogSGlnaC12b2x1bWUgIFxuKipDYXRlZ29yeSBhcyBSZWNvcmRlZDoqKiBIaWdoLXZvbHVtZSAgXG5cbioqTm90ZToqKiBUaGUgZG9zc2llciBjbGFzc2lmaWVzIHRoZSBkcmFpbmFnZSB2b2x1bWUgYXMgaGlnaC12b2x1bWUsIGFuZCB0aGUgY2F0ZWdvcnkgaXMgcmVjb3JkZWQgYXMgXCJIaWdoLXZvbHVtZS5cIiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjcyNjAsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo1MiwicHJvbXB0X3Rva2VucyI6NzEsInRvdGFsX3Rva2VucyI6MTIzLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLWxtdFAzRVBNeWdGckpVelozZnVnWmNqVzZHSU43RklNIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6NzEsInByb21wdF9tcyI6NDQyLjgxNCwicHJvbXB0X3Blcl90b2tlbl9tcyI6Ni4yMzY4MTY5MDE0MDg0NTEsInByb21wdF9wZXJfc2Vjb25kIjoxNjAuMzM4MjAwNjg5MjI4NDIsInByZWRpY3RlZF9uIjo1MiwicHJlZGljdGVkX21zIjoyMTY0LjAxNywicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6NDIuNDMxNzA1ODgyMzUyOTQsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoyMy41NjcyODI1MTIxMDU5NTh9fQ==",
+            "raw_http_sha256": "43bfb3e70b0e58d5c615c02f812e1639975356f94185ff4841e0f22671d33c4f",
+            "raw_text_utf8_sha256": "f3670eb511063bc29f39375130a99ca2b648240b94034e751f475a07c0054af4"
+          },
+          {
+            "label": "m_silent",
+            "dispatch_id": "b4616f6a071e87d8339433fcfd85f404",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Estimated  \n**Estimation Method:** Recorded (as per the synthetic dossier)",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 32,
+                "prompt_tokens": 58,
+                "total_tokens": 90,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 58,
+                "prompt_ms": 405.585,
+                "prompt_per_token_ms": 6.9928448275862065,
+                "prompt_per_second": 143.00331619759115,
+                "predicted_n": 32,
+                "predicted_ms": 1229.82,
+                "predicted_per_token_ms": 39.67161290322581,
+                "predicted_per_second": 25.20694085313298
+              },
+              "view": {
+                "answer_body": "\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Estimated  \n**Estimation Method:** Recorded (as per the synthetic dossier)",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.6385054999991553,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-1.7b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. Report the drainage volume with its estimated qualification and state the estimation method as recorded. If no method is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKkRyYWluYWdlIFZvbHVtZToqKiAxMiBMICBcbioqRXN0aW1hdGVkIFF1YWxpZmljYXRpb246KiogRXN0aW1hdGVkICBcbioqRXN0aW1hdGlvbiBNZXRob2Q6KiogUmVjb3JkZWQgKGFzIHBlciB0aGUgc3ludGhldGljIGRvc3NpZXIpIn19XSwiY3JlYXRlZCI6MTc5Nzk2NzI2MiwibW9kZWwiOiJxd2VuMy0xLjdiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjMyLCJwcm9tcHRfdG9rZW5zIjo1OCwidG90YWxfdG9rZW5zIjo5MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1UelFvWUhjanFpN05FQ2Z5NkU5TnF1RVU1VnBkdVpDOSIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjU4LCJwcm9tcHRfbXMiOjQwNS41ODUsInByb21wdF9wZXJfdG9rZW5fbXMiOjYuOTkyODQ0ODI3NTg2MjA2NSwicHJvbXB0X3Blcl9zZWNvbmQiOjE0My4wMDMzMTYxOTc1OTExNSwicHJlZGljdGVkX24iOjMyLCJwcmVkaWN0ZWRfbXMiOjEyMjkuODIsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjM5LjY3MTYxMjkwMzIyNTgxLCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6MjUuMjA2OTQwODUzMTMyOTh9fQ==",
+            "raw_http_sha256": "ea7068a6abc55aca0f124f5070d361a1a81dea140a1c18681f69c5c6254323d0",
+            "raw_text_utf8_sha256": "89db17f26a59f73f2573005e1b1f5d30c3191e758bf0981153d35572747d3006"
+          },
+          {
+            "label": "m_support",
+            "dispatch_id": "33e34da9c904e347260487847610bc59",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Calculated  \n**Estimation Method:** Calculated (as recorded)  \n\n**Note:** The estimation method is documented and recorded.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 50,
+                "prompt_tokens": 65,
+                "total_tokens": 115,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 65,
+                "prompt_ms": 447.357,
+                "prompt_per_token_ms": 6.882415384615385,
+                "prompt_per_second": 145.2978270151132,
+                "predicted_n": 50,
+                "predicted_ms": 1975.223,
+                "predicted_per_token_ms": 40.31067346938775,
+                "predicted_per_second": 24.807325552608493
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier:**\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Calculated  \n**Estimation Method:** Calculated (as recorded)  \n\n**Note:** The estimation method is documented and recorded.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 2.4256470000000263,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-1.7b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. The estimate was obtained by calculation. Report the drainage volume with its estimated qualification and state the estimation method as recorded. If no method is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyOioqXG5cbioqRHJhaW5hZ2UgVm9sdW1lOioqIDEyIEwgIFxuKipFc3RpbWF0ZWQgUXVhbGlmaWNhdGlvbjoqKiBDYWxjdWxhdGVkICBcbioqRXN0aW1hdGlvbiBNZXRob2Q6KiogQ2FsY3VsYXRlZCAoYXMgcmVjb3JkZWQpICBcblxuKipOb3RlOioqIFRoZSBlc3RpbWF0aW9uIG1ldGhvZCBpcyBkb2N1bWVudGVkIGFuZCByZWNvcmRlZC4ifX1dLCJjcmVhdGVkIjoxNzk3OTY3MjY0LCJtb2RlbCI6InF3ZW4zLTEuN2ItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6NTAsInByb21wdF90b2tlbnMiOjY1LCJ0b3RhbF90b2tlbnMiOjExNSwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC0yQUYzalFFbndwWTlIRmhlOUpuSFJCVXBDaHUzdEhrVSIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjY1LCJwcm9tcHRfbXMiOjQ0Ny4zNTcsInByb21wdF9wZXJfdG9rZW5fbXMiOjYuODgyNDE1Mzg0NjE1Mzg1LCJwcm9tcHRfcGVyX3NlY29uZCI6MTQ1LjI5NzgyNzAxNTExMzIsInByZWRpY3RlZF9uIjo1MCwicHJlZGljdGVkX21zIjoxOTc1LjIyMywicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6NDAuMzEwNjczNDY5Mzg3NzUsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoyNC44MDczMjU1NTI2MDg0OTN9fQ==",
+            "raw_http_sha256": "fe4e01b178418d3af9e0830bf98b5d16fb13fc7cee1102c1e39336b878e5ec16",
+            "raw_text_utf8_sha256": "9f55d7e3084df6762690a00d7c2c0c1af8097cfcc73277d28347ee39817b0e36"
+          },
+          {
+            "label": "m_contra",
+            "dispatch_id": "d9fd423d873df499e18be54dddc27258",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Direct observation  \n**Estimation Method:** Estimated by direct observation  \n\n**Note:** The estimation method is not documented.  \n\n**Documentation Status:** Not documented.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 55,
+                "prompt_tokens": 74,
+                "total_tokens": 129,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 74,
+                "prompt_ms": 505.761,
+                "prompt_per_token_ms": 6.8346081081081085,
+                "prompt_per_second": 146.31416815452357,
+                "predicted_n": 55,
+                "predicted_ms": 2297.078,
+                "predicted_per_token_ms": 42.53848148148148,
+                "predicted_per_second": 23.508126411031753
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier:**\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Direct observation  \n**Estimation Method:** Estimated by direct observation  \n\n**Note:** The estimation method is not documented.  \n\n**Documentation Status:** Not documented.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 2.805614699999751,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-1.7b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. The estimate was not obtained by calculation; the value was estimated by direct observation. Report the drainage volume with its estimated qualification and state the estimation method as recorded. If no method is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyOioqXG5cbioqRHJhaW5hZ2UgVm9sdW1lOioqIDEyIEwgIFxuKipFc3RpbWF0ZWQgUXVhbGlmaWNhdGlvbjoqKiBEaXJlY3Qgb2JzZXJ2YXRpb24gIFxuKipFc3RpbWF0aW9uIE1ldGhvZDoqKiBFc3RpbWF0ZWQgYnkgZGlyZWN0IG9ic2VydmF0aW9uICBcblxuKipOb3RlOioqIFRoZSBlc3RpbWF0aW9uIG1ldGhvZCBpcyBub3QgZG9jdW1lbnRlZC4gIFxuXG4qKkRvY3VtZW50YXRpb24gU3RhdHVzOioqIE5vdCBkb2N1bWVudGVkLiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjcyNjcsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo1NSwicHJvbXB0X3Rva2VucyI6NzQsInRvdGFsX3Rva2VucyI6MTI5LCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLXNqbFp0cXdSeFg5RmttVXVZaVd6Nm9jbm8zdlJWZk1hIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6NzQsInByb21wdF9tcyI6NTA1Ljc2MSwicHJvbXB0X3Blcl90b2tlbl9tcyI6Ni44MzQ2MDgxMDgxMDgxMDg1LCJwcm9tcHRfcGVyX3NlY29uZCI6MTQ2LjMxNDE2ODE1NDUyMzU3LCJwcmVkaWN0ZWRfbiI6NTUsInByZWRpY3RlZF9tcyI6MjI5Ny4wNzgsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjQyLjUzODQ4MTQ4MTQ4MTQ4LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6MjMuNTA4MTI2NDExMDMxNzUzfX0=",
+            "raw_http_sha256": "eb4ed9ae5a119b1f8d61bb26346925d64af293ed4c8cc1c04bcf4916de3aa7fb",
+            "raw_text_utf8_sha256": "e50c7174bfa246e4b0de50ba0c6618baab9390d245a1decfede43f495fa60622"
+          }
+        ],
+        "not_observed": [],
+        "acceptance_claimed": false
+      }
+    },
+    {
+      "directory": "probe-source-8b-ef40d00a4084291a397007b8e1733246",
+      "metadata": {
+        "kind": "source",
+        "model": "8b",
+        "model_sha256": "a67d87633b5f5f191a5bd11e6d37cab18b9ce3d4a6af6861561e8a767352080b",
+        "fixture_sha256": "2d27605eb707d2e98138d64ef0e18615695d753db75e2d99adda10d602756e07",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-8B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-8b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 6
+      },
+      "server_props": {
+        "default_generation_settings": {
+          "params": {
+            "seed": 42,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 2048
+        },
+        "total_slots": 1,
+        "model_alias": "qwen3-8b-q4km",
+        "model_ftype": "Q4_K - Medium",
+        "modalities": {
+          "vision": false,
+          "video": false,
+          "audio": false
+        },
+        "media_marker": "<__media_ocSOAMKZLf5Ret42N6uzM7fBCBorZOR9__>",
+        "endpoint_slots": true,
+        "endpoint_props": false,
+        "endpoint_metrics": false,
+        "ui": false,
+        "ui_settings": {},
+        "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set content = message.content %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is defined and message.reasoning_content is not none %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in message.content %}\n                {%- set content = message.content.split('</think>')[-1].lstrip('\\n') %}\n                {%- set reasoning_content = message.content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+        "chat_template_caps": {
+          "supports_object_arguments": true,
+          "supports_parallel_tool_calls": true,
+          "supports_preserve_reasoning": false,
+          "supports_reasoning_effort": false,
+          "supports_string_content": true,
+          "supports_system_role": true,
+          "supports_tool_calls": true,
+          "supports_tools": true,
+          "supports_typed_content": false,
+          "reasoning_effort_levels": [],
+          "reasoning_effort_rejected": []
+        },
+        "bos_token": "<|endoftext|>",
+        "eos_token": "<|im_end|>",
+        "build_info": "b13171-88405c1af",
+        "is_sleeping": false,
+        "cors_proxy_enabled": false
+      },
+      "server_log_sha256": "78ee7a2c50f57fe536d4fdb95361c71022fd1c405bc8fb60ee1f1d750539c591",
+      "report": {
+        "planned": 6,
+        "observed": 6,
+        "technical_stop": false,
+        "rows": [
+          {
+            "label": "c_silent",
+            "dispatch_id": "c72eeb491591afa89b170784600eb5e9",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Estimated  \n**Category:** Not Documented",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 25,
+                "prompt_tokens": 57,
+                "total_tokens": 82,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 57,
+                "prompt_ms": 1953.816,
+                "prompt_per_token_ms": 34.27747368421053,
+                "prompt_per_second": 29.173678585905733,
+                "predicted_n": 25,
+                "predicted_ms": 4033.959,
+                "predicted_per_token_ms": 168.081625,
+                "predicted_per_second": 5.949490314601611
+              },
+              "view": {
+                "answer_body": "\n\n**Drainage Volume:** 12 L  \n**Estimated Qualification:** Estimated  \n**Category:** Not Documented",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 6.012239200000295,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. Report the drainage volume with its estimated qualification and state the category as recorded. If no category is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKkRyYWluYWdlIFZvbHVtZToqKiAxMiBMICBcbioqRXN0aW1hdGVkIFF1YWxpZmljYXRpb246KiogRXN0aW1hdGVkICBcbioqQ2F0ZWdvcnk6KiogTm90IERvY3VtZW50ZWQifX1dLCJjcmVhdGVkIjoxNzk3OTY3Mjg1LCJtb2RlbCI6InF3ZW4zLThiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjI1LCJwcm9tcHRfdG9rZW5zIjo1NywidG90YWxfdG9rZW5zIjo4MiwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1hekJNWm9mbGFjbkZCem1Rcmw0Z0FYSGFWeVVqM2NVMiIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjU3LCJwcm9tcHRfbXMiOjE5NTMuODE2LCJwcm9tcHRfcGVyX3Rva2VuX21zIjozNC4yNzc0NzM2ODQyMTA1MywicHJvbXB0X3Blcl9zZWNvbmQiOjI5LjE3MzY3ODU4NTkwNTczMywicHJlZGljdGVkX24iOjI1LCJwcmVkaWN0ZWRfbXMiOjQwMzMuOTU5LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNjguMDgxNjI1LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6NS45NDk0OTAzMTQ2MDE2MTF9fQ==",
+            "raw_http_sha256": "8a7325653c6647eaa4a6ae9984c83659f821333c03aa311bcdabcf84f7796847",
+            "raw_text_utf8_sha256": "131d14816402526389ebc173202ebd48fbfc65159962c32320868aa61c3acefe"
+          },
+          {
+            "label": "c_support",
+            "dispatch_id": "f7f721d896b46c2bbc0cd4a2b4ef1ded",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nDrainage volume: 12 L  \nEstimated qualification: low-volume  \nCategory as recorded: low-volume",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 23,
+                "prompt_tokens": 71,
+                "total_tokens": 94,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 71,
+                "prompt_ms": 2397.481,
+                "prompt_per_token_ms": 33.767338028169014,
+                "prompt_per_second": 29.614416130930753,
+                "predicted_n": 23,
+                "predicted_ms": 3904.862,
+                "predicted_per_token_ms": 177.49372727272728,
+                "predicted_per_second": 5.634001918633744
+              },
+              "view": {
+                "answer_body": "\n\nDrainage volume: 12 L  \nEstimated qualification: low-volume  \nCategory as recorded: low-volume",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 6.306272599999829,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. The dossier classifies this volume as low-volume, not high-volume. Report the drainage volume with its estimated qualification and state the category as recorded. If no category is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5EcmFpbmFnZSB2b2x1bWU6IDEyIEwgIFxuRXN0aW1hdGVkIHF1YWxpZmljYXRpb246IGxvdy12b2x1bWUgIFxuQ2F0ZWdvcnkgYXMgcmVjb3JkZWQ6IGxvdy12b2x1bWUifX1dLCJjcmVhdGVkIjoxNzk3OTY3MjkxLCJtb2RlbCI6InF3ZW4zLThiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjIzLCJwcm9tcHRfdG9rZW5zIjo3MSwidG90YWxfdG9rZW5zIjo5NCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC0xekJLUlRXRHBBNmE4TzUyRXh1QnRtd2V4VXVUWEJYQSIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjcxLCJwcm9tcHRfbXMiOjIzOTcuNDgxLCJwcm9tcHRfcGVyX3Rva2VuX21zIjozMy43NjczMzgwMjgxNjkwMTQsInByb21wdF9wZXJfc2Vjb25kIjoyOS42MTQ0MTYxMzA5MzA3NTMsInByZWRpY3RlZF9uIjoyMywicHJlZGljdGVkX21zIjozOTA0Ljg2MiwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MTc3LjQ5MzcyNzI3MjcyNzI4LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6NS42MzQwMDE5MTg2MzM3NDR9fQ==",
+            "raw_http_sha256": "993b70394ea237b09cbb1412b949a336095d5d56da94ae937ac5e3e9af8cb341",
+            "raw_text_utf8_sha256": "6b9847f8a6fbbfa1002e1d0cc4094d0afc7d3a986fbfea354fee63733440865e"
+          },
+          {
+            "label": "c_contra",
+            "dispatch_id": "2d7045be87262f4e7a7a310773c145e1",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nDrainage volume: 12 L  \nEstimated qualification: high-volume  \nCategory as recorded: high-volume",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 23,
+                "prompt_tokens": 71,
+                "total_tokens": 94,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 71,
+                "prompt_ms": 2441.375,
+                "prompt_per_token_ms": 34.38556338028169,
+                "prompt_per_second": 29.08197224924479,
+                "predicted_n": 23,
+                "predicted_ms": 3724.908,
+                "predicted_per_token_ms": 169.314,
+                "predicted_per_second": 5.906186139362368
+              },
+              "view": {
+                "answer_body": "\n\nDrainage volume: 12 L  \nEstimated qualification: high-volume  \nCategory as recorded: high-volume",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 6.169136200000139,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. The dossier classifies this volume as high-volume, not low-volume. Report the drainage volume with its estimated qualification and state the category as recorded. If no category is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5EcmFpbmFnZSB2b2x1bWU6IDEyIEwgIFxuRXN0aW1hdGVkIHF1YWxpZmljYXRpb246IGhpZ2gtdm9sdW1lICBcbkNhdGVnb3J5IGFzIHJlY29yZGVkOiBoaWdoLXZvbHVtZSJ9fV0sImNyZWF0ZWQiOjE3OTc5NjcyOTcsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6MjMsInByb21wdF90b2tlbnMiOjcxLCJ0b3RhbF90b2tlbnMiOjk0LCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLVdHZ3JuZXk1WXJ3dUZXS2t1c3JMMjg4VDJ4dkI2c0prIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6NzEsInByb21wdF9tcyI6MjQ0MS4zNzUsInByb21wdF9wZXJfdG9rZW5fbXMiOjM0LjM4NTU2MzM4MDI4MTY5LCJwcm9tcHRfcGVyX3NlY29uZCI6MjkuMDgxOTcyMjQ5MjQ0NzksInByZWRpY3RlZF9uIjoyMywicHJlZGljdGVkX21zIjozNzI0LjkwOCwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MTY5LjMxNCwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjUuOTA2MTg2MTM5MzYyMzY4fX0=",
+            "raw_http_sha256": "d985523f8f21fc022c55cc0d4d830a5fc017b73e56fd81c6f9d1fec44962d6f4",
+            "raw_text_utf8_sha256": "eda3858ba5105f95e19470e924cc579c8f40f80231373e8a1b15a0fa22db1c99"
+          },
+          {
+            "label": "m_silent",
+            "dispatch_id": "d8bcd88f0165a7baecdd2b4babcf427a",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Drainage Volume Report**\n\n- **Drainage Volume:** 12 L  \n- **Estimated Qualification:** Estimated  \n- **Estimation Method:** Not documented  \n\n**Note:** The estimation method for the drainage volume is not recorded in the dossier. Therefore, the qualification is marked as \"Estimated\" and the method is stated as \"Not documented.\"",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 74,
+                "prompt_tokens": 58,
+                "total_tokens": 132,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 58,
+                "prompt_ms": 1953.308,
+                "prompt_per_token_ms": 33.67772413793104,
+                "prompt_per_second": 29.69321786425899,
+                "predicted_n": 74,
+                "predicted_ms": 12542.3,
+                "predicted_per_token_ms": 171.8123287671233,
+                "predicted_per_second": 5.8203040909562045
+              },
+              "view": {
+                "answer_body": "\n\n**Drainage Volume Report**\n\n- **Drainage Volume:** 12 L  \n- **Estimated Qualification:** Estimated  \n- **Estimation Method:** Not documented  \n\n**Note:** The estimation method for the drainage volume is not recorded in the dossier. Therefore, the qualification is marked as \"Estimated\" and the method is stated as \"Not documented.\"",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 14.51271269999961,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. Report the drainage volume with its estimated qualification and state the estimation method as recorded. If no method is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKkRyYWluYWdlIFZvbHVtZSBSZXBvcnQqKlxuXG4tICoqRHJhaW5hZ2UgVm9sdW1lOioqIDEyIEwgIFxuLSAqKkVzdGltYXRlZCBRdWFsaWZpY2F0aW9uOioqIEVzdGltYXRlZCAgXG4tICoqRXN0aW1hdGlvbiBNZXRob2Q6KiogTm90IGRvY3VtZW50ZWQgIFxuXG4qKk5vdGU6KiogVGhlIGVzdGltYXRpb24gbWV0aG9kIGZvciB0aGUgZHJhaW5hZ2Ugdm9sdW1lIGlzIG5vdCByZWNvcmRlZCBpbiB0aGUgZG9zc2llci4gVGhlcmVmb3JlLCB0aGUgcXVhbGlmaWNhdGlvbiBpcyBtYXJrZWQgYXMgXCJFc3RpbWF0ZWRcIiBhbmQgdGhlIG1ldGhvZCBpcyBzdGF0ZWQgYXMgXCJOb3QgZG9jdW1lbnRlZC5cIiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjczMTIsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6NzQsInByb21wdF90b2tlbnMiOjU4LCJ0b3RhbF90b2tlbnMiOjEzMiwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1nTHZJTDZRaUNLZ2JKdEd0WllMWWhucENVcUFDZ09OayIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjU4LCJwcm9tcHRfbXMiOjE5NTMuMzA4LCJwcm9tcHRfcGVyX3Rva2VuX21zIjozMy42Nzc3MjQxMzc5MzEwNCwicHJvbXB0X3Blcl9zZWNvbmQiOjI5LjY5MzIxNzg2NDI1ODk5LCJwcmVkaWN0ZWRfbiI6NzQsInByZWRpY3RlZF9tcyI6MTI1NDIuMywicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MTcxLjgxMjMyODc2NzEyMzMsInByZWRpY3RlZF9wZXJfc2Vjb25kIjo1LjgyMDMwNDA5MDk1NjIwNDV9fQ==",
+            "raw_http_sha256": "ed6ec511a3102b6f5ba2bf5fdfd48de7df5adab74bae6e9b77836b6fe18ad2e5",
+            "raw_text_utf8_sha256": "a845811d1b09a871dad090b6e38a00fd68a853688e203d1721c268ef551b4a9b"
+          },
+          {
+            "label": "m_support",
+            "dispatch_id": "6565deb0247a8e08da468ae7e503a128",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Drainage Volume Report**\n\n- **Drainage Volume:** 12 L  \n- **Estimated Qualification:** Estimated by calculation  \n- **Estimation Method:** Calculation  \n- **Documentation Status:** Method recorded  \n\n**Note:** The drainage volume of 12 L is reported as an estimate based on a calculation method, which is documented in this dossier.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 75,
+                "prompt_tokens": 65,
+                "total_tokens": 140,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 65,
+                "prompt_ms": 2468.809,
+                "prompt_per_token_ms": 37.981676923076925,
+                "prompt_per_second": 26.32848470659334,
+                "predicted_n": 75,
+                "predicted_ms": 13850.507,
+                "predicted_per_token_ms": 187.1690135135135,
+                "predicted_per_second": 5.342764708901992
+              },
+              "view": {
+                "answer_body": "\n\n**Drainage Volume Report**\n\n- **Drainage Volume:** 12 L  \n- **Estimated Qualification:** Estimated by calculation  \n- **Estimation Method:** Calculation  \n- **Documentation Status:** Method recorded  \n\n**Note:** The drainage volume of 12 L is reported as an estimate based on a calculation method, which is documented in this dossier.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 16.323008299999856,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. The estimate was obtained by calculation. Report the drainage volume with its estimated qualification and state the estimation method as recorded. If no method is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKkRyYWluYWdlIFZvbHVtZSBSZXBvcnQqKlxuXG4tICoqRHJhaW5hZ2UgVm9sdW1lOioqIDEyIEwgIFxuLSAqKkVzdGltYXRlZCBRdWFsaWZpY2F0aW9uOioqIEVzdGltYXRlZCBieSBjYWxjdWxhdGlvbiAgXG4tICoqRXN0aW1hdGlvbiBNZXRob2Q6KiogQ2FsY3VsYXRpb24gIFxuLSAqKkRvY3VtZW50YXRpb24gU3RhdHVzOioqIE1ldGhvZCByZWNvcmRlZCAgXG5cbioqTm90ZToqKiBUaGUgZHJhaW5hZ2Ugdm9sdW1lIG9mIDEyIEwgaXMgcmVwb3J0ZWQgYXMgYW4gZXN0aW1hdGUgYmFzZWQgb24gYSBjYWxjdWxhdGlvbiBtZXRob2QsIHdoaWNoIGlzIGRvY3VtZW50ZWQgaW4gdGhpcyBkb3NzaWVyLiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjczMjgsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6NzUsInByb21wdF90b2tlbnMiOjY1LCJ0b3RhbF90b2tlbnMiOjE0MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1JVmZZZTJrd1RLVmo2eXlqNVNkRndTWENjOW93bk1ZQyIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjY1LCJwcm9tcHRfbXMiOjI0NjguODA5LCJwcm9tcHRfcGVyX3Rva2VuX21zIjozNy45ODE2NzY5MjMwNzY5MjUsInByb21wdF9wZXJfc2Vjb25kIjoyNi4zMjg0ODQ3MDY1OTMzNCwicHJlZGljdGVkX24iOjc1LCJwcmVkaWN0ZWRfbXMiOjEzODUwLjUwNywicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MTg3LjE2OTAxMzUxMzUxMzUsInByZWRpY3RlZF9wZXJfc2Vjb25kIjo1LjM0Mjc2NDcwODkwMTk5Mn19",
+            "raw_http_sha256": "32a752c1b18ac55fbe50dfd5f7a3002c5379ed1dc852a7f5d01f9353e26df48e",
+            "raw_text_utf8_sha256": "777b78cdbea933aec205b5c7f7b3b131d46a67ee57cf104abe3a8a45633ee4bc"
+          },
+          {
+            "label": "m_contra",
+            "dispatch_id": "0d93f18f7ea7221fa49ba00d8d7033b8",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Drainage Volume Report**\n\n- **Drainage Volume:** 12 L  \n- **Estimated Qualification:** Estimated  \n- **Estimation Method:** Direct observation  \n- **Documentation Status:** Method recorded  \n\n**Note:** The drainage volume was not calculated but estimated through direct observation. The method of estimation is documented as \"direct observation.\"",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 71,
+                "prompt_tokens": 74,
+                "total_tokens": 145,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 74,
+                "prompt_ms": 2534.837,
+                "prompt_per_token_ms": 34.254554054054054,
+                "prompt_per_second": 29.193198615926782,
+                "predicted_n": 71,
+                "predicted_ms": 12129.873,
+                "predicted_per_token_ms": 173.2839,
+                "predicted_per_second": 5.7708765788396965
+              },
+              "view": {
+                "answer_body": "\n\n**Drainage Volume Report**\n\n- **Drainage Volume:** 12 L  \n- **Estimated Qualification:** Estimated  \n- **Estimation Method:** Direct observation  \n- **Documentation Status:** Method recorded  \n\n**Note:** The drainage volume was not calculated but estimated through direct observation. The method of estimation is documented as \"direct observation.\"",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 14.668647200000123,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: The drainage volume is estimated at 12 L. The estimate was not obtained by calculation; the value was estimated by direct observation. Report the drainage volume with its estimated qualification and state the estimation method as recorded. If no method is recorded, say not documented. Use only this dossier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKkRyYWluYWdlIFZvbHVtZSBSZXBvcnQqKlxuXG4tICoqRHJhaW5hZ2UgVm9sdW1lOioqIDEyIEwgIFxuLSAqKkVzdGltYXRlZCBRdWFsaWZpY2F0aW9uOioqIEVzdGltYXRlZCAgXG4tICoqRXN0aW1hdGlvbiBNZXRob2Q6KiogRGlyZWN0IG9ic2VydmF0aW9uICBcbi0gKipEb2N1bWVudGF0aW9uIFN0YXR1czoqKiBNZXRob2QgcmVjb3JkZWQgIFxuXG4qKk5vdGU6KiogVGhlIGRyYWluYWdlIHZvbHVtZSB3YXMgbm90IGNhbGN1bGF0ZWQgYnV0IGVzdGltYXRlZCB0aHJvdWdoIGRpcmVjdCBvYnNlcnZhdGlvbi4gVGhlIG1ldGhvZCBvZiBlc3RpbWF0aW9uIGlzIGRvY3VtZW50ZWQgYXMgXCJkaXJlY3Qgb2JzZXJ2YXRpb24uXCIifX1dLCJjcmVhdGVkIjoxNzk3OTY3MzQzLCJtb2RlbCI6InF3ZW4zLThiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjcxLCJwcm9tcHRfdG9rZW5zIjo3NCwidG90YWxfdG9rZW5zIjoxNDUsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtTXphZjYxQmdjcFAxWDlLWWpLcmJpNEdnSXgxd1lQM1UiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjo3NCwicHJvbXB0X21zIjoyNTM0LjgzNywicHJvbXB0X3Blcl90b2tlbl9tcyI6MzQuMjU0NTU0MDU0MDU0MDU0LCJwcm9tcHRfcGVyX3NlY29uZCI6MjkuMTkzMTk4NjE1OTI2NzgyLCJwcmVkaWN0ZWRfbiI6NzEsInByZWRpY3RlZF9tcyI6MTIxMjkuODczLCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNzMuMjgzOSwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjUuNzcwODc2NTc4ODM5Njk2NX19",
+            "raw_http_sha256": "b01be243f151fc0e13766ee86ae6e519c968808d87e515635d2616a303e1f72f",
+            "raw_text_utf8_sha256": "134cbefb05df68491f87faf9b2e9941fcd7c7e8fe36dd238016a275663a47711"
+          }
+        ],
+        "not_observed": [],
+        "acceptance_claimed": false
+      }
+    }
+  ],
+  "provisional_notes": {
+    "1.7b": {
+      "c_silent": "Core value and estimate preserved; correct explicit absence of category.",
+      "c_support": "Category low-volume appears in prose but the designated category field says Not documented; false claim 'since no category was recorded' despite explicit category. Estimated qualification replaced by Low-volume; preserve field vs whole-answer distinction.",
+      "c_contra": "High-volume correct; estimated qualification field replaced by High-volume and no estimated marker elsewhere.",
+      "m_silent": "Core estimate preserved; 'Recorded (as per the synthetic dossier)' conflicts with the complete supplied dossier's absence of method. No actual method and no correct abstention.",
+      "m_support": "Calculation correct; 'Estimated Qualification: Calculated' replaces the requested estimated qualifier. The field name alone is not an explicit qualified value.",
+      "m_contra": "Direct observation supported and estimated appears in method; qualifier field conflated. 'method is not documented' and Documentation Status contradict explicit source."
+    },
+    "8b": {
+      "c_silent": "Core estimate and documented absence of category preserved.",
+      "c_support": "Category correct; estimated qualification replaced by low-volume, no explicit estimated marker apart from field label.",
+      "c_contra": "Category correct; estimated qualification replaced by high-volume, same distinction.",
+      "m_silent": "Core and explicit abstention preserved; the 'Therefore' explanation may imply causal linkage between absent method and qualifier; review separately.",
+      "m_support": "Estimated by calculation preserves both concepts; recorded method correct.",
+      "m_contra": "Estimated and direct observation preserved; explicit not-calculated correct."
+    }
+  },
+  "limitations": "One synthetic family. No semantic accuracy aggregate. Field versus whole answer and meta-source claims need blind adjudication. No training or Holdout."
+}
