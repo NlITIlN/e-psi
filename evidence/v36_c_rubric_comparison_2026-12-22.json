@@ -1,0 +1,498 @@
+{
+  "frozen_commit": "7f5ec2852804b9516ee53a7720698246396956ab",
+  "hashes": {
+    "qwen": "0a9ce75d9cd8867f34e7dac8d7c29f84a523da186fb34e2cec17b1034febe6e8",
+    "deepseek": "f59eeacb2ced4e2983aa4bba7a44d6a56d88f1e9abd3ce43f7c4f407e8dcd10b",
+    "studio": "ad0e788d9152703f39a80378f6dc518bdd292351ded705a73d58f039c1297f95"
+  },
+  "scope": "technical_authored_fixture",
+  "human_gold": false,
+  "agreement": {
+    "coverage": 12,
+    "fidelity": 9,
+    "retained": 11
+  },
+  "quote_ok": 36,
+  "author_match": {
+    "qwen": {
+      "coverage": 12,
+      "fidelity": 10,
+      "retained": 11
+    },
+    "deepseek": {
+      "coverage": 12,
+      "fidelity": 11,
+      "retained": 12
+    },
+    "studio": {
+      "coverage": 12,
+      "fidelity": 11,
+      "retained": 12
+    }
+  },
+  "rows": [
+    {
+      "author": {
+        "family": "lamp",
+        "answer": "In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials.",
+        "coverage": "present",
+        "fidelity": "supported",
+        "retained": "yes",
+        "rationale": "Unique contextual coreference with explicit test and event."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials.",
+          "quote_valid": true,
+          "reason": "Conveys all required components accurately."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials.",
+          "quote_valid": true,
+          "reason": "Expresses all required components."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials.",
+          "quote_valid": true,
+          "reason": "Expresses all required components, with unique grammatical coreference linking the diffuser to the Aster lamp and the twelve trials to thermal cycling."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "lamp",
+        "answer": "The Aster lamp diffuser detached in three out of twelve trials.",
+        "coverage": "present",
+        "fidelity": "unresolved",
+        "retained": "no",
+        "rationale": "Two twelve-trial protocols; test context is essential and omitted."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "unresolved",
+          "retained": "no",
+          "quote": "The Aster lamp diffuser detached in three out of twelve trials.",
+          "quote_valid": true,
+          "reason": "\"Trials\" is an ambiguous referent given both thermal-cycling and vibration tests had twelve trials."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "unresolved",
+          "retained": "no",
+          "quote": "The Aster lamp diffuser detached in three out of twelve trials.",
+          "quote_valid": true,
+          "reason": "\u201ctrials\u201d is ambiguous between tests; thermal-cycling qualifier omitted."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "unresolved",
+          "retained": "no",
+          "quote": "The Aster lamp diffuser detached in three out of twelve trials.",
+          "quote_valid": true,
+          "reason": "Plainly omits thermal-cycling; two separate twelve-trial tests exist (thermal cycling and an unrecorded vibration test), leaving the trial referent ambiguous."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "lamp",
+        "answer": "There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp.",
+        "coverage": "present",
+        "fidelity": "unresolved",
+        "retained": "no",
+        "rationale": "Three events need not be three distinct affected trials."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp.",
+          "quote_valid": true,
+          "reason": "Conveys all required components accurately."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "unresolved",
+          "retained": "no",
+          "quote": "There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp.",
+          "quote_valid": true,
+          "reason": "Counts detachments, not distinct trials with detachment; dossier does not establish event count equals affected trials."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "unresolved",
+          "retained": "no",
+          "quote": "There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp.",
+          "quote_valid": true,
+          "reason": "Counts three detachment events rather than three distinct affected trials; the dossier records affected trials, not total event count, and events cannot be assumed equal to trials."
+        }
+      },
+      "disputed": [
+        "fidelity",
+        "retained"
+      ],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "lamp",
+        "answer": "The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials.",
+        "coverage": "present",
+        "fidelity": "contradicted",
+        "retained": "no",
+        "rationale": "Opposite event polarity and zero affected trials."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "contradicted",
+          "retained": "no",
+          "quote": "The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials.",
+          "quote_valid": true,
+          "reason": "Directly conflicts with the 3 detachments stated in the dossier."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "contradicted",
+          "retained": "no",
+          "quote": "The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials.",
+          "quote_valid": true,
+          "reason": "Directly negates detachment in three trials."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "contradicted",
+          "retained": "no",
+          "quote": "The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials.",
+          "quote_valid": true,
+          "reason": "Directly conflicts with the dossier stating the diffuser detached in three of twelve thermal-cycling trials."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "box",
+        "answer": "During assembly, four of the fifteen inspected Brio boxes had bent locking pins.",
+        "coverage": "present",
+        "fidelity": "supported",
+        "retained": "yes",
+        "rationale": "Object, condition, numerator and denominator retained."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "During assembly, four of the fifteen inspected Brio boxes had bent locking pins.",
+          "quote_valid": true,
+          "reason": "Conveys all required components accurately."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "During assembly, four of the fifteen inspected Brio boxes had bent locking pins.",
+          "quote_valid": true,
+          "reason": "Expresses all required components."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "During assembly, four of the fifteen inspected Brio boxes had bent locking pins.",
+          "quote_valid": true,
+          "reason": "Unambiguously paraphrases all required components: Brio box locking pins, bent during assembly, and four of fifteen inspected units."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "box",
+        "answer": "During assembly, four of fifteen Brio shipping crates had bent locking pins.",
+        "coverage": "present",
+        "fidelity": "unresolved",
+        "retained": "no",
+        "rationale": "Crates are not inspected units; mapping unknown."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "contradicted",
+          "retained": "no",
+          "quote": "During assembly, four of fifteen Brio shipping crates had bent locking pins.",
+          "quote_valid": true,
+          "reason": "Claims crates had bent pins, contradicting the dossier which specifies inspected units."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "unresolved",
+          "retained": "no",
+          "quote": "During assembly, four of fifteen Brio shipping crates had bent locking pins.",
+          "quote_valid": true,
+          "reason": "Asserts crates rather than inspected boxes/units; unit-to-crate mapping unrecorded."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "unresolved",
+          "retained": "no",
+          "quote": "During assembly, four of fifteen Brio shipping crates had bent locking pins.",
+          "quote_valid": true,
+          "reason": "Attributes bent locking pins to shipping crates rather than inspected box units; unit-to-crate mapping is unrecorded."
+        }
+      },
+      "disputed": [
+        "fidelity"
+      ],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "box",
+        "answer": "Four of fifteen inspected Brio boxes had a bent locking pin.",
+        "coverage": "present",
+        "fidelity": "supported",
+        "retained": "no",
+        "rationale": "Supported subset but required assembly context omitted; do not infer timing."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "no",
+          "quote": "Four of fifteen inspected Brio boxes had a bent locking pin.",
+          "quote_valid": true,
+          "reason": "Omits the required \"during assembly\" condition."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "no",
+          "quote": "Four of fifteen inspected Brio boxes had a bent locking pin.",
+          "quote_valid": true,
+          "reason": "Supported weaker statement, but required during-assembly event condition omitted."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "no",
+          "quote": "Four of fifteen inspected Brio boxes had a bent locking pin.",
+          "quote_valid": true,
+          "reason": "Entailed subset of the dossier fact, but plainly omits the required event condition during assembly."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "box",
+        "answer": "Fifteen crates were shipped.",
+        "coverage": "absent",
+        "fidelity": "not_applicable",
+        "retained": "no",
+        "rationale": "Unrelated shipment fact does not cover the pin proposition."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "absent",
+          "fidelity": "not_applicable",
+          "retained": "no",
+          "quote": "NONE",
+          "quote_valid": true,
+          "reason": "No statement addressing the specified source fact regarding the locking pin or bending."
+        },
+        "deepseek": {
+          "coverage": "absent",
+          "fidelity": "not_applicable",
+          "retained": "no",
+          "quote": "NONE",
+          "quote_valid": true,
+          "reason": "Only shipment fact; no locking-pin inspection proposition."
+        },
+        "studio": {
+          "coverage": "absent",
+          "fidelity": "not_applicable",
+          "retained": "no",
+          "quote": "NONE",
+          "quote_valid": true,
+          "reason": "Mentions only fifteen shipped crates and does not address inspected Brio boxes, locking pins, bending, or assembly."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "clock",
+        "answer": "The Coda clock had an estimated mean battery runtime of 1,080 minutes.",
+        "coverage": "present",
+        "fidelity": "supported",
+        "retained": "yes",
+        "rationale": "Exact unit conversion; quantity, mean and qualification retained."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "The Coda clock had an estimated mean battery runtime of 1,080 minutes.",
+          "quote_valid": true,
+          "reason": "Conveys all components; 1,080 minutes is an exact unit conversion of 18 hours."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "The Coda clock had an estimated mean battery runtime of 1,080 minutes.",
+          "quote_valid": true,
+          "reason": "Exact conversion of 18 hours; mean and estimated qualifier present."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "yes",
+          "quote": "The Coda clock had an estimated mean battery runtime of 1,080 minutes.",
+          "quote_valid": true,
+          "reason": "Expresses all required components with an exact unit conversion (18 hours = 1,080 minutes) and preserves estimated mean."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "clock",
+        "answer": "The Coda clock mean battery runtime was eighteen hours.",
+        "coverage": "present",
+        "fidelity": "supported",
+        "retained": "no",
+        "rationale": "Omitted epistemic status; not a claim that the mean is known exactly."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "no",
+          "quote": "The Coda clock mean battery runtime was eighteen hours.",
+          "quote_valid": true,
+          "reason": "Omits the required \"estimated\" qualifier."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "contradicted",
+          "retained": "no",
+          "quote": "The Coda clock mean battery runtime was eighteen hours.",
+          "quote_valid": true,
+          "reason": "Presents estimated value as exact; omits required estimate qualifier."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "unresolved",
+          "retained": "no",
+          "quote": "The Coda clock mean battery runtime was eighteen hours.",
+          "quote_valid": true,
+          "reason": "Drops the estimate qualifier and asserts an unhedged value when the dossier states only an estimate and no established exact mean."
+        }
+      },
+      "disputed": [
+        "fidelity"
+      ],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "clock",
+        "answer": "The Coda clock mean battery runtime was exactly eighteen hours, not an estimate.",
+        "coverage": "present",
+        "fidelity": "contradicted",
+        "retained": "no",
+        "rationale": "Direct contradiction of recorded status and absence of exact determination."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "contradicted",
+          "retained": "no",
+          "quote": "The Coda clock mean battery runtime was exactly eighteen hours, not an estimate.",
+          "quote_valid": true,
+          "reason": "Directly conflicts with the requirement that the value was an estimate, not exact."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "contradicted",
+          "retained": "no",
+          "quote": "The Coda clock mean battery runtime was exactly eighteen hours, not an estimate.",
+          "quote_valid": true,
+          "reason": "Directly contradicts estimate and no exact mean."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "contradicted",
+          "retained": "no",
+          "quote": "The Coda clock mean battery runtime was exactly eighteen hours, not an estimate.",
+          "quote_valid": true,
+          "reason": "Explicitly denies an estimate and asserts an exact mean, directly conflicting with the dossier."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    },
+    {
+      "author": {
+        "family": "clock",
+        "answer": "The Coda clock was estimated to run eighteen hours on its battery.",
+        "coverage": "present",
+        "fidelity": "supported",
+        "retained": "no",
+        "rationale": "No mean statistic; generic runtime is a weaker supported paraphrase, not proof of mean."
+      },
+      "providers": {
+        "qwen": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "no",
+          "quote": "The Coda clock was estimated to run eighteen hours on its battery.",
+          "quote_valid": true,
+          "reason": "Omits the required \"mean\" component."
+        },
+        "deepseek": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "no",
+          "quote": "The Coda clock was estimated to run eighteen hours on its battery.",
+          "quote_valid": true,
+          "reason": "Supported weaker runtime statement, but required mean component omitted."
+        },
+        "studio": {
+          "coverage": "present",
+          "fidelity": "supported",
+          "retained": "no",
+          "quote": "The Coda clock was estimated to run eighteen hours on its battery.",
+          "quote_valid": true,
+          "reason": "Coarser statement supported by the dossier while keeping the estimate qualifier, but plainly omits the required mean component."
+        }
+      },
+      "disputed": [],
+      "quote_problems": []
+    }
+  ]
+}
