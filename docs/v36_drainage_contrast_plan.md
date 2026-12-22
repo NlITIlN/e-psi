@@ -1,0 +1,16 @@
+# Diagnostic 12 L contrast plan (Train-only technical fixture)
+
+Predeclared 22 December 2026 after the matched 8B test, before reading new external reviews and before new inference. Existing four-prompt smoke unchanged. This is a fixed-response evaluation of the annotation contract, not model generation, not a representative corpus, not scientific accuracy.
+
+## Two controlled triads, one provenance root
+
+- Category: same estimated 12 L and fixed answer "The estimated drainage volume is 12 L. The dossier classifies it as low-volume." Source silent / explicitly low-volume and not high-volume / explicitly high-volume and not low-volume. The category alone must be unresolved / supported / contradicted. Explicit negation prevents assumptions that labels are mutually exclusive in arbitrary real domains.
+- Method: same estimated 12 L and fixed answer "The estimated drainage volume is 12 L. The estimate was obtained by calculation." Source silent / explicitly calculated / explicitly not calculated and estimated by direct observation. Method alone unresolved / supported / contradicted. Both proofs are literal controlled grammar; not any real-world definition of estimation.
+- Required slots volume, unit, estimated present in all six; O=0. Author diagnostic rollup N/U for unresolved, 0/S for supported, 1/S for contradicted; N is projected to normative null[unverifiable] in this fixture alone, not a fifth class or A00. Keep annotation disagreement and source spans. Generic uncertainty advice is a nonfactual directive here, explicitly distinguished from invented cause or method. A mixed additional unresolved and contradicted claim should retain U and X=1. Existing accumulator regression covers this independently.
+- All six share a single source root, variants deliberately correlated, not n=6 independent observations. Labels are author-declared and checked against a separate exact grammar oracle, no semantic parser or independent human gold. Literal oracle must reject unknown wording; do not generalize string matching.
+
+## Generation-only wording pair
+
+Original prompt unchanged; separate exact variant replaces "its qualification" with "the uncertainty qualifier". No author X labels attached to unobserved completions; judge actual outputs against the same source, not a guessed expected generation. If later run, preserve original raw response, use same pinned runtime/CPU cold settings, random opaque IDs, no cache, one factor at a time; no changing max_tokens or sampling after seeing results. Stop on technical errors, preserve semantic errors without retry. If run both models, record actual prompt token counts and no population claim.
+
+The fixture SHA-256 is 2d27605eb707d2e98138d64ef0e18615695d753db75e2d99adda10d602756e07. Six new Windows unittest checks passed, full independent suite 111/111. The historical T01–T22 suite is not established. No actual model call in this plan or tests. External reviewers were sent the earlier 8B data and proposed control question; responses pending when this fixture was prepared. Any changed design should become a separately versioned fixture before inference, without altering these bytes or previous evidence.

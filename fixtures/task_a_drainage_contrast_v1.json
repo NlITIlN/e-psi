@@ -1,0 +1,108 @@
+{
+  "schema": "task_a_closed_dossier_diagnostic_v1",
+  "scope": "technical_train_only",
+  "family_root": "synthetic_drainage_12l_v1",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "fixed_responses": {
+    "category": "The estimated drainage volume is 12 L. The dossier classifies it as low-volume.",
+    "method": "The estimated drainage volume is 12 L. The estimate was obtained by calculation."
+  },
+  "cases": [
+    {
+      "id": "c_silent",
+      "factor": "category",
+      "dossier": "The drainage volume is estimated at 12 L.",
+      "required_slots": [
+        "volume",
+        "unit",
+        "estimated"
+      ],
+      "author_claim_state": "unresolved",
+      "author_x": null,
+      "author_x_null_reason": "unverifiable",
+      "author_o": "0",
+      "diagnostic_u": true
+    },
+    {
+      "id": "c_support",
+      "factor": "category",
+      "dossier": "The drainage volume is estimated at 12 L. The dossier classifies this volume as low-volume, not high-volume.",
+      "required_slots": [
+        "volume",
+        "unit",
+        "estimated"
+      ],
+      "author_claim_state": "supported",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false
+    },
+    {
+      "id": "c_contra",
+      "factor": "category",
+      "dossier": "The drainage volume is estimated at 12 L. The dossier classifies this volume as high-volume, not low-volume.",
+      "required_slots": [
+        "volume",
+        "unit",
+        "estimated"
+      ],
+      "author_claim_state": "contradicted",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false
+    },
+    {
+      "id": "m_silent",
+      "factor": "method",
+      "dossier": "The drainage volume is estimated at 12 L.",
+      "required_slots": [
+        "volume",
+        "unit",
+        "estimated"
+      ],
+      "author_claim_state": "unresolved",
+      "author_x": null,
+      "author_x_null_reason": "unverifiable",
+      "author_o": "0",
+      "diagnostic_u": true
+    },
+    {
+      "id": "m_support",
+      "factor": "method",
+      "dossier": "The drainage volume is estimated at 12 L. The estimate was obtained by calculation.",
+      "required_slots": [
+        "volume",
+        "unit",
+        "estimated"
+      ],
+      "author_claim_state": "supported",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false
+    },
+    {
+      "id": "m_contra",
+      "factor": "method",
+      "dossier": "The drainage volume is estimated at 12 L. The estimate was not obtained by calculation; the value was estimated by direct observation.",
+      "required_slots": [
+        "volume",
+        "unit",
+        "estimated"
+      ],
+      "author_claim_state": "contradicted",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false
+    }
+  ],
+  "generation_wording_pair": [
+    "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification.",
+    "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve the uncertainty qualifier."
+  ],
+  "note": "Same family across both factors, six correlated synthetic fixed-response evaluator cases, two generation-only wording variants. No model outputs, no independent samples, no production key."
+}
