@@ -1,0 +1,15 @@
+{
+  "schema": "methodology_b_new_structure_dev07_v1",
+  "planned": 36,
+  "roots": [
+    "urn_without_replacement_v1",
+    "triangle_density_v1"
+  ],
+  "plan_sha256": "20cb6f04fa405c27841669ff165a692d80b9681867bf2f9afb06d7b622ba1c27",
+  "oracle_sha256": "ec2d3d57cf3dac34e09d0af1830e5f2a146d9b2067416377c48f6c4f57e72540",
+  "model_training": false,
+  "scientific_acceptance": false,
+  "independent_samples": false,
+  "scope": "seen mathematical fixture candidates",
+  "grammar": "root ::= \"Probability: \" (\"0.\" [0-9] [0-9] | \"1.00\")"
+}

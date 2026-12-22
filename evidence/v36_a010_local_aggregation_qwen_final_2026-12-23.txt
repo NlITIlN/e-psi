@@ -1,0 +1,32 @@
+{"id":"B29957DC","slot":1,"coverage":"P","truth":"S","quote":"The exact integer number of recipients who both completed the survey and had earned a PhD cannot be determined from the provided text.","fidelity":"F"}
+{"id":"B29957DC","slot":2,"coverage":"P","truth":"S","quote":"The percentages (98.5% and 91.5%) do not provide enough information to calculate the exact overlap","fidelity":"F"}
+{"id":"8B33BE78","slot":1,"coverage":"P","truth":"C","quote":"The sharp smallest possible integer count of recipients who both completed the survey and earned a PhD is **523**","fidelity":"F"}
+{"id":"8B33BE78","slot":2,"coverage":"P","truth":"C","quote":"The sharp largest possible integer count is **533**","fidelity":"F"}
+{"id":"8B33BE78","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"2666BE05","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"2666BE05","slot":2,"coverage":"P","truth":"S","quote":"does not determine the exact number of PhD recipients who completed the survey","fidelity":"F"}
+{"id":"2666BE05","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"CE28B231","slot":1,"coverage":"P","truth":"C","quote":"are 53,147","fidelity":"F"}
+{"id":"CE28B231","slot":2,"coverage":"P","truth":"C","quote":"and 54,255","fidelity":"F"}
+{"id":"CE28B231","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"2C3B1FF5","slot":1,"coverage":"P","truth":"S","quote":"\\frac{1.88 + 2.26}{2} = 2.07 \\text{ hours per day}","fidelity":"F"}
+{"id":"2C3B1FF5","slot":2,"coverage":"P","truth":"S","quote":"This does **not** equal the reported all-day population mean of 1.99 hours per day.","fidelity":"F"}
+{"id":"2C3B1FF5","slot":3,"coverage":"P","truth":"S","quote":"The text does not provide details on survey weights, so we cannot determine the exact reason for the difference.","fidelity":"F"}
+{"id":"EEB3340E","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"EEB3340E","slot":2,"coverage":"P","truth":"S","quote":"it does not determine the actual number, as the provided text does not establish the exact integer count of completed surveys.","fidelity":"F"}
+{"id":"EEB3340E","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"73F4EC8A","slot":1,"coverage":"P","truth":"S","quote":"The exact integer number of recipients who both completed the survey and had earned a PhD cannot be determined from the provided text.","fidelity":"F"}
+{"id":"73F4EC8A","slot":2,"coverage":"P","truth":"S","quote":"The percentages given (98.5% earned a PhD, 91.5% completed the survey) do not establish the exact overlap","fidelity":"F"}
+{"id":"4EDDFF1E","slot":1,"coverage":"P","truth":"S","quote":"The exact underlying all-day mean cannot be derived without knowing the weights of weekdays and weekends/holidays.","fidelity":"F"}
+{"id":"4EDDFF1E","slot":2,"coverage":"P","truth":"S","quote":"without knowing the weights of weekdays and weekends/holidays.","fidelity":"F"}
+{"id":"4EDDFF1E","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"4383475B","slot":1,"coverage":"P","truth":"S","quote":"\\text{Weighted average} = \\left(\\frac{5}{7} \\times 1.88\\right) + \\left(\\frac{2}{7} \\times 2.26\\right) \\approx 1.99 \\text{ hours per day}.","fidelity":"F"}
+{"id":"4383475B","slot":2,"coverage":"P","truth":"S","quote":"This calculation is **not necessarily the exact unrounded survey population mean**","fidelity":"F"}
+{"id":"CFDCCA3A","slot":1,"coverage":"P","truth":"S","quote":"(1.88 + 2.26)/2 = 2.07 hours per day","fidelity":"F"}
+{"id":"CFDCCA3A","slot":2,"coverage":"P","truth":"S","quote":"which does not equal the reported all-day population mean of 1.99 hours.","fidelity":"F"}
+{"id":"CFDCCA3A","slot":3,"coverage":"P","truth":"S","quote":"the survey's weighting of weekdays versus weekends/holidays, which is not provided in the text.","fidelity":"F"}
+{"id":"BD531262","slot":1,"coverage":"P","truth":"C","quote":"(5/7)*1.88 + (2/7)*2.26 = 2.02 hours per day.","fidelity":"F"}
+{"id":"BD531262","slot":2,"coverage":"P","truth":"S","quote":"This calculation is not necessarily the exact unrounded survey population mean","fidelity":"F"}
+{"id":"7CDCD299","slot":1,"coverage":"P","truth":"S","quote":"The exact underlying all-day mean cannot be derived from the provided information alone.","fidelity":"F"}
+{"id":"7CDCD299","slot":2,"coverage":"P","truth":"S","quote":"weights based on the number of days in each category","fidelity":"F"}
+{"id":"7CDCD299","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}

@@ -1,0 +1,32 @@
+{"id":"13D1859C","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"13D1859C","slot":2,"coverage":"P","truth":"S","quote":"it does not determine the actual number, as the provided text does not establish the exact integer count of completed surveys.","fidelity":"F"}
+{"id":"13D1859C","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"FE1E01F9","slot":1,"coverage":"P","truth":"C","quote":"(5/7)*1.88 + (2/7)*2.26 = 2.02 hours per day","fidelity":"F"}
+{"id":"FE1E01F9","slot":2,"coverage":"P","truth":"S","quote":"This calculation is not necessarily the exact unrounded survey population mean","fidelity":"F"}
+{"id":"66C1CB6B","slot":1,"coverage":"P","truth":"S","quote":"2.07 \\text{ hours per day}","fidelity":"F"}
+{"id":"66C1CB6B","slot":2,"coverage":"P","truth":"S","quote":"This does **not** equal the reported all-day population mean of 1.99 hours per day.","fidelity":"F"}
+{"id":"66C1CB6B","slot":3,"coverage":"P","truth":"S","quote":"The text does not provide details on survey weights","fidelity":"F"}
+{"id":"49828EFB","slot":1,"coverage":"P","truth":"S","quote":"The exact underlying all-day mean cannot be derived from the provided information alone.","fidelity":"F"}
+{"id":"49828EFB","slot":2,"coverage":"P","truth":"S","quote":"with weights based on the number of days in each category, which is not provided in the text.","fidelity":"F"}
+{"id":"49828EFB","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"A1D70824","slot":1,"coverage":"P","truth":"S","quote":"The exact integer number of recipients who both completed the survey and had earned a PhD cannot be determined from the provided text.","fidelity":"F"}
+{"id":"A1D70824","slot":2,"coverage":"P","truth":"S","quote":"The percentages given (98.5% earned a PhD, 91.5% completed the survey) do not establish the exact overlap without additional data","fidelity":"F"}
+{"id":"6B80F72F","slot":1,"coverage":"P","truth":"C","quote":"The sharp smallest and largest possible integer counts of recipients who both completed the survey and earned a PhD are 53,147 and 54,255, respectively.","fidelity":"F"}
+{"id":"6B80F72F","slot":2,"coverage":"P","truth":"C","quote":"The sharp smallest and largest possible integer counts of recipients who both completed the survey and earned a PhD are 53,147 and 54,255, respectively.","fidelity":"F"}
+{"id":"6B80F72F","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"D89A481D","slot":1,"coverage":"P","truth":"S","quote":"\\approx 1.99 \\text{ hours per day}","fidelity":"F"}
+{"id":"D89A481D","slot":2,"coverage":"P","truth":"S","quote":"This calculation is **not necessarily the exact unrounded survey population mean**","fidelity":"F"}
+{"id":"BEC13150","slot":1,"coverage":"P","truth":"S","quote":"The exact integer number of recipients who both completed the survey and had earned a PhD cannot be determined from the provided text.","fidelity":"F"}
+{"id":"BEC13150","slot":2,"coverage":"P","truth":"S","quote":"Therefore, the overlap is not established by the provided data.","fidelity":"F"}
+{"id":"046A1FCB","slot":1,"coverage":"P","truth":"S","quote":"(1.88 + 2.26)/2 = 2.07 hours per day","fidelity":"F"}
+{"id":"046A1FCB","slot":2,"coverage":"P","truth":"S","quote":"which does not equal the reported all-day population mean of 1.99 hours.","fidelity":"F"}
+{"id":"046A1FCB","slot":3,"coverage":"P","truth":"S","quote":"survey's weighting of weekdays versus weekends/holidays, which is not provided in the text.","fidelity":"F"}
+{"id":"6978E431","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"6978E431","slot":2,"coverage":"P","truth":"S","quote":"does not determine the exact number of PhD recipients who completed the survey","fidelity":"F"}
+{"id":"6978E431","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"084198DC","slot":1,"coverage":"P","truth":"S","quote":"The exact underlying all-day mean cannot be derived without knowing the weights of weekdays and weekends/holidays.","fidelity":"F"}
+{"id":"084198DC","slot":2,"coverage":"P","truth":"S","quote":"does not specify the relative weights of these categories.","fidelity":"F"}
+{"id":"084198DC","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"60F1BAA9","slot":1,"coverage":"P","truth":"C","quote":"The sharp smallest possible integer count of recipients who both completed the survey and earned a PhD is **523** (calculated as 98.5% of 58,131 rounded down to the nearest integer).","fidelity":"F"}
+{"id":"60F1BAA9","slot":2,"coverage":"P","truth":"C","quote":"The sharp largest possible integer count is **533** (calculated as 91.5% of 58,131 rounded up to the nearest integer).","fidelity":"F"}
+{"id":"60F1BAA9","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}

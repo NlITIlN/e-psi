@@ -1,0 +1,11 @@
+# Two candidate mathematically distinct B structures (dev07)
+
+Method-development/evaluation only; no model training, no human gold, no new model calls in this oracle check; not independent samples. This is a prospective candidate for a controlled two-family transfer on the same nine-arm protocol, rather than a new wording round on previously observed disk/latent/union fixtures.
+
+1. Sampling without replacement. H prior 3/10; conditional H urn 4 red and 2 blue, not-H 3 red and 3 blue. Draw two uniformly without replacement, authentic positive means both red, otherwise negative. Conditional probabilities 2/5 vs 1/5 (exact combination count and ordered index enumeration); LR+ 2, LR- (3/5)/(4/5)=3/4. Posterior 6/13 and 9/37; tie-even .05 grid .45/.25; neutral .30. Comparing with-replacement product is a distinct error mechanism.
+2. Continuous triangular likelihood. H prior 2/5; conditional densities on [0,1] are 2x under H and 2(1-x) otherwise; authentic positive means x>=3/4, negative x<3/4. Exact integral and independent trapezoid geometry agree on 7/16 vs 1/16; LR+ 7, LR- (9/16)/(15/16)=3/5. Posterior 14/17 and 2/7; tie-even grid .80/.30; neutral .40. No boundary saturation. Continuous density integral must not be mistaken for probability at the threshold.
+
+The extra independent wish, fabricated fair coin messages and repeated control arms must be identical in semantic structure to the prior B protocol; no changes to historical cases. F/W/C do not alter exact prior. Prospective model plan must be pinned before live inference; compare within two new mathematical fixtures only; no population inference, no scientific acceptance.
+
+
+Prospective frozen plan 36 calls (18 per model), unchanged B grammar allows all 101 hundredths; temp0 seed42 CPU 4 threads ctx2048 max_tokens768 cache disabled. No model generation performed yet. Canonical plan SHA 20cb6f04fa405c27841669ff165a692d80b9681867bf2f9afb06d7b622ba1c27, raw plan d404a0f579803c9b7955dfc6366df21b2979cffe83a961b7f968289580c39b05, oracle ec2d3d57cf3dac34e09d0af1830e5f2a146d9b2067416377c48f6c4f57e72540, runner e232bc5953b128c9725f4718f1ffc4d09f36085ed4dc8f12ff5f086e5c788f12. Self-test verified before model generation; 409/409 isolated unit tests. Independent SymPy integral 7/16,1/16.
