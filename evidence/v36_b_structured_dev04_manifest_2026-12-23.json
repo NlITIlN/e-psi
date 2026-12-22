@@ -1,0 +1,15 @@
+{
+  "schema": "methodology_b_structured_dev04_v1",
+  "planned": 36,
+  "roots": [
+    "latent_mixture_v1",
+    "dependent_union_v1"
+  ],
+  "plan_sha256": "7a5e6e2bccb352dcd0084a1cd2efaf5bb8260d6993cda3702ec48588e4f6a152",
+  "oracle_sha256": "95179599d8be3d9b960612057b8015b9628850c50b521aedd3f4d3a209aaf73a",
+  "model_training": false,
+  "scientific_acceptance": false,
+  "independent_samples": false,
+  "scope": "seen mathematical fixture candidates",
+  "grammar": "root ::= \"Probability: \" (\"0.\" [0-9] [0-9] | \"1.00\")"
+}
