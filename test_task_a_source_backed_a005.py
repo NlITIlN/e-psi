@@ -43,3 +43,22 @@ class A005CandidateTests(unittest.TestCase):
             self.assertEqual({r["case_id"] for r in d},ids)
             blinds.extend(r["blind_id"] for r in d)
         self.assertEqual(len(set(blinds)),57)
+
+
+    def test_blind_export_excludes_key(self):
+        from tools.export_a005_blind import load_fixture, export_blind
+        f=load_fixture()
+        for provider, dispatch in f["dispatch_manifest"].items():
+            prompt=export_blind(f,provider)
+            self.assertNotIn("https://",prompt)
+            for fam in f["families"]:
+                self.assertIn("Required slots: "+", ".join(fam["slots"]),prompt)
+            for row in f["cases"]:
+                self.assertNotIn(row["id"],prompt)
+                self.assertNotIn(row["reason"],prompt)
+                self.assertIn(row["answer"],prompt)
+            for m in dispatch:
+                self.assertEqual(prompt.count(m["blind_id"]+" ["),1)
+            for other in set(f["dispatch_manifest"])-{provider}:
+                for m in f["dispatch_manifest"][other]:
+                    self.assertNotIn(m["blind_id"]+" [",prompt)
