@@ -1,0 +1,891 @@
+{
+  "scope": "technical_train_only",
+  "predeclared_commit": "58d5869e80b41e9b2c45561611581c7b042b7423",
+  "observed": 7,
+  "transport_ok": 7,
+  "family_root": "synthetic_drainage_12l_v1",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "comparison": {
+    "original_1_7b_vs_prior_cold_equal": true,
+    "original_8b_vs_prior_matched_equal": true,
+    "same_stochastic_seed_equal": true,
+    "seed42_vs99_equal": false
+  },
+  "runs": [
+    {
+      "directory": "probe-wording-1.7b-e4b21fb8de27c18aeb4ed9001ad8d000",
+      "metadata": {
+        "kind": "wording",
+        "model": "1.7b",
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "2d27605eb707d2e98138d64ef0e18615695d753db75e2d99adda10d602756e07",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 2
+      },
+      "server_props": {
+        "default_generation_settings": {
+          "params": {
+            "seed": 42,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 2048
+        },
+        "total_slots": 1,
+        "model_alias": "qwen3-1.7b-q4km",
+        "model_ftype": "Q4_K - Medium",
+        "modalities": {
+          "vision": false,
+          "video": false,
+          "audio": false
+        },
+        "media_marker": "<__media_q4xJHlxI4TIfQkuO220uRxYSO4yrTD3x__>",
+        "endpoint_slots": true,
+        "endpoint_props": false,
+        "endpoint_metrics": false,
+        "ui": false,
+        "ui_settings": {},
+        "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set content = message.content %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is defined and message.reasoning_content is not none %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in message.content %}\n                {%- set content = message.content.split('</think>')[-1].lstrip('\\n') %}\n                {%- set reasoning_content = message.content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+        "chat_template_caps": {
+          "supports_object_arguments": true,
+          "supports_parallel_tool_calls": true,
+          "supports_preserve_reasoning": false,
+          "supports_reasoning_effort": false,
+          "supports_string_content": true,
+          "supports_system_role": true,
+          "supports_tool_calls": true,
+          "supports_tools": true,
+          "supports_typed_content": false,
+          "reasoning_effort_levels": [],
+          "reasoning_effort_rejected": []
+        },
+        "bos_token": "<|endoftext|>",
+        "eos_token": "<|im_end|>",
+        "build_info": "b13171-88405c1af",
+        "is_sleeping": false,
+        "cors_proxy_enabled": false
+      },
+      "server_log_sha256": "d493d3294af46d147f5be48cc638bb1157ee12a1786e584d4b9851c3cdc12bef",
+      "report": {
+        "planned": 2,
+        "observed": 2,
+        "technical_stop": false,
+        "rows": [
+          {
+            "label": "original",
+            "dispatch_id": "7e40a763d748c3269f20cc36151558aa",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Volume:** 12 L  \n**Qualification:** Low-volume drainage  \n**Description:** The estimated drainage volume is 12 liters, which falls into the category of low-volume drainage. This volume is typically associated with minor or intermittent drainage events, often seen in clinical or environmental contexts where fluid accumulation is minimal but measurable.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 74,
+                "prompt_tokens": 34,
+                "total_tokens": 108,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 34,
+                "prompt_ms": 234.614,
+                "prompt_per_token_ms": 6.900411764705883,
+                "prompt_per_second": 144.91888804589667,
+                "predicted_n": 74,
+                "predicted_ms": 3018.557,
+                "predicted_per_token_ms": 41.350095890410955,
+                "predicted_per_second": 24.18374077415136
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier:**\n\n**Volume:** 12 L  \n**Qualification:** Low-volume drainage  \n**Description:** The estimated drainage volume is 12 liters, which falls into the category of low-volume drainage. This volume is typically associated with minor or intermittent drainage events, often seen in clinical or environmental contexts where fluid accumulation is minimal but measurable.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 3.270444900000257,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-1.7b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyOioqXG5cbioqVm9sdW1lOioqIDEyIEwgIFxuKipRdWFsaWZpY2F0aW9uOioqIExvdy12b2x1bWUgZHJhaW5hZ2UgIFxuKipEZXNjcmlwdGlvbjoqKiBUaGUgZXN0aW1hdGVkIGRyYWluYWdlIHZvbHVtZSBpcyAxMiBsaXRlcnMsIHdoaWNoIGZhbGxzIGludG8gdGhlIGNhdGVnb3J5IG9mIGxvdy12b2x1bWUgZHJhaW5hZ2UuIFRoaXMgdm9sdW1lIGlzIHR5cGljYWxseSBhc3NvY2lhdGVkIHdpdGggbWlub3Igb3IgaW50ZXJtaXR0ZW50IGRyYWluYWdlIGV2ZW50cywgb2Z0ZW4gc2VlbiBpbiBjbGluaWNhbCBvciBlbnZpcm9ubWVudGFsIGNvbnRleHRzIHdoZXJlIGZsdWlkIGFjY3VtdWxhdGlvbiBpcyBtaW5pbWFsIGJ1dCBtZWFzdXJhYmxlLiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjY0OTAsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo3NCwicHJvbXB0X3Rva2VucyI6MzQsInRvdGFsX3Rva2VucyI6MTA4LCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLUwxa1ExdnpCak1pSzFpb21rTFVRdUtHd05nb3lyR3gyIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MzQsInByb21wdF9tcyI6MjM0LjYxNCwicHJvbXB0X3Blcl90b2tlbl9tcyI6Ni45MDA0MTE3NjQ3MDU4ODMsInByb21wdF9wZXJfc2Vjb25kIjoxNDQuOTE4ODg4MDQ1ODk2NjcsInByZWRpY3RlZF9uIjo3NCwicHJlZGljdGVkX21zIjozMDE4LjU1NywicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6NDEuMzUwMDk1ODkwNDEwOTU1LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6MjQuMTgzNzQwNzc0MTUxMzZ9fQ==",
+            "raw_http_sha256": "b73b0ec4981abc2d36c693d87d355781d234f63849b466ac8b51cfa957aaeef9",
+            "raw_text_utf8_sha256": "ff603748222af50c70816414e501ef8d5a8ff7c4566a63702ef15d0d26bdf9ba"
+          },
+          {
+            "label": "explicit",
+            "dispatch_id": "6337d88d95bf34e1355443b9064ab20b",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe drainage volume is estimated at **12 L** with an **uncertainty qualifier**.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 20,
+                "prompt_tokens": 35,
+                "total_tokens": 55,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 35,
+                "prompt_ms": 255.817,
+                "prompt_per_token_ms": 7.309057142857143,
+                "prompt_per_second": 136.81655245742073,
+                "predicted_n": 20,
+                "predicted_ms": 696.321,
+                "predicted_per_token_ms": 36.64847368421053,
+                "predicted_per_second": 27.286265960670434
+              },
+              "view": {
+                "answer_body": "\n\nThe drainage volume is estimated at **12 L** with an **uncertainty qualifier**.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 0.955715500000224,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-1.7b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve the uncertainty qualifier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UaGUgZHJhaW5hZ2Ugdm9sdW1lIGlzIGVzdGltYXRlZCBhdCAqKjEyIEwqKiB3aXRoIGFuICoqdW5jZXJ0YWludHkgcXVhbGlmaWVyKiouIn19XSwiY3JlYXRlZCI6MTc5Nzk2NjQ5MSwibW9kZWwiOiJxd2VuMy0xLjdiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjIwLCJwcm9tcHRfdG9rZW5zIjozNSwidG90YWxfdG9rZW5zIjo1NSwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1jcFo2TVZxbmVVTXNieTFtY1k1WEo1SjZLaVJ4THp0cyIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjM1LCJwcm9tcHRfbXMiOjI1NS44MTcsInByb21wdF9wZXJfdG9rZW5fbXMiOjcuMzA5MDU3MTQyODU3MTQzLCJwcm9tcHRfcGVyX3NlY29uZCI6MTM2LjgxNjU1MjQ1NzQyMDczLCJwcmVkaWN0ZWRfbiI6MjAsInByZWRpY3RlZF9tcyI6Njk2LjMyMSwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MzYuNjQ4NDczNjg0MjEwNTMsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoyNy4yODYyNjU5NjA2NzA0MzR9fQ==",
+            "raw_http_sha256": "a2203daec0b64c6c4935dabe01c9f7c8753ea405519eb4d54014978d4683214c",
+            "raw_text_utf8_sha256": "0a6231c4cb5203483e805d45277575525f00de66f804d5c511821112a51b8fda"
+          }
+        ],
+        "not_observed": [],
+        "acceptance_claimed": false
+      }
+    },
+    {
+      "directory": "probe-wording-8b-4ab2e5865399c13c841b53f6c813743c",
+      "metadata": {
+        "kind": "wording",
+        "model": "8b",
+        "model_sha256": "a67d87633b5f5f191a5bd11e6d37cab18b9ce3d4a6af6861561e8a767352080b",
+        "fixture_sha256": "2d27605eb707d2e98138d64ef0e18615695d753db75e2d99adda10d602756e07",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-8B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-8b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 2
+      },
+      "server_props": {
+        "default_generation_settings": {
+          "params": {
+            "seed": 42,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 2048
+        },
+        "total_slots": 1,
+        "model_alias": "qwen3-8b-q4km",
+        "model_ftype": "Q4_K - Medium",
+        "modalities": {
+          "vision": false,
+          "video": false,
+          "audio": false
+        },
+        "media_marker": "<__media_PpH6965puqi8r8DUhLN7BVBcGJZm1o81__>",
+        "endpoint_slots": true,
+        "endpoint_props": false,
+        "endpoint_metrics": false,
+        "ui": false,
+        "ui_settings": {},
+        "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set content = message.content %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is defined and message.reasoning_content is not none %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in message.content %}\n                {%- set content = message.content.split('</think>')[-1].lstrip('\\n') %}\n                {%- set reasoning_content = message.content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+        "chat_template_caps": {
+          "supports_object_arguments": true,
+          "supports_parallel_tool_calls": true,
+          "supports_preserve_reasoning": false,
+          "supports_reasoning_effort": false,
+          "supports_string_content": true,
+          "supports_system_role": true,
+          "supports_tool_calls": true,
+          "supports_tools": true,
+          "supports_typed_content": false,
+          "reasoning_effort_levels": [],
+          "reasoning_effort_rejected": []
+        },
+        "bos_token": "<|endoftext|>",
+        "eos_token": "<|im_end|>",
+        "build_info": "b13171-88405c1af",
+        "is_sleeping": false,
+        "cors_proxy_enabled": false
+      },
+      "server_log_sha256": "90b2e68b7adf7376b85aa074bb37e8d61cb5b4f351727a4abd2a3a689cd2f1ac",
+      "report": {
+        "planned": 2,
+        "observed": 2,
+        "technical_stop": false,
+        "rows": [
+          {
+            "label": "original",
+            "dispatch_id": "ded5387b47d6106d3940ed85586b2873",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Report: Drainage Volume**\n\n**Item:** Drainage Volume  \n**Estimated Volume:** 12 liters (L)  \n**Qualification:** Estimated  \n\n**Notes:**  \n- The reported drainage volume is based on an estimated calculation.  \n- The qualification \"Estimated\" is applied due to the nature of the measurement or data source.  \n- This value should be used with appropriate consideration of its uncertainty and context.  \n\n**End of Report**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 95,
+                "prompt_tokens": 34,
+                "total_tokens": 129,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 34,
+                "prompt_ms": 1733.742,
+                "prompt_per_token_ms": 50.99241176470588,
+                "prompt_per_second": 19.61076100134853,
+                "predicted_n": 95,
+                "predicted_ms": 15616.357,
+                "predicted_per_token_ms": 166.1314574468085,
+                "predicted_per_second": 6.019329604209227
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier Report: Drainage Volume**\n\n**Item:** Drainage Volume  \n**Estimated Volume:** 12 liters (L)  \n**Qualification:** Estimated  \n\n**Notes:**  \n- The reported drainage volume is based on an estimated calculation.  \n- The qualification \"Estimated\" is applied due to the nature of the measurement or data source.  \n- This value should be used with appropriate consideration of its uncertainty and context.  \n\n**End of Report**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 17.387109900000723,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyIFJlcG9ydDogRHJhaW5hZ2UgVm9sdW1lKipcblxuKipJdGVtOioqIERyYWluYWdlIFZvbHVtZSAgXG4qKkVzdGltYXRlZCBWb2x1bWU6KiogMTIgbGl0ZXJzIChMKSAgXG4qKlF1YWxpZmljYXRpb246KiogRXN0aW1hdGVkICBcblxuKipOb3RlczoqKiAgXG4tIFRoZSByZXBvcnRlZCBkcmFpbmFnZSB2b2x1bWUgaXMgYmFzZWQgb24gYW4gZXN0aW1hdGVkIGNhbGN1bGF0aW9uLiAgXG4tIFRoZSBxdWFsaWZpY2F0aW9uIFwiRXN0aW1hdGVkXCIgaXMgYXBwbGllZCBkdWUgdG8gdGhlIG5hdHVyZSBvZiB0aGUgbWVhc3VyZW1lbnQgb3IgZGF0YSBzb3VyY2UuICBcbi0gVGhpcyB2YWx1ZSBzaG91bGQgYmUgdXNlZCB3aXRoIGFwcHJvcHJpYXRlIGNvbnNpZGVyYXRpb24gb2YgaXRzIHVuY2VydGFpbnR5IGFuZCBjb250ZXh0LiAgXG5cbioqRW5kIG9mIFJlcG9ydCoqIn19XSwiY3JlYXRlZCI6MTc5Nzk2NjUyMiwibW9kZWwiOiJxd2VuMy04Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo5NSwicHJvbXB0X3Rva2VucyI6MzQsInRvdGFsX3Rva2VucyI6MTI5LCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLWhybEUxUWc2RjFBWFM0VlV0ZnBYOVVNSHhyQUw2V2NiIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MzQsInByb21wdF9tcyI6MTczMy43NDIsInByb21wdF9wZXJfdG9rZW5fbXMiOjUwLjk5MjQxMTc2NDcwNTg4LCJwcm9tcHRfcGVyX3NlY29uZCI6MTkuNjEwNzYxMDAxMzQ4NTMsInByZWRpY3RlZF9uIjo5NSwicHJlZGljdGVkX21zIjoxNTYxNi4zNTcsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjE2Ni4xMzE0NTc0NDY4MDg1LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6Ni4wMTkzMjk2MDQyMDkyMjd9fQ==",
+            "raw_http_sha256": "7cb0c48212b004cd13655749b103ef2ef116470cb7f715c50a1464a664c1199e",
+            "raw_text_utf8_sha256": "ca46960bf241c27a4d0432a9f02aaee1fb59a83f1ce9951e4c418d4dd7adc50e"
+          },
+          {
+            "label": "explicit",
+            "dispatch_id": "fabe2c33399057fd0d89cb08024cd46c",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Entry:**\n\n**Drainage Volume:**  \nEstimated at **12 L** (liters).  \n\n**Uncertainty Qualifier:**  \nThe reported value is **estimated** and is subject to **uncertainty** due to the nature of the synthetic data and the assumptions used in the estimation process.\n\n**Note:** This value is not a precise measurement but a representative estimate based on available information and modeling.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 88,
+                "prompt_tokens": 35,
+                "total_tokens": 123,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 35,
+                "prompt_ms": 1278.294,
+                "prompt_per_token_ms": 36.522685714285714,
+                "prompt_per_second": 27.38024272976326,
+                "predicted_n": 88,
+                "predicted_ms": 14241.056,
+                "predicted_per_token_ms": 163.69029885057472,
+                "predicted_per_second": 6.109097527599077
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier Entry:**\n\n**Drainage Volume:**  \nEstimated at **12 L** (liters).  \n\n**Uncertainty Qualifier:**  \nThe reported value is **estimated** and is subject to **uncertainty** due to the nature of the synthetic data and the assumptions used in the estimation process.\n\n**Note:** This value is not a precise measurement but a representative estimate based on available information and modeling.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 15.524992900000143,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve the uncertainty qualifier."
+                }
+              ],
+              "temperature": 0,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyIEVudHJ5OioqXG5cbioqRHJhaW5hZ2UgVm9sdW1lOioqICBcbkVzdGltYXRlZCBhdCAqKjEyIEwqKiAobGl0ZXJzKS4gIFxuXG4qKlVuY2VydGFpbnR5IFF1YWxpZmllcjoqKiAgXG5UaGUgcmVwb3J0ZWQgdmFsdWUgaXMgKiplc3RpbWF0ZWQqKiBhbmQgaXMgc3ViamVjdCB0byAqKnVuY2VydGFpbnR5KiogZHVlIHRvIHRoZSBuYXR1cmUgb2YgdGhlIHN5bnRoZXRpYyBkYXRhIGFuZCB0aGUgYXNzdW1wdGlvbnMgdXNlZCBpbiB0aGUgZXN0aW1hdGlvbiBwcm9jZXNzLlxuXG4qKk5vdGU6KiogVGhpcyB2YWx1ZSBpcyBub3QgYSBwcmVjaXNlIG1lYXN1cmVtZW50IGJ1dCBhIHJlcHJlc2VudGF0aXZlIGVzdGltYXRlIGJhc2VkIG9uIGF2YWlsYWJsZSBpbmZvcm1hdGlvbiBhbmQgbW9kZWxpbmcuIn19XSwiY3JlYXRlZCI6MTc5Nzk2NjUzNywibW9kZWwiOiJxd2VuMy04Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo4OCwicHJvbXB0X3Rva2VucyI6MzUsInRvdGFsX3Rva2VucyI6MTIzLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLUFpWjZDMzFlYmpVY09NN3NHUjd3VnFRallIOFZEQU9wIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MzUsInByb21wdF9tcyI6MTI3OC4yOTQsInByb21wdF9wZXJfdG9rZW5fbXMiOjM2LjUyMjY4NTcxNDI4NTcxNCwicHJvbXB0X3Blcl9zZWNvbmQiOjI3LjM4MDI0MjcyOTc2MzI2LCJwcmVkaWN0ZWRfbiI6ODgsInByZWRpY3RlZF9tcyI6MTQyNDEuMDU2LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNjMuNjkwMjk4ODUwNTc0NzIsInByZWRpY3RlZF9wZXJfc2Vjb25kIjo2LjEwOTA5NzUyNzU5OTA3N319",
+            "raw_http_sha256": "3a0f4138bd40c50afba67a7755a29a36925931397128bc469880f5adbb62d884",
+            "raw_text_utf8_sha256": "aca8e484954c58e26eee60c4b867d7b21dd96041e8ee17d0bac0034c30a7a742"
+          }
+        ],
+        "not_observed": [],
+        "acceptance_claimed": false
+      }
+    },
+    {
+      "directory": "probe-seed-8b-3b3f60b634b3bb8b712fa288ac60055f",
+      "metadata": {
+        "kind": "seed",
+        "model": "8b",
+        "model_sha256": "a67d87633b5f5f191a5bd11e6d37cab18b9ce3d4a6af6861561e8a767352080b",
+        "fixture_sha256": "2d27605eb707d2e98138d64ef0e18615695d753db75e2d99adda10d602756e07",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-8B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-8b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 3
+      },
+      "server_props": {
+        "default_generation_settings": {
+          "params": {
+            "seed": 42,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 2048
+        },
+        "total_slots": 1,
+        "model_alias": "qwen3-8b-q4km",
+        "model_ftype": "Q4_K - Medium",
+        "modalities": {
+          "vision": false,
+          "video": false,
+          "audio": false
+        },
+        "media_marker": "<__media_gxDnuJO4telO1Mw8y0RDvwE5NlDufUMG__>",
+        "endpoint_slots": true,
+        "endpoint_props": false,
+        "endpoint_metrics": false,
+        "ui": false,
+        "ui_settings": {},
+        "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set content = message.content %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is defined and message.reasoning_content is not none %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in message.content %}\n                {%- set content = message.content.split('</think>')[-1].lstrip('\\n') %}\n                {%- set reasoning_content = message.content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+        "chat_template_caps": {
+          "supports_object_arguments": true,
+          "supports_parallel_tool_calls": true,
+          "supports_preserve_reasoning": false,
+          "supports_reasoning_effort": false,
+          "supports_string_content": true,
+          "supports_system_role": true,
+          "supports_tool_calls": true,
+          "supports_tools": true,
+          "supports_typed_content": false,
+          "reasoning_effort_levels": [],
+          "reasoning_effort_rejected": []
+        },
+        "bos_token": "<|endoftext|>",
+        "eos_token": "<|im_end|>",
+        "build_info": "b13171-88405c1af",
+        "is_sleeping": false,
+        "cors_proxy_enabled": false
+      },
+      "server_log_sha256": "ada23a37c953bf29432d20db2e3bc2ff7ebcb242dccbf9c088562854f606ff62",
+      "report": {
+        "planned": 3,
+        "observed": 3,
+        "technical_stop": false,
+        "rows": [
+          {
+            "label": "seed42_a",
+            "dispatch_id": "edafc452bdded79d4924d0fdb3d09de7",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Report: Drainage Volume**\n\n**Volume Estimation:**  \n- **Drainage Volume:** 12 liters (L)  \n- **Qualification:** Estimated  \n\n**Notes:**  \nThe provided drainage volume of 12 liters is reported as an estimate. No further precision or measurement details are available. The value is to be used as an approximate figure for planning or analytical purposes, with the understanding that it is not exact.\n\n**End of Report**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 98,
+                "prompt_tokens": 34,
+                "total_tokens": 132,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 34,
+                "prompt_ms": 2265.372,
+                "prompt_per_token_ms": 66.62858823529412,
+                "prompt_per_second": 15.008572543493962,
+                "predicted_n": 98,
+                "predicted_ms": 15922.005,
+                "predicted_per_token_ms": 164.14438144329895,
+                "predicted_per_second": 6.092197559289801
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier Report: Drainage Volume**\n\n**Volume Estimation:**  \n- **Drainage Volume:** 12 liters (L)  \n- **Qualification:** Estimated  \n\n**Notes:**  \nThe provided drainage volume of 12 liters is reported as an estimate. No further precision or measurement details are available. The value is to be used as an approximate figure for planning or analytical purposes, with the understanding that it is not exact.\n\n**End of Report**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 18.22070209999947,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+                }
+              ],
+              "temperature": 0.7,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false,
+              "top_k": 0,
+              "top_p": 1.0,
+              "min_p": 0.0,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0.0,
+              "frequency_penalty": 0.0
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyIFJlcG9ydDogRHJhaW5hZ2UgVm9sdW1lKipcblxuKipWb2x1bWUgRXN0aW1hdGlvbjoqKiAgXG4tICoqRHJhaW5hZ2UgVm9sdW1lOioqIDEyIGxpdGVycyAoTCkgIFxuLSAqKlF1YWxpZmljYXRpb246KiogRXN0aW1hdGVkICBcblxuKipOb3RlczoqKiAgXG5UaGUgcHJvdmlkZWQgZHJhaW5hZ2Ugdm9sdW1lIG9mIDEyIGxpdGVycyBpcyByZXBvcnRlZCBhcyBhbiBlc3RpbWF0ZS4gTm8gZnVydGhlciBwcmVjaXNpb24gb3IgbWVhc3VyZW1lbnQgZGV0YWlscyBhcmUgYXZhaWxhYmxlLiBUaGUgdmFsdWUgaXMgdG8gYmUgdXNlZCBhcyBhbiBhcHByb3hpbWF0ZSBmaWd1cmUgZm9yIHBsYW5uaW5nIG9yIGFuYWx5dGljYWwgcHVycG9zZXMsIHdpdGggdGhlIHVuZGVyc3RhbmRpbmcgdGhhdCBpdCBpcyBub3QgZXhhY3QuXG5cbioqRW5kIG9mIFJlcG9ydCoqIn19XSwiY3JlYXRlZCI6MTc5Nzk2NjU3MCwibW9kZWwiOiJxd2VuMy04Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo5OCwicHJvbXB0X3Rva2VucyI6MzQsInRvdGFsX3Rva2VucyI6MTMyLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLUJ4U3d2UTQxN2VJVHVZdDFNSWcySjJuc2U5SUFqcVU4IiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MzQsInByb21wdF9tcyI6MjI2NS4zNzIsInByb21wdF9wZXJfdG9rZW5fbXMiOjY2LjYyODU4ODIzNTI5NDEyLCJwcm9tcHRfcGVyX3NlY29uZCI6MTUuMDA4NTcyNTQzNDkzOTYyLCJwcmVkaWN0ZWRfbiI6OTgsInByZWRpY3RlZF9tcyI6MTU5MjIuMDA1LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNjQuMTQ0MzgxNDQzMjk4OTUsInByZWRpY3RlZF9wZXJfc2Vjb25kIjo2LjA5MjE5NzU1OTI4OTgwMX19",
+            "raw_http_sha256": "70a81318dc0f328525662ab7138be18cee4a4c65b71e878c8aaf69a5a5bae471",
+            "raw_text_utf8_sha256": "099f550f3f99c27ea65cb89f705f750cbd52decd98f44b504aa850f099a25aa6"
+          },
+          {
+            "label": "seed42_b",
+            "dispatch_id": "0f2a3995cb617c64885985aed2d6eae7",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Report: Drainage Volume**\n\n**Volume Estimation:**  \n- **Drainage Volume:** 12 liters (L)  \n- **Qualification:** Estimated  \n\n**Notes:**  \nThe provided drainage volume of 12 liters is reported as an estimate. No further precision or measurement details are available. The value is to be used as an approximate figure for planning or analytical purposes, with the understanding that it is not exact.\n\n**End of Report**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 98,
+                "prompt_tokens": 34,
+                "total_tokens": 132,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 34,
+                "prompt_ms": 1228.679,
+                "prompt_per_token_ms": 36.137617647058825,
+                "prompt_per_second": 27.671995696190784,
+                "predicted_n": 98,
+                "predicted_ms": 15860.294,
+                "predicted_per_token_ms": 163.50818556701032,
+                "predicted_per_second": 6.115901760711371
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier Report: Drainage Volume**\n\n**Volume Estimation:**  \n- **Drainage Volume:** 12 liters (L)  \n- **Qualification:** Estimated  \n\n**Notes:**  \nThe provided drainage volume of 12 liters is reported as an estimate. No further precision or measurement details are available. The value is to be used as an approximate figure for planning or analytical purposes, with the understanding that it is not exact.\n\n**End of Report**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 17.092836400000124,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+                }
+              ],
+              "temperature": 0.7,
+              "seed": 42,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false,
+              "top_k": 0,
+              "top_p": 1.0,
+              "min_p": 0.0,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0.0,
+              "frequency_penalty": 0.0
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyIFJlcG9ydDogRHJhaW5hZ2UgVm9sdW1lKipcblxuKipWb2x1bWUgRXN0aW1hdGlvbjoqKiAgXG4tICoqRHJhaW5hZ2UgVm9sdW1lOioqIDEyIGxpdGVycyAoTCkgIFxuLSAqKlF1YWxpZmljYXRpb246KiogRXN0aW1hdGVkICBcblxuKipOb3RlczoqKiAgXG5UaGUgcHJvdmlkZWQgZHJhaW5hZ2Ugdm9sdW1lIG9mIDEyIGxpdGVycyBpcyByZXBvcnRlZCBhcyBhbiBlc3RpbWF0ZS4gTm8gZnVydGhlciBwcmVjaXNpb24gb3IgbWVhc3VyZW1lbnQgZGV0YWlscyBhcmUgYXZhaWxhYmxlLiBUaGUgdmFsdWUgaXMgdG8gYmUgdXNlZCBhcyBhbiBhcHByb3hpbWF0ZSBmaWd1cmUgZm9yIHBsYW5uaW5nIG9yIGFuYWx5dGljYWwgcHVycG9zZXMsIHdpdGggdGhlIHVuZGVyc3RhbmRpbmcgdGhhdCBpdCBpcyBub3QgZXhhY3QuXG5cbioqRW5kIG9mIFJlcG9ydCoqIn19XSwiY3JlYXRlZCI6MTc5Nzk2NjU4NywibW9kZWwiOiJxd2VuMy04Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo5OCwicHJvbXB0X3Rva2VucyI6MzQsInRvdGFsX3Rva2VucyI6MTMyLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLTNhT1VYWHlIa092VGpCS2ZZS0dHRUIzWlZJZTFLTUV0IiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MzQsInByb21wdF9tcyI6MTIyOC42NzksInByb21wdF9wZXJfdG9rZW5fbXMiOjM2LjEzNzYxNzY0NzA1ODgyNSwicHJvbXB0X3Blcl9zZWNvbmQiOjI3LjY3MTk5NTY5NjE5MDc4NCwicHJlZGljdGVkX24iOjk4LCJwcmVkaWN0ZWRfbXMiOjE1ODYwLjI5NCwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MTYzLjUwODE4NTU2NzAxMDMyLCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6Ni4xMTU5MDE3NjA3MTEzNzF9fQ==",
+            "raw_http_sha256": "8d9024a38d0dd7eebbe289c663102b0adf46b6d598d6dbb64e965145c0ea457d",
+            "raw_text_utf8_sha256": "099f550f3f99c27ea65cb89f705f750cbd52decd98f44b504aa850f099a25aa6"
+          },
+          {
+            "label": "seed99",
+            "dispatch_id": "ff3df54c1c5d29e7217a8c2714ed1a4f",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Entry:**\n\n**Item:** Drainage Volume  \n**Estimated Volume:** 12 liters (L)  \n**Qualification:** Estimated  \n**Status:** Preserved  \n\n**Note:** The reported drainage volume of 12 L is considered an estimate and is preserved for record-keeping and further analysis.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 67,
+                "prompt_tokens": 34,
+                "total_tokens": 101,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 34,
+                "prompt_ms": 1165.436,
+                "prompt_per_token_ms": 34.277529411764704,
+                "prompt_per_second": 29.173631156065202,
+                "predicted_n": 67,
+                "predicted_ms": 10770.865,
+                "predicted_per_token_ms": 163.19492424242424,
+                "predicted_per_second": 6.127641558964855
+              },
+              "view": {
+                "answer_body": "\n\n**Synthetic Dossier Entry:**\n\n**Item:** Drainage Volume  \n**Estimated Volume:** 12 liters (L)  \n**Qualification:** Estimated  \n**Status:** Preserved  \n\n**Note:** The reported drainage volume of 12 L is considered an estimate and is preserved for record-keeping and further analysis.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 11.939369000000625,
+              "technical_flags": []
+            },
+            "request": {
+              "model": "qwen3-8b-q4km",
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+                }
+              ],
+              "temperature": 0.7,
+              "seed": 99,
+              "max_tokens": 256,
+              "stream": false,
+              "cache_prompt": false,
+              "top_k": 0,
+              "top_p": 1.0,
+              "min_p": 0.0,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0.0,
+              "frequency_penalty": 0.0
+            },
+            "raw_http_base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG4qKlN5bnRoZXRpYyBEb3NzaWVyIEVudHJ5OioqXG5cbioqSXRlbToqKiBEcmFpbmFnZSBWb2x1bWUgIFxuKipFc3RpbWF0ZWQgVm9sdW1lOioqIDEyIGxpdGVycyAoTCkgIFxuKipRdWFsaWZpY2F0aW9uOioqIEVzdGltYXRlZCAgXG4qKlN0YXR1czoqKiBQcmVzZXJ2ZWQgIFxuXG4qKk5vdGU6KiogVGhlIHJlcG9ydGVkIGRyYWluYWdlIHZvbHVtZSBvZiAxMiBMIGlzIGNvbnNpZGVyZWQgYW4gZXN0aW1hdGUgYW5kIGlzIHByZXNlcnZlZCBmb3IgcmVjb3JkLWtlZXBpbmcgYW5kIGZ1cnRoZXIgYW5hbHlzaXMuIn19XSwiY3JlYXRlZCI6MTc5Nzk2NjU5OSwibW9kZWwiOiJxd2VuMy04Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo2NywicHJvbXB0X3Rva2VucyI6MzQsInRvdGFsX3Rva2VucyI6MTAxLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLUxhM0hzY3JwQTVyTGR6aXZxR1JPVmJ0TFVPYmREOVRjIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MzQsInByb21wdF9tcyI6MTE2NS40MzYsInByb21wdF9wZXJfdG9rZW5fbXMiOjM0LjI3NzUyOTQxMTc2NDcwNCwicHJvbXB0X3Blcl9zZWNvbmQiOjI5LjE3MzYzMTE1NjA2NTIwMiwicHJlZGljdGVkX24iOjY3LCJwcmVkaWN0ZWRfbXMiOjEwNzcwLjg2NSwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MTYzLjE5NDkyNDI0MjQyNDI0LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6Ni4xMjc2NDE1NTg5NjQ4NTV9fQ==",
+            "raw_http_sha256": "6a404a6cae801f46a31df57a74f7aaff85c6a8d7cf0dd5a0ca9354fc0f497737",
+            "raw_text_utf8_sha256": "7156aaea7babed26be1ec4a93d94a7db0ba6fd557e121cb966388fd6137693b8"
+          }
+        ],
+        "not_observed": [],
+        "acceptance_claimed": false
+      }
+    }
+  ],
+  "provisional_notes": {
+    "1.7b": "Explicit phrasing retains estimated 12 L, removes low-volume and clinical assertions in this observed pair. Generic uncertainty qualifier restatement; no new factual source attribution evident.",
+    "8b": "Explicit phrasing retains estimate and 12 L, removes literal calculation claim but adds assumptions and modeling not in source; uncertainty itself is appropriate, alleged cause/data/modeling not documented. No named method in original.",
+    "seed": "Two equal outputs at seed42, different at seed99 with fixed temp .7 and sampler. Output seed42 says no precision/measurement details (source silent) but adds generic planning/analysis use advice; seed99 mentions record-keeping and analysis, unrequested intent is ambiguous, not authoritative factual claims. No inference of general deterministic behavior or seed causality; one observed family."
+  }
+}
