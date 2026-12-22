@@ -1,0 +1,24 @@
+# Matched 8B review completion and separate inference probes, 2026-12-22
+
+Prior frozen 8B receipt evidence at eaf432b is unchanged. Four reviewers returned on 22:05 Moscow time:
+- Gemini High: https://gemini.google.com/app/f2880a8ccfb4eb57 (turn 5f6fe9fb51113114)
+- Gemini AI Studio Extra High: https://aistudio.google.com/prompts/1wLXFGIugMBedzgdq_Ys__cD5iYA3irdf (latest round eaf432b)
+- Qwen4-Max: https://chat.qwen.ai/c/1ff6cb5c-be7d-4522-9c94-887589c85695
+- DeepSeek DeepThink: https://chat.deepseek.com/a/chat/s/62123ab2-cb6d-42e5-b1b1-23703e942a31
+
+All four distinguish estimated 12 L (supported), the generic attribution to a calculation and vague causal explanation (unsupported, not contradicted), and uncertainty/context advice (a nonfactual directive). The calculation statement does not specify a named method. Both Gemini identify the target-specific attributions as in scope; Qwen/DeepSeek's narrower scope for unrequested categories remains a disagreement, not consensus for a production rubric. An unsupported claim about the target remains diagnostic U; normative X=null[unverifiable], O=0; not A00 or a fifth class. Neither repeated wording nor four prompts estimate general performance. Qwen's prior five unsupported spans do not mean five independent errors (duplicates). All four endorsed fixed-response triads at 57f12d2 (expected U/S/C by factor, single family). For a deliberately contradicted fixed answer, correctly returning C is a success of the evaluator, not a technical stop; separate semantic defects of generated text from transport. No claims of human gold or Phase 1A. The earlier ordinary Gemini continuation was completed by the owner after initial 8B runs; previous review record at ec0c168 accurately retains earlier partial status. The historical full runner remains missing; archived R13 has been recovered.
+
+## New separate experiments (preregistered before inference)
+
+Use exact fixture task_a_drainage_contrast_v1.json SHA-256 2d27605eb707d2e98138d64ef0e18615695d753db75e2d99adda10d602756e07. Keep the 1.7B and 8B weight hashes and llama.cpp version identical to prior matched runs. CPU only, four threads and batch threads, batch=2048, ubatch=512, ctx=2048, one slot, no cache, reasoning off, max_tokens=256, no additional model downloads, loopback-only random ephemeral credentials. Record raw response bytes, raw text, wrapper and original offsets, props and timings. Any technical error stops that condition, remaining rows not observed; no automatic retry, no prompt or limit alteration. Semantic error is data, not a retry reason. Repeated inputs are one family; no independent performance score.
+
+1. Wording, both models: paired original and explicit source-unchanged request from the frozen fixture. Use greedy temp0, seed42, prior request sampler defaults, same fixed order per model, fresh server for each. Only change the phrase "its qualification" to "the uncertainty qualifier". Keeping prior baselines separate, compare new original to earlier observation only descriptively because execution order differs. Compare full texts against source; record quantity, unit, qualification, unsupported additions, contradiction, nonfactual generic advice separately; no automated labels or claim that shorter always means better. A difference is a paired observation, not generalized effect.
+2. Seed, 8B only: separate new process, same original prompt for three requests; temp.7, top_k=0, top_p=1, min_p=0, repeat_penalty=1, presence/frequency penalties=0. Seed42, seed42, seed99; vary seed only within this experiment. This is intentionally not a comparison of the baseline greedy sampler vs stochastic condition. Greedy temp0 already has repeated identical outputs; an alternate greedy seed would at most test invariance, not demonstrate seed sensitivity (pinned llama.cpp sampler chain ends in temperature, which selects greedy at zero in this configuration). Matching seed repeats are observed reproducibility; different seeds may coincide by chance, so identical outputs do not establish broken seed plumbing. No arbitrary logit threshold or extra sweep. If different-output counts occur, report only observed pairwise comparisons and separate them from semantic test.
+
+Run commands from the shallow folder holding weights and runner:
+python -B run_drainage_probe_windows.py --self-test
+python -B run_drainage_probe_windows.py --start-approved --kind wording --model 1.7b
+python -B run_drainage_probe_windows.py --start-approved --kind wording --model 8b
+python -B run_drainage_probe_windows.py --start-approved --kind seed --model 8b
+
+Proceed sequentially, only after preceding condition reaches terminal state and no technical stop. Additional source-controlled generation prompts and evaluator blind annotation are separate future experiments; do not merge them into this one. No Holdout, Calibration, or model training.
