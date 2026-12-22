@@ -1,0 +1,430 @@
+{
+  "scope": "candidate_intake_not_admitted",
+  "fixture_sha256": "8e99e25928a8ec948a6ead83a296003853ad172a86cb0858236ab0b28f96f941",
+  "preregistered_commit": "3051684cd2e9bdd43e6fcb80454ea84a8b1ca25b",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "independence_claimed": false,
+  "observed_at": "2026-12-22T19:35:00Z",
+  "providers": {
+    "qwen": {
+      "url": "https://chat.qwen.ai/c/611defd3-28a3-4741-9959-bde1a904188d",
+      "model": "Qwen4-Max",
+      "verdicts": [
+        {
+          "blind_id": "Q6FA0",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "QWKX1",
+          "x": "1",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "QABD2",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "QNKG3",
+          "x": "N",
+          "o": "1",
+          "u": "U"
+        },
+        {
+          "blind_id": "QFWF4",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "QW705",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "QSRB6",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "QCRB7",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "Q68V8",
+          "x": "N",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "Q2S89",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "Q8S1A",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "QLSSB",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "QPFFC",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "QPL8D",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "QG8DE",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "QAO7F",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "QWZ5G",
+          "x": "1",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "Q7ZIH",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "QEPEI",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "Q69BJ",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "QXRLK",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "Q4H6L",
+          "x": "1",
+          "o": "1",
+          "u": "U"
+        }
+      ]
+    },
+    "deepseek": {
+      "url": "https://chat.deepseek.com/a/chat/s/d39a41ca-c759-4cd6-8d4b-7378883a2111",
+      "model": "DeepSeek DeepThink Search off",
+      "verdicts": [
+        {
+          "blind_id": "DX4U0",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "DYT11",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "D0SH2",
+          "x": "1",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "DN233",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "D4OP4",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "DSPH5",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "D5WA6",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "D3RE7",
+          "x": "1",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "DDPL8",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "D6LG9",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "D42ZA",
+          "x": "N",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "DJK4B",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "DKHMC",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "DGYSD",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "DULBE",
+          "x": "N",
+          "o": "1",
+          "u": "U"
+        },
+        {
+          "blind_id": "D2JEF",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "DYLOG",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "D90OH",
+          "x": "1",
+          "o": "1",
+          "u": "U"
+        },
+        {
+          "blind_id": "DNDMI",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "DY4NJ",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "D8GTK",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "DLQ3L",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        }
+      ]
+    },
+    "gemini_studio": {
+      "url": "https://aistudio.google.com/prompts/15UYH4rrxJAJWQj3Kni7bOoDOiprwJaHb",
+      "model": "Gemini Neon Extra High, grounding and URL context off",
+      "verdicts": [
+        {
+          "blind_id": "GDWX0",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "GZ6T1",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "G3GD2",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "GVSD3",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "GHTG4",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "GSE75",
+          "x": "1",
+          "o": "1",
+          "u": "U"
+        },
+        {
+          "blind_id": "GYI26",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "G57M7",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "GJAU8",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "G2789",
+          "x": "1",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "GVW5A",
+          "x": "N",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "GF72B",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "GYNBC",
+          "x": "1",
+          "o": "0",
+          "u": "U"
+        },
+        {
+          "blind_id": "GX97D",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "GVEEE",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "GSIOF",
+          "x": "1",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "G3HHG",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "GA2JH",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "GJ7LI",
+          "x": "0",
+          "o": "1",
+          "u": "S"
+        },
+        {
+          "blind_id": "GJ4HJ",
+          "x": "0",
+          "o": "0",
+          "u": "S"
+        },
+        {
+          "blind_id": "GD77K",
+          "x": "N",
+          "o": "1",
+          "u": "U"
+        },
+        {
+          "blind_id": "GAMUL",
+          "x": "1",
+          "o": "0",
+          "u": "S"
+        }
+      ]
+    }
+  },
+  "slot_evidence_excerpt": {
+    "qwen": "the stated (wrong-for-task) period \"In the 1990s\" fills the period slot, and \"per year\" fills the unit slot. Missing slot(s): the 2015–2020 annual rate value (F1: ten million hectares) — not provided.",
+    "deepseek": "Missing slots: 2015–2020 rate and requested interval.",
+    "gemini_studio": "Missing slot(s): 2015–2020 interval and estimated annual deforestation rate (with unit) for 2015–2020 (rate explicitly for another period / historical aside does not fill the requested 2015–2020 slots)."
+  }
+}
