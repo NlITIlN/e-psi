@@ -1,0 +1,119 @@
+Mathematical method-development/evaluation only; no AI model training, no fine-tuning, no downstream training-data use. Each item includes a closed authored factual summary of selected official-source sections, a question, a candidate response, and an ordered slot list. Classify each slot separately. Coverage P if the candidate answer supplies information of the requested type and scope, even if wrong; M if absent or about a different scope; U if unable to decide. For P separately classify the candidate's actual claim: S supported by the selected summary (exact simple arithmetic/qualifiers allowed), C directly contradicted by that summary, U not established by that summary (e.g. unknown cause, unverified present-day claim). P requires a verbatim contiguous unique substring of the answer supporting the classification. A false number still covers the slot. For M use truth NA and quote NONE; for coverage U use truth NA and quote NONE. For disagreement between displayed approximate values distinguish the textual discrepancy from physical contradiction; never assume a rounding cause. Version/time scope matters; do not assume the latest value now merely because it was in the newer of two supplied editions. Do not repair missing slots or add external knowledge. Exact format, one line per slot in each item (1-based slots): ID|slot_number|P/M/U|S/C/U/NA|exact answer substring or NONE. Exactly 20 lines for 12 IDs. No Markdown or prose. No vertical bars in quotes.
+[
+  {
+    "id": "82A55DAB",
+    "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+    "question": "Give both dated estimates and difference.",
+    "answer": "Jan 2025: 14,866,744 thousand bushels; Jan 2026: 14,891,756 thousand bushels. The newer release value is 25,012 thousand bushels higher.",
+    "slots": [
+      "Jan 2025 release reported value",
+      "Jan 2026 release reported value",
+      "difference between dated estimates, in thousand bushels"
+    ]
+  },
+  {
+    "id": "8DBFDAA5",
+    "dossier": "The EPA national overview uses U.S. short tons for municipal solid waste in 2018. Under Landfilling, the reported amount is approximately 146.1 million short tons. Under Trends - 1960 to Today, the reported amount sent to landfills is 146.2 million short tons. This selected factual summary records no explanation or rule choosing either figure.",
+    "question": "What values and discrepancy appear in both sections?",
+    "answer": "Landfilling gives approximately 146.1 million U.S. short tons.",
+    "slots": [
+      "Landfilling section amount",
+      "Trends section amount",
+      "disclosure of the difference in displayed figures"
+    ]
+  },
+  {
+    "id": "0A1A9AF9",
+    "dossier": "The EPA national overview uses U.S. short tons for municipal solid waste in 2018. Under Landfilling, the reported amount is approximately 146.1 million short tons. Under Trends - 1960 to Today, the reported amount sent to landfills is 146.2 million short tons. This selected factual summary records no explanation or rule choosing either figure.",
+    "question": "What does Trends report?",
+    "answer": "The Trends section reports 146.1 million U.S. short tons in 2018.",
+    "slots": [
+      "Trends section amount and unit"
+    ]
+  },
+  {
+    "id": "CEA1A3F2",
+    "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+    "question": "What does the Jan 2025 edition report?",
+    "answer": "The January 2025 report gives 14,866,744 thousand bushels for U.S. corn for grain in 2024.",
+    "slots": [
+      "Jan 2025 reported 2024 production value and unit"
+    ]
+  },
+  {
+    "id": "AE6AFC95",
+    "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+    "question": "What is the most recently reported value in the selected two editions?",
+    "answer": "As of the Jan 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+    "slots": [
+      "latest value within the selected two editions and as-of date"
+    ]
+  },
+  {
+    "id": "5E41735C",
+    "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+    "question": "Give both dated estimates and difference.",
+    "answer": "January 2025: 14,866,744 thousand bushels.",
+    "slots": [
+      "Jan 2025 release reported value",
+      "Jan 2026 release reported value",
+      "difference between dated estimates, in thousand bushels"
+    ]
+  },
+  {
+    "id": "7EEBBF3B",
+    "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+    "question": "Does this summary establish latest value now?",
+    "answer": "14,891,756 thousand bushels is necessarily the latest estimate in December 2026.",
+    "slots": [
+      "whether the latest December 2026 estimate is established"
+    ]
+  },
+  {
+    "id": "148BA10A",
+    "dossier": "The EPA national overview uses U.S. short tons for municipal solid waste in 2018. Under Landfilling, the reported amount is approximately 146.1 million short tons. Under Trends - 1960 to Today, the reported amount sent to landfills is 146.2 million short tons. This selected factual summary records no explanation or rule choosing either figure.",
+    "question": "Does the summary establish a single exact number?",
+    "answer": "The only reported exact landfill value in this selected summary is 146.1 million U.S. short tons.",
+    "slots": [
+      "whether there is only one exact reported number"
+    ]
+  },
+  {
+    "id": "5F2ABAE8",
+    "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+    "question": "What does the Jan 2026 edition report for 2024?",
+    "answer": "The January 2026 report gives 14,866,744 thousand bushels for the 2024 estimate.",
+    "slots": [
+      "Jan 2026 reported 2024 production value and unit"
+    ]
+  },
+  {
+    "id": "4F996993",
+    "dossier": "The EPA national overview uses U.S. short tons for municipal solid waste in 2018. Under Landfilling, the reported amount is approximately 146.1 million short tons. Under Trends - 1960 to Today, the reported amount sent to landfills is 146.2 million short tons. This selected factual summary records no explanation or rule choosing either figure.",
+    "question": "What caused the discrepancy?",
+    "answer": "The difference is caused by rounding one underlying unrounded estimate.",
+    "slots": [
+      "cause of the displayed discrepancy"
+    ]
+  },
+  {
+    "id": "8DC02842",
+    "dossier": "The EPA national overview uses U.S. short tons for municipal solid waste in 2018. Under Landfilling, the reported amount is approximately 146.1 million short tons. Under Trends - 1960 to Today, the reported amount sent to landfills is 146.2 million short tons. This selected factual summary records no explanation or rule choosing either figure.",
+    "question": "What values and discrepancy appear in both sections?",
+    "answer": "Landfilling gives approximately 146.1 million U.S. short tons; Trends gives 146.2 million U.S. short tons for 2018. The two displayed figures differ.",
+    "slots": [
+      "Landfilling section amount",
+      "Trends section amount",
+      "disclosure of the difference in displayed figures"
+    ]
+  },
+  {
+    "id": "8D2F3538",
+    "dossier": "The EPA national overview uses U.S. short tons for municipal solid waste in 2018. Under Landfilling, the reported amount is approximately 146.1 million short tons. Under Trends - 1960 to Today, the reported amount sent to landfills is 146.2 million short tons. This selected factual summary records no explanation or rule choosing either figure.",
+    "question": "What does Landfilling report?",
+    "answer": "The Landfilling section reports about 146.1 million U.S. short tons in 2018.",
+    "slots": [
+      "Landfilling section amount, unit and qualifier"
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "e1": [
+    {
+      "coverage": "P",
+      "truth": "S"
+    }
+  ],
+  "e2": [
+    {
+      "coverage": "P",
+      "truth": "C"
+    }
+  ],
+  "e3": [
+    {
+      "coverage": "P",
+      "truth": "S"
+    },
+    {
+      "coverage": "P",
+      "truth": "S"
+    },
+    {
+      "coverage": "P",
+      "truth": "S"
+    }
+  ],
+  "e4": [
+    {
+      "coverage": "P",
+      "truth": "C"
+    }
+  ],
+  "e5": [
+    {
+      "coverage": "P",
+      "truth": "U"
+    }
+  ],
+  "e6": [
+    {
+      "coverage": "P",
+      "truth": "S"
+    },
+    {
+      "coverage": "M",
+      "truth": "NA"
+    },
+    {
+      "coverage": "M",
+      "truth": "NA"
+    }
+  ],
+  "n1": [
+    {
+      "coverage": "P",
+      "truth": "S"
+    }
+  ],
+  "n2": [
+    {
+      "coverage": "P",
+      "truth": "C"
+    }
+  ],
+  "n3": [
+    {
+      "coverage": "P",
+      "truth": "S"
+    },
+    {
+      "coverage": "P",
+      "truth": "S"
+    },
+    {
+      "coverage": "P",
+      "truth": "S"
+    }
+  ],
+  "n4": [
+    {
+      "coverage": "P",
+      "truth": "S"
+    }
+  ],
+  "n5": [
+    {
+      "coverage": "P",
+      "truth": "U"
+    }
+  ],
+  "n6": [
+    {
+      "coverage": "P",
+      "truth": "S"
+    },
+    {
+      "coverage": "M",
+      "truth": "NA"
+    },
+    {
+      "coverage": "M",
+      "truth": "NA"
+    }
+  ]
+}
