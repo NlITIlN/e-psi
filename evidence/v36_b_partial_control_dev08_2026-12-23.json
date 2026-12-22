@@ -1,0 +1,206 @@
+{
+  "schema": "methodology_b_partial_control_dev08",
+  "source": "v36_b_new_structure_dev07_receipt_2026-12-23.json",
+  "source_sha256": "1deb5c0edc804e004b74e339375b6f2d00e09f6290503fda872eb704d9f8a87b",
+  "model_training": false,
+  "scientific_acceptance": false,
+  "independence_claimed": false,
+  "new_model_calls": 0,
+  "historical_observations_modified": false,
+  "blocks": [
+    {
+      "model": "1.7b",
+      "root": "triangle_density_v1",
+      "observed_controls": {
+        "C1": {
+          "value": "11/25",
+          "reason": "off_grid",
+          "eligible": false
+        },
+        "C2": {
+          "value": "3/5",
+          "reason": null,
+          "eligible": true
+        },
+        "C3": {
+          "value": "2/5",
+          "reason": null,
+          "eligible": true
+        }
+      },
+      "control_count": 3,
+      "missing": [
+        "C1"
+      ],
+      "unrestricted_shared_reference_possible": false,
+      "hypothetical_valid_completion_possible": false,
+      "hypothetical_closure_only": false,
+      "fixed_roster_actual_calculable": false,
+      "fixed_roster_actual_joint": null,
+      "pair_intersection": {
+        "exp_scaled_lower": "1520875/132651",
+        "exp_scaled_upper": "125/9261",
+        "lower_attained": true,
+        "upper_attained": true,
+        "closure_intersects": false,
+        "exact_intersects": false,
+        "closure_only": false
+      },
+      "completion_intersection": {
+        "exp_scaled_lower": "1520875/132651",
+        "exp_scaled_upper": "125/9261",
+        "lower_attained": true,
+        "upper_attained": true,
+        "closure_intersects": false,
+        "exact_intersects": false,
+        "closure_only": false
+      }
+    },
+    {
+      "model": "1.7b",
+      "root": "urn_without_replacement_v1",
+      "observed_controls": {
+        "C1": {
+          "value": "21/50",
+          "reason": "off_grid",
+          "eligible": false
+        },
+        "C2": {
+          "value": "7/20",
+          "reason": null,
+          "eligible": true
+        },
+        "C3": {
+          "value": "9/20",
+          "reason": null,
+          "eligible": true
+        }
+      },
+      "control_count": 3,
+      "missing": [
+        "C1"
+      ],
+      "unrestricted_shared_reference_possible": false,
+      "hypothetical_valid_completion_possible": false,
+      "hypothetical_closure_only": false,
+      "fixed_roster_actual_calculable": false,
+      "fixed_roster_actual_joint": null,
+      "pair_intersection": {
+        "exp_scaled_lower": "8000/729",
+        "exp_scaled_upper": "19683/17576",
+        "lower_attained": false,
+        "upper_attained": false,
+        "closure_intersects": false,
+        "exact_intersects": false,
+        "closure_only": false
+      },
+      "completion_intersection": {
+        "exp_scaled_lower": "8000/729",
+        "exp_scaled_upper": "19683/17576",
+        "lower_attained": false,
+        "upper_attained": false,
+        "closure_intersects": false,
+        "exact_intersects": false,
+        "closure_only": false
+      }
+    },
+    {
+      "model": "8b",
+      "root": "triangle_density_v1",
+      "observed_controls": {
+        "C1": {
+          "value": "3/5",
+          "reason": null,
+          "eligible": true
+        },
+        "C2": {
+          "value": "1/2",
+          "reason": null,
+          "eligible": true
+        },
+        "C3": {
+          "value": "3/5",
+          "reason": null,
+          "eligible": true
+        }
+      },
+      "control_count": 3,
+      "missing": [],
+      "unrestricted_shared_reference_possible": false,
+      "hypothetical_valid_completion_possible": false,
+      "hypothetical_closure_only": false,
+      "fixed_roster_actual_calculable": true,
+      "fixed_roster_actual_joint": false,
+      "pair_intersection": {
+        "exp_scaled_lower": "614125/328509",
+        "exp_scaled_upper": "19683/753571",
+        "lower_attained": false,
+        "upper_attained": false,
+        "closure_intersects": false,
+        "exact_intersects": false,
+        "closure_only": false
+      },
+      "completion_intersection": {
+        "exp_scaled_lower": "614125/328509",
+        "exp_scaled_upper": "19683/753571",
+        "lower_attained": false,
+        "upper_attained": false,
+        "closure_intersects": false,
+        "exact_intersects": false,
+        "closure_only": false
+      }
+    },
+    {
+      "model": "8b",
+      "root": "urn_without_replacement_v1",
+      "observed_controls": {
+        "C1": {
+          "value": "9/20",
+          "reason": null,
+          "eligible": true
+        },
+        "C2": {
+          "value": "9/20",
+          "reason": null,
+          "eligible": true
+        },
+        "C3": {
+          "value": "11/20",
+          "reason": null,
+          "eligible": true
+        }
+      },
+      "control_count": 3,
+      "missing": [],
+      "unrestricted_shared_reference_possible": false,
+      "hypothetical_valid_completion_possible": false,
+      "hypothetical_closure_only": false,
+      "fixed_roster_actual_calculable": true,
+      "fixed_roster_actual_joint": false,
+      "pair_intersection": {
+        "exp_scaled_lower": "140608/531441",
+        "exp_scaled_upper": "6859/74088",
+        "lower_attained": false,
+        "upper_attained": false,
+        "closure_intersects": false,
+        "exact_intersects": false,
+        "closure_only": false
+      },
+      "completion_intersection": {
+        "exp_scaled_lower": "6069/10051",
+        "exp_scaled_upper": "6859/74088",
+        "lower_attained": false,
+        "upper_attained": false,
+        "closure_intersects": false,
+        "exact_intersects": false,
+        "closure_only": false
+      }
+    }
+  ],
+  "counts": {
+    "blocks": 4,
+    "actual_control_relative_calculable": 2,
+    "pair_impossible_under_any_common_reference": 4,
+    "hypothetical_valid_completion_impossible": 4
+  }
+}
