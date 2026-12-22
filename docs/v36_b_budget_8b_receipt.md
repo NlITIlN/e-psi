@@ -1,0 +1,6 @@
+# B budget second terminal block: local Qwen3 8B (22 Dec)
+
+The 768-token preregistered contrast stopped at W-: 6/9 observed requests, of which 5 stop and 1 length-truncated; C1/C2/C3 never sent per technical-stop rule. All observed cache counters zero. W- text before truncation explicitly invents discount factor 2 after assuming authentic positive; it ends mid-expression, not an accepted final answer. Preserve raw output; do not score its intermediate 0.4286 or truncated 0.4. No additional token-budget retry planned.
+
+All 5 completed 8B answers violate the required single-line strict parser, but separate manually transcribed explicit final values: T+ .85, T- .25, F+ .60, F- .60, W+ .85. All on-grid; first four equal exact oracle's grid target. W+ recognizes independence yet assumes an authentic positive indicator was observed, which is not in the prompt. The 1.7B matching block had 9/9 completed, 0 strict-valid, all 9 explicit finals wrong nearest-grid, including both independent counterfeit arms and all three controls. 8B differs on observed authentic and counterfeit branches, but lacks terminal W- and all control completions. No complete aligned vector; no b/psi, no ranking/generalization. This is a single fictional family, no scientific model accuracy estimate. Source bytes/hashes and planned denominator retained. No training/calibration/Holdout.
+
