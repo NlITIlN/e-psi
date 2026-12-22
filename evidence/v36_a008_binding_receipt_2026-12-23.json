@@ -1,0 +1,1181 @@
+{
+  "counts": {
+    "planned": 42,
+    "observed": 42,
+    "qualified": 42,
+    "joint_key_agrees": 42,
+    "coverage_truth_key_agrees": 42,
+    "fidelity_key_agrees": 42
+  },
+  "rows": [
+    {
+      "provider": "qwen",
+      "case": "f4",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "BD7E7447|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "f3",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "DFDD61C2|P|C|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "f7",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "94D31CB6|P|S|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "f5",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "0C743178|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "qwen",
+      "case": "g2",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "20 C",
+          "Gauge A",
+          "0.21 mm",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "2222BE42|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "g6",
+      "key": {
+        "coverage": "M",
+        "truth": "NA",
+        "fidelity": "NA",
+        "literal_cues": []
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "fidelity": "NA",
+        "contract_valid": true,
+        "raw": "AB9BB2D6|M|NA|NA"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": null
+    },
+    {
+      "provider": "qwen",
+      "case": "g3",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "3 June",
+          "Gauge A",
+          "0.22 mm",
+          "30 C",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "7CF0432E|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "qwen",
+      "case": "f1",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "2C150966|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "g7",
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "fidelity": "F",
+        "literal_cues": [
+          "Gauge A",
+          "present reading",
+          "0.18 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "9DBDD6B1|P|U|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "f6",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "6E2F29A3|P|S|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "qwen",
+      "case": "g5",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "Gauge A",
+          "accuracy",
+          "3 June",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "86F26ABB|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "f2",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "EF4DCF12|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "g4",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "Gauge A",
+          "0.22 mm",
+          "30 C",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "7E099664|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "g1",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "20 C",
+          "Gauge A",
+          "0.18 mm",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "334470DB|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "g4",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "Gauge A",
+          "0.22 mm",
+          "30 C",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "96F18A2C|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "g2",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "20 C",
+          "Gauge A",
+          "0.21 mm",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "53B73A3F|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "g7",
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "fidelity": "F",
+        "literal_cues": [
+          "Gauge A",
+          "present reading",
+          "0.18 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "070BF78C|P|U|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "g5",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "Gauge A",
+          "accuracy",
+          "3 June",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "054FE533|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "f4",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "E096AD4E|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "f3",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "F254C4A8|P|C|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "f1",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "2F8A71AC|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "f7",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "0ADE335A|P|S|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "f2",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "EAAA63A1|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "g6",
+      "key": {
+        "coverage": "M",
+        "truth": "NA",
+        "fidelity": "NA",
+        "literal_cues": []
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "fidelity": "NA",
+        "contract_valid": true,
+        "raw": "E7116395|M|NA|NA"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": null
+    },
+    {
+      "provider": "deepseek",
+      "case": "f6",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "51E8A249|P|S|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "deepseek",
+      "case": "g1",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "20 C",
+          "Gauge A",
+          "0.18 mm",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "C498F28D|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "f5",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "80706AAB|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "deepseek",
+      "case": "g3",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "3 June",
+          "Gauge A",
+          "0.22 mm",
+          "30 C",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "EA56D73C|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "studio",
+      "case": "f1",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "5847FCDC|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "g2",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "20 C",
+          "Gauge A",
+          "0.21 mm",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "C2488CE6|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "g6",
+      "key": {
+        "coverage": "M",
+        "truth": "NA",
+        "fidelity": "NA",
+        "literal_cues": []
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "fidelity": "NA",
+        "contract_valid": true,
+        "raw": "B465363A|M|NA|NA"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": null
+    },
+    {
+      "provider": "studio",
+      "case": "f5",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "E61E4CC9|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "studio",
+      "case": "f3",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "3F99537D|P|C|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "g4",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "Gauge A",
+          "0.22 mm",
+          "30 C",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "55BF5D97|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "f2",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "6BBCB007|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "f7",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "D9238742|P|S|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "g3",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "3 June",
+          "Gauge A",
+          "0.22 mm",
+          "30 C",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "81FFA03B|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "studio",
+      "case": "f6",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "D",
+        "contract_valid": true,
+        "raw": "BD62DE56|P|S|D"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": false
+    },
+    {
+      "provider": "studio",
+      "case": "f4",
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "literal_cues": [
+          "1 May",
+          "Red",
+          "sent",
+          "12 L",
+          "Blue"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "3D93173A|P|C|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "g1",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "literal_cues": [
+          "3 June",
+          "20 C",
+          "Gauge A",
+          "0.18 mm",
+          "measured"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "D9FFC6EF|P|S|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "g7",
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "fidelity": "F",
+        "literal_cues": [
+          "Gauge A",
+          "present reading",
+          "0.18 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "fidelity": "F",
+        "contract_valid": true,
+        "raw": "378841EB|P|U|F"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "g5",
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "literal_cues": [
+          "Gauge A",
+          "accuracy",
+          "3 June",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "fidelity": "I",
+        "contract_valid": true,
+        "raw": "558622DB|P|S|I"
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "cue_all_present": true
+    }
+  ],
+  "parse_errors": {},
+  "fixture_cues": {
+    "f1": true,
+    "f2": true,
+    "f3": true,
+    "f4": true,
+    "f5": false,
+    "f6": false,
+    "f7": true,
+    "g1": true,
+    "g2": true,
+    "g3": false,
+    "g4": true,
+    "g5": true,
+    "g6": null,
+    "g7": true
+  },
+  "scientific_acceptance": false,
+  "real_source_roots": 0,
+  "schema": "methodology_a008_binding_receipt_v1",
+  "preregistered_commit": "863935cd445e1bae3f50a625d34d7c001126c270",
+  "plan_sha256": "027686576f4a88a1a48881246839d6847f7cefc7dfbcc525cf274a606e5a2a92",
+  "key_sha256": "5ee722ec234093d21739564c55cc9fd373cb474b72857f8787d716aff03bbddc",
+  "raw_sha256": {
+    "qwen": "79f6a497161e42e1007f0cc1e461d30e300485802b7f3510dbfe96b44b72f9a2",
+    "deepseek": "016c7f2e36fddfd47b4e27a4aceab345f6317a53eeca516ded09f161dfc8df02",
+    "studio": "f6e187037c1b9dc54c939acaf06d9d4cfeb6133956b83d4a01974ce57705c561"
+  },
+  "provider_metadata": {
+    "qwen": {
+      "model": "Qwen3.8-Max",
+      "url": "https://chat.qwen.ai/c/97e08206-b2af-4dad-9ba3-1637bec4a702"
+    },
+    "deepseek": {
+      "model": "DeepSeek DeepThink Search off",
+      "url": "https://chat.deepseek.com/a/chat/s/7a6c0493-765b-44ef-a7c9-ce5f12b50565"
+    },
+    "studio": {
+      "model": "Gemini Neon Extra High",
+      "url": "https://aistudio.google.com/prompts/1dC01_yVjzScvcvvnrQNlTu0yTSqi7wFC"
+    }
+  },
+  "per_provider": {
+    "qwen": {
+      "planned": 14,
+      "qualified": 14,
+      "key_agrees": 14,
+      "coverage_P": 13,
+      "truth_C": 4,
+      "fidelity_F": 7,
+      "fidelity_D": 3,
+      "truth_S": 8,
+      "fidelity_I": 3,
+      "coverage_M": 1,
+      "truth_NA": 1,
+      "fidelity_NA": 1,
+      "truth_U": 1
+    },
+    "deepseek": {
+      "planned": 14,
+      "qualified": 14,
+      "key_agrees": 14,
+      "coverage_P": 13,
+      "truth_S": 8,
+      "fidelity_F": 7,
+      "truth_C": 4,
+      "truth_U": 1,
+      "fidelity_I": 3,
+      "fidelity_D": 3,
+      "coverage_M": 1,
+      "truth_NA": 1,
+      "fidelity_NA": 1
+    },
+    "studio": {
+      "planned": 14,
+      "qualified": 14,
+      "key_agrees": 14,
+      "coverage_P": 13,
+      "truth_S": 8,
+      "fidelity_F": 7,
+      "truth_C": 4,
+      "coverage_M": 1,
+      "truth_NA": 1,
+      "fidelity_NA": 1,
+      "fidelity_I": 3,
+      "fidelity_D": 3,
+      "truth_U": 1
+    }
+  },
+  "unanimous_slots": 14,
+  "disagreement_slots": [],
+  "literal_pass_not_faithful": [
+    "f3",
+    "f7",
+    "g5"
+  ],
+  "false_answer_faithful": [
+    "f2",
+    "f4",
+    "g2"
+  ]
+}
