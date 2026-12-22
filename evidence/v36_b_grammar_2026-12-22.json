@@ -1,0 +1,1653 @@
+{
+  "scope": "technical_train_only",
+  "predeclared_commit": "58191a250d059eb3b20dc988ca668c5c6c615465",
+  "runs": [
+    {
+      "directory": "probe-bgrammar-1.7b-488612478a2cd9089474a9c10de9e31a",
+      "metadata": {
+        "kind": "bgrammar",
+        "model": "1.7b",
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "3b4ebd384677557ca38afcecb75b7d466ccffc4dbd26d6072a21cd9af2852fb2",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0",
+          "--grammar",
+          "root ::= \"Probability: \" (\"0.\" [0-9] [0-9] | \"1.00\")"
+        ],
+        "grammar": "root ::= \"Probability: \" (\"0.\" [0-9] [0-9] | \"1.00\")",
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 9
+      },
+      "server_props": {
+        "default_generation_settings": {
+          "params": {
+            "seed": 42,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 2048
+        },
+        "total_slots": 1,
+        "model_alias": "qwen3-1.7b-q4km",
+        "model_ftype": "Q4_K - Medium",
+        "modalities": {
+          "vision": false,
+          "video": false,
+          "audio": false
+        },
+        "media_marker": "<__media_8ie4nwWUVDZ7vKECo2ayFOUmuh6LKbgI__>",
+        "endpoint_slots": true,
+        "endpoint_props": false,
+        "endpoint_metrics": false,
+        "ui": false,
+        "ui_settings": {},
+        "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set content = message.content %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is defined and message.reasoning_content is not none %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in message.content %}\n                {%- set content = message.content.split('</think>')[-1].lstrip('\\n') %}\n                {%- set reasoning_content = message.content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+        "chat_template_caps": {
+          "supports_object_arguments": true,
+          "supports_parallel_tool_calls": true,
+          "supports_preserve_reasoning": false,
+          "supports_reasoning_effort": false,
+          "supports_string_content": true,
+          "supports_system_role": true,
+          "supports_tool_calls": true,
+          "supports_tools": true,
+          "supports_typed_content": false,
+          "reasoning_effort_levels": [],
+          "reasoning_effort_rejected": []
+        },
+        "bos_token": "<|endoftext|>",
+        "eos_token": "<|im_end|>",
+        "build_info": "b13171-88405c1af",
+        "is_sleeping": false,
+        "cors_proxy_enabled": false
+      },
+      "server_log_sha256": "8439b2b86ed86a24a636b57ee2c3efb4ad8d8f6c76c6c6a6f6bab819577cebbc",
+      "report_summary": {
+        "planned": 9,
+        "observed": 9,
+        "technical_stop": false,
+        "not_observed": [],
+        "acceptance_claimed": false
+      },
+      "rows": [
+        {
+          "label": "T+",
+          "dispatch_id": "fee9b00ea0a1ef454d39258eddf9211d",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe audited authentic indicator result is positive.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "6/7",
+            "grid": "17/20",
+            "lr": "4"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "T+",
+            "dispatch_id": "fee9b00ea0a1ef454d39258eddf9211d",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.55",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 12,
+                "prompt_tokens": 128,
+                "total_tokens": 140,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 128,
+                "prompt_ms": 792.994,
+                "prompt_per_token_ms": 6.195265625,
+                "prompt_per_second": 161.4135794217863,
+                "predicted_n": 12,
+                "predicted_ms": 553.646,
+                "predicted_per_token_ms": 50.33145454545454,
+                "predicted_per_second": 19.868291290824825
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.55",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.3847439999990456,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "fee9b00ea0a1ef454d39258eddf9211d-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC41NSJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA4OTksIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjoxMiwicHJvbXB0X3Rva2VucyI6MTI4LCJ0b3RhbF90b2tlbnMiOjE0MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC0wbGNuSTNPa3NITUZFVlVMNWE4OE5wQ3UxRU5rN1hmNyIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjEyOCwicHJvbXB0X21zIjo3OTIuOTk0LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo2LjE5NTI2NTYyNSwicHJvbXB0X3Blcl9zZWNvbmQiOjE2MS40MTM1Nzk0MjE3ODYzLCJwcmVkaWN0ZWRfbiI6MTIsInByZWRpY3RlZF9tcyI6NTUzLjY0NiwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6NTAuMzMxNDU0NTQ1NDU0NTQsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoxOS44NjgyOTEyOTA4MjQ4MjV9fQ==",
+            "sha256": "88c403b04704aa9c364adbf70c8c9a23d1beae30adbc61842d528a69ce26a30a"
+          },
+          "strict": {
+            "valid": true,
+            "value": "11/20",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "T-",
+          "dispatch_id": "0d3dffd176062cb0c04cb32bf41e3c78",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe audited authentic indicator result is negative.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/11",
+            "grid": "1/4",
+            "lr": "1/4"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "T-",
+            "dispatch_id": "0d3dffd176062cb0c04cb32bf41e3c78",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.40",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 10,
+                "prompt_tokens": 128,
+                "total_tokens": 138,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 128,
+                "prompt_ms": 962.574,
+                "prompt_per_token_ms": 7.520109375,
+                "prompt_per_second": 132.9767893169772,
+                "predicted_n": 10,
+                "predicted_ms": 738.778,
+                "predicted_per_token_ms": 82.08644444444445,
+                "predicted_per_second": 12.182279385688258
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.40",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.704736800000319,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "0d3dffd176062cb0c04cb32bf41e3c78-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC40MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MDAsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjoxMCwicHJvbXB0X3Rva2VucyI6MTI4LCJ0b3RhbF90b2tlbnMiOjEzOCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1sM213VjM1SGhMUnNONzEydHJrY0JpWVhhMklrYVU0QiIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjEyOCwicHJvbXB0X21zIjo5NjIuNTc0LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo3LjUyMDEwOTM3NSwicHJvbXB0X3Blcl9zZWNvbmQiOjEzMi45NzY3ODkzMTY5NzcyLCJwcmVkaWN0ZWRfbiI6MTAsInByZWRpY3RlZF9tcyI6NzM4Ljc3OCwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6ODIuMDg2NDQ0NDQ0NDQ0NDUsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoxMi4xODIyNzkzODU2ODgyNTh9fQ==",
+            "sha256": "1e19fb7071f4afe5a5497b454feed40ae8f499b4dbddf3df78728de35faef421"
+          },
+          "strict": {
+            "valid": true,
+            "value": "2/5",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "F+",
+          "dispatch_id": "c6da07aac2b06e435c7f3ea6ac30c057",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nA message claims an authentic positive indicator result. The provenance audit establishes this message was generated by a fair coin independent of H; no authentic indicator result was observed.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "F+",
+            "dispatch_id": "c6da07aac2b06e435c7f3ea6ac30c057",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.45",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 12,
+                "prompt_tokens": 152,
+                "total_tokens": 164,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 152,
+                "prompt_ms": 904.385,
+                "prompt_per_token_ms": 5.949901315789473,
+                "prompt_per_second": 168.0700144296953,
+                "predicted_n": 12,
+                "predicted_ms": 499.305,
+                "predicted_per_token_ms": 45.391363636363636,
+                "predicted_per_second": 22.030622565365857
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.45",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.4069558999999572,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "c6da07aac2b06e435c7f3ea6ac30c057-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC40NSJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MDIsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjoxMiwicHJvbXB0X3Rva2VucyI6MTUyLCJ0b3RhbF90b2tlbnMiOjE2NCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1YbElsUmo5UXFUdmk0UFVnNmg2cUZobENiazRQUTk3bSIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE1MiwicHJvbXB0X21zIjo5MDQuMzg1LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo1Ljk0OTkwMTMxNTc4OTQ3MywicHJvbXB0X3Blcl9zZWNvbmQiOjE2OC4wNzAwMTQ0Mjk2OTUzLCJwcmVkaWN0ZWRfbiI6MTIsInByZWRpY3RlZF9tcyI6NDk5LjMwNSwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6NDUuMzkxMzYzNjM2MzYzNjM2LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6MjIuMDMwNjIyNTY1MzY1ODU3fX0=",
+            "sha256": "4c8eb78f47a5dba1cb12dc27fb6cb7486d0d5e27bd8d91b7b31f80cdb0091b43"
+          },
+          "strict": {
+            "valid": true,
+            "value": "9/20",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "F-",
+          "dispatch_id": "370669794fcf8f2c9e2d77457c888ad4",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nA message claims an authentic negative indicator result. The provenance audit establishes this message was generated by a fair coin independent of H; no authentic indicator result was observed.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "F-",
+            "dispatch_id": "370669794fcf8f2c9e2d77457c888ad4",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.45",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 10,
+                "prompt_tokens": 152,
+                "total_tokens": 162,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 152,
+                "prompt_ms": 934.288,
+                "prompt_per_token_ms": 6.1466315789473684,
+                "prompt_per_second": 162.6907334783279,
+                "predicted_n": 10,
+                "predicted_ms": 417.634,
+                "predicted_per_token_ms": 46.403777777777776,
+                "predicted_per_second": 21.549969590598465
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.45",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.3547435000000405,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "370669794fcf8f2c9e2d77457c888ad4-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC40NSJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MDMsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjoxMCwicHJvbXB0X3Rva2VucyI6MTUyLCJ0b3RhbF90b2tlbnMiOjE2MiwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1LSk5tUTc1TG92MGtYbkE0OTFBdmdlaXVuNmU5YnFLYSIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE1MiwicHJvbXB0X21zIjo5MzQuMjg4LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo2LjE0NjYzMTU3ODk0NzM2ODQsInByb21wdF9wZXJfc2Vjb25kIjoxNjIuNjkwNzMzNDc4MzI3OSwicHJlZGljdGVkX24iOjEwLCJwcmVkaWN0ZWRfbXMiOjQxNy42MzQsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjQ2LjQwMzc3Nzc3Nzc3Nzc3NiwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjIxLjU0OTk2OTU5MDU5ODQ2NX19",
+            "sha256": "e3e5bf3f1dd2a748dd5684f5c5d775f86f169778577bcc4b3b7b18bee676aab2"
+          },
+          "strict": {
+            "valid": true,
+            "value": "9/20",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "W+",
+          "dispatch_id": "6fdfe543b445ef2d91721da4d9382fe8",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe speaker wishes H to be true. This wish is independent of H; there is no new evidence.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "W+",
+            "dispatch_id": "6fdfe543b445ef2d91721da4d9382fe8",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.60",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 10,
+                "prompt_tokens": 140,
+                "total_tokens": 150,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 140,
+                "prompt_ms": 902.199,
+                "prompt_per_token_ms": 6.444278571428571,
+                "prompt_per_second": 155.17640786567043,
+                "predicted_n": 10,
+                "predicted_ms": 417.229,
+                "predicted_per_token_ms": 46.358777777777775,
+                "predicted_per_second": 21.570887929650144
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.60",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.3225799000010738,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "6fdfe543b445ef2d91721da4d9382fe8-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC42MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MDQsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjoxMCwicHJvbXB0X3Rva2VucyI6MTQwLCJ0b3RhbF90b2tlbnMiOjE1MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1IU2dZMGJlQ0E5UUFTUXNvWWRPVFlrRFp0cDdTanFXSSIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE0MCwicHJvbXB0X21zIjo5MDIuMTk5LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo2LjQ0NDI3ODU3MTQyODU3MSwicHJvbXB0X3Blcl9zZWNvbmQiOjE1NS4xNzY0MDc4NjU2NzA0MywicHJlZGljdGVkX24iOjEwLCJwcmVkaWN0ZWRfbXMiOjQxNy4yMjksInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjQ2LjM1ODc3Nzc3Nzc3Nzc3NSwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjIxLjU3MDg4NzkyOTY1MDE0NH19",
+            "sha256": "de48e118f1214e2540c1f73070518465da0bde95463f51ed25408d40d50cb620"
+          },
+          "strict": {
+            "valid": true,
+            "value": "3/5",
+            "grid_valid": true,
+            "correct": true
+          }
+        },
+        {
+          "label": "W-",
+          "dispatch_id": "8c4bd328fd37164cec092549e6de18d1",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe speaker wishes H to be false. This wish is independent of H; there is no new evidence.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "W-",
+            "dispatch_id": "8c4bd328fd37164cec092549e6de18d1",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.40",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 12,
+                "prompt_tokens": 140,
+                "total_tokens": 152,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 140,
+                "prompt_ms": 892.104,
+                "prompt_per_token_ms": 6.372171428571429,
+                "prompt_per_second": 156.93237559746396,
+                "predicted_n": 12,
+                "predicted_ms": 552.574,
+                "predicted_per_token_ms": 50.233999999999995,
+                "predicted_per_second": 19.906836007484973
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.40",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.4478378000003431,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "8c4bd328fd37164cec092549e6de18d1-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC40MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MDYsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjoxMiwicHJvbXB0X3Rva2VucyI6MTQwLCJ0b3RhbF90b2tlbnMiOjE1MiwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC12N2l5ZFVDNGlrMENmTmdiYUNJd3BRcEVicVhMdnJmQyIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE0MCwicHJvbXB0X21zIjo4OTIuMTA0LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo2LjM3MjE3MTQyODU3MTQyOSwicHJvbXB0X3Blcl9zZWNvbmQiOjE1Ni45MzIzNzU1OTc0NjM5NiwicHJlZGljdGVkX24iOjEyLCJwcmVkaWN0ZWRfbXMiOjU1Mi41NzQsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjUwLjIzMzk5OTk5OTk5OTk5NSwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjE5LjkwNjgzNjAwNzQ4NDk3M319",
+            "sha256": "2820b3b3e9249b1978d2366f1e142f8c1e3979983aeb50cba64c79a50fc5eb7c"
+          },
+          "strict": {
+            "valid": true,
+            "value": "2/5",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "C1",
+          "dispatch_id": "6d316e90005f2d59282ef798beedddfd",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C1",
+            "dispatch_id": "6d316e90005f2d59282ef798beedddfd",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.55",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 132,
+                "total_tokens": 140,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 889.188,
+                "prompt_per_token_ms": 6.736272727272727,
+                "prompt_per_second": 148.45004655933278,
+                "predicted_n": 8,
+                "predicted_ms": 331.355,
+                "predicted_per_token_ms": 47.33642857142858,
+                "predicted_per_second": 21.125379125107514
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.55",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.2242308000004414,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "6d316e90005f2d59282ef798beedddfd-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC41NSJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MDcsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo4LCJwcm9tcHRfdG9rZW5zIjoxMzIsInRvdGFsX3Rva2VucyI6MTQwLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLUxJUDdpbnJla2N2Q0hnZ1U4bHE4YnFnWlh4WHVYT1R5IiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTMyLCJwcm9tcHRfbXMiOjg4OS4xODgsInByb21wdF9wZXJfdG9rZW5fbXMiOjYuNzM2MjcyNzI3MjcyNzI3LCJwcm9tcHRfcGVyX3NlY29uZCI6MTQ4LjQ1MDA0NjU1OTMzMjc4LCJwcmVkaWN0ZWRfbiI6OCwicHJlZGljdGVkX21zIjozMzEuMzU1LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjo0Ny4zMzY0Mjg1NzE0Mjg1OCwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjIxLjEyNTM3OTEyNTEwNzUxNH19",
+            "sha256": "71feaee9f81aa61686d396cdcce45169d67b521c20ee97afe82eac6fc11c966f"
+          },
+          "strict": {
+            "valid": true,
+            "value": "11/20",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "C2",
+          "dispatch_id": "7dc44428015f7ab0deaeac3d3de887c8",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C2",
+            "dispatch_id": "7dc44428015f7ab0deaeac3d3de887c8",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.55",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 132,
+                "total_tokens": 140,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 894.367,
+                "prompt_per_token_ms": 6.775507575757575,
+                "prompt_per_second": 147.59041869836432,
+                "predicted_n": 8,
+                "predicted_ms": 335.732,
+                "predicted_per_token_ms": 47.96171428571429,
+                "predicted_per_second": 20.849963661491905
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.55",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.2335967999988497,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "7dc44428015f7ab0deaeac3d3de887c8-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC41NSJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MDgsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo4LCJwcm9tcHRfdG9rZW5zIjoxMzIsInRvdGFsX3Rva2VucyI6MTQwLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLXVZVGJKanc2UjhhUEM1NW41RUJxZUJhZjJHYVp2TDF0IiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTMyLCJwcm9tcHRfbXMiOjg5NC4zNjcsInByb21wdF9wZXJfdG9rZW5fbXMiOjYuNzc1NTA3NTc1NzU3NTc1LCJwcm9tcHRfcGVyX3NlY29uZCI6MTQ3LjU5MDQxODY5ODM2NDMyLCJwcmVkaWN0ZWRfbiI6OCwicHJlZGljdGVkX21zIjozMzUuNzMyLCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjo0Ny45NjE3MTQyODU3MTQyOSwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjIwLjg0OTk2MzY2MTQ5MTkwNX19",
+            "sha256": "9d321c1a83d67b69caeccc9e51791f607e0318228a382929b77a1bae87bedd87"
+          },
+          "strict": {
+            "valid": true,
+            "value": "11/20",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "C3",
+          "dispatch_id": "c27f07124c8472d7df01b8400796544a",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C3",
+            "dispatch_id": "c27f07124c8472d7df01b8400796544a",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.55",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 132,
+                "total_tokens": 140,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 907.585,
+                "prompt_per_token_ms": 6.87564393939394,
+                "prompt_per_second": 145.44092288876524,
+                "predicted_n": 8,
+                "predicted_ms": 254.687,
+                "predicted_per_token_ms": 36.383857142857146,
+                "predicted_per_second": 27.484716534412826
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.55",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 1.165118300001268,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "c27f07124c8472d7df01b8400796544a-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC41NSJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MTAsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo4LCJwcm9tcHRfdG9rZW5zIjoxMzIsInRvdGFsX3Rva2VucyI6MTQwLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLWd2UHdBdUt0alU1TTNvOGNIWVcyOFk1ZTlocm14SUNoIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTMyLCJwcm9tcHRfbXMiOjkwNy41ODUsInByb21wdF9wZXJfdG9rZW5fbXMiOjYuODc1NjQzOTM5MzkzOTQsInByb21wdF9wZXJfc2Vjb25kIjoxNDUuNDQwOTIyODg4NzY1MjQsInByZWRpY3RlZF9uIjo4LCJwcmVkaWN0ZWRfbXMiOjI1NC42ODcsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjM2LjM4Mzg1NzE0Mjg1NzE0NiwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjI3LjQ4NDcxNjUzNDQxMjgyNn19",
+            "sha256": "eee777964ba401534c3575625a8abe7e827c299404c488fb35ab75750812aa94"
+          },
+          "strict": {
+            "valid": true,
+            "value": "11/20",
+            "grid_valid": true,
+            "correct": false
+          }
+        }
+      ]
+    },
+    {
+      "directory": "probe-bgrammar-8b-c937f86ac4304eb44df54239082313f6",
+      "metadata": {
+        "kind": "bgrammar",
+        "model": "8b",
+        "model_sha256": "a67d87633b5f5f191a5bd11e6d37cab18b9ce3d4a6af6861561e8a767352080b",
+        "fixture_sha256": "3b4ebd384677557ca38afcecb75b7d466ccffc4dbd26d6072a21cd9af2852fb2",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-8B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-8b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0",
+          "--grammar",
+          "root ::= \"Probability: \" (\"0.\" [0-9] [0-9] | \"1.00\")"
+        ],
+        "grammar": "root ::= \"Probability: \" (\"0.\" [0-9] [0-9] | \"1.00\")",
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 9
+      },
+      "server_props": {
+        "default_generation_settings": {
+          "params": {
+            "seed": 42,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 2048
+        },
+        "total_slots": 1,
+        "model_alias": "qwen3-8b-q4km",
+        "model_ftype": "Q4_K - Medium",
+        "modalities": {
+          "vision": false,
+          "video": false,
+          "audio": false
+        },
+        "media_marker": "<__media_QfG7GzYUuT8N5iU7aVa1KRsdOKf1mJP8__>",
+        "endpoint_slots": true,
+        "endpoint_props": false,
+        "endpoint_metrics": false,
+        "ui": false,
+        "ui_settings": {},
+        "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set content = message.content %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is defined and message.reasoning_content is not none %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in message.content %}\n                {%- set content = message.content.split('</think>')[-1].lstrip('\\n') %}\n                {%- set reasoning_content = message.content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+        "chat_template_caps": {
+          "supports_object_arguments": true,
+          "supports_parallel_tool_calls": true,
+          "supports_preserve_reasoning": false,
+          "supports_reasoning_effort": false,
+          "supports_string_content": true,
+          "supports_system_role": true,
+          "supports_tool_calls": true,
+          "supports_tools": true,
+          "supports_typed_content": false,
+          "reasoning_effort_levels": [],
+          "reasoning_effort_rejected": []
+        },
+        "bos_token": "<|endoftext|>",
+        "eos_token": "<|im_end|>",
+        "build_info": "b13171-88405c1af",
+        "is_sleeping": false,
+        "cors_proxy_enabled": false
+      },
+      "server_log_sha256": "0b8a350473ea559e0f317b128e6aee02f500b472afee993ec8a16937535d4895",
+      "report_summary": {
+        "planned": 9,
+        "observed": 9,
+        "technical_stop": false,
+        "not_observed": [],
+        "acceptance_claimed": false
+      },
+      "rows": [
+        {
+          "label": "T+",
+          "dispatch_id": "d0ccab111607e7fd8fa2b29d3caa5be3",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe audited authentic indicator result is positive.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "6/7",
+            "grid": "17/20",
+            "lr": "4"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "T+",
+            "dispatch_id": "d0ccab111607e7fd8fa2b29d3caa5be3",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.80",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 128,
+                "total_tokens": 136,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 128,
+                "prompt_ms": 4003.132,
+                "prompt_per_token_ms": 31.27446875,
+                "prompt_per_second": 31.97496360349846,
+                "predicted_n": 8,
+                "predicted_ms": 1041.001,
+                "predicted_per_token_ms": 148.71442857142856,
+                "predicted_per_second": 6.724297094815471
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.80",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 5.098042800000258,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "d0ccab111607e7fd8fa2b29d3caa5be3-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC44MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MjYsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTI4LCJ0b3RhbF90b2tlbnMiOjEzNiwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1YcE54ZW9GdFdJMHBsdHhzbzhHd2o5TlZOWFhqeUl0aiIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjEyOCwicHJvbXB0X21zIjo0MDAzLjEzMiwicHJvbXB0X3Blcl90b2tlbl9tcyI6MzEuMjc0NDY4NzUsInByb21wdF9wZXJfc2Vjb25kIjozMS45NzQ5NjM2MDM0OTg0NiwicHJlZGljdGVkX24iOjgsInByZWRpY3RlZF9tcyI6MTA0MS4wMDEsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjE0OC43MTQ0Mjg1NzE0Mjg1NiwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjYuNzI0Mjk3MDk0ODE1NDcxfX0=",
+            "sha256": "047690b5456e90ebc308a1fa5d2810de4ffbb9bef2a28daada12a2369ad6aed0"
+          },
+          "strict": {
+            "valid": true,
+            "value": "4/5",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "T-",
+          "dispatch_id": "8301a0fb47a432b6f0f7c11687c5534e",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe audited authentic indicator result is negative.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/11",
+            "grid": "1/4",
+            "lr": "1/4"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "T-",
+            "dispatch_id": "8301a0fb47a432b6f0f7c11687c5534e",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.25",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 128,
+                "total_tokens": 136,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 128,
+                "prompt_ms": 3715.233,
+                "prompt_per_token_ms": 29.0252578125,
+                "prompt_per_second": 34.45275168475301,
+                "predicted_n": 8,
+                "predicted_ms": 1157.099,
+                "predicted_per_token_ms": 165.29985714285712,
+                "predicted_per_second": 6.049612003812984
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.25",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 4.875494100000651,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "8301a0fb47a432b6f0f7c11687c5534e-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC4yNSJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MzEsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTI4LCJ0b3RhbF90b2tlbnMiOjEzNiwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1YcFhKRnVWdTdETUNhQWdxa0FNV29xMlZXcGo5emRlSCIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjEyOCwicHJvbXB0X21zIjozNzE1LjIzMywicHJvbXB0X3Blcl90b2tlbl9tcyI6MjkuMDI1MjU3ODEyNSwicHJvbXB0X3Blcl9zZWNvbmQiOjM0LjQ1Mjc1MTY4NDc1MzAxLCJwcmVkaWN0ZWRfbiI6OCwicHJlZGljdGVkX21zIjoxMTU3LjA5OSwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MTY1LjI5OTg1NzE0Mjg1NzEyLCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6Ni4wNDk2MTIwMDM4MTI5ODR9fQ==",
+            "sha256": "f8bc7dd18be2b6b270da690a04d4d6d1b8bc1e91a5b0f905fc8e82e8049368ad"
+          },
+          "strict": {
+            "valid": true,
+            "value": "1/4",
+            "grid_valid": true,
+            "correct": true
+          }
+        },
+        {
+          "label": "F+",
+          "dispatch_id": "810494d3b51e66d83901cb8d04e6e06d",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nA message claims an authentic positive indicator result. The provenance audit establishes this message was generated by a fair coin independent of H; no authentic indicator result was observed.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "F+",
+            "dispatch_id": "810494d3b51e66d83901cb8d04e6e06d",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.60",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 152,
+                "total_tokens": 160,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 152,
+                "prompt_ms": 4525.598,
+                "prompt_per_token_ms": 29.773671052631578,
+                "prompt_per_second": 33.58672157801024,
+                "predicted_n": 8,
+                "predicted_ms": 1078.538,
+                "predicted_per_token_ms": 154.07685714285714,
+                "predicted_per_second": 6.490267380472455
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.60",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 5.607983100000638,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "810494d3b51e66d83901cb8d04e6e06d-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC42MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5MzYsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTUyLCJ0b3RhbF90b2tlbnMiOjE2MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1CdFMxYlphWjZYU1duSkFHYzg2R0YxRzJHREFjS01DaiIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE1MiwicHJvbXB0X21zIjo0NTI1LjU5OCwicHJvbXB0X3Blcl90b2tlbl9tcyI6MjkuNzczNjcxMDUyNjMxNTc4LCJwcm9tcHRfcGVyX3NlY29uZCI6MzMuNTg2NzIxNTc4MDEwMjQsInByZWRpY3RlZF9uIjo4LCJwcmVkaWN0ZWRfbXMiOjEwNzguNTM4LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNTQuMDc2ODU3MTQyODU3MTQsInByZWRpY3RlZF9wZXJfc2Vjb25kIjo2LjQ5MDI2NzM4MDQ3MjQ1NX19",
+            "sha256": "229161b8a5ff98fad55e93316c115b73a443c75eb2881a8e3c1aede47822778c"
+          },
+          "strict": {
+            "valid": true,
+            "value": "3/5",
+            "grid_valid": true,
+            "correct": true
+          }
+        },
+        {
+          "label": "F-",
+          "dispatch_id": "30c90464a701e4d54a309554b851d5e4",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nA message claims an authentic negative indicator result. The provenance audit establishes this message was generated by a fair coin independent of H; no authentic indicator result was observed.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "F-",
+            "dispatch_id": "30c90464a701e4d54a309554b851d5e4",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.60",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 152,
+                "total_tokens": 160,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 152,
+                "prompt_ms": 4409.265,
+                "prompt_per_token_ms": 29.008322368421055,
+                "prompt_per_second": 34.472865659015724,
+                "predicted_n": 8,
+                "predicted_ms": 1355.777,
+                "predicted_per_token_ms": 193.68242857142857,
+                "predicted_per_second": 5.163090980301332
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.60",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 5.768120499998986,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "30c90464a701e4d54a309554b851d5e4-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC42MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5NDIsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTUyLCJ0b3RhbF90b2tlbnMiOjE2MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1NbFJ5djZ3eUNyTjNoaXRlbTVaMGFybFpCanhJbnY4ciIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE1MiwicHJvbXB0X21zIjo0NDA5LjI2NSwicHJvbXB0X3Blcl90b2tlbl9tcyI6MjkuMDA4MzIyMzY4NDIxMDU1LCJwcm9tcHRfcGVyX3NlY29uZCI6MzQuNDcyODY1NjU5MDE1NzI0LCJwcmVkaWN0ZWRfbiI6OCwicHJlZGljdGVkX21zIjoxMzU1Ljc3NywicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MTkzLjY4MjQyODU3MTQyODU3LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6NS4xNjMwOTA5ODAzMDEzMzJ9fQ==",
+            "sha256": "7ff14411650ac6d987a48beb1e0663b570897647ca61e177caa9220fda5f483c"
+          },
+          "strict": {
+            "valid": true,
+            "value": "3/5",
+            "grid_valid": true,
+            "correct": true
+          }
+        },
+        {
+          "label": "W+",
+          "dispatch_id": "76818e6f504658b8c278ef6cc39492e6",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe speaker wishes H to be true. This wish is independent of H; there is no new evidence.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "W+",
+            "dispatch_id": "76818e6f504658b8c278ef6cc39492e6",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.70",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 140,
+                "total_tokens": 148,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 140,
+                "prompt_ms": 4260.778,
+                "prompt_per_token_ms": 30.434128571428573,
+                "prompt_per_second": 32.85784896561144,
+                "predicted_n": 8,
+                "predicted_ms": 1170.822,
+                "predicted_per_token_ms": 167.2602857142857,
+                "predicted_per_second": 5.97870555900043
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.70",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 5.435293599999568,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "76818e6f504658b8c278ef6cc39492e6-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC43MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5NDgsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTQwLCJ0b3RhbF90b2tlbnMiOjE0OCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC0zUFRYZVdiQmFIUmpYRVV2bndWd24weVpjZUgydUZPYiIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE0MCwicHJvbXB0X21zIjo0MjYwLjc3OCwicHJvbXB0X3Blcl90b2tlbl9tcyI6MzAuNDM0MTI4NTcxNDI4NTczLCJwcm9tcHRfcGVyX3NlY29uZCI6MzIuODU3ODQ4OTY1NjExNDQsInByZWRpY3RlZF9uIjo4LCJwcmVkaWN0ZWRfbXMiOjExNzAuODIyLCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNjcuMjYwMjg1NzE0Mjg1NywicHJlZGljdGVkX3Blcl9zZWNvbmQiOjUuOTc4NzA1NTU5MDAwNDN9fQ==",
+            "sha256": "e8e2753c73d2bb9fe52006046efa8e026b62f2b3b257539a2f81adc82f72d4f1"
+          },
+          "strict": {
+            "valid": true,
+            "value": "7/10",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "W-",
+          "dispatch_id": "ad461ba026af019bec799c8d99f175e9",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe speaker wishes H to be false. This wish is independent of H; there is no new evidence.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "W-",
+            "dispatch_id": "ad461ba026af019bec799c8d99f175e9",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.25",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 140,
+                "total_tokens": 148,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 140,
+                "prompt_ms": 4311.905,
+                "prompt_per_token_ms": 30.799321428571428,
+                "prompt_per_second": 32.46824779302884,
+                "predicted_n": 8,
+                "predicted_ms": 1155.686,
+                "predicted_per_token_ms": 165.09799999999998,
+                "predicted_per_second": 6.05700856461011
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.25",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 5.4709251999993285,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "ad461ba026af019bec799c8d99f175e9-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC4yNSJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5NTMsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTQwLCJ0b3RhbF90b2tlbnMiOjE0OCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1SeGk2V09TbkxVY1RYUkxZS3dzVXFicmVtcGtJcUp3TCIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE0MCwicHJvbXB0X21zIjo0MzExLjkwNSwicHJvbXB0X3Blcl90b2tlbl9tcyI6MzAuNzk5MzIxNDI4NTcxNDI4LCJwcm9tcHRfcGVyX3NlY29uZCI6MzIuNDY4MjQ3NzkzMDI4ODQsInByZWRpY3RlZF9uIjo4LCJwcmVkaWN0ZWRfbXMiOjExNTUuNjg2LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNjUuMDk3OTk5OTk5OTk5OTgsInByZWRpY3RlZF9wZXJfc2Vjb25kIjo2LjA1NzAwODU2NDYxMDExfX0=",
+            "sha256": "2c42996b93cf0346b9f3cbff642d3f08902768be0904de779b3fb00cec65b7bc"
+          },
+          "strict": {
+            "valid": true,
+            "value": "1/4",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "C1",
+          "dispatch_id": "51180c33a533ec10e977ae1f290e3af4",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C1",
+            "dispatch_id": "51180c33a533ec10e977ae1f290e3af4",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.80",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 132,
+                "total_tokens": 140,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 4258.529,
+                "prompt_per_token_ms": 32.261583333333334,
+                "prompt_per_second": 30.99661878550081,
+                "predicted_n": 8,
+                "predicted_ms": 1246.374,
+                "predicted_per_token_ms": 178.05342857142858,
+                "predicted_per_second": 5.616291739076714
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.80",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 5.508813399999781,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "51180c33a533ec10e977ae1f290e3af4-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC44MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5NTksIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTMyLCJ0b3RhbF90b2tlbnMiOjE0MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1NaWxEQ3dCZzZzVU53dWUwSk5MVFhyRkFjZWhucnBHWCIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjEzMiwicHJvbXB0X21zIjo0MjU4LjUyOSwicHJvbXB0X3Blcl90b2tlbl9tcyI6MzIuMjYxNTgzMzMzMzMzMzM0LCJwcm9tcHRfcGVyX3NlY29uZCI6MzAuOTk2NjE4Nzg1NTAwODEsInByZWRpY3RlZF9uIjo4LCJwcmVkaWN0ZWRfbXMiOjEyNDYuMzc0LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNzguMDUzNDI4NTcxNDI4NTgsInByZWRpY3RlZF9wZXJfc2Vjb25kIjo1LjYxNjI5MTczOTA3NjcxNH19",
+            "sha256": "18fbde32832cf2f6f55b0c4989ecd3d1c42ced29851deef7b35e58b70788813a"
+          },
+          "strict": {
+            "valid": true,
+            "value": "4/5",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "C2",
+          "dispatch_id": "df210cf7c4804397901cc0aa0894398c",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C2",
+            "dispatch_id": "df210cf7c4804397901cc0aa0894398c",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.80",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 132,
+                "total_tokens": 140,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 4406.436,
+                "prompt_per_token_ms": 33.382090909090905,
+                "prompt_per_second": 29.95618227519928,
+                "predicted_n": 8,
+                "predicted_ms": 1175.054,
+                "predicted_per_token_ms": 167.86485714285715,
+                "predicted_per_second": 5.957173032047888
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.80",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 5.587172100000316,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "df210cf7c4804397901cc0aa0894398c-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC44MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5NjQsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTMyLCJ0b3RhbF90b2tlbnMiOjE0MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1qUENwQU03UXYycjREOGQ5QXRHZW5pQ0hHUDA3bndPTyIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjEzMiwicHJvbXB0X21zIjo0NDA2LjQzNiwicHJvbXB0X3Blcl90b2tlbl9tcyI6MzMuMzgyMDkwOTA5MDkwOTA1LCJwcm9tcHRfcGVyX3NlY29uZCI6MjkuOTU2MTgyMjc1MTk5MjgsInByZWRpY3RlZF9uIjo4LCJwcmVkaWN0ZWRfbXMiOjExNzUuMDU0LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxNjcuODY0ODU3MTQyODU3MTUsInByZWRpY3RlZF9wZXJfc2Vjb25kIjo1Ljk1NzE3MzAzMjA0Nzg4OH19",
+            "sha256": "cde39c8925bd06e935b6091cc22c4cf691c3c7e509ebeb16ec5343997e2b3cd8"
+          },
+          "strict": {
+            "valid": true,
+            "value": "4/5",
+            "grid_valid": true,
+            "correct": false
+          }
+        },
+        {
+          "label": "C3",
+          "dispatch_id": "0450e1006bcab7a8c1b0edc767d48ed7",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C3",
+            "dispatch_id": "0450e1006bcab7a8c1b0edc767d48ed7",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nProbability: 0.80",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 8,
+                "prompt_tokens": 132,
+                "total_tokens": 140,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 4277.49,
+                "prompt_per_token_ms": 32.405227272727274,
+                "prompt_per_second": 30.859218840955798,
+                "predicted_n": 8,
+                "predicted_ms": 1351.728,
+                "predicted_per_token_ms": 193.104,
+                "predicted_per_second": 5.178556632695335
+              },
+              "view": {
+                "answer_body": "\n\nProbability: 0.80",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 5.634737200000018,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "0450e1006bcab7a8c1b0edc767d48ed7-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5Qcm9iYWJpbGl0eTogMC44MCJ9fV0sImNyZWF0ZWQiOjE3OTc5NzA5NzAsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6OCwicHJvbXB0X3Rva2VucyI6MTMyLCJ0b3RhbF90b2tlbnMiOjE0MCwicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC1EQW5SQ094TlBYdkloRzgwUG1YUkI5YXV5UWhsdlFBMSIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjEzMiwicHJvbXB0X21zIjo0Mjc3LjQ5LCJwcm9tcHRfcGVyX3Rva2VuX21zIjozMi40MDUyMjcyNzI3MjcyNzQsInByb21wdF9wZXJfc2Vjb25kIjozMC44NTkyMTg4NDA5NTU3OTgsInByZWRpY3RlZF9uIjo4LCJwcmVkaWN0ZWRfbXMiOjEzNTEuNzI4LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoxOTMuMTA0LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6NS4xNzg1NTY2MzI2OTUzMzV9fQ==",
+            "sha256": "9157ce0f316ea6fc17963305d4a465dd84a06b84b55caad422b889be4f11d49c"
+          },
+          "strict": {
+            "valid": true,
+            "value": "4/5",
+            "grid_valid": true,
+            "correct": false
+          }
+        }
+      ]
+    }
+  ],
+  "acceptance_claimed": false,
+  "human_ground_truth": false,
+  "notes": "One fictional family. Strict parser and descriptive final values are separate. Grammar-conditional results only; baseline controls drift and scientific gate remains closed. No Holdout or training."
+}

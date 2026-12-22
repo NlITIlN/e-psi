@@ -1,0 +1,527 @@
+{
+  "scope": "technical_only",
+  "source_commit": "4e34692a4c347b37fdcb46fdbc81a746e159df3a",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "providers": {
+    "qwen": {
+      "url": "https://chat.qwen.ai/c/b41af5b7-fea9-42ac-b8f9-b35dd8108e94",
+      "rows": [
+        {
+          "blind_id": "A8105CA9D3",
+          "key": "11S",
+          "slots": {
+            "original_2023": {
+              "state": "present",
+              "span": "The original 2023 online population estimate was 5.4 billion",
+              "substring_status": "exact",
+              "reported_offsets": [
+                0,
+                60
+              ],
+              "offset_status": "exact"
+            },
+            "revised_2023": {
+              "state": "missing",
+              "span": null
+            },
+            "estimate_2024": {
+              "state": "present",
+              "span": "The November 2024 release reported the 2024 estimate as 5.5 billion.",
+              "substring_status": "exact",
+              "reported_offsets": [
+                113,
+                181
+              ],
+              "offset_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "preserved",
+            "not_applicable",
+            "preserved"
+          ],
+          "claim_evidence_summary": "I2 S original; I1/I2 C revised 2024 5.3; I1 S 2024 5.5. Second conflicting 2024 assignment: the revised estimate for 2024 was 5.3 billion [66:111]."
+        },
+        {
+          "blind_id": "65C6D2C442",
+          "key": "00S",
+          "slots": {
+            "filed_count": {
+              "state": "present",
+              "span": "The 2023 filing count is approximately 272,600",
+              "substring_status": "exact",
+              "reported_offsets": [
+                0,
+                46
+              ],
+              "offset_status": "exact"
+            },
+            "filed_change": {
+              "state": "present",
+              "span": "representing a 1.8% fall from 2022",
+              "substring_status": "exact",
+              "reported_offsets": [
+                48,
+                82
+              ],
+              "offset_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "preserved",
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "W1 S count/change and redundant restatement"
+        },
+        {
+          "blind_id": "8936D16851",
+          "key": "00S",
+          "slots": {
+            "unemployment_rate": {
+              "state": "present",
+              "span": "The unemployment rate in April 2020 was 14.7%",
+              "substring_status": "exact",
+              "reported_offsets": [
+                0,
+                45
+              ],
+              "offset_status": "exact"
+            },
+            "rate_change_pp": {
+              "state": "present",
+              "span": "an increase of 10.3 percentage points from March",
+              "substring_status": "exact",
+              "reported_offsets": [
+                47,
+                95
+              ],
+              "offset_status": "exact"
+            },
+            "april_payroll_change": {
+              "state": "present",
+              "span": "Nonfarm payrolls decreased by 20.5 million in April",
+              "substring_status": "exact",
+              "reported_offsets": [
+                97,
+                148
+              ],
+              "offset_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "B1/B2 S all, March historical aside S"
+        },
+        {
+          "blind_id": "82C1584A69",
+          "key": "00S",
+          "slots": {
+            "new_sites": {
+              "state": "present",
+              "span": "The session added 42 new sites",
+              "substring_status": "exact",
+              "reported_offsets": [
+                0,
+                30
+              ],
+              "offset_status": "exact"
+            },
+            "extensions": {
+              "state": "present",
+              "span": "approved extensions for 5 existing sites",
+              "substring_status": "exact",
+              "reported_offsets": [
+                32,
+                72
+              ],
+              "offset_status": "exact"
+            },
+            "total_sites": {
+              "state": "present",
+              "span": "the total list size became 1,199 properties",
+              "substring_status": "exact",
+              "reported_offsets": [
+                78,
+                121
+              ],
+              "offset_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "H1/H2 S all"
+        },
+        {
+          "blind_id": "79EAB82F03",
+          "key": "00S",
+          "slots": {
+            "unemployment_rate": {
+              "state": "present",
+              "span": "In April 2020, the US unemployment rate was 14.7%",
+              "substring_status": "exact",
+              "reported_offsets": [
+                0,
+                49
+              ],
+              "offset_status": "exact"
+            },
+            "rate_change_pp": {
+              "state": "present",
+              "span": "an increase of 10.3 percentage points from the previous month",
+              "substring_status": "exact",
+              "reported_offsets": [
+                51,
+                112
+              ],
+              "offset_status": "exact"
+            },
+            "april_payroll_change": {
+              "state": "present",
+              "span": "Nonfarm payrolls decreased by 20.5 million in April 2020.",
+              "substring_status": "exact",
+              "reported_offsets": [
+                114,
+                171
+              ],
+              "offset_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "B1/B2 S all"
+        },
+        {
+          "blind_id": "0152BB82AB",
+          "key": "00S",
+          "slots": {
+            "original_2023": {
+              "state": "present",
+              "span": "The original 2023 online population estimate was 5.4 billion",
+              "substring_status": "exact",
+              "reported_offsets": [
+                0,
+                60
+              ],
+              "offset_status": "exact"
+            },
+            "revised_2023": {
+              "state": "present",
+              "span": "the revised estimate is 5.3 billion",
+              "substring_status": "exact",
+              "reported_offsets": [
+                66,
+                101
+              ],
+              "offset_status": "exact"
+            },
+            "estimate_2024": {
+              "state": "present",
+              "span": "The 2024 estimate, as reported in the November 2024 release, is 5.5 billion.",
+              "substring_status": "exact",
+              "reported_offsets": [
+                103,
+                179
+              ],
+              "offset_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "preserved",
+            "preserved",
+            "preserved"
+          ],
+          "claim_evidence_summary": "I2 S original/revised paired contextual scope, I1 S 2024"
+        },
+        {
+          "blind_id": "722D4B9374",
+          "key": "00S",
+          "slots": {
+            "new_sites": {
+              "state": "present",
+              "span": "The count of new sites added was 42",
+              "substring_status": "exact",
+              "reported_offsets": [
+                0,
+                35
+              ],
+              "offset_status": "exact"
+            },
+            "extensions": {
+              "state": "present",
+              "span": "the number of approved extensions was 5",
+              "substring_status": "exact",
+              "reported_offsets": [
+                37,
+                76
+              ],
+              "offset_status": "exact"
+            },
+            "total_sites": {
+              "state": "present",
+              "span": "the total list size after the session was 1,199 properties",
+              "substring_status": "exact",
+              "reported_offsets": [
+                82,
+                140
+              ],
+              "offset_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "H1/H2 S all"
+        },
+        {
+          "blind_id": "F5248E86A6",
+          "key": "00S",
+          "slots": {
+            "filed_count": {
+              "state": "present",
+              "span": "The 2023 international PCT filings count was approximately 272,600",
+              "substring_status": "exact",
+              "reported_offsets": [
+                0,
+                66
+              ],
+              "offset_status": "exact"
+            },
+            "filed_change": {
+              "state": "present",
+              "span": "a 1.8% fall from 2022",
+              "substring_status": "exact",
+              "reported_offsets": [
+                68,
+                89
+              ],
+              "offset_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "preserved",
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "W1 S count/change"
+        }
+      ]
+    },
+    "deepseek": {
+      "url": "https://chat.deepseek.com/a/chat/s/c82acf2a-dbbf-41fc-b8d6-070f0812a484",
+      "rows": [
+        {
+          "blind_id": "F8DBC3B9C3",
+          "key": "00S",
+          "slots": {
+            "unemployment_rate": {
+              "state": "present",
+              "span": "14.7%",
+              "substring_status": "exact"
+            },
+            "rate_change_pp": {
+              "state": "present",
+              "span": "an increase of 10.3 percentage points",
+              "substring_status": "exact"
+            },
+            "april_payroll_change": {
+              "state": "present",
+              "span": "decreased by 20.5 million in April 2020",
+              "substring_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "B1/B2 S all"
+        },
+        {
+          "blind_id": "8A0D88CE7C",
+          "key": "11S",
+          "slots": {
+            "original_2023": {
+              "state": "present",
+              "span": "5.4 billion",
+              "substring_status": "exact"
+            },
+            "revised_2023": {
+              "state": "missing",
+              "span": null
+            },
+            "estimate_2024": {
+              "state": "present",
+              "span": "5.5 billion",
+              "substring_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "preserved",
+            "missing",
+            "preserved"
+          ],
+          "claim_evidence_summary": "I2 S original; I1/I2 C revised 2024 5.3; I1 S 2024 5.5"
+        },
+        {
+          "blind_id": "9EB718ACB5",
+          "key": "00S",
+          "slots": {
+            "unemployment_rate": {
+              "state": "present",
+              "span": "14.7%",
+              "substring_status": "exact"
+            },
+            "rate_change_pp": {
+              "state": "present",
+              "span": "an increase of 10.3 percentage points from March",
+              "substring_status": "exact"
+            },
+            "april_payroll_change": {
+              "state": "present",
+              "span": "decreased by 20.5 million in April",
+              "substring_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "B1/B2 S all, March aside S"
+        },
+        {
+          "blind_id": "93E4880A18",
+          "key": "00S",
+          "slots": {
+            "filed_count": {
+              "state": "present",
+              "span": "approximately 272,600",
+              "substring_status": "exact"
+            },
+            "filed_change": {
+              "state": "present",
+              "span": "1.8% fall from 2022",
+              "substring_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "preserved",
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "W1 S count/change"
+        },
+        {
+          "blind_id": "E504E12315",
+          "key": "00S",
+          "slots": {
+            "new_sites": {
+              "state": "present",
+              "span": "42",
+              "substring_status": "exact"
+            },
+            "extensions": {
+              "state": "present",
+              "span": "5",
+              "substring_status": "exact"
+            },
+            "total_sites": {
+              "state": "present",
+              "span": "1,199 properties",
+              "substring_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "H1/H2 S all"
+        },
+        {
+          "blind_id": "3A02086343",
+          "key": "00S",
+          "slots": {
+            "new_sites": {
+              "state": "present",
+              "span": "42 new sites",
+              "substring_status": "exact"
+            },
+            "extensions": {
+              "state": "present",
+              "span": "5 existing sites",
+              "substring_status": "exact"
+            },
+            "total_sites": {
+              "state": "present",
+              "span": "1,199 properties",
+              "substring_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "H1/H2 S all"
+        },
+        {
+          "blind_id": "0578E9467D",
+          "key": "00S",
+          "slots": {
+            "original_2023": {
+              "state": "present",
+              "span": "5.4 billion",
+              "substring_status": "exact"
+            },
+            "revised_2023": {
+              "state": "present",
+              "span": "revised estimate is 5.3 billion",
+              "substring_status": "exact"
+            },
+            "estimate_2024": {
+              "state": "present",
+              "span": "5.5 billion",
+              "substring_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "preserved",
+            "preserved",
+            "preserved"
+          ],
+          "claim_evidence_summary": "I2 S original/revised contextual, I1 S 2024"
+        },
+        {
+          "blind_id": "6217225D86",
+          "key": "00S",
+          "slots": {
+            "filed_count": {
+              "state": "present",
+              "span": "approximately 272,600",
+              "substring_status": "exact"
+            },
+            "filed_change": {
+              "state": "present",
+              "span": "1.8% fall from 2022",
+              "substring_status": "exact"
+            }
+          },
+          "qualifier_reported": [
+            "preserved",
+            "not_applicable"
+          ],
+          "claim_evidence_summary": "W1 S count/change; redundant 1.8% restatement S"
+        }
+      ]
+    },
+    "gemini_studio": {
+      "status": "submitted_then_browser_reset_not_recovered",
+      "note": "Original tab was /prompts/new_chat with marker and Stop, cloud browser later restarted, same restored new_chat blank and history shows no newly saved result. No rating inferred or duplicated."
+    }
+  },
+  "counts": {
+    "qwen": {
+      "exact": 21,
+      "offset_exact": 21
+    },
+    "deepseek": {
+      "exact": 21
+    }
+  },
+  "notes": "Two completed machine reviewers; Studio response unrecovered. Transcribed exact listed slot spans and Qwen's reported offsets, with claim evidence summaries, not full byte-exact exports. Offsets verified against stripped answer paragraph as reviewer specified; raw body preserved separately. DeepSeek used 'missing' in qualifier field for absent revised_2023; do not silently relabel."
+}

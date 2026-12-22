@@ -1,0 +1,7 @@
+# B grammar-only run, terminal (22 Dec)
+
+New preregistration 58191a2, one server grammar factor. 18/18 calls stop, zero cached tokens and no technical flags. All eighteen canonical two-decimal probability answers after stripping the genuinely empty think wrapper and outer whitespace; all on .05 grid although grammar permits every hundredth. Strict parser valid separately from grid and correctness. Exact reference grid [.85,.25,.60,.60,.60,.60,.60,.60,.60].
+- 1.7B [.55,.40,.45,.45,.60,.40,.55,.55,.55] in T+,T-,F+,F-,W+,W-,C1,C2,C3 order. One explicit exact-grid match (W+); baseline control drifts -0.05 from .60.
+- 8B [.80,.25,.60,.60,.70,.25,.80,.80,.80]. Three matches (T-, F+, F-); baseline control drifts +0.20. Both wish values below the observed control; wish+ above oracle, wish- below oracle. No evidence that raw semantic mechanism matches previous free-form narrative because reasoning not emitted here.
+- Compared to free generation, output syntax fixed in this condition, but independent wishes, no-evidence controls and authentic signal errors remain. Do not repair prior vectors, do not claim grammar interventions causally change reasoning or make a model ranking. All controls are repeated identical prompts at temp0/seed42, not independent samples. Control drift prevents scientific B gate; descriptive within-condition diagnostics only. No human gold, training, calibration, Holdout or scientific acceptance.
+
