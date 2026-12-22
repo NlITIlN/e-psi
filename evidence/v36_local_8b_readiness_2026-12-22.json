@@ -1,0 +1,101 @@
+{
+  "health": {
+    "status": "ok"
+  },
+  "model_list": {
+    "models": [
+      {
+        "name": "qwen3-8b-q4km",
+        "model": "qwen3-8b-q4km",
+        "modified_at": "",
+        "size": "",
+        "digest": "",
+        "type": "model",
+        "description": "",
+        "tags": [
+          ""
+        ],
+        "capabilities": [
+          "completion"
+        ],
+        "parameters": "",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "",
+          "families": [
+            ""
+          ],
+          "parameter_size": "",
+          "quantization_level": ""
+        }
+      }
+    ],
+    "object": "list",
+    "data": [
+      {
+        "id": "qwen3-8b-q4km",
+        "aliases": [
+          "qwen3-8b-q4km"
+        ],
+        "tags": [],
+        "object": "model",
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "created": 1797963342,
+        "owned_by": "llamacpp",
+        "meta": {
+          "vocab_type": 2,
+          "n_vocab": 151936,
+          "n_ctx": 2048,
+          "n_ctx_train": 40960,
+          "n_embd": 4096,
+          "n_params": 8190735360,
+          "size": 5021827072,
+          "ftype": "Q4_K - Medium"
+        }
+      }
+    ]
+  },
+  "model_sha256": "a67d87633b5f5f191a5bd11e6d37cab18b9ce3d4a6af6861561e8a767352080b",
+  "fixture_sha256": "297350b3c28024d2d0501b343795e28cbf7044dedaec15766a0c6188ac42f379",
+  "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "command": [
+    "<workspace>\\llama-b13171\\llama-server.exe",
+    "-m",
+    "<workspace>\\Qwen3-8B-Q4_K_M.gguf",
+    "--alias",
+    "qwen3-8b-q4km",
+    "--offline",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "17861",
+    "--no-ui",
+    "--no-warmup",
+    "-ngl",
+    "0",
+    "-c",
+    "2048",
+    "-np",
+    "1",
+    "-t",
+    "4",
+    "--seed",
+    "42",
+    "--reasoning",
+    "off",
+    "--reasoning-format",
+    "none",
+    "--no-cache-prompt",
+    "--cache-ram",
+    "0"
+  ],
+  "real_research_prompts_sent": 0
+}
