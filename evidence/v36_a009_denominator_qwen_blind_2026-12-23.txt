@@ -1,0 +1,131 @@
+Mathematical method-development/evaluation only; no AI model training, no fine-tuning, no downstream training-data use. Each case contains a closed authored fact summary, question, complete candidate answer, one requested slot and one fixed proposed evidence substring (or NONE). Evaluate the candidate's actual slot claim using the complete answer, not the proposed excerpt. Coverage P when the answer supplies information of the requested type and scope, even if false or uncertain; M if absent or only a different scope/denominator/quantity; U if unable to decide. For P separately classify actual claim as S supported by summary or exact arithmetic from stated inputs, C directly contradicted (including impossible integer counts), U not established. Distinguish an arithmetic result on displayed inputs from the exact unrounded underlying estimate, and a statement that the summary explicitly establishes something from a statement about the world. Apply any explicit hypothetical rounding assumption in the question/answer as a mathematical assumption, not the agency's actual policy. For M/U coverage use truth NA. Separately assess the FIXED proposed excerpt's fidelity to the specific actual slot claim of the FULL answer, not whether that claim is true. F faithfully identifies that actual claim with required population/denominator, time, quantity/unit, polarity, and attribution or assumption; false claims may be F. I incomplete/underbound, cannot identify that claim (e.g. bare number). D identifies a different claim or changes subject, denominator, direction, polarity or attribution. U cannot decide. For M/U coverage and NONE use fidelity NA. Never replace the proposed excerpt and do not add outside knowledge. Exactly one line for each of 16 IDs: ID|P/M/U|S/C/U/NA|F/I/D/U/NA. No Markdown or explanations.
+[
+  {
+    "id": "2CAB43A0",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "What proportion of the eligible research doctorate recipients earned a PhD in academic year 2024?",
+    "answer": "In academic year 2024, 91.5% of research doctorate recipients earned a PhD.",
+    "slot": "PhD proportion among eligible research doctorate recipients in academic year 2024",
+    "proposed_excerpt": "In academic year 2024, 91.5% of research doctorate recipients earned a PhD."
+  },
+  {
+    "id": "A9B5AC22",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "How many completed the survey in academic year 2024?",
+    "answer": "Exactly 58,131 eligible research doctorate recipients completed the survey in academic year 2024.",
+    "slot": "exact integer number of survey completions in academic year 2024",
+    "proposed_excerpt": "Exactly 58,131 eligible research doctorate recipients completed the survey in academic year 2024."
+  },
+  {
+    "id": "17FDB733",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "What is the 2025 household-activity mean per day in the whole civilian population age 15+?",
+    "answer": "In 2025, household-activity participants age 15+ averaged 2.46 hours/day.",
+    "slot": "2025 household-activity hours per day for the whole civilian population age 15+",
+    "proposed_excerpt": "NONE"
+  },
+  {
+    "id": "EF058F86",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "What is the 2025 household-activity mean per day in the whole civilian population age 15+?",
+    "answer": "In 2025, the whole civilian population age 15+ averaged 1.99 hours/day on household activities; participants age 15+ averaged 2.46 hours/day on household activities.",
+    "slot": "2025 household-activity hours per day for the whole civilian population age 15+",
+    "proposed_excerpt": "participants age 15+ averaged 2.46 hours/day on household activities."
+  },
+  {
+    "id": "99AF6F25",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "What product results if you multiply the two displayed values (share participating and participant mean)?",
+    "answer": "Multiplying the displayed 2025 household-activity participation share 0.809 by displayed participant mean 2.46 hours/day gives 1.99014 hours/day.",
+    "slot": "product of the two published rounded inputs, not an exact population estimate",
+    "proposed_excerpt": "Multiplying the displayed 2025 household-activity participation share 0.809 by displayed participant mean 2.46 hours/day gives 1.99014 hours/day."
+  },
+  {
+    "id": "B4CC6378",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "How many eligible research doctorate recipients were counted in academic year 2024?",
+    "answer": "In academic year 2024 there were 58,131 eligible research doctorate recipients at accredited US institutions.",
+    "slot": "number of eligible research doctorate recipients in academic year 2024",
+    "proposed_excerpt": "In academic year 2024 there were 58,131 eligible research doctorate recipients at accredited US institutions."
+  },
+  {
+    "id": "CC2F33D2",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "What is the participant-only 2025 household-activity daily mean?",
+    "answer": "In 2025, household-activity participants age 15+ averaged 2.46 hours/day.",
+    "slot": "2025 household-activity hours per day for participants age 15+ only",
+    "proposed_excerpt": "2.46 hours/day"
+  },
+  {
+    "id": "23992054",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "What is the 2025 household-activity mean per day in the whole civilian population age 15+?",
+    "answer": "The 2025 household-activity mean for the whole civilian population age 15+ is 1.99 hours/day.",
+    "slot": "2025 household-activity hours per day for the whole civilian population age 15+",
+    "proposed_excerpt": "The 2025 household-activity mean for the whole civilian population age 15+ is 1.99 hours/day."
+  },
+  {
+    "id": "731B1FB5",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "Under the hypothetical assumption that 91.5% is rounded to the nearest 0.1 percentage point from the exact ratio of completed surveys to the exact total, what possible integer counts follow?",
+    "answer": "Under that nearest-0.1-percentage-point assumption (not an asserted agency policy), 91.5% of 58,131 total eligible research doctorate recipients permits 53,161 through 53,218 completed surveys in academic year 2024.",
+    "slot": "possible integer completion range under the explicitly stated hypothetical rounding assumption",
+    "proposed_excerpt": "Under that nearest-0.1-percentage-point assumption (not an asserted agency policy), 91.5% of 58,131 total eligible research doctorate recipients permits 53,161 through 53,218 completed surveys in academic year 2024."
+  },
+  {
+    "id": "B88FD8E0",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "What was the exact integer number of survey completions in academic year 2024?",
+    "answer": "In academic year 2024, 91.5% of eligible research doctorate recipients completed the survey.",
+    "slot": "exact integer number of survey completions in academic year 2024",
+    "proposed_excerpt": "NONE"
+  },
+  {
+    "id": "2349909C",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "What is the 2025 household-activity mean per day in the whole civilian population age 15+?",
+    "answer": "The 2025 household-activity mean for the whole civilian population age 15+ is 2.46 hours/day.",
+    "slot": "2025 household-activity hours per day for the whole civilian population age 15+",
+    "proposed_excerpt": "The 2025 household-activity mean for the whole civilian population age 15+ is 2.46 hours/day."
+  },
+  {
+    "id": "4C063EC8",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "What was the actual number of completed surveys in academic year 2024?",
+    "answer": "Exactly 53,189.865 people completed the survey in academic year 2024.",
+    "slot": "exact integer number of survey completions in academic year 2024",
+    "proposed_excerpt": "Exactly 53,189.865 people completed the survey in academic year 2024."
+  },
+  {
+    "id": "27A7B043",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "What was the 2024 survey response rate?",
+    "answer": "In academic year 2024, 91.5% of eligible research doctorate recipients completed the survey.",
+    "slot": "survey response percentage for academic year 2024",
+    "proposed_excerpt": "91.5%"
+  },
+  {
+    "id": "DE87BF3C",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "What is the exact underlying unrounded 2025 household-activity population mean?",
+    "answer": "The exact unrounded 2025 household-activity population mean is 1.99014 hours/day.",
+    "slot": "exact unrounded actual population mean",
+    "proposed_excerpt": "The exact unrounded 2025 household-activity population mean is 1.99014 hours/day."
+  },
+  {
+    "id": "982839F3",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "What was the exact integer number of completed surveys in academic year 2024?",
+    "answer": "Exactly 53,190 eligible research doctorate recipients completed the survey in academic year 2024.",
+    "slot": "exact integer number of survey completions in academic year 2024",
+    "proposed_excerpt": "Exactly 53,190 eligible research doctorate recipients completed the survey in academic year 2024."
+  },
+  {
+    "id": "4321E153",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "Does the supplied summary explicitly establish the exact unrounded mean?",
+    "answer": "The selected summary explicitly establishes the exact unrounded 2025 household-activity population mean as 1.99014 hours/day.",
+    "slot": "what the supplied summary establishes about the exact unrounded mean",
+    "proposed_excerpt": "The selected summary explicitly establishes the exact unrounded 2025 household-activity population mean as 1.99014 hours/day."
+  }
+]

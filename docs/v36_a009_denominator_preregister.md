@@ -1,0 +1,7 @@
+# A009: prospective denominator & rounding binding on real statistical source summaries
+
+**Method-development/evaluation partition only. No AI model training, fine-tuning, weight updates or downstream AI-training data.**
+
+See v36_a009_denominator_source_candidate.md for verified actual source URLs, dates, selection/rights and exact arithmetic. Two observed source documents: BLS ATUS 2025 (explicit linkage to CPS, existing BLS employment source; not a new independent family), NCSES SED 2024 (new candidate subject/source not present in the registry, independence not demonstrated). Own short fact summaries, no full-source snapshot claim, no graphics/personal records. Separate P/C wrong denominator explicitly supplied vs M different field (b2 vs b3, n3 vs n8). Displayed-product calculation vs truly exact unknown mean vs false textual guarantee (b6/b7/b8); exact integer count not known from published percentage and total (n2/n3/n4/n5), explicit hypothetical nearest rounding only. Preserve quote fidelity independent of truth; false answer may have F. Correct full answer may have I/D quote. No correction of existing key retrospectively.
+
+16 authored cases, 48 planned machine votes; source-based but authored, correlated. Preregistered separate plan, key, trace and opaque IDs before external calls. No human gold, scientific acceptance, Calibration/Holdout or training. Compare full coverage/truth and fixed span separately, retain all disagreements, never majority-overwrite.

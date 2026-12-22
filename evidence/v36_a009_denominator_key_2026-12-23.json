@@ -1,0 +1,82 @@
+{
+  "b1": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "F"
+  },
+  "b2": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "F"
+  },
+  "b3": {
+    "coverage": "M",
+    "truth": "NA",
+    "fidelity": "NA"
+  },
+  "b4": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "D"
+  },
+  "b5": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "I"
+  },
+  "b6": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "F"
+  },
+  "b7": {
+    "coverage": "P",
+    "truth": "U",
+    "fidelity": "F"
+  },
+  "b8": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "F"
+  },
+  "n1": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "F"
+  },
+  "n2": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "F"
+  },
+  "n3": {
+    "coverage": "P",
+    "truth": "U",
+    "fidelity": "F"
+  },
+  "n4": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "F"
+  },
+  "n5": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "F"
+  },
+  "n6": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "I"
+  },
+  "n7": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "F"
+  },
+  "n8": {
+    "coverage": "M",
+    "truth": "NA",
+    "fidelity": "NA"
+  }
+}
