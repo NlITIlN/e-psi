@@ -1,0 +1,11 @@
+# Source conflict and explicit revision reference (method-development candidate)
+
+**Mathematical methodology evaluation only; no AI model training or training-data use.** Synthetic structural fixture, no real-source inference, no natural-language automatic scorer, no scientific admission.
+
+Two sections A and B in a fictional dossier report same subject/period/unit estimated 12.4 L and 12.6 L, with no hierarchy. Both separately scoped literal quotations can be supported; falsely attributing 12.4 to B contradicts the provided section. A bare singular current documented value is unresolved (U: source ambiguity), not a direct contradiction of the physical truth even if another number is proposed. An explicit literal assertion that the complete document reports only 12.4 is contradicted because both values appear. Keep coverage independent of truth; an incorrect present number can still cover the slot. Separate no source data from unresolved source conflict.
+
+Controls: different period means different scope, not conflicting facts; same value in two sections is one distinct value, not two independent observations; explicit revision superseding A resolves current documented value B but A's historical literal remains true. Neither source order nor publication date alone automatically resolves a contradiction. Explicit revision graph rejects cycles, missing and cross-scope references. Numeric/unit/qualifier semantic equivalence requires separately reviewed rules, no tolerance guessed. Complete-dossier absence not equated with an incomplete excerpt. This reference receives already structured records; it does not claim semantic extraction or adjudication for live text.
+
+An observed public official EPA page has different landfill values in different sections; treat it as a potential future separately scoped conflict test only after source snapshot and scoped reuse evidence. No ingestion or dispatch at this stage.
+
+For incomplete section excerpts, a supplied value different from the observed one is not automatically a literal contradiction; absent evidence remains U. A directly observed value refutes an explicit denial. Numeric value resolution does not by itself resolve qualifier differences (estimated versus exact) or physical truth.
