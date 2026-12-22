@@ -20,3 +20,9 @@ class TestRightsLedger(unittest.TestCase):
             d=load();mutation(d)
             with self.assertRaises(ValueError):validate(d)
 
+
+    def test_rights_distinct_from_math_replay(self):
+        r=review_methodology("unesco_45com_inscriptions_2023")
+        self.assertTrue(r["historical_math_replay"]);self.assertTrue(r["external_source_reuse_review"]);self.assertFalse(r["model_training"])
+        self.assertTrue(review_methodology("bls_april_2020_employment_snapshot")["historical_math_replay"])
+        self.assertFalse(review_methodology("unreviewed")["historical_math_replay"])

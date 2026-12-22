@@ -33,3 +33,13 @@ def summary(d):
     for x in r:by[x["rights_status"]]+=x["authored_count"]
     return dict(roots=len(r),cases=sum(by.values()),cases_by_rights=dict(by),potential_rights_path=sum(by[k] for k in POTENTIAL),rights_review_or_blocked=sum(by[k] for k in BLOCKED),train_admitted=0)
 
+
+
+def review_methodology(root,d=None):
+    """Evaluation-only project: separate source rights from prior numeric replay."""
+    if d is None:d=load()
+    records=validate(d)
+    if root not in records:
+        return dict(scope="unreviewed",historical_math_replay=False,external_source_reuse_review=True,model_training=False)
+    r=records[root]
+    return dict(scope="methodology_evaluation_only",historical_math_replay=True,external_source_reuse_review=r["rights_status"] in BLOCKED,attribution_conditions_review=True,model_training=False,scientific_admission=False)
