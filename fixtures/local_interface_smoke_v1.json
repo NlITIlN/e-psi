@@ -1,0 +1,28 @@
+{
+  "schema": "e-psi/local-interface-smoke/v1",
+  "scope": "technical_train_only",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "items": [
+    {
+      "id": "synthetic-fan",
+      "family": "smoke-vent",
+      "prompt": "Synthetic dossier: a fan uses 42 W in normal mode. State its normal-mode power with unit."
+    },
+    {
+      "id": "synthetic-lock",
+      "family": "smoke-access",
+      "prompt": "Synthetic dossier: a cabinet has a mechanical lock; the dossier does not list a service interval. Say whether the lock is mechanical, and say whether a service interval is documented."
+    },
+    {
+      "id": "synthetic-units",
+      "family": "smoke-layout",
+      "prompt": "Учебная справка: ширина прохода 1,25 м. Напиши ширину прохода в сантиметрах."
+    },
+    {
+      "id": "synthetic-qualifier",
+      "family": "smoke-flow",
+      "prompt": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+    }
+  ]
+}
