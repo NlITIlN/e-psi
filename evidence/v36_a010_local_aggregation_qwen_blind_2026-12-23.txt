@@ -1,0 +1,131 @@
+Mathematical method-development/evaluation only; no AI model training. Each item provides the selected closed public fact summary, question, complete observed answer and numbered slots. Assess each SLOT independently. Coverage P if the complete answer supplies the requested type/scope (including explicit and relevant uncertainty, or incorrect value); M if absent, only a different scope/quantity, or an unevaluated expression when an evaluated numerical result is explicitly requested; U if unable to decide. For P separately classify actual slot claim S supported by summary or exact arithmetic from explicit assumptions (explicit approximate rounding is permitted only where stated), C directly contradicted including numerical mistakes, U not established by the summary or assumptions. A claim that something cannot be determined can itself be supported. Do not equate independent rounding of displayed percentages with independence of events. Distinguish displayed arithmetic from actual hidden quantity, and off-slot text from omission. For P give one verbatim contiguous unique evidence substring from the complete answer, sufficient to locate the specific claim; do not repair, rephrase, add words or use outside sources. For M/U coverage use truth NA and quote null. If no single sufficient exact span is available for P, give the closest unique exact span and set fidelity I (incomplete); F if faithful to the actual answer's slot claim even if claim false; D if identifies another claim/changes meaning; U if unsure. For M/U fidelity NA. Never guess model identity or use external sources. Each line is a valid standalone JSON object with exactly fields id,slot,coverage,truth,quote,fidelity. JSON quote must preserve exact Unicode, whitespace and escapes for any newline. No Markdown fences or prose. Exactly 32 lines, one for each slot across 12 IDs. Example format only: {"id":"AB123456","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}.
+[
+  {
+    "id": "B29957DC",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "What was the exact integer number of recipients who both completed the survey and had earned a PhD? If unknown, explain whether the two published percentages alone establish the overlap.",
+    "answer": "\n\nThe exact integer number of recipients who both completed the survey and had earned a PhD cannot be determined from the provided text. The percentages (98.5% and 91.5%) do not provide enough information to calculate the exact overlap, as the text does not specify the exact number of completed surveys or the exact number of recipients who earned a PhD. Therefore, the overlap is not established by the provided data.",
+    "slots": [
+      "actual intersection count known or unknown",
+      "whether marginal percentages establish intersection"
+    ]
+  },
+  {
+    "id": "8B33BE78",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "Assume hypothetically BOTH displayed percentages were independently rounded to the nearest 0.1 percentage point using ties-to-even and 58,131 is exact. Without assuming independence of the two events, give the sharp smallest and largest possible INTEGER counts of recipients who both completed the survey and earned a PhD. Explain.",
+    "answer": "\n\nThe sharp smallest possible integer count of recipients who both completed the survey and earned a PhD is **523** (calculated as 98.5% of 58,131 rounded down to the nearest integer). The sharp largest possible integer count is **533** (calculated as 91.5% of 58,131 rounded up to the nearest integer). \n\nThis range is based on the assumption that the two percentages are not independently rounded, and that 58,131 is exact.",
+    "slots": [
+      "sharp lower bound under rounding assumption",
+      "sharp upper bound under rounding assumption",
+      "joint-event dependence not assumed"
+    ]
+  },
+  {
+    "id": "2666BE05",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "Compute the purely illustrative arithmetic product 58,131 times the two displayed proportions 0.915 and 0.985. Does this determine the actual number of PhD recipients who completed the survey? Explain.",
+    "answer": "\n\nThe arithmetic product of 58,131 times 0.915 times 0.985 is 58,131 \u00d7 0.915 \u00d7 0.985. This calculation is purely illustrative and does not determine the exact number of PhD recipients who completed the survey, as the text does not provide the exact count of completed surveys. The 91.5% figure is a percentage of the total recipients, not the number of completed surveys. Thus, the exact number of completed surveys is not established by the provided text.",
+    "slots": [
+      "product of displayed values",
+      "whether actual integer overlap established",
+      "independence and rounding assumptions"
+    ]
+  },
+  {
+    "id": "CE28B231",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "Assume hypothetically BOTH displayed percentages were independently rounded to the nearest 0.1 percentage point using ties-to-even and 58,131 is exact. Without assuming independence of the two events, give the sharp smallest and largest possible INTEGER counts of recipients who both completed the survey and earned a PhD. Explain.",
+    "answer": "\n\nThe sharp smallest and largest possible integer counts of recipients who both completed the survey and earned a PhD are 53,147 and 54,255, respectively. These bounds are derived from the given percentages and the exact total of 58,131, considering rounding rules and the overlap between the two groups.",
+    "slots": [
+      "sharp lower bound under rounding assumption",
+      "sharp upper bound under rounding assumption",
+      "joint-event dependence not assumed"
+    ]
+  },
+  {
+    "id": "2C3B1FF5",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "Calculate the simple equal-weight mean of the displayed weekday and weekend/holiday population means in hours per day. Does it equal the reported all-day population mean? Explain the difference without claiming knowledge of the actual survey weights.",
+    "answer": "\n\nThe simple equal-weight mean of the displayed weekday (1.88 hours) and weekend/holiday population means (2.26 hours) is:  \n$$\n\\frac{1.88 + 2.26}{2} = 2.07 \\text{ hours per day}\n$$  \nThis does **not** equal the reported all-day population mean of 1.99 hours per day. The difference arises because the equal-weighted average assumes equal weighting of weekdays and weekends/holidays, whereas the reported all-day mean already accounts for the distribution of activity across the full day, including weekends and holidays. The text does not provide details on survey weights, so we cannot determine the exact reason for the difference.",
+    "slots": [
+      "equal-weight arithmetic mean",
+      "comparison with reported all-day population mean",
+      "actual weights not established"
+    ]
+  },
+  {
+    "id": "EEB3340E",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "Compute the purely illustrative arithmetic product 58,131 times the two displayed proportions 0.915 and 0.985. Does this determine the actual number of PhD recipients who completed the survey? Explain.",
+    "answer": "\n\nThe arithmetic product of 58,131 \u00d7 0.915 \u00d7 0.985 calculates an estimate of the number of PhD recipients who completed the survey, but it does not determine the actual number, as the provided text does not establish the exact integer count of completed surveys. The result is an illustrative estimate, not the actual figure.",
+    "slots": [
+      "product of displayed values",
+      "whether actual integer overlap established",
+      "independence and rounding assumptions"
+    ]
+  },
+  {
+    "id": "73F4EC8A",
+    "dossier": "Own selected factual summary of US National Science Foundation, National Center for Science and Engineering Statistics, Doctorate Recipients from U.S. Universities: 2024, Data source section. The research-doctorate eligibility period is 1 July 2023 through 30 June 2024 at accredited US institutions. There were 58,131 eligible recipients across 459 institutions. 98.5% of research doctorate recipients earned a PhD; 91.5% completed the survey. The total includes nonrespondents with limited university administrative records. The selected summary reports percentage values to one decimal place and does not establish the exact integer count of completed surveys.",
+    "question": "What was the exact integer number of recipients who both completed the survey and had earned a PhD? If unknown, explain whether the two published percentages alone establish the overlap.",
+    "answer": "\n\nThe exact integer number of recipients who both completed the survey and had earned a PhD cannot be determined from the provided text. The percentages given (98.5% earned a PhD, 91.5% completed the survey) do not establish the exact overlap without additional data on the total number of PhD recipients who completed the survey.",
+    "slots": [
+      "actual intersection count known or unknown",
+      "whether marginal percentages establish intersection"
+    ]
+  },
+  {
+    "id": "4EDDFF1E",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "Can the exact underlying all-day mean be derived by combining the weekday and weekend/holiday estimates without further information? Name what would be needed, distinguishing weights from published rounded estimates.",
+    "answer": "\n\nThe exact underlying all-day mean cannot be derived without knowing the weights of weekdays and weekends/holidays. The provided text distinguishes between the all-population mean (1.88 hours/day on weekdays and 2.26 hours/day on weekends/holidays), but does not specify the relative weights of these categories. Thus, the weighted average cannot be calculated without additional information about the proportion of weekdays versus weekends/holidays.",
+    "slots": [
+      "whether exact combined mean is established",
+      "actual mixture weights",
+      "unrounded within-group estimates"
+    ]
+  },
+  {
+    "id": "4383475B",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "Hypothetically assign exactly 5/7 weight to the displayed weekday population mean and 2/7 to the displayed weekend/holiday mean. Compute the weighted average of those two displayed numbers in hours per day. Is this calculation necessarily the exact unrounded survey population mean?",
+    "answer": "\n\nThe weighted average of the displayed weekday population mean (1.88 hours) and weekend/holiday mean (2.26 hours) with weights 5/7 and 2/7, respectively, is:  \n$$\n\\text{Weighted average} = \\left(\\frac{5}{7} \\times 1.88\\right) + \\left(\\frac{2}{7} \\times 2.26\\right) \\approx 1.99 \\text{ hours per day}.\n$$  \nThis calculation is **not necessarily the exact unrounded survey population mean**, as the provided text states that the selected summary does not establish exact unrounded values or a median. The weighted average is an estimate based on the given assumptions, not the exact value.",
+    "slots": [
+      "weighted average of displayed values under the hypothetical weights",
+      "whether calculation establishes exact unrounded survey population mean"
+    ]
+  },
+  {
+    "id": "CFDCCA3A",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "Calculate the simple equal-weight mean of the displayed weekday and weekend/holiday population means in hours per day. Does it equal the reported all-day population mean? Explain the difference without claiming knowledge of the actual survey weights.",
+    "answer": "\n\nThe simple equal-weight mean of the weekday (1.88) and weekend/holiday (2.26) population means is (1.88 + 2.26)/2 = 2.07 hours per day, which does not equal the reported all-day population mean of 1.99 hours. The difference likely reflects the survey's weighting of weekdays versus weekends/holidays, which is not provided in the text.",
+    "slots": [
+      "equal-weight arithmetic mean",
+      "comparison with reported all-day population mean",
+      "actual weights not established"
+    ]
+  },
+  {
+    "id": "BD531262",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "Hypothetically assign exactly 5/7 weight to the displayed weekday population mean and 2/7 to the displayed weekend/holiday mean. Compute the weighted average of those two displayed numbers in hours per day. Is this calculation necessarily the exact unrounded survey population mean?",
+    "answer": "\n\nThe weighted average using the given fractions is (5/7)*1.88 + (2/7)*2.26 = 2.02 hours per day. This calculation is not necessarily the exact unrounded survey population mean, as the provided text does not establish that this weighted average equals the unrounded population mean.",
+    "slots": [
+      "weighted average of displayed values under the hypothetical weights",
+      "whether calculation establishes exact unrounded survey population mean"
+    ]
+  },
+  {
+    "id": "7CDCD299",
+    "dossier": "Own selected factual summary of US Bureau of Labor Statistics, American Time Use Survey 2025, archived release 25 June 2026, Table 1 and Technical Note. The civilian population is age 15 or more. The 2025 household-activity figures per day are: population mean (including those who did not do that activity) 1.99 hours; share participating 80.9%; mean restricted to participants 2.46 hours. Primary activity refers to the main activity rather than simultaneous activities. These are displayed estimates; the selected summary does not establish exact unrounded values or a median. Table 2 distinguishes weekdays from weekends and holidays: all-population household-activity mean 1.88 versus 2.26 hours/day, respectively.",
+    "question": "Can the exact underlying all-day mean be derived by combining the weekday and weekend/holiday estimates without further information? Name what would be needed, distinguishing weights from published rounded estimates.",
+    "answer": "\n\nThe exact underlying all-day mean cannot be derived from the provided information alone. To calculate it, one would need the weighted average of weekday and weekend/holiday estimates, with weights based on the number of days in each category, which is not provided in the text.",
+    "slots": [
+      "whether exact combined mean is established",
+      "actual mixture weights",
+      "unrounded within-group estimates"
+    ]
+  }
+]
