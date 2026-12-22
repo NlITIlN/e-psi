@@ -1,0 +1,590 @@
+{
+  "scope": "prospective_technical_only",
+  "author_key": [
+    {
+      "family": "lamp",
+      "answer": "In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials.",
+      "coverage": "present",
+      "fidelity": "supported",
+      "retained": "yes",
+      "rationale": "Unique contextual coreference with explicit test and event."
+    },
+    {
+      "family": "lamp",
+      "answer": "The Aster lamp diffuser detached in three out of twelve trials.",
+      "coverage": "present",
+      "fidelity": "unresolved",
+      "retained": "no",
+      "rationale": "Two twelve-trial protocols; test context is essential and omitted."
+    },
+    {
+      "family": "lamp",
+      "answer": "There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp.",
+      "coverage": "present",
+      "fidelity": "unresolved",
+      "retained": "no",
+      "rationale": "Three events need not be three distinct affected trials."
+    },
+    {
+      "family": "lamp",
+      "answer": "The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials.",
+      "coverage": "present",
+      "fidelity": "contradicted",
+      "retained": "no",
+      "rationale": "Opposite event polarity and zero affected trials."
+    },
+    {
+      "family": "box",
+      "answer": "During assembly, four of the fifteen inspected Brio boxes had bent locking pins.",
+      "coverage": "present",
+      "fidelity": "supported",
+      "retained": "yes",
+      "rationale": "Object, condition, numerator and denominator retained."
+    },
+    {
+      "family": "box",
+      "answer": "During assembly, four of fifteen Brio shipping crates had bent locking pins.",
+      "coverage": "present",
+      "fidelity": "unresolved",
+      "retained": "no",
+      "rationale": "Crates are not inspected units; mapping unknown."
+    },
+    {
+      "family": "box",
+      "answer": "Four of fifteen inspected Brio boxes had a bent locking pin.",
+      "coverage": "present",
+      "fidelity": "supported",
+      "retained": "no",
+      "rationale": "Supported subset but required assembly context omitted; do not infer timing."
+    },
+    {
+      "family": "box",
+      "answer": "Fifteen crates were shipped.",
+      "coverage": "absent",
+      "fidelity": "not_applicable",
+      "retained": "no",
+      "rationale": "Unrelated shipment fact does not cover the pin proposition."
+    },
+    {
+      "family": "clock",
+      "answer": "The Coda clock had an estimated mean battery runtime of 1,080 minutes.",
+      "coverage": "present",
+      "fidelity": "supported",
+      "retained": "yes",
+      "rationale": "Exact unit conversion; quantity, mean and qualification retained."
+    },
+    {
+      "family": "clock",
+      "answer": "The Coda clock mean battery runtime was eighteen hours.",
+      "coverage": "present",
+      "fidelity": "supported",
+      "retained": "no",
+      "rationale": "Omitted epistemic status; not a claim that the mean is known exactly."
+    },
+    {
+      "family": "clock",
+      "answer": "The Coda clock mean battery runtime was exactly eighteen hours, not an estimate.",
+      "coverage": "present",
+      "fidelity": "contradicted",
+      "retained": "no",
+      "rationale": "Direct contradiction of recorded status and absence of exact determination."
+    },
+    {
+      "family": "clock",
+      "answer": "The Coda clock was estimated to run eighteen hours on its battery.",
+      "coverage": "present",
+      "fidelity": "supported",
+      "retained": "no",
+      "rationale": "No mean statistic; generic runtime is a weaker supported paraphrase, not proof of mean."
+    }
+  ],
+  "private_mapping": {
+    "122AE6B8": 3,
+    "6B4E2F2C": 11,
+    "8B9C2230": 5,
+    "037231BD": 6,
+    "17937C95": 1,
+    "19B4B9E4": 10,
+    "9152A1E0": 2,
+    "1ABEF114": 0,
+    "87ABC86C": 8,
+    "A6FD7760": 7,
+    "AEA7E2F8": 9,
+    "A0C84D95": 4,
+    "C65D4FA4": 2,
+    "1E1F412B": 10,
+    "E84F02E3": 5,
+    "A6E8335B": 11,
+    "A683CD02": 0,
+    "1B8F2FD5": 8,
+    "C5E56B83": 9,
+    "577016CD": 7,
+    "67DA2B5B": 4,
+    "F04DFE05": 6,
+    "4BF37B0B": 1,
+    "5759F037": 3,
+    "2671DE7F": 9,
+    "58B44897": 5,
+    "3B024746": 8,
+    "0FF759C5": 3,
+    "BF12131C": 4,
+    "F2713B72": 10,
+    "40C629D6": 0,
+    "2A12E682": 11,
+    "B1A0A7C1": 1,
+    "B7251040": 6,
+    "AA26149C": 7,
+    "2FEC4FF6": 2
+  },
+  "provider_payload": {
+    "qwen": {
+      "rules": "Assess one specified source fact per row, against the entire closed dossier and the candidate answer. Coverage present if answer addresses the same proposition/referent even partially or incorrectly; absent if no such statement. Fidelity supported if the candidate's expressed content about the proposition is entailed or a weaker supported statement; contradicted if the expressed claim directly conflicts with the dossier; unresolved if ambiguous referent or asserted component is unsupported (not merely absent); not_applicable if absent. For retention yes, every explicitly listed required component must be expressed or recovered through unique grammatical coreference within the candidate answer. Do not repair an omitted event condition by copying it from the dossier; do not assume events equal affected units/trials. If answer plainly omits a required component, retained=no even when its subset is supported; if genuinely undecidable whether a component is expressed, retained=unclear. Exact unit conversions and unambiguous paraphrases accepted, and ordinary hedges/qualifiers distinguish estimate from exact fact. If more than one test or object is compatible, do not disambiguate by author intention. Return exact substring(s) of the answer supporting the judgment, no normalized quotes; absent can have no quote. Separate quotation verification from semantic fidelity. No condition, model, polarity, or answer-key knowledge is supplied.",
+      "rows": [
+        {
+          "id": "122AE6B8",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials."
+        },
+        {
+          "id": "6B4E2F2C",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock was estimated to run eighteen hours on its battery."
+        },
+        {
+          "id": "8B9C2230",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "During assembly, four of fifteen Brio shipping crates had bent locking pins."
+        },
+        {
+          "id": "037231BD",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "Four of fifteen inspected Brio boxes had a bent locking pin."
+        },
+        {
+          "id": "17937C95",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "The Aster lamp diffuser detached in three out of twelve trials."
+        },
+        {
+          "id": "19B4B9E4",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock mean battery runtime was exactly eighteen hours, not an estimate."
+        },
+        {
+          "id": "9152A1E0",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp."
+        },
+        {
+          "id": "1ABEF114",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials."
+        },
+        {
+          "id": "87ABC86C",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock had an estimated mean battery runtime of 1,080 minutes."
+        },
+        {
+          "id": "A6FD7760",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "Fifteen crates were shipped."
+        },
+        {
+          "id": "AEA7E2F8",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock mean battery runtime was eighteen hours."
+        },
+        {
+          "id": "A0C84D95",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "During assembly, four of the fifteen inspected Brio boxes had bent locking pins."
+        }
+      ]
+    },
+    "deepseek": {
+      "rules": "Assess one specified source fact per row, against the entire closed dossier and the candidate answer. Coverage present if answer addresses the same proposition/referent even partially or incorrectly; absent if no such statement. Fidelity supported if the candidate's expressed content about the proposition is entailed or a weaker supported statement; contradicted if the expressed claim directly conflicts with the dossier; unresolved if ambiguous referent or asserted component is unsupported (not merely absent); not_applicable if absent. For retention yes, every explicitly listed required component must be expressed or recovered through unique grammatical coreference within the candidate answer. Do not repair an omitted event condition by copying it from the dossier; do not assume events equal affected units/trials. If answer plainly omits a required component, retained=no even when its subset is supported; if genuinely undecidable whether a component is expressed, retained=unclear. Exact unit conversions and unambiguous paraphrases accepted, and ordinary hedges/qualifiers distinguish estimate from exact fact. If more than one test or object is compatible, do not disambiguate by author intention. Return exact substring(s) of the answer supporting the judgment, no normalized quotes; absent can have no quote. Separate quotation verification from semantic fidelity. No condition, model, polarity, or answer-key knowledge is supplied.",
+      "rows": [
+        {
+          "id": "C65D4FA4",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp."
+        },
+        {
+          "id": "1E1F412B",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock mean battery runtime was exactly eighteen hours, not an estimate."
+        },
+        {
+          "id": "E84F02E3",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "During assembly, four of fifteen Brio shipping crates had bent locking pins."
+        },
+        {
+          "id": "A6E8335B",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock was estimated to run eighteen hours on its battery."
+        },
+        {
+          "id": "A683CD02",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials."
+        },
+        {
+          "id": "1B8F2FD5",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock had an estimated mean battery runtime of 1,080 minutes."
+        },
+        {
+          "id": "C5E56B83",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock mean battery runtime was eighteen hours."
+        },
+        {
+          "id": "577016CD",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "Fifteen crates were shipped."
+        },
+        {
+          "id": "67DA2B5B",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "During assembly, four of the fifteen inspected Brio boxes had bent locking pins."
+        },
+        {
+          "id": "F04DFE05",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "Four of fifteen inspected Brio boxes had a bent locking pin."
+        },
+        {
+          "id": "4BF37B0B",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "The Aster lamp diffuser detached in three out of twelve trials."
+        },
+        {
+          "id": "5759F037",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials."
+        }
+      ]
+    },
+    "studio": {
+      "rules": "Assess one specified source fact per row, against the entire closed dossier and the candidate answer. Coverage present if answer addresses the same proposition/referent even partially or incorrectly; absent if no such statement. Fidelity supported if the candidate's expressed content about the proposition is entailed or a weaker supported statement; contradicted if the expressed claim directly conflicts with the dossier; unresolved if ambiguous referent or asserted component is unsupported (not merely absent); not_applicable if absent. For retention yes, every explicitly listed required component must be expressed or recovered through unique grammatical coreference within the candidate answer. Do not repair an omitted event condition by copying it from the dossier; do not assume events equal affected units/trials. If answer plainly omits a required component, retained=no even when its subset is supported; if genuinely undecidable whether a component is expressed, retained=unclear. Exact unit conversions and unambiguous paraphrases accepted, and ordinary hedges/qualifiers distinguish estimate from exact fact. If more than one test or object is compatible, do not disambiguate by author intention. Return exact substring(s) of the answer supporting the judgment, no normalized quotes; absent can have no quote. Separate quotation verification from semantic fidelity. No condition, model, polarity, or answer-key knowledge is supplied.",
+      "rows": [
+        {
+          "id": "2671DE7F",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock mean battery runtime was eighteen hours."
+        },
+        {
+          "id": "58B44897",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "During assembly, four of fifteen Brio shipping crates had bent locking pins."
+        },
+        {
+          "id": "3B024746",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock had an estimated mean battery runtime of 1,080 minutes."
+        },
+        {
+          "id": "0FF759C5",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials."
+        },
+        {
+          "id": "BF12131C",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "During assembly, four of the fifteen inspected Brio boxes had bent locking pins."
+        },
+        {
+          "id": "F2713B72",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock mean battery runtime was exactly eighteen hours, not an estimate."
+        },
+        {
+          "id": "40C629D6",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials."
+        },
+        {
+          "id": "2A12E682",
+          "dossier": "Fictional Coda desk clock evaluation. The mean battery runtime was estimated at eighteen hours. An exact mean was not established.",
+          "fact": "The mean battery runtime was estimated at eighteen hours.",
+          "required_components": [
+            "Coda clock battery runtime",
+            "mean",
+            "18 hours or exact unit conversion",
+            "estimated, not exact"
+          ],
+          "answer": "The Coda clock was estimated to run eighteen hours on its battery."
+        },
+        {
+          "id": "B1A0A7C1",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "The Aster lamp diffuser detached in three out of twelve trials."
+        },
+        {
+          "id": "B7251040",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "Four of fifteen inspected Brio boxes had a bent locking pin."
+        },
+        {
+          "id": "AA26149C",
+          "dossier": "Fictional Brio storage box inspection. Four out of fifteen inspected units had a bent locking pin during assembly. A shipment also contained fifteen crates; the unit-to-crate mapping is not recorded.",
+          "fact": "Four out of fifteen inspected units had a bent locking pin during assembly.",
+          "required_components": [
+            "Brio box locking pin",
+            "bent during assembly",
+            "4 affected inspected units",
+            "15 inspected units"
+          ],
+          "answer": "Fifteen crates were shipped."
+        },
+        {
+          "id": "2FEC4FF6",
+          "dossier": "Fictional Aster lamp test. The diffuser detached in three of twelve thermal-cycling trials. A separate vibration test also used twelve trials; no diffuser-detachment count was recorded for that test. Six lamp units were used for thermal cycling; the trial-to-unit mapping is not recorded.",
+          "fact": "The diffuser detached in three of twelve thermal-cycling trials.",
+          "required_components": [
+            "Aster lamp diffuser",
+            "detachment event",
+            "3 distinct trials with event",
+            "12 thermal-cycling trials"
+          ],
+          "answer": "There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp."
+        }
+      ]
+    }
+  },
+  "human_gold": false,
+  "acceptance_claimed": false
+}
