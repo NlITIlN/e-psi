@@ -1,0 +1,646 @@
+{
+  "schema": "methodology_b_joint_feasibility_v1",
+  "scope": "method-development/evaluation only; no model training",
+  "model_training": false,
+  "scientific_acceptance": false,
+  "independence_claimed": false,
+  "new_model_calls": 0,
+  "sources": {
+    "v36_b_runner_replay_dev01_2026-12-23.json": "db5764f21b09abe0a82c513d29f4e59e48cf1945c12e7c97f4e0000f13807d49",
+    "v36_b_structured_dev04_receipt_2026-12-23.json": "14d094e5b7629c4ec564f80131b3bab8af8cb481b04b58edd140261c96cc17d0"
+  },
+  "counts": {
+    "planned": 18,
+    "prior_calculable": 15,
+    "prior_both_marginal": 1,
+    "prior_joint": 0,
+    "prior_marginal_false_joint": 1,
+    "control_calculable": 12,
+    "control_both_marginal": 1,
+    "control_joint": 1,
+    "control_marginal_false_joint": 0
+  },
+  "blocks": [
+    {
+      "stage": "historical",
+      "model": "1.7b",
+      "root": "archive_mark_v1",
+      "prior": {
+        "g_compatible": true,
+        "b_prior_compatible": true,
+        "both_marginal": true,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": true,
+        "exact_arm_membership": {
+          "T+": true,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": true,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "21/25",
+          "T-": "7/25"
+        }
+      },
+      "control": {
+        "g_compatible": true,
+        "b_control_compatible": true,
+        "both_marginal": true,
+        "joint_control_relative": true,
+        "closure_control_relative": true,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "85184/9261",
+          "exp_scaled_upper": "775/81",
+          "lower_attained": false,
+          "upper_attained": false,
+          "closure_intersects": true,
+          "exact_intersects": true,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "historical",
+      "model": "1.7b",
+      "root": "code_chime_v1",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": true,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "7/8",
+          "T-": "1/8"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": true,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "6859/27",
+          "exp_scaled_upper": "27/6859",
+          "lower_attained": true,
+          "upper_attained": true,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "historical",
+      "model": "1.7b",
+      "root": "disk_asymmetric",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "45/49",
+          "T-": "5/17"
+        }
+      },
+      "control": null,
+      "reason": "control_arm_not_eligible"
+    },
+    {
+      "stage": "historical",
+      "model": "1.7b",
+      "root": "disk_base",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "6/7",
+          "T-": "3/11"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": false,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "1728/125",
+          "exp_scaled_upper": "12167/314432",
+          "lower_attained": true,
+          "upper_attained": false,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "historical",
+      "model": "1.7b",
+      "root": "disk_prior_40",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "8/11",
+          "T-": "1/7"
+        }
+      },
+      "control": null,
+      "reason": "control_arm_not_eligible"
+    },
+    {
+      "stage": "historical",
+      "model": "1.7b",
+      "root": "disk_prior_80",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "16/17",
+          "T-": "1/2"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": true,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "778688/4913",
+          "exp_scaled_upper": "125/1728",
+          "lower_attained": true,
+          "upper_attained": true,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "historical",
+      "model": "1.7b",
+      "root": "seal_counts_v1",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "18/25",
+          "T-": "4/25"
+        }
+      },
+      "control": null,
+      "reason": "control_arm_not_eligible"
+    },
+    {
+      "stage": "historical",
+      "model": "8b",
+      "root": "archive_mark_v1",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "21/25",
+          "T-": "7/25"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": false,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "17576/729",
+          "exp_scaled_upper": "1728/2197",
+          "lower_attained": false,
+          "upper_attained": false,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "historical",
+      "model": "8b",
+      "root": "code_chime_v1",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": true
+        },
+        "exact_oracle": {
+          "T+": "7/8",
+          "T-": "1/8"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": true,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "1",
+          "exp_scaled_upper": "35937/117649",
+          "lower_attained": false,
+          "upper_attained": true,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "historical",
+      "model": "8b",
+      "root": "disk_asymmetric",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "45/49",
+          "T-": "5/17"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": false,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "35937/343",
+          "exp_scaled_upper": "10648/42875",
+          "lower_attained": false,
+          "upper_attained": true,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "historical",
+      "model": "8b",
+      "root": "disk_base",
+      "prior": {
+        "g_compatible": true,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": true
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": true
+        },
+        "exact_oracle": {
+          "T+": "6/7",
+          "T-": "3/11"
+        }
+      },
+      "control": {
+        "g_compatible": true,
+        "b_control_compatible": false,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "29791/729",
+          "exp_scaled_upper": "35937/21952",
+          "lower_attained": true,
+          "upper_attained": true,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "historical",
+      "model": "8b",
+      "root": "disk_prior_40",
+      "prior": null,
+      "control": null,
+      "reason": "T_arm_not_eligible"
+    },
+    {
+      "stage": "historical",
+      "model": "8b",
+      "root": "disk_prior_80",
+      "prior": null,
+      "control": null,
+      "reason": "T_arm_not_eligible"
+    },
+    {
+      "stage": "historical",
+      "model": "8b",
+      "root": "seal_counts_v1",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "18/25",
+          "T-": "4/25"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": true,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "531441/1906624",
+          "exp_scaled_upper": "1/1000",
+          "lower_attained": false,
+          "upper_attained": false,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "structured_dev04",
+      "model": "1.7b",
+      "root": "dependent_union_v1",
+      "prior": {
+        "g_compatible": true,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "2/5",
+          "T-": "1/10"
+        }
+      },
+      "control": {
+        "g_compatible": true,
+        "b_control_compatible": false,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "729/29791",
+          "exp_scaled_upper": "1331/195112",
+          "lower_attained": false,
+          "upper_attained": false,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "structured_dev04",
+      "model": "1.7b",
+      "root": "latent_mixture_v1",
+      "prior": null,
+      "control": null,
+      "reason": "T_arm_not_eligible"
+    },
+    {
+      "stage": "structured_dev04",
+      "model": "8b",
+      "root": "dependent_union_v1",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": false,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "2/5",
+          "T-": "1/10"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": false,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "19683/29791",
+          "exp_scaled_upper": "27/1000",
+          "lower_attained": false,
+          "upper_attained": false,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    },
+    {
+      "stage": "structured_dev04",
+      "model": "8b",
+      "root": "latent_mixture_v1",
+      "prior": {
+        "g_compatible": false,
+        "b_prior_compatible": true,
+        "both_marginal": false,
+        "pair_exact_joint": false,
+        "pair_closure_joint": false,
+        "both_marginal_but_joint_false": false,
+        "exact_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "closure_arm_membership": {
+          "T+": false,
+          "T-": false
+        },
+        "exact_oracle": {
+          "T+": "21/26",
+          "T-": "9/34"
+        }
+      },
+      "control": {
+        "g_compatible": false,
+        "b_control_compatible": false,
+        "both_marginal": false,
+        "joint_control_relative": false,
+        "closure_control_relative": false,
+        "both_marginal_but_joint_false": false,
+        "intersection": {
+          "exp_scaled_lower": "76765625/8869743",
+          "exp_scaled_upper": "91125/753571",
+          "lower_attained": false,
+          "upper_attained": false,
+          "closure_intersects": false,
+          "exact_intersects": false,
+          "closure_only": false
+        }
+      },
+      "reason": null
+    }
+  ]
+}
