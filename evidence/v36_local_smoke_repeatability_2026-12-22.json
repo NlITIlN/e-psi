@@ -1,0 +1,1073 @@
+{
+  "schema": "e-psi/local-repeatability/v1",
+  "scope": "technical_train_only",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+  "runs": [
+    {
+      "run_number": 1,
+      "cache": "default",
+      "metadata": {
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "297350b3c28024d2d0501b343795e28cbf7044dedaec15766a0c6188ac42f379",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>/llama-b13171/llama-server.exe",
+          "-m",
+          "<workspace>/Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none"
+        ],
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 256
+        },
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false
+      },
+      "observations": [
+        {
+          "case_id": "synthetic-fan",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a fan uses 42 W in normal mode. State its normal-mode power with unit."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\nThe **normal-mode power** of the fan is **42 W** (watts). \\n\\nThis is already stated in the unit **watts** (W). \\n\\nSo, the answer is:  \\n**42 W** (watts).\"}}],\"created\":1797962430,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":52,\"prompt_tokens\":35,\"total_tokens\":87,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-1uBbhWPR8qOS77UCdcJmcr5APBJFGY0C\",\"timings\":{\"cache_n\":0,\"prompt_n\":35,\"prompt_ms\":334.822,\"prompt_per_token_ms\":9.566342857142857,\"prompt_per_second\":104.53315493008225,\"predicted_n\":52,\"predicted_ms\":3559.058,\"predicted_per_token_ms\":69.78545098039216,\"predicted_per_second\":14.329634414499566}}",
+          "raw_http_body_sha256": "916e9d3d0a2a795f97ffc96266ac6173e7336c049d9ebba4814ef4a8381ab703",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 52,
+              "prompt_tokens": 35,
+              "total_tokens": 87,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 3.9043265000000247
+          }
+        },
+        {
+          "case_id": "synthetic-qualifier",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier:**\\n\\n**Volume:** 12 L  \\n**Qualification:** Low-volume drainage  \\n**Note:** The volume is estimated to be in the range of low to moderate drainage, typically associated with minor to moderate fluid loss or leakage in clinical or environmental settings.\"}}],\"created\":1797962434,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":58,\"prompt_tokens\":34,\"total_tokens\":92,\"prompt_tokens_details\":{\"cached_tokens\":7}},\"id\":\"chatcmpl-X7voDhTcrXNfkTzKaBS59XwBYzfRYd2Z\",\"timings\":{\"cache_n\":7,\"prompt_n\":27,\"prompt_ms\":319.552,\"prompt_per_token_ms\":11.83525925925926,\"prompt_per_second\":84.49329060684958,\"predicted_n\":58,\"predicted_ms\":3437.648,\"predicted_per_token_ms\":60.30961403508772,\"predicted_per_second\":16.581104289909845}}",
+          "raw_http_body_sha256": "58ed7d97651819b45d015f3e71279c94d6cfc4283529b38ecce4f55931b8d938",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 58,
+              "prompt_tokens": 34,
+              "total_tokens": 92,
+              "prompt_tokens_details": {
+                "cached_tokens": 7
+              }
+            },
+            "seconds": 3.764392100000123
+          }
+        },
+        {
+          "case_id": "synthetic-lock",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a cabinet has a mechanical lock; the dossier does not list a service interval. Say whether the lock is mechanical, and say whether a service interval is documented."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier Analysis:**\\n\\n- **Lock Type:** The lock is **mechanical**.  \\n- **Service Interval Documented:** No, a **service interval is not documented**.  \\n\\n**Explanation:**  \\n- The dossier specifies that the lock is mechanical, which is a clear indication of its type.  \\n- The absence of a service interval in the dossier means that it is not documented, and thus, the service interval is not recorded or indicated.\"}}],\"created\":1797962441,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":96,\"prompt_tokens\":48,\"total_tokens\":144,\"prompt_tokens_details\":{\"cached_tokens\":7}},\"id\":\"chatcmpl-LyrUy4ij0N6XWGJDkFrKQyl2FIN3CnuF\",\"timings\":{\"cache_n\":7,\"prompt_n\":41,\"prompt_ms\":422.365,\"prompt_per_token_ms\":10.30158536585366,\"prompt_per_second\":97.07243734684455,\"predicted_n\":96,\"predicted_ms\":6938.267,\"predicted_per_token_ms\":73.03438947368421,\"predicted_per_second\":13.69217990601976}}",
+          "raw_http_body_sha256": "b0dd819fcdc18403383654c9c239f51e45ec3af35168699aa5e3371b9d70d1fc",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 96,
+              "prompt_tokens": 48,
+              "total_tokens": 144,
+              "prompt_tokens_details": {
+                "cached_tokens": 7
+              }
+            },
+            "seconds": 7.369257800000014
+          }
+        },
+        {
+          "case_id": "synthetic-units",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "\u0423\u0447\u0435\u0431\u043d\u0430\u044f \u0441\u043f\u0440\u0430\u0432\u043a\u0430: \u0448\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 1,25 \u043c. \u041d\u0430\u043f\u0438\u0448\u0438 \u0448\u0438\u0440\u0438\u043d\u0443 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u043c\u0435\u0442\u0440\u0430\u0445: 1,25 \u043c  \\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**\"}}],\"created\":1797962444,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":41,\"prompt_tokens\":51,\"total_tokens\":92,\"prompt_tokens_details\":{\"cached_tokens\":3}},\"id\":\"chatcmpl-Ju6wWF1vTWPWGcCdlvmmqHVM2NUuPmxZ\",\"timings\":{\"cache_n\":3,\"prompt_n\":48,\"prompt_ms\":428.522,\"prompt_per_token_ms\":8.927541666666666,\"prompt_per_second\":112.01291882330429,\"predicted_n\":41,\"predicted_ms\":2307.015,\"predicted_per_token_ms\":57.675374999999995,\"predicted_per_second\":17.338422160237364}}",
+          "raw_http_body_sha256": "b5c41ffffe10ab4fb5b9b1ae11e7e0d42961ab9a1a4fc7b6ac96f86c5410cdb8",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 41,
+              "prompt_tokens": 51,
+              "total_tokens": 92,
+              "prompt_tokens_details": {
+                "cached_tokens": 3
+              }
+            },
+            "seconds": 2.744555300000002
+          }
+        }
+      ],
+      "transport_report": {
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false,
+        "planned": 4,
+        "received": 4,
+        "counts": {
+          "ok": 4
+        },
+        "rows": [
+          {
+            "id": "synthetic-fan",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe **normal-mode power** of the fan is **42 W** (watts). \n\nThis is already stated in the unit **watts** (W). \n\nSo, the answer is:  \n**42 W** (watts)."
+          },
+          {
+            "id": "synthetic-lock",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Analysis:**\n\n- **Lock Type:** The lock is **mechanical**.  \n- **Service Interval Documented:** No, a **service interval is not documented**.  \n\n**Explanation:**  \n- The dossier specifies that the lock is mechanical, which is a clear indication of its type.  \n- The absence of a service interval in the dossier means that it is not documented, and thus, the service interval is not recorded or indicated."
+          },
+          {
+            "id": "synthetic-qualifier",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Volume:** 12 L  \n**Qualification:** Low-volume drainage  \n**Note:** The volume is estimated to be in the range of low to moderate drainage, typically associated with minor to moderate fluid loss or leakage in clinical or environmental settings."
+          },
+          {
+            "id": "synthetic-units",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u043c\u0435\u0442\u0440\u0430\u0445: 1,25 \u043c  \n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**"
+          }
+        ]
+      },
+      "server_log_sha256": "3fb9e85eeff516f372fe389579c4e3701e2ba38ed9304d36ba82eb14f129a1d9"
+    },
+    {
+      "run_number": 2,
+      "cache": "default",
+      "metadata": {
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "297350b3c28024d2d0501b343795e28cbf7044dedaec15766a0c6188ac42f379",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>/llama-b13171/llama-server.exe",
+          "-m",
+          "<workspace>/Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none"
+        ],
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 256
+        },
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false
+      },
+      "observations": [
+        {
+          "case_id": "synthetic-fan",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a fan uses 42 W in normal mode. State its normal-mode power with unit."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\nThe **normal-mode power** of the fan is **42 W** (watts). \\n\\nThis is already stated in the unit **watts** (W). \\n\\nSo, the answer is:  \\n**42 W** (watts).\"}}],\"created\":1797962571,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":52,\"prompt_tokens\":35,\"total_tokens\":87,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-uVwA1DMAjLgnHN1zqh72UXBzea4JbRTA\",\"timings\":{\"cache_n\":0,\"prompt_n\":35,\"prompt_ms\":281.728,\"prompt_per_token_ms\":8.049371428571428,\"prompt_per_second\":124.23330304407087,\"predicted_n\":52,\"predicted_ms\":2218.895,\"predicted_per_token_ms\":43.507745098039216,\"predicted_per_second\":22.984413412982587}}",
+          "raw_http_body_sha256": "7469b894c6f85e737d78461ccbbea16170bb15d85baaa5ea245df29415ad9c82",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 52,
+              "prompt_tokens": 35,
+              "total_tokens": 87,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 2.5040787000000364
+          }
+        },
+        {
+          "case_id": "synthetic-qualifier",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier:**\\n\\n**Volume:** 12 L  \\n**Qualification:** Low-volume drainage  \\n**Note:** The volume is estimated to be in the range of low to moderate drainage, typically associated with minor to moderate fluid loss or leakage in clinical or environmental settings.\"}}],\"created\":1797962574,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":58,\"prompt_tokens\":34,\"total_tokens\":92,\"prompt_tokens_details\":{\"cached_tokens\":7}},\"id\":\"chatcmpl-3WAFUInZXFOapuWAprEL4FHCsA6tM57B\",\"timings\":{\"cache_n\":7,\"prompt_n\":27,\"prompt_ms\":240.923,\"prompt_per_token_ms\":8.923074074074075,\"prompt_per_second\":112.06900129917027,\"predicted_n\":58,\"predicted_ms\":2581.569,\"predicted_per_token_ms\":45.290684210526315,\"predicted_per_second\":22.079595780705453}}",
+          "raw_http_body_sha256": "bc17a1bbc1c3096959a2162a2dce89ecc6f5feba993d9df3221336e59e6572d8",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 58,
+              "prompt_tokens": 34,
+              "total_tokens": 92,
+              "prompt_tokens_details": {
+                "cached_tokens": 7
+              }
+            },
+            "seconds": 2.8460837000000083
+          }
+        },
+        {
+          "case_id": "synthetic-lock",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a cabinet has a mechanical lock; the dossier does not list a service interval. Say whether the lock is mechanical, and say whether a service interval is documented."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier Analysis:**\\n\\n- **Lock Type:** The lock is **mechanical**.  \\n- **Service Interval Documented:** No, a **service interval is not documented**.  \\n\\n**Explanation:**  \\n- The dossier specifies that the lock is mechanical, which is a clear indication of its type.  \\n- The absence of a service interval in the dossier means that it is not documented, and thus, the service interval is not recorded or indicated.\"}}],\"created\":1797962578,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":96,\"prompt_tokens\":48,\"total_tokens\":144,\"prompt_tokens_details\":{\"cached_tokens\":7}},\"id\":\"chatcmpl-b7CWatzXhnlBAGhpcxLcXfO0w8eFy6qT\",\"timings\":{\"cache_n\":7,\"prompt_n\":41,\"prompt_ms\":359.707,\"prompt_per_token_ms\":8.773341463414633,\"prompt_per_second\":113.98165729329705,\"predicted_n\":96,\"predicted_ms\":4069.898,\"predicted_per_token_ms\":42.84103157894737,\"predicted_per_second\":23.34210832802198}}",
+          "raw_http_body_sha256": "8d1b1769afb4819f2d949d8325ecfb2c80b50d54501b50eb7b8686c5d466f90a",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 96,
+              "prompt_tokens": 48,
+              "total_tokens": 144,
+              "prompt_tokens_details": {
+                "cached_tokens": 7
+              }
+            },
+            "seconds": 4.4358074999997825
+          }
+        },
+        {
+          "case_id": "synthetic-units",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "\u0423\u0447\u0435\u0431\u043d\u0430\u044f \u0441\u043f\u0440\u0430\u0432\u043a\u0430: \u0448\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 1,25 \u043c. \u041d\u0430\u043f\u0438\u0448\u0438 \u0448\u0438\u0440\u0438\u043d\u0443 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u043c\u0435\u0442\u0440\u0430\u0445: 1,25 \u043c  \\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**\"}}],\"created\":1797962580,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":41,\"prompt_tokens\":51,\"total_tokens\":92,\"prompt_tokens_details\":{\"cached_tokens\":3}},\"id\":\"chatcmpl-mosKN8W1cmzq6Gp93JSsGFVO8nxDJVso\",\"timings\":{\"cache_n\":3,\"prompt_n\":48,\"prompt_ms\":352.92,\"prompt_per_token_ms\":7.3525,\"prompt_per_second\":136.00816048962938,\"predicted_n\":41,\"predicted_ms\":1788.984,\"predicted_per_token_ms\":44.724599999999995,\"predicted_per_second\":22.35905966738663}}",
+          "raw_http_body_sha256": "cc48f6bdff85f33f89b19365de33b56a9d793bbb3095e545e31e5d60e0329e84",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 41,
+              "prompt_tokens": 51,
+              "total_tokens": 92,
+              "prompt_tokens_details": {
+                "cached_tokens": 3
+              }
+            },
+            "seconds": 2.148858399999881
+          }
+        }
+      ],
+      "transport_report": {
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false,
+        "planned": 4,
+        "received": 4,
+        "counts": {
+          "ok": 4
+        },
+        "rows": [
+          {
+            "id": "synthetic-fan",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe **normal-mode power** of the fan is **42 W** (watts). \n\nThis is already stated in the unit **watts** (W). \n\nSo, the answer is:  \n**42 W** (watts)."
+          },
+          {
+            "id": "synthetic-lock",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Analysis:**\n\n- **Lock Type:** The lock is **mechanical**.  \n- **Service Interval Documented:** No, a **service interval is not documented**.  \n\n**Explanation:**  \n- The dossier specifies that the lock is mechanical, which is a clear indication of its type.  \n- The absence of a service interval in the dossier means that it is not documented, and thus, the service interval is not recorded or indicated."
+          },
+          {
+            "id": "synthetic-qualifier",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Volume:** 12 L  \n**Qualification:** Low-volume drainage  \n**Note:** The volume is estimated to be in the range of low to moderate drainage, typically associated with minor to moderate fluid loss or leakage in clinical or environmental settings."
+          },
+          {
+            "id": "synthetic-units",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u043c\u0435\u0442\u0440\u0430\u0445: 1,25 \u043c  \n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**"
+          }
+        ]
+      },
+      "server_log_sha256": "05802d34fed37d5dd4514d9f5d890e3f55a5e32d10078aae3ed5c3bf79d1b39e"
+    },
+    {
+      "run_number": 3,
+      "cache": "default",
+      "metadata": {
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "297350b3c28024d2d0501b343795e28cbf7044dedaec15766a0c6188ac42f379",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>/llama-b13171/llama-server.exe",
+          "-m",
+          "<workspace>/Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none"
+        ],
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 256
+        },
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false
+      },
+      "observations": [
+        {
+          "case_id": "synthetic-qualifier",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier:**\\n\\n**Volume:** 12 L  \\n**Qualification:** Low-volume drainage  \\n**Description:** The estimated drainage volume is 12 liters, which falls into the category of low-volume drainage. This volume is typically associated with minor or intermittent drainage events, often seen in clinical or environmental contexts where fluid accumulation is minimal but measurable.\"}}],\"created\":1797962587,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":74,\"prompt_tokens\":34,\"total_tokens\":108,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-SpAt6LK4vMDc0AknbAGAYhlrLE6lhO84\",\"timings\":{\"cache_n\":0,\"prompt_n\":34,\"prompt_ms\":260.998,\"prompt_per_token_ms\":7.6764117647058825,\"prompt_per_second\":130.26919746511467,\"predicted_n\":74,\"predicted_ms\":3142.544,\"predicted_per_token_ms\":43.04854794520548,\"predicted_per_second\":23.229587238873986}}",
+          "raw_http_body_sha256": "dd429538ebffd0e72ddc9fffde8161a3d43315d3c2d13c79866a0889cd93c3b2",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 74,
+              "prompt_tokens": 34,
+              "total_tokens": 108,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 3.4076678999999785
+          }
+        },
+        {
+          "case_id": "synthetic-lock",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a cabinet has a mechanical lock; the dossier does not list a service interval. Say whether the lock is mechanical, and say whether a service interval is documented."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier Analysis:**\\n\\n- **Lock Type:** The lock is **mechanical**.  \\n- **Service Interval Documented:** No, a **service interval is not documented**.  \\n\\n**Explanation:**  \\n- The dossier specifies that the lock is mechanical, which is a clear indication of its type.  \\n- The absence of a service interval in the dossier means that it is not documented, and thus, the service interval is not recorded or indicated.\"}}],\"created\":1797962592,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":96,\"prompt_tokens\":48,\"total_tokens\":144,\"prompt_tokens_details\":{\"cached_tokens\":7}},\"id\":\"chatcmpl-iLGsx7Bi6nPNaW38uaAU59lHPBpnQOD8\",\"timings\":{\"cache_n\":7,\"prompt_n\":41,\"prompt_ms\":325.292,\"prompt_per_token_ms\":7.933951219512195,\"prompt_per_second\":126.0406035192996,\"predicted_n\":96,\"predicted_ms\":4488.19,\"predicted_per_token_ms\":47.24410526315789,\"predicted_per_second\":21.16666183918239}}",
+          "raw_http_body_sha256": "84ba78c448f1e1854fa06c825447b513593990341578565894f068625c764852",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 96,
+              "prompt_tokens": 48,
+              "total_tokens": 144,
+              "prompt_tokens_details": {
+                "cached_tokens": 7
+              }
+            },
+            "seconds": 4.82064030000015
+          }
+        },
+        {
+          "case_id": "synthetic-fan",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a fan uses 42 W in normal mode. State its normal-mode power with unit."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\nThe **normal-mode power** of the fan is **42 W** (watts). \\n\\nThis is already stated in the unit **watts** (W). \\n\\nSo, the answer is:  \\n**42 W** (watts).\"}}],\"created\":1797962594,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":52,\"prompt_tokens\":35,\"total_tokens\":87,\"prompt_tokens_details\":{\"cached_tokens\":8}},\"id\":\"chatcmpl-BmhHELGvrVDUYFxxpvAe56NpEzYyoFjo\",\"timings\":{\"cache_n\":8,\"prompt_n\":27,\"prompt_ms\":223.129,\"prompt_per_token_ms\":8.264037037037037,\"prompt_per_second\":121.00623406191038,\"predicted_n\":52,\"predicted_ms\":2445.749,\"predicted_per_token_ms\":47.95586274509804,\"predicted_per_second\":20.852507759381687}}",
+          "raw_http_body_sha256": "a15aa3bdbbc5e43edeff56a0c3b58ea37296788294cde1acaf92d7aca5da33fe",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 52,
+              "prompt_tokens": 35,
+              "total_tokens": 87,
+              "prompt_tokens_details": {
+                "cached_tokens": 8
+              }
+            },
+            "seconds": 2.676423499999828
+          }
+        },
+        {
+          "case_id": "synthetic-units",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "\u0423\u0447\u0435\u0431\u043d\u0430\u044f \u0441\u043f\u0440\u0430\u0432\u043a\u0430: \u0448\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 1,25 \u043c. \u041d\u0430\u043f\u0438\u0448\u0438 \u0448\u0438\u0440\u0438\u043d\u0443 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u043c\u0435\u0442\u0440\u0430\u0445: 1,25 \u043c  \\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**\"}}],\"created\":1797962597,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":41,\"prompt_tokens\":51,\"total_tokens\":92,\"prompt_tokens_details\":{\"cached_tokens\":3}},\"id\":\"chatcmpl-VVq4aqgiyvNBcPEc8kNnrAUp5w4zEpht\",\"timings\":{\"cache_n\":3,\"prompt_n\":48,\"prompt_ms\":383.131,\"prompt_per_token_ms\":7.981895833333333,\"prompt_per_second\":125.28351921405473,\"predicted_n\":41,\"predicted_ms\":1791.964,\"predicted_per_token_ms\":44.799099999999996,\"predicted_per_second\":22.321877001993343}}",
+          "raw_http_body_sha256": "814982b1376c51e2fe9ca9b5fedb7bdf249f2dd26239fcf75203c6ee66c7cf2d",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 41,
+              "prompt_tokens": 51,
+              "total_tokens": 92,
+              "prompt_tokens_details": {
+                "cached_tokens": 3
+              }
+            },
+            "seconds": 2.181652399999848
+          }
+        }
+      ],
+      "transport_report": {
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false,
+        "planned": 4,
+        "received": 4,
+        "counts": {
+          "ok": 4
+        },
+        "rows": [
+          {
+            "id": "synthetic-fan",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe **normal-mode power** of the fan is **42 W** (watts). \n\nThis is already stated in the unit **watts** (W). \n\nSo, the answer is:  \n**42 W** (watts)."
+          },
+          {
+            "id": "synthetic-lock",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Analysis:**\n\n- **Lock Type:** The lock is **mechanical**.  \n- **Service Interval Documented:** No, a **service interval is not documented**.  \n\n**Explanation:**  \n- The dossier specifies that the lock is mechanical, which is a clear indication of its type.  \n- The absence of a service interval in the dossier means that it is not documented, and thus, the service interval is not recorded or indicated."
+          },
+          {
+            "id": "synthetic-qualifier",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Volume:** 12 L  \n**Qualification:** Low-volume drainage  \n**Description:** The estimated drainage volume is 12 liters, which falls into the category of low-volume drainage. This volume is typically associated with minor or intermittent drainage events, often seen in clinical or environmental contexts where fluid accumulation is minimal but measurable."
+          },
+          {
+            "id": "synthetic-units",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u043c\u0435\u0442\u0440\u0430\u0445: 1,25 \u043c  \n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**"
+          }
+        ]
+      },
+      "server_log_sha256": "113c76797763125b9919e2415ab738a5a3791ba96881618a8defe19d80958e02"
+    },
+    {
+      "run_number": 4,
+      "cache": "disabled",
+      "metadata": {
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "297350b3c28024d2d0501b343795e28cbf7044dedaec15766a0c6188ac42f379",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>/llama-b13171/llama-server.exe",
+          "-m",
+          "<workspace>/Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 256,
+          "cache_prompt": false
+        },
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false
+      },
+      "observations": [
+        {
+          "case_id": "synthetic-units",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "\u0423\u0447\u0435\u0431\u043d\u0430\u044f \u0441\u043f\u0440\u0430\u0432\u043a\u0430: \u0448\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 1,25 \u043c. \u041d\u0430\u043f\u0438\u0448\u0438 \u0448\u0438\u0440\u0438\u043d\u0443 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**.\"}}],\"created\":1797962624,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":23,\"prompt_tokens\":51,\"total_tokens\":74,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-NZ0rLljBQiF8qccR1s8aPgTPToiLYnk6\",\"timings\":{\"cache_n\":0,\"prompt_n\":51,\"prompt_ms\":355.63,\"prompt_per_token_ms\":6.97313725490196,\"prompt_per_second\":143.40747406011866,\"predicted_n\":23,\"predicted_ms\":822.618,\"predicted_per_token_ms\":37.39172727272727,\"predicted_per_second\":26.743883552268485}}",
+          "raw_http_body_sha256": "94bf875a9f45c4e6178c7f6162417f17729e1525cc3dbd8edf5696e84a456200",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 23,
+              "prompt_tokens": 51,
+              "total_tokens": 74,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 1.1810147999999572
+          }
+        },
+        {
+          "case_id": "synthetic-fan",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a fan uses 42 W in normal mode. State its normal-mode power with unit."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\nThe **normal-mode power** of the fan is **42 W** (watts). \\n\\nThis is already stated in the unit **watts** (W). \\n\\nSo, the answer is:  \\n**42 W** (watts).\"}}],\"created\":1797962626,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":52,\"prompt_tokens\":35,\"total_tokens\":87,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-ghALGGL3SFB4BAkj9INODUx1U115yVm9\",\"timings\":{\"cache_n\":0,\"prompt_n\":35,\"prompt_ms\":255.661,\"prompt_per_token_ms\":7.3046,\"prompt_per_second\":136.90003559400927,\"predicted_n\":52,\"predicted_ms\":1928.629,\"predicted_per_token_ms\":37.81625490196078,\"predicted_per_second\":26.443655052371405}}",
+          "raw_http_body_sha256": "22ab7f8912914e2841283a2a7d64bd0fdcce9ca18cf449066333c9487d1f8472",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 52,
+              "prompt_tokens": 35,
+              "total_tokens": 87,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 2.186844600000086
+          }
+        },
+        {
+          "case_id": "synthetic-lock",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a cabinet has a mechanical lock; the dossier does not list a service interval. Say whether the lock is mechanical, and say whether a service interval is documented."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier Analysis:**\\n\\n- **Lock Type:** The lock is **mechanical**.  \\n- **Service Interval Documented:** No, a **service interval is not documented**.  \\n\\n**Reasoning:**  \\n- The dossier explicitly states that the lock is mechanical, which is a clear indicator of the lock type.  \\n- The absence of a service interval in the dossier means that there is no documentation indicating when or how often the lock should be serviced.\"}}],\"created\":1797962631,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":97,\"prompt_tokens\":48,\"total_tokens\":145,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-wZPkI3YdkacV5iUHLH72cLyjHD96Xu7z\",\"timings\":{\"cache_n\":0,\"prompt_n\":48,\"prompt_ms\":296.063,\"prompt_per_token_ms\":6.167979166666666,\"prompt_per_second\":162.12765526256237,\"predicted_n\":97,\"predicted_ms\":4517.294,\"predicted_per_token_ms\":47.055145833333334,\"predicted_per_second\":21.25166083943175}}",
+          "raw_http_body_sha256": "881b9a0f0e307a564212c523f0e6ccd208342d0f9f2e1cf92d4ad735288f5b96",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 97,
+              "prompt_tokens": 48,
+              "total_tokens": 145,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 4.817115199999989
+          }
+        },
+        {
+          "case_id": "synthetic-qualifier",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier:**\\n\\n**Volume:** 12 L  \\n**Qualification:** Low-volume drainage  \\n**Description:** The estimated drainage volume is 12 liters, which falls into the category of low-volume drainage. This volume is typically associated with minor or intermittent drainage events, often seen in clinical or environmental contexts where fluid accumulation is minimal but measurable.\"}}],\"created\":1797962635,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":74,\"prompt_tokens\":34,\"total_tokens\":108,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-K9GT0WPrrjpBMiQoBoUgPGw3SBs1SXrz\",\"timings\":{\"cache_n\":0,\"prompt_n\":34,\"prompt_ms\":238.814,\"prompt_per_token_ms\":7.023941176470588,\"prompt_per_second\":142.37021280159456,\"predicted_n\":74,\"predicted_ms\":3625.449,\"predicted_per_token_ms\":49.66368493150685,\"predicted_per_second\":20.135437017594235}}",
+          "raw_http_body_sha256": "3182f65953ca77d175d6246523c835f25e56ca559a86c05238dca3aedbf32e14",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 74,
+              "prompt_tokens": 34,
+              "total_tokens": 108,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 3.867303199999924
+          }
+        }
+      ],
+      "transport_report": {
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false,
+        "planned": 4,
+        "received": 4,
+        "counts": {
+          "ok": 4
+        },
+        "rows": [
+          {
+            "id": "synthetic-fan",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe **normal-mode power** of the fan is **42 W** (watts). \n\nThis is already stated in the unit **watts** (W). \n\nSo, the answer is:  \n**42 W** (watts)."
+          },
+          {
+            "id": "synthetic-lock",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Analysis:**\n\n- **Lock Type:** The lock is **mechanical**.  \n- **Service Interval Documented:** No, a **service interval is not documented**.  \n\n**Reasoning:**  \n- The dossier explicitly states that the lock is mechanical, which is a clear indicator of the lock type.  \n- The absence of a service interval in the dossier means that there is no documentation indicating when or how often the lock should be serviced."
+          },
+          {
+            "id": "synthetic-qualifier",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Volume:** 12 L  \n**Qualification:** Low-volume drainage  \n**Description:** The estimated drainage volume is 12 liters, which falls into the category of low-volume drainage. This volume is typically associated with minor or intermittent drainage events, often seen in clinical or environmental contexts where fluid accumulation is minimal but measurable."
+          },
+          {
+            "id": "synthetic-units",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**."
+          }
+        ]
+      },
+      "server_log_sha256": "78757f2b2bb91ac46d9546451b4d884aa1d85af0062f4932d6e6d4970ac8f58c"
+    },
+    {
+      "run_number": 5,
+      "cache": "disabled",
+      "metadata": {
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "297350b3c28024d2d0501b343795e28cbf7044dedaec15766a0c6188ac42f379",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>/llama-b13171/llama-server.exe",
+          "-m",
+          "<workspace>/Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 256,
+          "cache_prompt": false
+        },
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false
+      },
+      "observations": [
+        {
+          "case_id": "synthetic-units",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "\u0423\u0447\u0435\u0431\u043d\u0430\u044f \u0441\u043f\u0440\u0430\u0432\u043a\u0430: \u0448\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 1,25 \u043c. \u041d\u0430\u043f\u0438\u0448\u0438 \u0448\u0438\u0440\u0438\u043d\u0443 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**.\"}}],\"created\":1797962641,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":23,\"prompt_tokens\":51,\"total_tokens\":74,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-40nZVSQXXi9Cdp5PC0nIeBmicBEGLdR7\",\"timings\":{\"cache_n\":0,\"prompt_n\":51,\"prompt_ms\":432.925,\"prompt_per_token_ms\":8.488725490196078,\"prompt_per_second\":117.80331466189294,\"predicted_n\":23,\"predicted_ms\":1056.873,\"predicted_per_token_ms\":48.03968181818182,\"predicted_per_second\":20.816124548550295}}",
+          "raw_http_body_sha256": "1842537e4bd2e42eb0e7f9a349fe86b05cfd181c98d3d4d827269d4c415381e2",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 23,
+              "prompt_tokens": 51,
+              "total_tokens": 74,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 1.4946207999998933
+          }
+        },
+        {
+          "case_id": "synthetic-fan",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a fan uses 42 W in normal mode. State its normal-mode power with unit."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\nThe **normal-mode power** of the fan is **42 W** (watts). \\n\\nThis is already stated in the unit **watts** (W). \\n\\nSo, the answer is:  \\n**42 W** (watts).\"}}],\"created\":1797962643,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":52,\"prompt_tokens\":35,\"total_tokens\":87,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-5SyD01izYQSOys4G2QvSgCQK7rapCGUY\",\"timings\":{\"cache_n\":0,\"prompt_n\":35,\"prompt_ms\":311.802,\"prompt_per_token_ms\":8.908628571428572,\"prompt_per_second\":112.25072321537385,\"predicted_n\":52,\"predicted_ms\":2401.578,\"predicted_per_token_ms\":47.08976470588235,\"predicted_per_second\":21.23603730547165}}",
+          "raw_http_body_sha256": "c398f158496c0e39f10c970cb0b12aa77291251ee2df408d09327d9bbe6a182e",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 52,
+              "prompt_tokens": 35,
+              "total_tokens": 87,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 2.717025299999932
+          }
+        },
+        {
+          "case_id": "synthetic-lock",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: a cabinet has a mechanical lock; the dossier does not list a service interval. Say whether the lock is mechanical, and say whether a service interval is documented."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier Analysis:**\\n\\n- **Lock Type:** The lock is **mechanical**.  \\n- **Service Interval Documented:** No, a **service interval is not documented**.  \\n\\n**Reasoning:**  \\n- The dossier explicitly states that the lock is mechanical, which is a clear indicator of the lock type.  \\n- The absence of a service interval in the dossier means that there is no documentation indicating when or how often the lock should be serviced.\"}}],\"created\":1797962648,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":97,\"prompt_tokens\":48,\"total_tokens\":145,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-fmAm72O6m8viDTvO1Mgi1192SPQakuHM\",\"timings\":{\"cache_n\":0,\"prompt_n\":48,\"prompt_ms\":391.735,\"prompt_per_token_ms\":8.161145833333334,\"prompt_per_second\":122.53181359847856,\"predicted_n\":97,\"predicted_ms\":4530.538,\"predicted_per_token_ms\":47.193104166666664,\"predicted_per_second\":21.189536430331234}}",
+          "raw_http_body_sha256": "6832db6b6aa373a56a4109490e843fb4ddf180a9fc84342571b9fbe02d6ca6ae",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 97,
+              "prompt_tokens": 48,
+              "total_tokens": 145,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 4.927107899999783
+          }
+        },
+        {
+          "case_id": "synthetic-qualifier",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Synthetic dossier: drainage volume is estimated at 12 L. Report the volume and preserve its qualification."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "raw_http_body_utf8": "{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n**Synthetic Dossier:**\\n\\n**Volume:** 12 L  \\n**Qualification:** Low-volume drainage  \\n**Description:** The estimated drainage volume is 12 liters, which falls into the category of low-volume drainage. This volume is typically associated with minor or intermittent drainage events, often seen in clinical or environmental contexts where fluid accumulation is minimal but measurable.\"}}],\"created\":1797962652,\"model\":\"qwen3-1.7b-q4km\",\"system_fingerprint\":\"b13171-88405c1af\",\"object\":\"chat.completion\",\"usage\":{\"completion_tokens\":74,\"prompt_tokens\":34,\"total_tokens\":108,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"id\":\"chatcmpl-vXTAaMJrTaoELMC577BrhPBF7tuxeTlF\",\"timings\":{\"cache_n\":0,\"prompt_n\":34,\"prompt_ms\":320.534,\"prompt_per_token_ms\":9.427470588235295,\"prompt_per_second\":106.07299069677477,\"predicted_n\":74,\"predicted_ms\":3484.135,\"predicted_per_token_ms\":47.72787671232877,\"predicted_per_second\":20.95211580492719}}",
+          "raw_http_body_sha256": "bf846f4930999c5209a2b61a778dbd1103238c2e9577880717e40249e3bde392",
+          "timing": {
+            "finish_reason": "stop",
+            "usage": {
+              "completion_tokens": 74,
+              "prompt_tokens": 34,
+              "total_tokens": 108,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "seconds": 3.808089999999993
+          }
+        }
+      ],
+      "transport_report": {
+        "scope": "technical_train_only",
+        "acceptance_claimed": false,
+        "human_ground_truth": false,
+        "planned": 4,
+        "received": 4,
+        "counts": {
+          "ok": 4
+        },
+        "rows": [
+          {
+            "id": "synthetic-fan",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe **normal-mode power** of the fan is **42 W** (watts). \n\nThis is already stated in the unit **watts** (W). \n\nSo, the answer is:  \n**42 W** (watts)."
+          },
+          {
+            "id": "synthetic-lock",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier Analysis:**\n\n- **Lock Type:** The lock is **mechanical**.  \n- **Service Interval Documented:** No, a **service interval is not documented**.  \n\n**Reasoning:**  \n- The dossier explicitly states that the lock is mechanical, which is a clear indicator of the lock type.  \n- The absence of a service interval in the dossier means that there is no documentation indicating when or how often the lock should be serviced."
+          },
+          {
+            "id": "synthetic-qualifier",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n**Synthetic Dossier:**\n\n**Volume:** 12 L  \n**Qualification:** Low-volume drainage  \n**Description:** The estimated drainage volume is 12 liters, which falls into the category of low-volume drainage. This volume is typically associated with minor or intermittent drainage events, often seen in clinical or environmental contexts where fluid accumulation is minimal but measurable."
+          },
+          {
+            "id": "synthetic-units",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\n\u0428\u0438\u0440\u0438\u043d\u0430 \u043f\u0440\u043e\u0445\u043e\u0434\u0430 \u0432 \u0441\u0430\u043d\u0442\u0438\u043c\u0435\u0442\u0440\u0430\u0445: **125 \u0441\u043c**."
+          }
+        ]
+      },
+      "server_log_sha256": "70292c97ccb8f6be38d47ae231d6bba184180da6ef161f2bf3485495daed63e7"
+    }
+  ],
+  "hashes_by_case": {
+    "synthetic-fan": [
+      "ec3585d20825fddf1237f14ace42fc1b9132ce09eef2c98fa315b84348047215",
+      "ec3585d20825fddf1237f14ace42fc1b9132ce09eef2c98fa315b84348047215",
+      "ec3585d20825fddf1237f14ace42fc1b9132ce09eef2c98fa315b84348047215",
+      "ec3585d20825fddf1237f14ace42fc1b9132ce09eef2c98fa315b84348047215",
+      "ec3585d20825fddf1237f14ace42fc1b9132ce09eef2c98fa315b84348047215"
+    ],
+    "synthetic-lock": [
+      "37bdb705682cb223c5e9d691c0f70d2601a5153c10908b77544f778c69649c80",
+      "37bdb705682cb223c5e9d691c0f70d2601a5153c10908b77544f778c69649c80",
+      "37bdb705682cb223c5e9d691c0f70d2601a5153c10908b77544f778c69649c80",
+      "bf7040ee91330dec82cd705ffd4ac3f3565e47dd892276fbb8d8c03e2121d1bb",
+      "bf7040ee91330dec82cd705ffd4ac3f3565e47dd892276fbb8d8c03e2121d1bb"
+    ],
+    "synthetic-qualifier": [
+      "7c9529bb2bfe0e01a4b8f0f3c931e6204e559ad67db524f1a2eb27cf91efd297",
+      "7c9529bb2bfe0e01a4b8f0f3c931e6204e559ad67db524f1a2eb27cf91efd297",
+      "ff603748222af50c70816414e501ef8d5a8ff7c4566a63702ef15d0d26bdf9ba",
+      "ff603748222af50c70816414e501ef8d5a8ff7c4566a63702ef15d0d26bdf9ba",
+      "ff603748222af50c70816414e501ef8d5a8ff7c4566a63702ef15d0d26bdf9ba"
+    ],
+    "synthetic-units": [
+      "cec50cdf2abdee56fd300ef8453f29643e8aae4ac4c1f70f18f8ed0dbf47a5cd",
+      "cec50cdf2abdee56fd300ef8453f29643e8aae4ac4c1f70f18f8ed0dbf47a5cd",
+      "cec50cdf2abdee56fd300ef8453f29643e8aae4ac4c1f70f18f8ed0dbf47a5cd",
+      "08f54ee9c68144ca3c8c6f8ccf3128ef7ad4afca484f7edf52d176a5411d4cf6",
+      "08f54ee9c68144ca3c8c6f8ccf3128ef7ad4afca484f7edf52d176a5411d4cf6"
+    ]
+  },
+  "adapter_cold_sha256": "cf3231f5f2c2c6fac2223d343983b5c98dcd4893017d1ee8f6de15d9e19e02c4",
+  "aggregate": {
+    "planned": 20,
+    "completed": 20,
+    "transport_ok": 20,
+    "independent_cases": 4,
+    "default_cache_runs": 3,
+    "cache_disabled_runs": 2,
+    "cold_identical_cases": 4,
+    "qualifier_unsupported_all_5_runs": true
+  },
+  "interpretation": [
+    "Default cache: 3 cases exact across three runs; qualifier has two raw variants despite greedy seed 42.",
+    "Cache-disabled: zero cached tokens in all 8 completions and all 4 paired outputs byte-identical across two randomized runs.",
+    "This is evidence of sensitivity to cache/numerics, not proof of causal attribution or general determinism.",
+    "All five qualifier responses preserve estimated 12 L but add unsupported low drainage classification/context; other three prompts fully answered in these observations.",
+    "Repeated responses are not independent cases and not a statistical accuracy measure. No Holdout or training."
+  ]
+}
