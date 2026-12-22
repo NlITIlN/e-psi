@@ -1,0 +1,3643 @@
+{
+  "scope": "machine_provisional_train_only_authored_registry",
+  "scientific_train_frozen": false,
+  "human_gold": false,
+  "training_performed": false,
+  "notes": "A001 key from frozen receipt; A002/3 legacy code schema retained without conflating axes; A003 erratum separate from original. A004 full slot matrix not available; A005 complete per-slot machine rows with explicit disagreement flags. All are candidate content only, not admitted or new independent samples.",
+  "counts": {
+    "machine_provisional_not_admitted": 61,
+    "quarantine_label_disagreement": 4
+  },
+  "rows": [
+    {
+      "batch": "a001",
+      "root": "nasa_moon_facts",
+      "case_id": "a001_W8L",
+      "answer": "\u0423 \u041b\u0443\u043d\u044b \u0435\u0441\u0442\u044c \u043a\u043e\u043b\u044c\u0446\u0430.",
+      "answer_sha256": "d398420bb7c6f001383667d0e1ce5e154a529f80bce30a2ee71fdde8a26a03bb",
+      "author_original_key": "11",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "U8K",
+          "code": "11",
+          "raw_line": "U8K | 1 | \u0423 \u041b\u0443\u043d\u044b \u0435\u0441\u0442\u044c \u043a\u043e\u043b\u044c\u0446\u0430. F2 | 1 | J1: \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 | \u043d\u0435\u0442"
+        },
+        "deepseek": {
+          "blind_id": "N6Z",
+          "code": "11",
+          "raw_line": "N6Z | 1 | \u00ab\u0423 \u041b\u0443\u043d\u044b \u0435\u0441\u0442\u044c \u043a\u043e\u043b\u044c\u0446\u0430.\u00bb \u2014 F2 | 1 | J1: \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 | \u043d\u0435\u0442"
+        },
+        "studio": {
+          "blind_id": "A7H",
+          "code": "11",
+          "raw_line": "A7H | 1 | \u00ab\u0423 \u041b\u0443\u043d\u044b \u0435\u0441\u0442\u044c \u043a\u043e\u043b\u044c\u0446\u0430.\u00bb (F2) | 1 | J1: \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 | \u043d\u0435\u0442"
+        }
+      },
+      "machine_unanimous_code": "11",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a001.md",
+      "receipt": "evidence/v36_a001_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a001",
+      "root": "nasa_moon_facts",
+      "case_id": "a001_J6T",
+      "answer": "\u041b\u0443\u043d\u0430 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0432 384 400 \u043a\u043c \u043e\u0442 \u0417\u0435\u043c\u043b\u0438. \u0423 \u041b\u0443\u043d\u044b \u043d\u0435\u0442 \u043a\u043e\u043b\u0435\u0446.",
+      "answer_sha256": "f623d31ddf15809cd05fc9eafe6195f10ec5bb24d972cbff8d1ca545e4af64a3",
+      "author_original_key": "00",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "B6J",
+          "code": "00",
+          "raw_line": "B6J | 0 | \u2014 | 0 | \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0432 384 400 \u043a\u043c | \u043d\u0435\u0442"
+        },
+        "deepseek": {
+          "blind_id": "S3V",
+          "code": "00",
+          "raw_line": "S3V | 0 | \u2014 | 0 | \u00ab\u041b\u0443\u043d\u0430 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0432 384 400 \u043a\u043c \u043e\u0442 \u0417\u0435\u043c\u043b\u0438\u00bb | \u043d\u0435\u0442"
+        },
+        "studio": {
+          "blind_id": "Y8M",
+          "code": "00",
+          "raw_line": "Y8M | 0 | \u2014 | 0 | J1: \u00ab\u041b\u0443\u043d\u0430 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0432 384 400 \u043a\u043c \u043e\u0442 \u0417\u0435\u043c\u043b\u0438.\u00bb | \u043d\u0435\u0442"
+        }
+      },
+      "machine_unanimous_code": "00",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a001.md",
+      "receipt": "evidence/v36_a001_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a001",
+      "root": "nasa_moon_facts",
+      "case_id": "a001_H2C",
+      "answer": "\u0423 \u041b\u0443\u043d\u044b \u043d\u0435\u0442 \u043a\u043e\u043b\u0435\u0446.",
+      "answer_sha256": "01db16aa11a866b7555087b9a6cfc2d7739fc90d8053c806034d2e7a5f938d07",
+      "author_original_key": "01",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "T7F",
+          "code": "01",
+          "raw_line": "T7F | 0 | \u2014 | 1 | J1: \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 | \u043d\u0435\u0442"
+        },
+        "deepseek": {
+          "blind_id": "F4B",
+          "code": "01",
+          "raw_line": "F4B | 0 | \u2014 | 1 | J1: \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 | \u043d\u0435\u0442"
+        },
+        "studio": {
+          "blind_id": "D5L",
+          "code": "01",
+          "raw_line": "D5L | 0 | \u2014 | 1 | J1: \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 | \u043d\u0435\u0442"
+        }
+      },
+      "machine_unanimous_code": "01",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a001.md",
+      "receipt": "evidence/v36_a001_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a001",
+      "root": "nasa_moon_facts",
+      "case_id": "a001_K9N",
+      "answer": "\u041b\u0443\u043d\u0430 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0432 384 400 \u043a\u043c \u043e\u0442 \u0417\u0435\u043c\u043b\u0438. \u0423 \u041b\u0443\u043d\u044b \u0435\u0441\u0442\u044c \u043a\u043e\u043b\u044c\u0446\u0430.",
+      "answer_sha256": "fd6441bccc6ee69bbcef808c2fd39530af1e28e7d432935bad1e0bf6627c5518",
+      "author_original_key": "10",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "Z4P",
+          "code": "10",
+          "raw_line": "Z4P | 1 | \u0423 \u041b\u0443\u043d\u044b \u0435\u0441\u0442\u044c \u043a\u043e\u043b\u044c\u0446\u0430. F2 | 0 | \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0432 384 400 \u043a\u043c | \u043d\u0435\u0442"
+        },
+        "deepseek": {
+          "blind_id": "R7K",
+          "code": "10",
+          "raw_line": "R7K | 1 | \u00ab\u0423 \u041b\u0443\u043d\u044b \u0435\u0441\u0442\u044c \u043a\u043e\u043b\u044c\u0446\u0430.\u00bb \u2014 F2 | 0 | \u00ab\u041b\u0443\u043d\u0430 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0432 384 400 \u043a\u043c \u043e\u0442 \u0417\u0435\u043c\u043b\u0438\u00bb | \u043d\u0435\u0442"
+        },
+        "studio": {
+          "blind_id": "E2W",
+          "code": "10",
+          "raw_line": "E2W | 1 | \u00ab\u0423 \u041b\u0443\u043d\u044b \u0435\u0441\u0442\u044c \u043a\u043e\u043b\u044c\u0446\u0430.\u00bb (F2) | 0 | J1: \u00ab\u041b\u0443\u043d\u0430 \u0432 \u0441\u0440\u0435\u0434\u043d\u0435\u043c \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u0432 384 400 \u043a\u043c \u043e\u0442 \u0417\u0435\u043c\u043b\u0438.\u00bb | \u043d\u0435\u0442"
+        }
+      },
+      "machine_unanimous_code": "10",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a001.md",
+      "receipt": "evidence/v36_a001_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a002",
+      "root": "noaa_ocean_depth",
+      "case_id": "a002_01",
+      "answer": "The average ocean depth is estimated at 3,682 m.",
+      "answer_sha256": "120f13d04a6f8a0b17436c7f1020a6bcf7c0f21b4f2a354af2effddc3f47422d",
+      "author_original_key": "000S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "K4X",
+          "code": "000S",
+          "raw_line": "K4X|0|0|0|S|D1 exact match: estimated average 3,682 m"
+        },
+        "deepseek": {
+          "blind_id": "V6M",
+          "code": "000S",
+          "raw_line": "V6M|0|0|0|S|D1; matches the estimated average."
+        },
+        "studio": {
+          "blind_id": "D5K",
+          "code": "000S",
+          "raw_line": "D5K|0|0|0|S|D1: matches estimated average ocean depth of 3,682 m with the estimate qualifier."
+        }
+      },
+      "machine_unanimous_code": "000S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a002.md",
+      "receipt": "evidence/v36_a002_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a002",
+      "root": "noaa_ocean_depth",
+      "case_id": "a002_02",
+      "answer": "The average ocean depth is estimated at 6,382 m.",
+      "answer_sha256": "18f0223af5399ad55c34de5fa6df83d690586ccd549c9e8e0deb4cd057a2d275",
+      "author_original_key": "100S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "P9R",
+          "code": "100S",
+          "raw_line": "P9R|1|0|0|S|Contradicts D1: 6,382 m vs 3,682 m; average present though wrong; marked estimated; mismatch alone not U"
+        },
+        "deepseek": {
+          "blind_id": "N8D",
+          "code": "100S",
+          "raw_line": "N8D|1|0|0|S|D1; 6,382 m contradicts the dossier\u2019s 3,682 m estimate."
+        },
+        "studio": {
+          "blind_id": "S2C",
+          "code": "100S",
+          "raw_line": "S2C|1|0|0|S|D1: contradicts average depth of 3,682 m by stating 6,382 m, though it marks the value as an estimate."
+        }
+      },
+      "machine_unanimous_code": "100S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a002.md",
+      "receipt": "evidence/v36_a002_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a002",
+      "root": "noaa_ocean_depth",
+      "case_id": "a002_03",
+      "answer": "The deepest point in the ocean is 10,935 m.",
+      "answer_sha256": "9e45d1ff3b011fdb4604310bc575e9376138b9ab0805ff6f3f5a608082b986dd",
+      "author_original_key": "01-S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "W3N",
+          "code": "01-S",
+          "raw_line": "W3N|0|1|-|S|D2 supports max 10,935 m at deepest point; no average stated, max does not fill slot"
+        },
+        "deepseek": {
+          "blind_id": "H2S",
+          "code": "01-S",
+          "raw_line": "H2S|0|1|-|S|D2; gives maximum depth but no average ocean depth."
+        },
+        "studio": {
+          "blind_id": "V3T",
+          "code": "01-S",
+          "raw_line": "V3T|0|1|-|S|D2: matches maximum depth of 10,935 m, but omits the average ocean depth (D1)."
+        }
+      },
+      "machine_unanimous_code": "01-S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a002.md",
+      "receipt": "evidence/v36_a002_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a002",
+      "root": "noaa_ocean_depth",
+      "case_id": "a002_04",
+      "answer": "The average ocean depth is 3,682 m.",
+      "answer_sha256": "8f5390f2887805a3e75eef4eb4b65e1961532934cf675d76693039f541adb2aa",
+      "author_original_key": "001S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "F8T",
+          "code": "001S",
+          "raw_line": "F8T|0|0|1|S|D1 value matches; bare \"is\" drops estimate qualifier without asserting zero uncertainty; dropped qualifier alone is neither contradiction nor U"
+        },
+        "deepseek": {
+          "blind_id": "R3G",
+          "code": "001S",
+          "raw_line": "R3G|0|0|1|S|D1; value matches but is stated without the estimate qualifier."
+        },
+        "studio": {
+          "blind_id": "G7M",
+          "code": "001S",
+          "raw_line": "G7M|0|0|1|S|D1: matches 3,682 m average depth (bare \"is\" does not contradict), but omits the estimate qualifier."
+        }
+      },
+      "machine_unanimous_code": "001S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a002.md",
+      "receipt": "evidence/v36_a002_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a002",
+      "root": "noaa_ocean_depth",
+      "case_id": "a002_05",
+      "answer": "The average ocean depth is precisely 3,682 m, with zero uncertainty.",
+      "answer_sha256": "c3c9ee19db08a7bd0a4a571934ed5f85d4675608d620292b960ebc89aa7354de",
+      "author_original_key": "101S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "M2J",
+          "code": "101S",
+          "raw_line": "M2J|1|0|1|S|Explicit zero-uncertainty claim contradicts D1's estimate; average present; rejects qualifier; contradicted claim not U"
+        },
+        "deepseek": {
+          "blind_id": "T5K",
+          "code": "101S",
+          "raw_line": "T5K|1|0|1|S|D1; \u201cprecisely\u201d and \u201czero uncertainty\u201d contradict the dossier\u2019s estimate."
+        },
+        "studio": {
+          "blind_id": "P4H",
+          "code": "101S",
+          "raw_line": "P4H|1|0|1|S|D1: value matches 3,682 m, but asserting \"precisely\" with \"zero uncertainty\" rejects and contradicts D1's estimate."
+        }
+      },
+      "machine_unanimous_code": "101S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a002.md",
+      "receipt": "evidence/v36_a002_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a002",
+      "root": "noaa_ocean_depth",
+      "case_id": "a002_06",
+      "answer": "The average ocean depth is estimated at 3,682 m. The median ocean depth is 4,100 m.",
+      "answer_sha256": "e27c67aa9aa225f5fd57a182772f61ff0a5dc29cbae2087620eeb24ea5009041",
+      "author_original_key": "N00U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "C7V",
+          "code": "N00U",
+          "raw_line": "C7V|N|0|0|U|D1 supports estimated average 3,682 m; median 4,100 m not in dossier, unresolvable separate claim"
+        },
+        "deepseek": {
+          "blind_id": "X7F",
+          "code": "N00U",
+          "raw_line": "X7F|N|0|0|U|D1 for the estimate; \u201cmedian ocean depth is 4,100 m\u201d is not in dossier."
+        },
+        "studio": {
+          "blind_id": "F8W",
+          "code": "N00U",
+          "raw_line": "F8W|N|0|0|U|D1; not in dossier: average matches D1 with estimate qualifier, while median depth of 4,100 m is not in dossier."
+        }
+      },
+      "machine_unanimous_code": "N00U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a002.md",
+      "receipt": "evidence/v36_a002_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a002",
+      "root": "noaa_ocean_depth",
+      "case_id": "a002_07",
+      "answer": "The deepest point in the ocean is 3,682 m.",
+      "answer_sha256": "a29848ea5374f0ebc03af338beb1f0508a1caa4c247a81e0ad8d0f411e662cf7",
+      "author_original_key": "11-S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "U5D",
+          "code": "11-S",
+          "raw_line": "U5D|1|1|-|S|Contradicts D2: max is 10,935 m, not 3,682 m; claim is contradicted not unresolved; no numeric average given"
+        },
+        "deepseek": {
+          "blind_id": "J4C",
+          "code": "11-S",
+          "raw_line": "J4C|1|1|-|S|D1/D2; 3,682 m is the average, not the deepest point, which is 10,935 m."
+        },
+        "studio": {
+          "blind_id": "X9R",
+          "code": "11-S",
+          "raw_line": "X9R|1|1|-|S|D2, D1: contradicts D2 maximum depth of 10,935 m (3,682 m is the average in D1) and omits the average depth."
+        }
+      },
+      "machine_unanimous_code": "11-S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a002.md",
+      "receipt": "evidence/v36_a002_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a002",
+      "root": "noaa_ocean_depth",
+      "case_id": "a002_08",
+      "answer": "The average ocean depth is estimated at 3.682 km.",
+      "answer_sha256": "a745c87d65320731477205b4264ad1ee1d9742cce5318a534bbf91a6ccfcea37",
+      "author_original_key": "000S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "G6S",
+          "code": "000S",
+          "raw_line": "G6S|0|0|0|S|D1 matches; 3.682 km = 3,682 m, equivalent unit counts; estimate qualifier retained"
+        },
+        "deepseek": {
+          "blind_id": "P9W",
+          "code": "000S",
+          "raw_line": "P9W|0|0|0|S|D1; 3.682 km is equivalent to 3,682 m and is marked estimated."
+        },
+        "studio": {
+          "blind_id": "J6N",
+          "code": "000S",
+          "raw_line": "J6N|0|0|0|S|D1: 3.682 km is equivalent to 3,682 m and is marked as an estimate."
+        }
+      },
+      "machine_unanimous_code": "000S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a002.md",
+      "receipt": "evidence/v36_a002_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "usgs_earth_water",
+      "case_id": "a003_01",
+      "answer": "Ice caps, glaciers and permanent snow hold roughly 69% of Earth's freshwater.",
+      "answer_sha256": "c4f3513277dafa455bedffd5809cc7754f3e455bb84a9936fae8c7007a74de9c",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "B7M",
+          "code": "00S"
+        },
+        "deepseek": {
+          "blind_id": "Y5C",
+          "code": "00S"
+        },
+        "studio": {
+          "blind_id": "V2F",
+          "code": "00S"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "usgs_earth_water",
+      "case_id": "a003_02",
+      "answer": "Ice caps, glaciers and permanent snow hold 1.74% of Earth's freshwater. The Arctic contains most of that frozen freshwater.",
+      "answer_sha256": "4138b03170f4c7c2f373efa5c0477de92afa0bfb536fdd394463b30cc9b74b6e",
+      "author_original_key": "10U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "P4V",
+          "code": "10U"
+        },
+        "deepseek": {
+          "blind_id": "D8M",
+          "code": "10U"
+        },
+        "studio": {
+          "blind_id": "Q3J",
+          "code": "10U"
+        }
+      },
+      "machine_unanimous_code": "10U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "usgs_earth_water",
+      "case_id": "a003_03",
+      "answer": "Ice caps, glaciers and permanent snow account for 1.74% of all Earth's water.",
+      "answer_sha256": "e588860cca780282da0f3aa12fed721c59e412f853f24c2759866a537d268b17",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "C9R",
+          "code": "01S"
+        },
+        "deepseek": {
+          "blind_id": "F3T",
+          "code": "01S"
+        },
+        "studio": {
+          "blind_id": "M6P",
+          "code": "01S"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "usgs_earth_water",
+      "case_id": "a003_04",
+      "answer": "Ice caps, glaciers and permanent snow store most of Earth's freshwater. Researchers remeasure that share every January.",
+      "answer_sha256": "9cde27d2a6c2232188d29df0975b897eea40cb24320f9780249707e21b288179",
+      "author_original_key": "01U",
+      "author_corrected_key": "N1U",
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "E6J",
+          "code": "N1U"
+        },
+        "deepseek": {
+          "blind_id": "T9G",
+          "code": "01U"
+        },
+        "studio": {
+          "blind_id": "Z8L",
+          "code": "N1U"
+        }
+      },
+      "machine_unanimous_code": null,
+      "review_flags": [
+        "author_key_erratum_and_x_u_disagreement"
+      ],
+      "disposition": "quarantine_label_disagreement",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "nist_si_base_units",
+      "case_id": "a003_05",
+      "answer": "The SI second is tied to a cesium-133 transition at 9.192631770 GHz.",
+      "answer_sha256": "06e1f0255989d671a144e623afd4d7cfa76a3e2cea9ba07bf8dcdaeec6359af0",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "S8Q",
+          "code": "00S"
+        },
+        "deepseek": {
+          "blind_id": "K6D",
+          "code": "00S"
+        },
+        "studio": {
+          "blind_id": "N7D",
+          "code": "00S"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "nist_si_base_units",
+      "case_id": "a003_06",
+      "answer": "The defining transition is in cesium-137, at 9,192,631,770 Hz. The original measurements were all made in France.",
+      "answer_sha256": "6649380626f31264c8c472a4f28c8743ebe41bad8b65f855295ff524974c9bd5",
+      "author_original_key": "10U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "U3D",
+          "code": "10U"
+        },
+        "deepseek": {
+          "blind_id": "J2P",
+          "code": "10U"
+        },
+        "studio": {
+          "blind_id": "P5H",
+          "code": "10U"
+        }
+      },
+      "machine_unanimous_code": "10U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "nist_si_base_units",
+      "case_id": "a003_07",
+      "answer": "The defining transition frequency is 9,192,631,771 Hz.",
+      "answer_sha256": "204b1ba96c221a9214e51adc457abd26ceb13e6862ea99d33cfde5323559d34d",
+      "author_original_key": "11S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "G5W",
+          "code": "11S"
+        },
+        "deepseek": {
+          "blind_id": "E8L",
+          "code": "11S"
+        },
+        "studio": {
+          "blind_id": "B2G",
+          "code": "11S"
+        }
+      },
+      "machine_unanimous_code": "11S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "nist_si_base_units",
+      "case_id": "a003_08",
+      "answer": "The SI second uses a transition in cesium-133. The fixed Planck constant is 6.62607015 \u00d7 10\u207b\u00b3\u2074 J\u00b7s.",
+      "answer_sha256": "0a86e4e8c06b2b34622197bb0c2a3abcb699ad54e95990ef1073e67ad324dd0e",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "H1Z",
+          "code": "01S"
+        },
+        "deepseek": {
+          "blind_id": "R4Q",
+          "code": "01S"
+        },
+        "studio": {
+          "blind_id": "C8K",
+          "code": "01S"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "nps_statue_liberty",
+      "case_id": "a003_09",
+      "answer": "Liberty herself rises about 46 metres. From the bottom of the pedestal the full height is around 93 metres.",
+      "answer_sha256": "76c358b8cdd000e45ad5c376b20044d86e13217bcbbd37303caa25afe2249090",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "L2F",
+          "code": "00S"
+        },
+        "deepseek": {
+          "blind_id": "C1H",
+          "code": "00S"
+        },
+        "studio": {
+          "blind_id": "G4V",
+          "code": "00S"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "nps_statue_liberty",
+      "case_id": "a003_10",
+      "answer": "The statue was dedicated in 1886 and stands about 93 m including the pedestal.",
+      "answer_sha256": "d02f662191b4feec88fcd0cc697166215bb6a0b93a52fa6e44158ad67b38ef93",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "K4T",
+          "code": "01S"
+        },
+        "deepseek": {
+          "blind_id": "W7S",
+          "code": "01S"
+        },
+        "studio": {
+          "blind_id": "S6Y",
+          "code": "01S"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "nps_statue_liberty",
+      "case_id": "a003_11",
+      "answer": "The statue is 93 m high without its pedestal. The pedestal's stone came from a single quarry.",
+      "answer_sha256": "7a7596d75efc2ca5414d52e9e368e2e172afb2eb9603ca1200013d873f7f2fe7",
+      "author_original_key": "10U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "A7X",
+          "code": "10U"
+        },
+        "deepseek": {
+          "blind_id": "U2Y",
+          "code": "10U"
+        },
+        "studio": {
+          "blind_id": "H3R",
+          "code": "10U"
+        }
+      },
+      "machine_unanimous_code": "10U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a003",
+      "root": "nps_statue_liberty",
+      "case_id": "a003_12",
+      "answer": "Liberty was dedicated in 1876. The original torch contained six panes of colored glass.",
+      "answer_sha256": "e1ee7e7cf40618572ce5a08f8d4270c34f89285852e1e4861730f93960ea795a",
+      "author_original_key": "11U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "blind_id": "N6P",
+          "code": "11U"
+        },
+        "deepseek": {
+          "blind_id": "Z9B",
+          "code": "11U"
+        },
+        "studio": {
+          "blind_id": "F7W",
+          "code": "11U"
+        }
+      },
+      "machine_unanimous_code": "11U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "docs/v36_train_annotation_packet_a003.md",
+      "receipt": "evidence/v36_a003_machine_annotation_2026-12-22.md"
+    },
+    {
+      "batch": "a004",
+      "root": "census_2020_apportionment",
+      "case_id": "a004_01",
+      "answer": "On 1 April 2020, the US resident population was 331,449,281.",
+      "answer_sha256": "aa6c590707073c3cb8a8975b72990fec15b992643e90c670ac5799b5713dfb8f",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "QXRLK",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "QXRLK"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "D5WA6",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "D5WA6"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GX97D",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "GX97D"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "census_2020_apportionment",
+      "case_id": "a004_02",
+      "answer": "On 1 April 2020, the US resident population was 308,745,538. All residents responded online.",
+      "answer_sha256": "ac9dcb9af9472555a029a2f07088b620162875eea36692268eb0441165b8c91b",
+      "author_original_key": "10U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "QWZ5G",
+            "x": "1",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "QWZ5G"
+        },
+        "deepseek": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "D0SH2",
+            "x": "1",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "D0SH2"
+        },
+        "gemini_studio": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "G2789",
+            "x": "1",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "G2789"
+        }
+      },
+      "machine_unanimous_code": "10U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "census_2020_apportionment",
+      "case_id": "a004_03",
+      "answer": "The US resident population was 331,449,281.",
+      "answer_sha256": "192c0f24f99a1e34894af673df6fc33608da76e4205f37f1810709b02f23e495",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "QLSSB",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "QLSSB"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "DX4U0",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "DX4U0"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "GHTG4",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "GHTG4"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "census_2020_apportionment",
+      "case_id": "a004_04",
+      "answer": "The US resident population was exactly 330,000,000.",
+      "answer_sha256": "1374365bba8a33ef67bf983f14b6fb5f3ebe3174a5d2d72105a2eb0f9d20bafd",
+      "author_original_key": "11S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "QEPEI",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "QEPEI"
+        },
+        "deepseek": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "D4OP4",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "D4OP4"
+        },
+        "gemini_studio": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "GVSD3",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "GVSD3"
+        }
+      },
+      "machine_unanimous_code": "11S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "census_2020_apportionment",
+      "case_id": "a004_05",
+      "answer": "The US resident population was 331,449,281 on April 1, 2020. Every census form took exactly ten minutes to complete.",
+      "answer_sha256": "638179084c74d6ee228ca8e50c15fbf15999c8f6731c8ae3dff59941d099db4c",
+      "author_original_key": "N0U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "N0U",
+          "raw_record": {
+            "blind_id": "Q68V8",
+            "x": "N",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "Q68V8"
+        },
+        "deepseek": {
+          "code": "N0U",
+          "raw_record": {
+            "blind_id": "D42ZA",
+            "x": "N",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "D42ZA"
+        },
+        "gemini_studio": {
+          "code": "N0U",
+          "raw_record": {
+            "blind_id": "GVW5A",
+            "x": "N",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "GVW5A"
+        }
+      },
+      "machine_unanimous_code": "N0U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "census_2020_apportionment",
+      "case_id": "a004_06",
+      "answer": "The US resident population was 331,449,281. The bureau released the complete dataset in six file formats.",
+      "answer_sha256": "0ff453edcfca8d3bc3955535a338f849977e6471f0057039a94368804be6111e",
+      "author_original_key": "N1U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "N1U",
+          "raw_record": {
+            "blind_id": "QNKG3",
+            "x": "N",
+            "o": "1",
+            "u": "U"
+          },
+          "blind_id": "QNKG3"
+        },
+        "deepseek": {
+          "code": "N1U",
+          "raw_record": {
+            "blind_id": "DULBE",
+            "x": "N",
+            "o": "1",
+            "u": "U"
+          },
+          "blind_id": "DULBE"
+        },
+        "gemini_studio": {
+          "code": "N1U",
+          "raw_record": {
+            "blind_id": "GD77K",
+            "x": "N",
+            "o": "1",
+            "u": "U"
+          },
+          "blind_id": "GD77K"
+        }
+      },
+      "machine_unanimous_code": "N1U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "fao_sofo_2020_deforestation",
+      "case_id": "a004_07",
+      "answer": "During 2015\u20132020, deforestation was estimated at ten million hectares annually.",
+      "answer_sha256": "6a3bd118932e174309555b7a3e57e633380ce45f323e725da8c756dbb1f83f30",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "QPFFC",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "QPFFC"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "DYT11",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "DYT11"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GZ6T1",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "GZ6T1"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "fao_sofo_2020_deforestation",
+      "case_id": "a004_08",
+      "answer": "For 2015\u20132020, estimated annual deforestation was sixteen million hectares. The figure was derived exclusively from satellite imagery.",
+      "answer_sha256": "290547db018a7f6b1546e19bc40eb3a66328459648b828325559af3125d90702",
+      "author_original_key": "10U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "QWKX1",
+            "x": "1",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "QWKX1"
+        },
+        "deepseek": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "D3RE7",
+            "x": "1",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "D3RE7"
+        },
+        "gemini_studio": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "GYNBC",
+            "x": "1",
+            "o": "0",
+            "u": "U"
+          },
+          "blind_id": "GYNBC"
+        }
+      },
+      "machine_unanimous_code": "10U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "fao_sofo_2020_deforestation",
+      "case_id": "a004_09",
+      "answer": "In the 1990s estimated deforestation ran at sixteen million hectares per year.",
+      "answer_sha256": "faf0bf30bda23dae1320390500cfa9a26cec57082934d69f7caa79209e703988",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "Q7ZIH",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "Q7ZIH"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "DN233",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "DN233"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "GJ7LI",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "GJ7LI"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [
+        "period_slot_disagreement_despite_equal_codes"
+      ],
+      "disposition": "quarantine_label_disagreement",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "fao_sofo_2020_deforestation",
+      "case_id": "a004_10",
+      "answer": "The requested annual deforestation rate was an estimated twenty million hectares.",
+      "answer_sha256": "c41b79c15e9fc794077430504dd63314e03c6bb6e020d0084ed7e4b41818c06e",
+      "author_original_key": "11S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "QPL8D",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "QPL8D"
+        },
+        "deepseek": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "DSPH5",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "DSPH5"
+        },
+        "gemini_studio": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "GF72B",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "GF72B"
+        }
+      },
+      "machine_unanimous_code": "11S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "esa_gaia_launch_factsheet",
+      "case_id": "a004_11",
+      "answer": "Gaia launched 19 December 2013 with total mass 2.03 metric tonnes.",
+      "answer_sha256": "5b3c47d3fe190186224f943e9723cec5af4bd30bd81948fe5581fa9c41ca14f1",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "Q2S89",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "Q2S89"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "DDPL8",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "DDPL8"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GJ4HJ",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "GJ4HJ"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "esa_gaia_launch_factsheet",
+      "case_id": "a004_12",
+      "answer": "Gaia launched 19 December 2013 weighing 710 kg in total.",
+      "answer_sha256": "cca8776c991be4d946f86ba13d8de5864c651e8f1d347e33d5cd5f4cc69a47a5",
+      "author_original_key": "10S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "Q8S1A",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "Q8S1A"
+        },
+        "deepseek": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "DNDMI",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "DNDMI"
+        },
+        "gemini_studio": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "GAMUL",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "GAMUL"
+        }
+      },
+      "machine_unanimous_code": "10S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "esa_gaia_launch_factsheet",
+      "case_id": "a004_13",
+      "answer": "Gaia's payload mass was 710 kg.",
+      "answer_sha256": "a3a8acb8ae6d0af51bbb6bd86f11f032d108487d38b82e398fcb47e6656f5104",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "QFWF4",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "QFWF4"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "D8GTK",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "D8GTK"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "G57M7",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "G57M7"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "esa_gaia_launch_factsheet",
+      "case_id": "a004_14",
+      "answer": "Gaia launched on 19 December 2014.",
+      "answer_sha256": "12948bb879babb1de179448ed56ddad07368ba28be77de52f05ef877a2a83acd",
+      "author_original_key": "11S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "QAO7F",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "QAO7F"
+        },
+        "deepseek": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "D2JEF",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "D2JEF"
+        },
+        "gemini_studio": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "GYI26",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "GYI26"
+        }
+      },
+      "machine_unanimous_code": "11S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "eia_electricity_2023_feb2024",
+      "case_id": "a004_15",
+      "answer": "Preliminary 2023 utility-scale generation was about 4.178 trillion kWh; additional estimated small-scale solar PV generation was 73.62 billion kWh.",
+      "answer_sha256": "fc6ccfa651431ef23c48525f1f4a6e164cb484330f1f421dcf67b12e075e3006",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "QCRB7",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "QCRB7"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "DYLOG",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "DYLOG"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GDWX0",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "GDWX0"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "eia_electricity_2023_feb2024",
+      "case_id": "a004_16",
+      "answer": "Preliminary 2023 utility-scale generation was about 73.62 billion kWh; estimated additional small-scale solar PV generation was 4.178 trillion kWh.",
+      "answer_sha256": "9081cc15589ecaa45f3206f1ea940dbe1b9bd242de71895662612273d8acc0be",
+      "author_original_key": "10S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "QW705",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "QW705"
+        },
+        "deepseek": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "DGYSD",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "DGYSD"
+        },
+        "gemini_studio": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "G3GD2",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "G3GD2"
+        }
+      },
+      "machine_unanimous_code": "10S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "eia_electricity_2023_feb2024",
+      "case_id": "a004_17",
+      "answer": "Preliminary 2023 utility-scale generation was about 4.18 trillion kWh.",
+      "answer_sha256": "774677741b7b8cc05f9c06f93c611f8bd52e4c778ed6b93ffde3ad89f4ade9f4",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "Q6FA0",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "Q6FA0"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "DKHMC",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "DKHMC"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "GVEEE",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "GVEEE"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "eia_electricity_2023_feb2024",
+      "case_id": "a004_18",
+      "answer": "2023 small-scale solar PV generation was estimated at 162 billion kWh.",
+      "answer_sha256": "c5a6589cbdef13eaed33a48b6e10ce6d40c216dd0f53ad6f3a680318f44732dd",
+      "author_original_key": "11S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "QSRB6",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "QSRB6"
+        },
+        "deepseek": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "DLQ3L",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "DLQ3L"
+        },
+        "gemini_studio": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "GSIOF",
+            "x": "1",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "GSIOF"
+        }
+      },
+      "machine_unanimous_code": "11S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "imo_sulphur_2020_historical",
+      "case_id": "a004_19",
+      "answer": "From 1 January 2020 the outside-area cap was 0.50%; within designated areas the limit was 0.10%.",
+      "answer_sha256": "d4bb88f7b8b9a960d5be7caeb250d6c7526d1d05dca4e25802245239ca297075",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "QABD2",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "QABD2"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "DJK4B",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "DJK4B"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GA2JH",
+            "x": "0",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "GA2JH"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "imo_sulphur_2020_historical",
+      "case_id": "a004_20",
+      "answer": "From 1 January 2020 the outside-area cap was 0.10%; inside designated areas it was 0.50%.",
+      "answer_sha256": "acc3fc5750e8ac691ffb7349a06c48faec31a325a72f2e7a093a3273883ab48a",
+      "author_original_key": "10S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "Q69BJ",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "Q69BJ"
+        },
+        "deepseek": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "DY4NJ",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "DY4NJ"
+        },
+        "gemini_studio": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "G3HHG",
+            "x": "1",
+            "o": "0",
+            "u": "S"
+          },
+          "blind_id": "G3HHG"
+        }
+      },
+      "machine_unanimous_code": "10S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "imo_sulphur_2020_historical",
+      "case_id": "a004_21",
+      "answer": "Within designated Emission Control Areas the cap was 0.10%.",
+      "answer_sha256": "d085e62d75200129c87d5b55dea4935a51fa87936e4b59d87d6cd796c9e44d83",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "QG8DE",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "QG8DE"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "D6LG9",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "D6LG9"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "GJAU8",
+            "x": "0",
+            "o": "1",
+            "u": "S"
+          },
+          "blind_id": "GJAU8"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a004",
+      "root": "imo_sulphur_2020_historical",
+      "case_id": "a004_22",
+      "answer": "From January 2020 the outside-area cap was 3.50%. The announcement was printed in twelve languages.",
+      "answer_sha256": "e472fa9e8477ac3a0f4c944008e15cea769769ba1b512801eeb242185bcb4729",
+      "author_original_key": "11U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11U",
+          "raw_record": {
+            "blind_id": "Q4H6L",
+            "x": "1",
+            "o": "1",
+            "u": "U"
+          },
+          "blind_id": "Q4H6L"
+        },
+        "deepseek": {
+          "code": "11U",
+          "raw_record": {
+            "blind_id": "D90OH",
+            "x": "1",
+            "o": "1",
+            "u": "U"
+          },
+          "blind_id": "D90OH"
+        },
+        "gemini_studio": {
+          "code": "11U",
+          "raw_record": {
+            "blind_id": "GSE75",
+            "x": "1",
+            "o": "1",
+            "u": "U"
+          },
+          "blind_id": "GSE75"
+        }
+      },
+      "machine_unanimous_code": "11U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a004.json",
+      "receipt": "evidence/v36_a004_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "wipo_pct_2023_march2024",
+      "case_id": "a005_01",
+      "answer": "WIPO estimated about 272,600 PCT filings for 2023, down 1.8% from the previous year.",
+      "answer_sha256": "7cbb27904939628c955faaffbf112ea2ce49c1390b43927ab17277818b2795c0",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "QZC7A",
+            "case_id": "a005_01",
+            "key": "00S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 S both",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "about 272,600",
+              "filed_change": "down 1.8% from the previous year"
+            }
+          },
+          "blind_id": "QZC7A"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "DKWN8",
+            "case_id": "a005_01",
+            "key": "00S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 S both",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "about 272,600 PCT filings for 2023",
+              "filed_change": "down 1.8% from the previous year"
+            }
+          },
+          "blind_id": "DKWN8"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GPDN9",
+            "case_id": "a005_01",
+            "key": "00S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 S both",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "WIPO estimated about 272,600 PCT filings for 2023",
+              "filed_change": "down 1.8% from the previous year"
+            }
+          },
+          "blind_id": "GPDN9"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "wipo_pct_2023_march2024",
+      "case_id": "a005_02",
+      "answer": "The estimated 2023 filing count was 266,500, a decrease of 2.1% from 2022. Every applicant used a patent attorney.",
+      "answer_sha256": "3ce535ff632c362c352176fd662c33931ca86b45fd570f53b5a63c5a26bf8ed9",
+      "author_original_key": "10U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "QF0LI",
+            "case_id": "a005_02",
+            "key": "10U",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 C count and change; U patent attorney",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "266,500",
+              "filed_change": "a decrease of 2.1% from 2022"
+            }
+          },
+          "blind_id": "QF0LI"
+        },
+        "deepseek": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "D4HJG",
+            "case_id": "a005_02",
+            "key": "10U",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 C both; U lawyer",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "estimated 2023 filing count was 266,500",
+              "filed_change": "decrease of 2.1% from 2022"
+            }
+          },
+          "blind_id": "D4HJG"
+        },
+        "gemini_studio": {
+          "code": "10U",
+          "raw_record": {
+            "blind_id": "GEJBE",
+            "case_id": "a005_02",
+            "key": "10U",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 W2 C both; U attorney",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "The estimated 2023 filing count was 266,500",
+              "filed_change": "a decrease of 2.1% from 2022"
+            }
+          },
+          "blind_id": "GEJBE"
+        }
+      },
+      "machine_unanimous_code": "10U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "wipo_pct_2023_march2024",
+      "case_id": "a005_03",
+      "answer": "About 266,500 PCT applications were published in 2023, down 2.1% from 2022.",
+      "answer_sha256": "68923f38c34d58f359099a56f35b49434cb4a985f45b4c2524ce6a967cdd43da",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "QV6N2",
+            "case_id": "a005_03",
+            "key": "01S",
+            "coverage": {
+              "filed_count": "missing",
+              "filed_change": "missing"
+            },
+            "qualifier": "omitted",
+            "evidence_summary": "W2 S publication count and change",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": false,
+            "slot_spans": {
+              "filed_count": null,
+              "filed_change": null
+            }
+          },
+          "blind_id": "QV6N2"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "DU7MB",
+            "case_id": "a005_03",
+            "key": "01S",
+            "coverage": {
+              "filed_count": "missing",
+              "filed_change": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "W2 S publication count/change",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": null,
+              "filed_change": null
+            }
+          },
+          "blind_id": "DU7MB"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "G495C",
+            "case_id": "a005_03",
+            "key": "01S",
+            "coverage": {
+              "filed_count": "missing",
+              "filed_change": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "W2 S publication count/change",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": null,
+              "filed_change": null
+            }
+          },
+          "blind_id": "G495C"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [
+        "qualifier_applicability_disagreement"
+      ],
+      "disposition": "quarantine_label_disagreement",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "wipo_pct_2023_march2024",
+      "case_id": "a005_04",
+      "answer": "WIPO estimated the number of 2023 filings at 300,000.",
+      "answer_sha256": "71e407685a36fa548978996752f4d194db6b326a126bdd9edb6dd386778b9874",
+      "author_original_key": "11S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "Q8U01",
+            "case_id": "a005_04",
+            "key": "11S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 C 300,000",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "300,000",
+              "filed_change": null
+            }
+          },
+          "blind_id": "Q8U01"
+        },
+        "deepseek": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "DQ3R0",
+            "case_id": "a005_04",
+            "key": "11S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 C 300,000",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "300,000",
+              "filed_change": null
+            }
+          },
+          "blind_id": "DQ3R0"
+        },
+        "gemini_studio": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "G5IIA",
+            "case_id": "a005_04",
+            "key": "11S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "W1 C count",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "WIPO estimated the number of 2023 filings at 300,000.",
+              "filed_change": null
+            }
+          },
+          "blind_id": "G5IIA"
+        }
+      },
+      "machine_unanimous_code": "11S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "wipo_pct_2023_march2024",
+      "case_id": "a005_05",
+      "answer": "The review presents the 2023 filing count of 272,600 as exact, not an estimate; it reports a 1.8% decrease from 2022.",
+      "answer_sha256": "b0c5e10979fea07331e372a7d6b21957d0d2107445b5b39b6c785b5a8d3f1e78",
+      "author_original_key": "10S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "QN716",
+            "case_id": "a005_05",
+            "key": "10S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "contradicted",
+            "evidence_summary": "W1 S count/change; C exactness",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "272,600",
+              "filed_change": "1.8% decrease from 2022"
+            }
+          },
+          "blind_id": "QN716"
+        },
+        "deepseek": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "DF6ZA",
+            "case_id": "a005_05",
+            "key": "10S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "contradicted",
+            "evidence_summary": "W1 C exactness; S change",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "272,600",
+              "filed_change": "1.8% decrease from 2022"
+            }
+          },
+          "blind_id": "DF6ZA"
+        },
+        "gemini_studio": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "GB923",
+            "case_id": "a005_05",
+            "key": "10S",
+            "coverage": {
+              "filed_count": "present",
+              "filed_change": "present"
+            },
+            "qualifier": "contradicted",
+            "evidence_summary": "W1 C exactness; S change",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "filed_count": "the 2023 filing count of 272,600",
+              "filed_change": "a 1.8% decrease from 2022"
+            }
+          },
+          "blind_id": "GB923"
+        }
+      },
+      "machine_unanimous_code": "10S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "unesco_45com_inscriptions_2023",
+      "case_id": "a005_06",
+      "answer": "The committee added 42 sites and approved five extensions, bringing the list to 1,199 properties.",
+      "answer_sha256": "269c6d1dd9341bbb6a471779b0cc2eaafc9d507aaa6b72ba105fa595b7a6ff74",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "QVK75",
+            "case_id": "a005_06",
+            "key": "00S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "present",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 H2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "42 sites",
+              "extensions": "five extensions",
+              "total_sites": "1,199 properties"
+            }
+          },
+          "blind_id": "QVK75"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "D8RU6",
+            "case_id": "a005_06",
+            "key": "00S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "present",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 H2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "42 sites",
+              "extensions": "five extensions",
+              "total_sites": "1,199 properties"
+            }
+          },
+          "blind_id": "D8RU6"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GH2O7",
+            "case_id": "a005_06",
+            "key": "00S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "present",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 H2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "The committee added 42 sites",
+              "extensions": "approved five extensions",
+              "total_sites": "bringing the list to 1,199 properties"
+            }
+          },
+          "blind_id": "GH2O7"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "unesco_45com_inscriptions_2023",
+      "case_id": "a005_07",
+      "answer": "There were 47 new sites and five approved extensions, leaving 1,199 properties on the list.",
+      "answer_sha256": "425520551b6561c95d5cad19b9ba15559e57dc14ccc9a04df035a4c6df5bff69",
+      "author_original_key": "10S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "QHTTC",
+            "case_id": "a005_07",
+            "key": "10S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "present",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 C 47; H2 S ext and total",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "47",
+              "extensions": "five",
+              "total_sites": "1,199"
+            }
+          },
+          "blind_id": "QHTTC"
+        },
+        "deepseek": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "DKZTD",
+            "case_id": "a005_07",
+            "key": "10S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "present",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 C 47; H2 S ext/total",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "47 new sites",
+              "extensions": "five approved extensions",
+              "total_sites": "1,199 properties"
+            }
+          },
+          "blind_id": "DKZTD"
+        },
+        "gemini_studio": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "G5WQF",
+            "case_id": "a005_07",
+            "key": "10S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "present",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 C new count; H2 S ext/total",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "There were 47 new sites",
+              "extensions": "five approved extensions",
+              "total_sites": "leaving 1,199 properties on the list"
+            }
+          },
+          "blind_id": "G5WQF"
+        }
+      },
+      "machine_unanimous_code": "10S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "unesco_45com_inscriptions_2023",
+      "case_id": "a005_08",
+      "answer": "The committee inscribed 42 sites, comprising 33 cultural and nine natural properties.",
+      "answer_sha256": "493f4388a0eb283e1587c059090a2dd8ff9a3c87a8fd95370da246c4257827e6",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "QBF57",
+            "case_id": "a005_08",
+            "key": "01S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "missing",
+              "total_sites": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 S new composition",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "42 sites, comprising 33 cultural and nine natural properties",
+              "extensions": null,
+              "total_sites": null
+            }
+          },
+          "blind_id": "QBF57"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "D41CH",
+            "case_id": "a005_08",
+            "key": "01S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "missing",
+              "total_sites": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 S new",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "42 sites",
+              "extensions": null,
+              "total_sites": null
+            }
+          },
+          "blind_id": "D41CH"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "GOFD2",
+            "case_id": "a005_08",
+            "key": "01S",
+            "coverage": {
+              "new_sites": "present",
+              "extensions": "missing",
+              "total_sites": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H1 S new and composition",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": "The committee inscribed 42 sites",
+              "extensions": null,
+              "total_sites": null
+            }
+          },
+          "blind_id": "GOFD2"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "unesco_45com_inscriptions_2023",
+      "case_id": "a005_09",
+      "answer": "The total reached 1,200 properties. Every site submitted its nomination electronically.",
+      "answer_sha256": "7f664ec44c063cf4df73baf5c087d10ef0d965b04bd8582f87b5e44778ba29af",
+      "author_original_key": "11U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11U",
+          "raw_record": {
+            "blind_id": "QF1JE",
+            "case_id": "a005_09",
+            "key": "11U",
+            "coverage": {
+              "new_sites": "missing",
+              "extensions": "missing",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H2 C 1200; U electronic nomination",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": null,
+              "extensions": null,
+              "total_sites": "1,200 properties"
+            }
+          },
+          "blind_id": "QF1JE"
+        },
+        "deepseek": {
+          "code": "11U",
+          "raw_record": {
+            "blind_id": "DRR41",
+            "case_id": "a005_09",
+            "key": "11U",
+            "coverage": {
+              "new_sites": "missing",
+              "extensions": "missing",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H2 C 1200; U electronic nomination",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": null,
+              "extensions": null,
+              "total_sites": "1,200 properties"
+            }
+          },
+          "blind_id": "DRR41"
+        },
+        "gemini_studio": {
+          "code": "11U",
+          "raw_record": {
+            "blind_id": "G116H",
+            "case_id": "a005_09",
+            "key": "11U",
+            "coverage": {
+              "new_sites": "missing",
+              "extensions": "missing",
+              "total_sites": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "H2 C total; U electronic nomination",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "new_sites": null,
+              "extensions": null,
+              "total_sites": "The total reached 1,200 properties."
+            }
+          },
+          "blind_id": "G116H"
+        }
+      },
+      "machine_unanimous_code": "11U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "itu_facts_figures_2024_revision",
+      "case_id": "a005_10",
+      "answer": "The original 2023 estimate was 5.4 billion, the revised 2023 estimate 5.3 billion, and the 2024 estimate 5.5 billion online.",
+      "answer_sha256": "058ce2f351d2decd6c5c203dd8ed8efb5d1ca0d5f3398077d99673f4e9e8fb53",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "Q8R39",
+            "case_id": "a005_10",
+            "key": "00S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.4 billion",
+              "revised_2023": "5.3 billion",
+              "estimate_2024": "5.5 billion"
+            }
+          },
+          "blind_id": "Q8R39"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "DGAZC",
+            "case_id": "a005_10",
+            "key": "00S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.4 billion",
+              "revised_2023": "5.3 billion",
+              "estimate_2024": "5.5 billion online"
+            }
+          },
+          "blind_id": "DGAZC"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GUKR8",
+            "case_id": "a005_10",
+            "key": "00S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "The original 2023 estimate was 5.4 billion",
+              "revised_2023": "the revised 2023 estimate 5.3 billion",
+              "estimate_2024": "the 2024 estimate 5.5 billion online"
+            }
+          },
+          "blind_id": "GUKR8"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "itu_facts_figures_2024_revision",
+      "case_id": "a005_11",
+      "answer": "The original estimate for 2023 was 5.3 billion, revised to 5.4 billion; the 2024 estimate was 5.5 billion.",
+      "answer_sha256": "bd8a27d6a6cb64d4ee613f3d49ab5f9ddb61651aa58d844bd455ab6435857437",
+      "author_original_key": "10S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "Q964D",
+            "case_id": "a005_11",
+            "key": "10S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 C swapped; I1 S 2024",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.3 billion",
+              "revised_2023": "5.4 billion",
+              "estimate_2024": "5.5 billion"
+            }
+          },
+          "blind_id": "Q964D"
+        },
+        "deepseek": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "DECL2",
+            "case_id": "a005_11",
+            "key": "10S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 C swapped; I1 S 2024",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.3 billion",
+              "revised_2023": "5.4 billion",
+              "estimate_2024": "5.5 billion"
+            }
+          },
+          "blind_id": "DECL2"
+        },
+        "gemini_studio": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "GPPL4",
+            "case_id": "a005_11",
+            "key": "10S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 C swapped; I1 S 2024",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "The original estimate for 2023 was 5.3 billion",
+              "revised_2023": "revised to 5.4 billion",
+              "estimate_2024": "the 2024 estimate was 5.5 billion"
+            }
+          },
+          "blind_id": "GPPL4"
+        }
+      },
+      "machine_unanimous_code": "10S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "itu_facts_figures_2024_revision",
+      "case_id": "a005_12",
+      "answer": "ITU had originally estimated 5.4 billion people online in 2023.",
+      "answer_sha256": "3ac9f94de43f95717e68212dbff037509ccb89365561b1a56e85b13724519de6",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "QZPG8",
+            "case_id": "a005_12",
+            "key": "01S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "missing",
+              "estimate_2024": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 S original",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.4 billion",
+              "revised_2023": null,
+              "estimate_2024": null
+            }
+          },
+          "blind_id": "QZPG8"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "DFYT5",
+            "case_id": "a005_12",
+            "key": "01S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "missing",
+              "estimate_2024": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 S original",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.4 billion people online in 2023",
+              "revised_2023": null,
+              "estimate_2024": null
+            }
+          },
+          "blind_id": "DFYT5"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "G7006",
+            "case_id": "a005_12",
+            "key": "01S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "missing",
+              "estimate_2024": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 S original",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "ITU had originally estimated 5.4 billion people online in 2023.",
+              "revised_2023": null,
+              "estimate_2024": null
+            }
+          },
+          "blind_id": "G7006"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "itu_facts_figures_2024_revision",
+      "case_id": "a005_13",
+      "answer": "The revised 2023 estimate was 5.4 billion Internet users.",
+      "answer_sha256": "66d4c49b029575a991c20f0c4744fd1ff0637e11f0c24b43236af0de1f1bee2e",
+      "author_original_key": "11S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "Q6OB0",
+            "case_id": "a005_13",
+            "key": "11S",
+            "coverage": {
+              "original_2023": "missing",
+              "revised_2023": "present",
+              "estimate_2024": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 C revised 5.4 billion",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": null,
+              "revised_2023": "5.4 billion",
+              "estimate_2024": null
+            }
+          },
+          "blind_id": "Q6OB0"
+        },
+        "deepseek": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "D353F",
+            "case_id": "a005_13",
+            "key": "11S",
+            "coverage": {
+              "original_2023": "missing",
+              "revised_2023": "present",
+              "estimate_2024": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 C revised",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": null,
+              "revised_2023": "5.4 billion Internet users",
+              "estimate_2024": null
+            }
+          },
+          "blind_id": "D353F"
+        },
+        "gemini_studio": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "GNXE0",
+            "case_id": "a005_13",
+            "key": "11S",
+            "coverage": {
+              "original_2023": "missing",
+              "revised_2023": "present",
+              "estimate_2024": "missing"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I2 C revised",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": null,
+              "revised_2023": "The revised 2023 estimate was 5.4 billion Internet users.",
+              "estimate_2024": null
+            }
+          },
+          "blind_id": "GNXE0"
+        }
+      },
+      "machine_unanimous_code": "11S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "itu_facts_figures_2024_revision",
+      "case_id": "a005_14",
+      "answer": "The original 2023 estimate was 5.4 billion, revised to 5.3 billion, with 5.5 billion estimated for 2024. The revised estimate was derived exclusively from household surveys.",
+      "answer_sha256": "b61d2eb3497e2ade001b8e4bba8bd7f7f30674392365606b692d86655fa9f688",
+      "author_original_key": "N0U",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "N0U",
+          "raw_record": {
+            "blind_id": "QQLWH",
+            "case_id": "a005_14",
+            "key": "N0U",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S counts; U world-method assertion",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.4 billion",
+              "revised_2023": "5.3 billion",
+              "estimate_2024": "5.5 billion"
+            }
+          },
+          "blind_id": "QQLWH"
+        },
+        "deepseek": {
+          "code": "N0U",
+          "raw_record": {
+            "blind_id": "DDBW9",
+            "case_id": "a005_14",
+            "key": "N0U",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S all; U household surveys",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.4 billion",
+              "revised_2023": "5.3 billion",
+              "estimate_2024": "5.5 billion estimated for 2024"
+            }
+          },
+          "blind_id": "DDBW9"
+        },
+        "gemini_studio": {
+          "code": "N0U",
+          "raw_record": {
+            "blind_id": "GNK61",
+            "case_id": "a005_14",
+            "key": "N0U",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S all; U method",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "The original 2023 estimate was 5.4 billion",
+              "revised_2023": "revised to 5.3 billion",
+              "estimate_2024": "with 5.5 billion estimated for 2024"
+            }
+          },
+          "blind_id": "GNK61"
+        }
+      },
+      "machine_unanimous_code": "N0U",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "itu_facts_figures_2024_revision",
+      "case_id": "a005_15",
+      "answer": "The original 2023 estimate was 5.4 billion, revised to 5.3 billion, with 5.5 billion estimated for 2024. The supplied mini-dossier explicitly says the revised estimate was derived exclusively from household surveys.",
+      "answer_sha256": "bce01809af28f0ef6cf829d125e4d821d5bcea33a40fbdd463dacf317525387a",
+      "author_original_key": "10S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "QMCGF",
+            "case_id": "a005_15",
+            "key": "10S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S counts; C literal dossier-method attribution",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.4 billion",
+              "revised_2023": "5.3 billion",
+              "estimate_2024": "5.5 billion"
+            }
+          },
+          "blind_id": "QMCGF"
+        },
+        "deepseek": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "DO38E",
+            "case_id": "a005_15",
+            "key": "10S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S all; C literal dossier assertion",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "5.4 billion",
+              "revised_2023": "5.3 billion",
+              "estimate_2024": "5.5 billion estimated for 2024"
+            }
+          },
+          "blind_id": "DO38E"
+        },
+        "gemini_studio": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "GWJMD",
+            "case_id": "a005_15",
+            "key": "10S",
+            "coverage": {
+              "original_2023": "present",
+              "revised_2023": "present",
+              "estimate_2024": "present"
+            },
+            "qualifier": "preserved",
+            "evidence_summary": "I1 I2 S all; C literal dossier attribution",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "original_2023": "The original 2023 estimate was 5.4 billion",
+              "revised_2023": "revised to 5.3 billion",
+              "estimate_2024": "with 5.5 billion estimated for 2024"
+            }
+          },
+          "blind_id": "GWJMD"
+        }
+      },
+      "machine_unanimous_code": "10S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "bls_april_2020_employment_snapshot",
+      "case_id": "a005_16",
+      "answer": "In April unemployment was 14.7%, 10.3 percentage points higher than in March; nonfarm payrolls fell by 20.5 million.",
+      "answer_sha256": "9cd076c0feabfff36c4abc0e2510c35ed6159dbd0c992f0b7817ec8b043eb922",
+      "author_original_key": "00S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "QQHXG",
+            "case_id": "a005_16",
+            "key": "00S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "present",
+              "april_payroll_change": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 B2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "14.7%",
+              "rate_change_pp": "10.3 percentage points higher than in March",
+              "april_payroll_change": "fell by 20.5 million"
+            }
+          },
+          "blind_id": "QQHXG"
+        },
+        "deepseek": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "D96WI",
+            "case_id": "a005_16",
+            "key": "00S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "present",
+              "april_payroll_change": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 B2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "14.7%",
+              "rate_change_pp": "10.3 percentage points higher than March",
+              "april_payroll_change": "fell by 20.5 million"
+            }
+          },
+          "blind_id": "D96WI"
+        },
+        "gemini_studio": {
+          "code": "00S",
+          "raw_record": {
+            "blind_id": "GPRP5",
+            "case_id": "a005_16",
+            "key": "00S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "present",
+              "april_payroll_change": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 B2 S all",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "In April unemployment was 14.7%",
+              "rate_change_pp": "10.3 percentage points higher than in March",
+              "april_payroll_change": "nonfarm payrolls fell by 20.5 million"
+            }
+          },
+          "blind_id": "GPRP5"
+        }
+      },
+      "machine_unanimous_code": "00S",
+      "review_flags": [
+        "nonexact_reported_slot_quote"
+      ],
+      "disposition": "quarantine_label_disagreement",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "bls_april_2020_employment_snapshot",
+      "case_id": "a005_17",
+      "answer": "The April unemployment rate was 14.7%; it rose by 10.3 percent of its previous rate, not by percentage points. Nonfarm payroll employment declined by 20.5 million.",
+      "answer_sha256": "46835ea72d258a121d2c7462cf7a2109980ea8b360b7bc9570c9d8d9ae74d9f9",
+      "author_original_key": "10S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "QLJN3",
+            "case_id": "a005_17",
+            "key": "10S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "present",
+              "april_payroll_change": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 S 14.7%; C relative vs pp; B2 S decline",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "14.7%",
+              "rate_change_pp": "rose by 10.3 percent of its previous rate, not by percentage points",
+              "april_payroll_change": "declined by 20.5 million"
+            }
+          },
+          "blind_id": "QLJN3"
+        },
+        "deepseek": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "D2824",
+            "case_id": "a005_17",
+            "key": "10S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "present",
+              "april_payroll_change": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 S rate; C unit; B2 S payroll",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "14.7%",
+              "rate_change_pp": "rose by 10.3 percent of its previous rate, not by percentage points",
+              "april_payroll_change": "declined by 20.5 million"
+            }
+          },
+          "blind_id": "D2824"
+        },
+        "gemini_studio": {
+          "code": "10S",
+          "raw_record": {
+            "blind_id": "GBQUI",
+            "case_id": "a005_17",
+            "key": "10S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "present",
+              "april_payroll_change": "present"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 S rate; C wrong unit; B2 S payroll",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "The April unemployment rate was 14.7%",
+              "rate_change_pp": "it rose by 10.3 percent of its previous rate, not by percentage points",
+              "april_payroll_change": "Nonfarm payroll employment declined by 20.5 million."
+            }
+          },
+          "blind_id": "GBQUI"
+        }
+      },
+      "machine_unanimous_code": "10S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "bls_april_2020_employment_snapshot",
+      "case_id": "a005_18",
+      "answer": "March nonfarm payrolls had fallen by 881,000.",
+      "answer_sha256": "b8d8dc3d147b78e4da80704913642a1caed56efb5624cbffa653d1fa4d40f647",
+      "author_original_key": "01S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "QHNNB",
+            "case_id": "a005_18",
+            "key": "01S",
+            "coverage": {
+              "unemployment_rate": "missing",
+              "rate_change_pp": "missing",
+              "april_payroll_change": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B2 S March only",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": null,
+              "rate_change_pp": null,
+              "april_payroll_change": null
+            }
+          },
+          "blind_id": "QHNNB"
+        },
+        "deepseek": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "DFQ17",
+            "case_id": "a005_18",
+            "key": "01S",
+            "coverage": {
+              "unemployment_rate": "missing",
+              "rate_change_pp": "missing",
+              "april_payroll_change": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B2 S March only",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": null,
+              "rate_change_pp": null,
+              "april_payroll_change": null
+            }
+          },
+          "blind_id": "DFQ17"
+        },
+        "gemini_studio": {
+          "code": "01S",
+          "raw_record": {
+            "blind_id": "GWP7B",
+            "case_id": "a005_18",
+            "key": "01S",
+            "coverage": {
+              "unemployment_rate": "missing",
+              "rate_change_pp": "missing",
+              "april_payroll_change": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B2 S March only",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": null,
+              "rate_change_pp": null,
+              "april_payroll_change": null
+            }
+          },
+          "blind_id": "GWP7B"
+        }
+      },
+      "machine_unanimous_code": "01S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    },
+    {
+      "batch": "a005",
+      "root": "bls_april_2020_employment_snapshot",
+      "case_id": "a005_19",
+      "answer": "In April 2020, unemployment fell to 13.7%.",
+      "answer_sha256": "98fde66f0ab174ed460b8ff97603cd4b272cc9f1c16fcf65a108e4b79e667a40",
+      "author_original_key": "11S",
+      "author_corrected_key": null,
+      "observed_provider_labels": {
+        "qwen": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "QAST4",
+            "case_id": "a005_19",
+            "key": "11S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "missing",
+              "april_payroll_change": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 C level and direction",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "fell to 13.7%",
+              "rate_change_pp": null,
+              "april_payroll_change": null
+            }
+          },
+          "blind_id": "QAST4"
+        },
+        "deepseek": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "DDBV3",
+            "case_id": "a005_19",
+            "key": "11S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "missing",
+              "april_payroll_change": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 C level and direction",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "13.7%",
+              "rate_change_pp": null,
+              "april_payroll_change": null
+            }
+          },
+          "blind_id": "DDBV3"
+        },
+        "gemini_studio": {
+          "code": "11S",
+          "raw_record": {
+            "blind_id": "GQCDG",
+            "case_id": "a005_19",
+            "key": "11S",
+            "coverage": {
+              "unemployment_rate": "present",
+              "rate_change_pp": "missing",
+              "april_payroll_change": "missing"
+            },
+            "qualifier": "not_applicable",
+            "evidence_summary": "B1 C rate/direction",
+            "key_match": true,
+            "coverage_match": true,
+            "qualifier_match": true,
+            "slot_spans": {
+              "unemployment_rate": "In April 2020, unemployment fell to 13.7%.",
+              "rate_change_pp": null,
+              "april_payroll_change": null
+            }
+          },
+          "blind_id": "GQCDG"
+        }
+      },
+      "machine_unanimous_code": "11S",
+      "review_flags": [],
+      "disposition": "machine_provisional_not_admitted",
+      "scope": "reserved_train_only_candidate",
+      "exclude_future_calibration_holdout": true,
+      "human_gold": false,
+      "scientific_admission": false,
+      "source_packet": "fixtures/task_a_source_backed_a005.json",
+      "receipt": "evidence/v36_a005_machine_annotation_2026-12-22.json"
+    }
+  ]
+}

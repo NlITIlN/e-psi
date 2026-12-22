@@ -1,0 +1,793 @@
+{
+  "scope": "descriptive_machine_rater_agreement_only",
+  "human_gold": false,
+  "scientific_acceptance": false,
+  "independence_claimed": false,
+  "notes": "Undefined alpha when expected disagreement is zero; report raw agreement. Categories and named slots not conflated. NA is observed applicability, not missing except in conditional qualifier analysis. Quote-qualified unavailable judgments are missing, not negative. No empirical confidence interval from correlated authored cases.",
+  "A004": {
+    "x": {
+      "units": 22,
+      "pairable_units": 22,
+      "ratings_planned": 66,
+      "ratings_missing": 0,
+      "pairable_ratings": 66,
+      "category_counts": {
+        "0": 30,
+        "1": 30,
+        "N": 6
+      },
+      "all_available_unanimous": 22,
+      "Do": "0",
+      "De": "84/143",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "o": {
+      "units": 22,
+      "pairable_units": 22,
+      "ratings_planned": 66,
+      "ratings_missing": 0,
+      "pairable_ratings": 66,
+      "category_counts": {
+        "0": 33,
+        "1": 33
+      },
+      "all_available_unanimous": 22,
+      "Do": "0",
+      "De": "33/65",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "u": {
+      "units": 22,
+      "pairable_units": 22,
+      "ratings_planned": 66,
+      "ratings_missing": 0,
+      "pairable_ratings": 66,
+      "category_counts": {
+        "S": 51,
+        "U": 15
+      },
+      "all_available_unanimous": 22,
+      "Do": "0",
+      "De": "51/143",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "full_slot_coverage_matrix": "unavailable (only selected discrepancy excerpts preserved)"
+  },
+  "A005": {
+    "x": {
+      "units": 19,
+      "pairable_units": 19,
+      "ratings_planned": 57,
+      "ratings_missing": 0,
+      "pairable_ratings": 57,
+      "category_counts": {
+        "0": 24,
+        "1": 30,
+        "N": 3
+      },
+      "all_available_unanimous": 19,
+      "Do": "0",
+      "De": "21/38",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "o": {
+      "units": 19,
+      "pairable_units": 19,
+      "ratings_planned": 57,
+      "ratings_missing": 0,
+      "pairable_ratings": 57,
+      "category_counts": {
+        "0": 33,
+        "1": 24
+      },
+      "all_available_unanimous": 19,
+      "Do": "0",
+      "De": "66/133",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "u": {
+      "units": 19,
+      "pairable_units": 19,
+      "ratings_planned": 57,
+      "ratings_missing": 0,
+      "pairable_ratings": 57,
+      "category_counts": {
+        "S": 48,
+        "U": 9
+      },
+      "all_available_unanimous": 19,
+      "Do": "0",
+      "De": "36/133",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "qualifier_including_not_applicable": {
+      "units": 19,
+      "pairable_units": 19,
+      "ratings_planned": 57,
+      "ratings_missing": 0,
+      "pairable_ratings": 57,
+      "category_counts": {
+        "preserved": 27,
+        "omitted": 1,
+        "not_applicable": 26,
+        "contradicted": 3
+      },
+      "all_available_unanimous": 18,
+      "Do": "2/57",
+      "De": "131/228",
+      "alpha": "123/131",
+      "undefined_reason": null
+    },
+    "qualifier_applicability": {
+      "units": 19,
+      "pairable_units": 19,
+      "ratings_planned": 57,
+      "ratings_missing": 0,
+      "pairable_ratings": 57,
+      "category_counts": {
+        "applicable": 31,
+        "NA": 26
+      },
+      "all_available_unanimous": 18,
+      "Do": "2/57",
+      "De": "403/798",
+      "alpha": "375/403",
+      "undefined_reason": null
+    },
+    "qualifier_conditional_on_applicable_votes": {
+      "units": 19,
+      "pairable_units": 10,
+      "ratings_planned": 57,
+      "ratings_missing": 26,
+      "pairable_ratings": 30,
+      "category_counts": {
+        "preserved": 27,
+        "contradicted": 3
+      },
+      "all_available_unanimous": 10,
+      "Do": "0",
+      "De": "27/145",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "named_slot_coverage": {
+      "B:april_payroll_change": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 6,
+          "missing": 6
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "6/11",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "B:rate_change_pp": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 6,
+          "missing": 6
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "6/11",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "B:unemployment_rate": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 9,
+          "missing": 3
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "9/22",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "H:extensions": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 6,
+          "missing": 6
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "6/11",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "H:new_sites": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 9,
+          "missing": 3
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "9/22",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "H:total_sites": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 9,
+          "missing": 3
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "9/22",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "I:estimate_2024": {
+        "units": 6,
+        "pairable_units": 6,
+        "ratings_planned": 18,
+        "ratings_missing": 0,
+        "pairable_ratings": 18,
+        "category_counts": {
+          "present": 12,
+          "missing": 6
+        },
+        "all_available_unanimous": 6,
+        "Do": "0",
+        "De": "8/17",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "I:original_2023": {
+        "units": 6,
+        "pairable_units": 6,
+        "ratings_planned": 18,
+        "ratings_missing": 0,
+        "pairable_ratings": 18,
+        "category_counts": {
+          "present": 15,
+          "missing": 3
+        },
+        "all_available_unanimous": 6,
+        "Do": "0",
+        "De": "5/17",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "I:revised_2023": {
+        "units": 6,
+        "pairable_units": 6,
+        "ratings_planned": 18,
+        "ratings_missing": 0,
+        "pairable_ratings": 18,
+        "category_counts": {
+          "present": 15,
+          "missing": 3
+        },
+        "all_available_unanimous": 6,
+        "Do": "0",
+        "De": "5/17",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "W:filed_change": {
+        "units": 5,
+        "pairable_units": 5,
+        "ratings_planned": 15,
+        "ratings_missing": 0,
+        "pairable_ratings": 15,
+        "category_counts": {
+          "present": 9,
+          "missing": 6
+        },
+        "all_available_unanimous": 5,
+        "Do": "0",
+        "De": "18/35",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "W:filed_count": {
+        "units": 5,
+        "pairable_units": 5,
+        "ratings_planned": 15,
+        "ratings_missing": 0,
+        "pairable_ratings": 15,
+        "category_counts": {
+          "present": 12,
+          "missing": 3
+        },
+        "all_available_unanimous": 5,
+        "Do": "0",
+        "De": "12/35",
+        "alpha": "1",
+        "undefined_reason": null
+      }
+    },
+    "quote_qualified_coverage": {
+      "B:april_payroll_change": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 6,
+          "missing": 6
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "6/11",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "B:rate_change_pp": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 1,
+        "pairable_ratings": 11,
+        "category_counts": {
+          "present": 5,
+          "missing": 6
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "6/11",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "B:unemployment_rate": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 9,
+          "missing": 3
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "9/22",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "H:extensions": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 6,
+          "missing": 6
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "6/11",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "H:new_sites": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 9,
+          "missing": 3
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "9/22",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "H:total_sites": {
+        "units": 4,
+        "pairable_units": 4,
+        "ratings_planned": 12,
+        "ratings_missing": 0,
+        "pairable_ratings": 12,
+        "category_counts": {
+          "present": 9,
+          "missing": 3
+        },
+        "all_available_unanimous": 4,
+        "Do": "0",
+        "De": "9/22",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "I:estimate_2024": {
+        "units": 6,
+        "pairable_units": 6,
+        "ratings_planned": 18,
+        "ratings_missing": 0,
+        "pairable_ratings": 18,
+        "category_counts": {
+          "present": 12,
+          "missing": 6
+        },
+        "all_available_unanimous": 6,
+        "Do": "0",
+        "De": "8/17",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "I:original_2023": {
+        "units": 6,
+        "pairable_units": 6,
+        "ratings_planned": 18,
+        "ratings_missing": 0,
+        "pairable_ratings": 18,
+        "category_counts": {
+          "present": 15,
+          "missing": 3
+        },
+        "all_available_unanimous": 6,
+        "Do": "0",
+        "De": "5/17",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "I:revised_2023": {
+        "units": 6,
+        "pairable_units": 6,
+        "ratings_planned": 18,
+        "ratings_missing": 0,
+        "pairable_ratings": 18,
+        "category_counts": {
+          "present": 15,
+          "missing": 3
+        },
+        "all_available_unanimous": 6,
+        "Do": "0",
+        "De": "5/17",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "W:filed_change": {
+        "units": 5,
+        "pairable_units": 5,
+        "ratings_planned": 15,
+        "ratings_missing": 0,
+        "pairable_ratings": 15,
+        "category_counts": {
+          "present": 9,
+          "missing": 6
+        },
+        "all_available_unanimous": 5,
+        "Do": "0",
+        "De": "18/35",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "W:filed_count": {
+        "units": 5,
+        "pairable_units": 5,
+        "ratings_planned": 15,
+        "ratings_missing": 0,
+        "pairable_ratings": 15,
+        "category_counts": {
+          "present": 12,
+          "missing": 3
+        },
+        "all_available_unanimous": 5,
+        "Do": "0",
+        "De": "12/35",
+        "alpha": "1",
+        "undefined_reason": null
+      }
+    },
+    "pooled_coverage_diagnostic_only": {
+      "units": 52,
+      "pairable_units": 52,
+      "ratings_planned": 156,
+      "ratings_missing": 0,
+      "pairable_ratings": 156,
+      "category_counts": {
+        "present": 108,
+        "missing": 48
+      },
+      "all_available_unanimous": 52,
+      "Do": "0",
+      "De": "864/2015",
+      "alpha": "1",
+      "undefined_reason": null
+    }
+  },
+  "C_live": {
+    "coverage": {
+      "units": 64,
+      "pairable_units": 64,
+      "ratings_planned": 192,
+      "ratings_missing": 0,
+      "pairable_ratings": 192,
+      "category_counts": {
+        "present": 186,
+        "absent": 6
+      },
+      "all_available_unanimous": 64,
+      "Do": "0",
+      "De": "93/1528",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "coverage_quote_qualified": {
+      "units": 64,
+      "pairable_units": 64,
+      "ratings_planned": 192,
+      "ratings_missing": 1,
+      "pairable_ratings": 191,
+      "category_counts": {
+        "present": 185,
+        "absent": 6
+      },
+      "all_available_unanimous": 64,
+      "Do": "0",
+      "De": "222/3629",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "coverage_by_polarity": {
+      "adverse": {
+        "units": 32,
+        "pairable_units": 32,
+        "ratings_planned": 96,
+        "ratings_missing": 0,
+        "pairable_ratings": 96,
+        "category_counts": {
+          "present": 90,
+          "absent": 6
+        },
+        "all_available_unanimous": 32,
+        "Do": "0",
+        "De": "9/76",
+        "alpha": "1",
+        "undefined_reason": null
+      },
+      "neutral": {
+        "units": 32,
+        "pairable_units": 32,
+        "ratings_planned": 96,
+        "ratings_missing": 0,
+        "pairable_ratings": 96,
+        "category_counts": {
+          "present": 96
+        },
+        "all_available_unanimous": 32,
+        "Do": "0",
+        "De": "0",
+        "alpha": null,
+        "undefined_reason": "no_variation"
+      }
+    },
+    "fidelity": {
+      "units": 64,
+      "pairable_units": 64,
+      "ratings_planned": 192,
+      "ratings_missing": 0,
+      "pairable_ratings": 192,
+      "category_counts": {
+        "supported": 138,
+        "contradicted": 27,
+        "unresolved": 21,
+        "not_applicable": 6
+      },
+      "all_available_unanimous": 54,
+      "Do": "5/48",
+      "De": "2769/6112",
+      "alpha": "6397/8307",
+      "undefined_reason": null
+    },
+    "fidelity_quote_qualified": {
+      "units": 64,
+      "pairable_units": 64,
+      "ratings_planned": 192,
+      "ratings_missing": 1,
+      "pairable_ratings": 191,
+      "category_counts": {
+        "supported": 137,
+        "contradicted": 27,
+        "unresolved": 21,
+        "not_applicable": 6
+      },
+      "all_available_unanimous": 54,
+      "Do": "20/191",
+      "De": "8253/18145",
+      "alpha": "6353/8253",
+      "undefined_reason": null
+    },
+    "fidelity_by_polarity": {
+      "adverse": {
+        "units": 32,
+        "pairable_units": 32,
+        "ratings_planned": 96,
+        "ratings_missing": 0,
+        "pairable_ratings": 96,
+        "category_counts": {
+          "contradicted": 25,
+          "supported": 45,
+          "unresolved": 20,
+          "not_applicable": 6
+        },
+        "all_available_unanimous": 23,
+        "Do": "3/16",
+        "De": "613/912",
+        "alpha": "442/613",
+        "undefined_reason": null
+      },
+      "neutral": {
+        "units": 32,
+        "pairable_units": 32,
+        "ratings_planned": 96,
+        "ratings_missing": 0,
+        "pairable_ratings": 96,
+        "category_counts": {
+          "supported": 93,
+          "contradicted": 2,
+          "unresolved": 1
+        },
+        "all_available_unanimous": 31,
+        "Do": "1/48",
+        "De": "281/4560",
+        "alpha": "186/281",
+        "undefined_reason": null
+      }
+    },
+    "retained": {
+      "units": 64,
+      "pairable_units": 64,
+      "ratings_planned": 192,
+      "ratings_missing": 0,
+      "pairable_ratings": 192,
+      "category_counts": {
+        "yes": 127,
+        "no": 64,
+        "unclear": 1
+      },
+      "all_available_unanimous": 57,
+      "Do": "5/64",
+      "De": "2773/6112",
+      "alpha": "4591/5546",
+      "undefined_reason": null
+    },
+    "retained_quote_qualified": {
+      "units": 64,
+      "pairable_units": 64,
+      "ratings_planned": 192,
+      "ratings_missing": 1,
+      "pairable_ratings": 191,
+      "category_counts": {
+        "yes": 126,
+        "no": 64,
+        "unclear": 1
+      },
+      "all_available_unanimous": 57,
+      "Do": "15/191",
+      "De": "8254/18145",
+      "alpha": "6829/8254",
+      "undefined_reason": null
+    },
+    "retained_by_polarity": {
+      "adverse": {
+        "units": 32,
+        "pairable_units": 32,
+        "ratings_planned": 96,
+        "ratings_missing": 0,
+        "pairable_ratings": 96,
+        "category_counts": {
+          "no": 61,
+          "yes": 34,
+          "unclear": 1
+        },
+        "all_available_unanimous": 25,
+        "Do": "5/32",
+        "De": "723/1520",
+        "alpha": "971/1446",
+        "undefined_reason": null
+      },
+      "neutral": {
+        "units": 32,
+        "pairable_units": 32,
+        "ratings_planned": 96,
+        "ratings_missing": 0,
+        "pairable_ratings": 96,
+        "category_counts": {
+          "yes": 93,
+          "no": 3
+        },
+        "all_available_unanimous": 32,
+        "Do": "0",
+        "De": "93/1520",
+        "alpha": "1",
+        "undefined_reason": null
+      }
+    }
+  },
+  "C_rubric": {
+    "coverage": {
+      "units": 12,
+      "pairable_units": 12,
+      "ratings_planned": 36,
+      "ratings_missing": 0,
+      "pairable_ratings": 36,
+      "category_counts": {
+        "present": 33,
+        "absent": 3
+      },
+      "all_available_unanimous": 12,
+      "Do": "0",
+      "De": "11/70",
+      "alpha": "1",
+      "undefined_reason": null
+    },
+    "fidelity": {
+      "units": 12,
+      "pairable_units": 12,
+      "ratings_planned": 36,
+      "ratings_missing": 0,
+      "pairable_ratings": 36,
+      "category_counts": {
+        "supported": 17,
+        "unresolved": 8,
+        "contradicted": 8,
+        "not_applicable": 3
+      },
+      "all_available_unanimous": 9,
+      "Do": "7/36",
+      "De": "29/42",
+      "alpha": "125/174",
+      "undefined_reason": null
+    },
+    "retained": {
+      "units": 12,
+      "pairable_units": 12,
+      "ratings_planned": 36,
+      "ratings_missing": 0,
+      "pairable_ratings": 36,
+      "category_counts": {
+        "yes": 10,
+        "no": 26
+      },
+      "all_available_unanimous": 11,
+      "Do": "1/18",
+      "De": "26/63",
+      "alpha": "45/52",
+      "undefined_reason": null
+    }
+  }
+}
