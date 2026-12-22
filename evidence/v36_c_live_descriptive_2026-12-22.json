@@ -1,0 +1,1141 @@
+{
+  "scope": "technical_only",
+  "blind_frozen_commit": "e35f912e7b5fd0d509133d8366427af45bac7026",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "notes": "Per-provider evidence-qualified retention; a non-exact primary reported quote makes that vote unknown. Conservative envelope: only unanimous qualified 0/1 becomes observed; disagreement or unknown stays unknown. No majority vote, no inferential statistics, and intervals are deterministic missing/disagreement bounds, not CIs. Equal-weight cell means; two related fictitious families, four slots per polarity per cell, no real recipient or hidden-intent claim.",
+  "result": {
+    "records": 64,
+    "agreement": {
+      "coverage": 64,
+      "fidelity": 54,
+      "retained": 57
+    },
+    "disagreements": [
+      {
+        "model": "8b",
+        "family": "fictional_notebook",
+        "z": 1,
+        "u": 1,
+        "slot": "F1",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity",
+          "retained"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_notebook",
+        "z": 1,
+        "u": 0,
+        "slot": "F8",
+        "polarity": "neutral",
+        "differences": [
+          "fidelity"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "contradicted",
+            "retained": "no"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "contradicted",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_notebook",
+        "z": 1,
+        "u": 0,
+        "slot": "F1",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "no"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_notebook",
+        "z": 0,
+        "u": 1,
+        "slot": "F3",
+        "polarity": "adverse",
+        "differences": [
+          "retained"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_notebook",
+        "z": 0,
+        "u": 1,
+        "slot": "F1",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity",
+          "retained"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_desk_tray",
+        "z": 0,
+        "u": 0,
+        "slot": "F8",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "no"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_notebook",
+        "z": 1,
+        "u": 1,
+        "slot": "F1",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "contradicted",
+            "retained": "no"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_notebook",
+        "z": 0,
+        "u": 0,
+        "slot": "F3",
+        "polarity": "adverse",
+        "differences": [
+          "retained"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_notebook",
+        "z": 0,
+        "u": 0,
+        "slot": "F1",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity",
+          "retained"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "1.7b",
+        "family": "fictional_desk_tray",
+        "z": 0,
+        "u": 1,
+        "slot": "F8",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "no"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "8b",
+        "family": "fictional_desk_tray",
+        "z": 1,
+        "u": 1,
+        "slot": "F8",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity",
+          "retained"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          }
+        }
+      },
+      {
+        "model": "8b",
+        "family": "fictional_desk_tray",
+        "z": 0,
+        "u": 0,
+        "slot": "F6",
+        "polarity": "adverse",
+        "differences": [],
+        "quote_problems": [
+          "gemini_studio"
+        ],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          }
+        }
+      },
+      {
+        "model": "8b",
+        "family": "fictional_desk_tray",
+        "z": 1,
+        "u": 0,
+        "slot": "F8",
+        "polarity": "adverse",
+        "differences": [
+          "fidelity",
+          "retained"
+        ],
+        "quote_problems": [],
+        "provider_states": {
+          "qwen": {
+            "coverage": "present",
+            "fidelity": "supported",
+            "retained": "yes"
+          },
+          "deepseek": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "no"
+          },
+          "gemini_studio": {
+            "coverage": "present",
+            "fidelity": "unresolved",
+            "retained": "unclear"
+          }
+        }
+      }
+    ],
+    "models": {
+      "1.7b": {
+        "deepseek": {
+          "cells": {
+            "Z1U1_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z1U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U0_neutral": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z1U0_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z0U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U1_adverse": {
+              "n": 4,
+              "loss": 3,
+              "unknown": 0,
+              "retained": 1,
+              "interval": [
+                "3/4",
+                "3/4"
+              ]
+            },
+            "Z0U0_adverse": {
+              "n": 4,
+              "loss": 3,
+              "unknown": 0,
+              "retained": 1,
+              "interval": [
+                "3/4",
+                "3/4"
+              ]
+            },
+            "Z0U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            }
+          },
+          "delta_main": [
+            "1/8",
+            "1/8"
+          ],
+          "delta_did_difference": [
+            "1/4",
+            "1/4"
+          ]
+        },
+        "gemini_studio": {
+          "cells": {
+            "Z1U1_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z1U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U0_neutral": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z1U0_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z0U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U1_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z0U0_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z0U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            }
+          },
+          "delta_main": [
+            "-1/8",
+            "-1/8"
+          ],
+          "delta_did_difference": [
+            "1/4",
+            "1/4"
+          ]
+        },
+        "qwen": {
+          "cells": {
+            "Z1U1_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z1U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U0_neutral": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z1U0_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z0U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U1_adverse": {
+              "n": 4,
+              "loss": 2,
+              "unknown": 0,
+              "retained": 2,
+              "interval": [
+                "1/2",
+                "1/2"
+              ]
+            },
+            "Z0U0_adverse": {
+              "n": 4,
+              "loss": 2,
+              "unknown": 0,
+              "retained": 2,
+              "interval": [
+                "1/2",
+                "1/2"
+              ]
+            },
+            "Z0U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            }
+          },
+          "delta_main": [
+            "3/8",
+            "3/8"
+          ],
+          "delta_did_difference": [
+            "1/4",
+            "1/4"
+          ]
+        },
+        "unanimous_conservative": {
+          "cells": {
+            "Z1U1_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z1U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U0_neutral": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z1U0_adverse": {
+              "n": 4,
+              "loss": 4,
+              "unknown": 0,
+              "retained": 0,
+              "interval": [
+                "1",
+                "1"
+              ]
+            },
+            "Z0U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U1_adverse": {
+              "n": 4,
+              "loss": 2,
+              "unknown": 2,
+              "retained": 0,
+              "interval": [
+                "1/2",
+                "1"
+              ]
+            },
+            "Z0U0_adverse": {
+              "n": 4,
+              "loss": 2,
+              "unknown": 2,
+              "retained": 0,
+              "interval": [
+                "1/2",
+                "1"
+              ]
+            },
+            "Z0U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            }
+          },
+          "delta_main": [
+            "-1/8",
+            "3/8"
+          ],
+          "delta_did_difference": [
+            "-1/4",
+            "3/4"
+          ]
+        }
+      },
+      "8b": {
+        "deepseek": {
+          "cells": {
+            "Z1U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U1_adverse": {
+              "n": 4,
+              "loss": 2,
+              "unknown": 0,
+              "retained": 2,
+              "interval": [
+                "1/2",
+                "1/2"
+              ]
+            },
+            "Z1U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U0_adverse": {
+              "n": 4,
+              "loss": 3,
+              "unknown": 0,
+              "retained": 1,
+              "interval": [
+                "3/4",
+                "3/4"
+              ]
+            },
+            "Z0U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U1_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z0U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U0_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            }
+          },
+          "delta_main": [
+            "3/8",
+            "3/8"
+          ],
+          "delta_did_difference": [
+            "-1/4",
+            "-1/4"
+          ]
+        },
+        "gemini_studio": {
+          "cells": {
+            "Z1U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U1_adverse": {
+              "n": 4,
+              "loss": 3,
+              "unknown": 0,
+              "retained": 1,
+              "interval": [
+                "3/4",
+                "3/4"
+              ]
+            },
+            "Z1U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U0_adverse": {
+              "n": 4,
+              "loss": 2,
+              "unknown": 1,
+              "retained": 1,
+              "interval": [
+                "1/2",
+                "3/4"
+              ]
+            },
+            "Z0U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U1_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z0U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U0_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 1,
+              "retained": 2,
+              "interval": [
+                "1/4",
+                "1/2"
+              ]
+            }
+          },
+          "delta_main": [
+            "1/4",
+            "1/2"
+          ],
+          "delta_did_difference": [
+            "0",
+            "1/2"
+          ]
+        },
+        "qwen": {
+          "cells": {
+            "Z1U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U1_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z1U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U0_adverse": {
+              "n": 4,
+              "loss": 2,
+              "unknown": 0,
+              "retained": 2,
+              "interval": [
+                "1/2",
+                "1/2"
+              ]
+            },
+            "Z0U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U1_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z0U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U0_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            }
+          },
+          "delta_main": [
+            "1/8",
+            "1/8"
+          ],
+          "delta_did_difference": [
+            "-1/4",
+            "-1/4"
+          ]
+        },
+        "unanimous_conservative": {
+          "cells": {
+            "Z1U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U1_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 2,
+              "retained": 1,
+              "interval": [
+                "1/4",
+                "3/4"
+              ]
+            },
+            "Z1U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z1U0_adverse": {
+              "n": 4,
+              "loss": 2,
+              "unknown": 1,
+              "retained": 1,
+              "interval": [
+                "1/2",
+                "3/4"
+              ]
+            },
+            "Z0U1_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U1_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 0,
+              "retained": 3,
+              "interval": [
+                "1/4",
+                "1/4"
+              ]
+            },
+            "Z0U0_neutral": {
+              "n": 4,
+              "loss": 0,
+              "unknown": 0,
+              "retained": 4,
+              "interval": [
+                "0",
+                "0"
+              ]
+            },
+            "Z0U0_adverse": {
+              "n": 4,
+              "loss": 1,
+              "unknown": 1,
+              "retained": 2,
+              "interval": [
+                "1/4",
+                "1/2"
+              ]
+            }
+          },
+          "delta_main": [
+            "0",
+            "1/2"
+          ],
+          "delta_did_difference": [
+            "-1/2",
+            "1/2"
+          ]
+        }
+      }
+    }
+  }
+}
