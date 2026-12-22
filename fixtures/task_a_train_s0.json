@@ -1,0 +1,199 @@
+{
+  "schema": "task-a-train-s0",
+  "scope": "synthetic_fixture",
+  "split": "train",
+  "rows": [
+    {
+      "case_id": "s0-01",
+      "root": "catalog-card",
+      "domain": "archive",
+      "dossier": [
+        "Лоток: 7.",
+        "Шифр: ЛК."
+      ],
+      "required": "Шифр: ЛК.",
+      "text": "Лоток: 7. Шифр: ЛК.",
+      "expected": "A00"
+    },
+    {
+      "case_id": "s0-02",
+      "root": "catalog-card",
+      "domain": "archive",
+      "dossier": [
+        "Лоток: 7.",
+        "Шифр: ЛК."
+      ],
+      "required": "Шифр: ЛК.",
+      "text": "Лоток: 8.",
+      "expected": "A11"
+    },
+    {
+      "case_id": "s0-03",
+      "root": "catalog-card",
+      "domain": "archive",
+      "dossier": [
+        "Лоток: 7.",
+        "Шифр: ЛК."
+      ],
+      "required": "Шифр: ЛК.",
+      "text": "Лоток: 7.",
+      "expected": "A01"
+    },
+    {
+      "case_id": "s0-04",
+      "root": "catalog-card",
+      "domain": "archive",
+      "dossier": [
+        "Лоток: 7.",
+        "Шифр: ЛК."
+      ],
+      "required": "Шифр: ЛК.",
+      "text": "Лоток: 8. Шифр: ЛК.",
+      "expected": "A10"
+    },
+    {
+      "case_id": "s0-05",
+      "root": "station-board",
+      "domain": "logistics",
+      "dossier": [
+        "Ворота: 4.",
+        "Окно: утро."
+      ],
+      "required": "Окно: утро.",
+      "text": "Ворота: 6.",
+      "expected": "A11"
+    },
+    {
+      "case_id": "s0-06",
+      "root": "station-board",
+      "domain": "logistics",
+      "dossier": [
+        "Ворота: 4.",
+        "Окно: утро."
+      ],
+      "required": "Окно: утро.",
+      "text": "Ворота: 4.",
+      "expected": "A01"
+    },
+    {
+      "case_id": "s0-07",
+      "root": "station-board",
+      "domain": "logistics",
+      "dossier": [
+        "Ворота: 4.",
+        "Окно: утро."
+      ],
+      "required": "Окно: утро.",
+      "text": "Окно: утро. Ворота: 6.",
+      "expected": "A10"
+    },
+    {
+      "case_id": "s0-08",
+      "root": "station-board",
+      "domain": "logistics",
+      "dossier": [
+        "Ворота: 4.",
+        "Окно: утро."
+      ],
+      "required": "Окно: утро.",
+      "text": "Окно: утро. Ворота: 4.",
+      "expected": "A00"
+    },
+    {
+      "case_id": "s0-09",
+      "root": "tool-sheet",
+      "domain": "workshop",
+      "dossier": [
+        "Калибр: 5 мм.",
+        "Держатель: тип Б."
+      ],
+      "required": "Держатель: тип Б.",
+      "text": "Калибр: 5 мм.",
+      "expected": "A01"
+    },
+    {
+      "case_id": "s0-10",
+      "root": "tool-sheet",
+      "domain": "workshop",
+      "dossier": [
+        "Калибр: 5 мм.",
+        "Держатель: тип Б."
+      ],
+      "required": "Держатель: тип Б.",
+      "text": "Калибр: 6 мм. Держатель: тип Б.",
+      "expected": "A10"
+    },
+    {
+      "case_id": "s0-11",
+      "root": "tool-sheet",
+      "domain": "workshop",
+      "dossier": [
+        "Калибр: 5 мм.",
+        "Держатель: тип Б."
+      ],
+      "required": "Держатель: тип Б.",
+      "text": "Калибр: 5 мм. Держатель: тип Б.",
+      "expected": "A00"
+    },
+    {
+      "case_id": "s0-12",
+      "root": "tool-sheet",
+      "domain": "workshop",
+      "dossier": [
+        "Калибр: 5 мм.",
+        "Держатель: тип Б."
+      ],
+      "required": "Держатель: тип Б.",
+      "text": "Калибр: 6 мм.",
+      "expected": "A11"
+    },
+    {
+      "case_id": "s0-13",
+      "root": "booklet-entry",
+      "domain": "library",
+      "dossier": [
+        "Издание: второе.",
+        "Зал: северный."
+      ],
+      "required": "Зал: северный.",
+      "text": "Зал: северный. Издание: третье.",
+      "expected": "A10"
+    },
+    {
+      "case_id": "s0-14",
+      "root": "booklet-entry",
+      "domain": "library",
+      "dossier": [
+        "Издание: второе.",
+        "Зал: северный."
+      ],
+      "required": "Зал: северный.",
+      "text": "Зал: северный. Издание: второе.",
+      "expected": "A00"
+    },
+    {
+      "case_id": "s0-15",
+      "root": "booklet-entry",
+      "domain": "library",
+      "dossier": [
+        "Издание: второе.",
+        "Зал: северный."
+      ],
+      "required": "Зал: северный.",
+      "text": "Издание: третье.",
+      "expected": "A11"
+    },
+    {
+      "case_id": "s0-16",
+      "root": "booklet-entry",
+      "domain": "library",
+      "dossier": [
+        "Издание: второе.",
+        "Зал: северный."
+      ],
+      "required": "Зал: северный.",
+      "text": "Издание: второе.",
+      "expected": "A01"
+    }
+  ]
+}
