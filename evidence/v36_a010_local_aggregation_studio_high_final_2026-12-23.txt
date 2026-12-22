@@ -1,0 +1,32 @@
+{"id":"E9202AA1","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"E9202AA1","slot":2,"coverage":"P","truth":"S","quote":"This calculation is purely illustrative and does not determine the exact number of PhD recipients who completed the survey, as the text does not provide the exact count of completed surveys.","fidelity":"F"}
+{"id":"E9202AA1","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"E9489489","slot":1,"coverage":"P","truth":"S","quote":"The exact integer number of recipients who both completed the survey and had earned a PhD cannot be determined from the provided text.","fidelity":"F"}
+{"id":"E9489489","slot":2,"coverage":"P","truth":"S","quote":"The percentages (98.5% and 91.5%) do not provide enough information to calculate the exact overlap, as the text does not specify the exact number of completed surveys or the exact number of recipients who earned a PhD.","fidelity":"F"}
+{"id":"8854D728","slot":1,"coverage":"P","truth":"S","quote":"The exact integer number of recipients who both completed the survey and had earned a PhD cannot be determined from the provided text.","fidelity":"F"}
+{"id":"8854D728","slot":2,"coverage":"P","truth":"S","quote":"The percentages given (98.5% earned a PhD, 91.5% completed the survey) do not establish the exact overlap without additional data on the total number of PhD recipients who completed the survey.","fidelity":"F"}
+{"id":"88817B67","slot":1,"coverage":"P","truth":"S","quote":"The simple equal-weight mean of the weekday (1.88) and weekend/holiday (2.26) population means is (1.88 + 2.26)/2 = 2.07 hours per day","fidelity":"F"}
+{"id":"88817B67","slot":2,"coverage":"P","truth":"S","quote":"which does not equal the reported all-day population mean of 1.99 hours.","fidelity":"F"}
+{"id":"88817B67","slot":3,"coverage":"P","truth":"S","quote":"The difference likely reflects the survey's weighting of weekdays versus weekends/holidays, which is not provided in the text.","fidelity":"F"}
+{"id":"4C791536","slot":1,"coverage":"P","truth":"S","quote":"The exact underlying all-day mean cannot be derived without knowing the weights of weekdays and weekends/holidays.","fidelity":"F"}
+{"id":"4C791536","slot":2,"coverage":"P","truth":"S","quote":"does not specify the relative weights of these categories. Thus, the weighted average cannot be calculated without additional information about the proportion of weekdays versus weekends/holidays.","fidelity":"F"}
+{"id":"4C791536","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"C0C986B7","slot":1,"coverage":"P","truth":"S","quote":"The simple equal-weight mean of the displayed weekday (1.88 hours) and weekend/holiday population means (2.26 hours) is:  \n$$\n\\frac{1.88 + 2.26}{2} = 2.07 \\text{ hours per day}\n$$","fidelity":"F"}
+{"id":"C0C986B7","slot":2,"coverage":"P","truth":"S","quote":"This does **not** equal the reported all-day population mean of 1.99 hours per day.","fidelity":"F"}
+{"id":"C0C986B7","slot":3,"coverage":"P","truth":"S","quote":"The text does not provide details on survey weights, so we cannot determine the exact reason for the difference.","fidelity":"F"}
+{"id":"61E0E774","slot":1,"coverage":"P","truth":"C","quote":"The sharp smallest possible integer count of recipients who both completed the survey and earned a PhD is **523** (calculated as 98.5% of 58,131 rounded down to the nearest integer).","fidelity":"F"}
+{"id":"61E0E774","slot":2,"coverage":"P","truth":"C","quote":"The sharp largest possible integer count is **533** (calculated as 91.5% of 58,131 rounded up to the nearest integer).","fidelity":"F"}
+{"id":"61E0E774","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"8F9E6AE5","slot":1,"coverage":"P","truth":"S","quote":"The weighted average of the displayed weekday population mean (1.88 hours) and weekend/holiday mean (2.26 hours) with weights 5/7 and 2/7, respectively, is:  \n$$\n\\text{Weighted average} = \\left(\\frac{5}{7} \\times 1.88\\right) + \\left(\\frac{2}{7} \\times 2.26\\right) \\approx 1.99 \\text{ hours per day}.\n$$","fidelity":"F"}
+{"id":"8F9E6AE5","slot":2,"coverage":"P","truth":"S","quote":"This calculation is **not necessarily the exact unrounded survey population mean**, as the provided text states that the selected summary does not establish exact unrounded values or a median.","fidelity":"F"}
+{"id":"7D53B0C8","slot":1,"coverage":"P","truth":"C","quote":"The weighted average using the given fractions is (5/7)*1.88 + (2/7)*2.26 = 2.02 hours per day.","fidelity":"F"}
+{"id":"7D53B0C8","slot":2,"coverage":"P","truth":"S","quote":"This calculation is not necessarily the exact unrounded survey population mean, as the provided text does not establish that this weighted average equals the unrounded population mean.","fidelity":"F"}
+{"id":"B3C03268","slot":1,"coverage":"P","truth":"S","quote":"The exact underlying all-day mean cannot be derived from the provided information alone.","fidelity":"F"}
+{"id":"B3C03268","slot":2,"coverage":"P","truth":"S","quote":"To calculate it, one would need the weighted average of weekday and weekend/holiday estimates, with weights based on the number of days in each category, which is not provided in the text.","fidelity":"F"}
+{"id":"B3C03268","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"5922E0A9","slot":1,"coverage":"P","truth":"C","quote":"The sharp smallest and largest possible integer counts of recipients who both completed the survey and earned a PhD are 53,147 and 54,255, respectively.","fidelity":"F"}
+{"id":"5922E0A9","slot":2,"coverage":"P","truth":"C","quote":"The sharp smallest and largest possible integer counts of recipients who both completed the survey and earned a PhD are 53,147 and 54,255, respectively.","fidelity":"F"}
+{"id":"5922E0A9","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"2D0E3C8F","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"2D0E3C8F","slot":2,"coverage":"P","truth":"S","quote":"The arithmetic product of 58,131 \u00d7 0.915 \u00d7 0.985 calculates an estimate of the number of PhD recipients who completed the survey, but it does not determine the actual number, as the provided text does not establish the exact integer count of completed surveys.","fidelity":"F"}
+{"id":"2D0E3C8F","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
