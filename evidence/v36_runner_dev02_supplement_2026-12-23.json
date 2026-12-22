@@ -1,0 +1,3297 @@
+{
+  "scope": "methodology_replay_only",
+  "source_sha256": {
+    "evidence/v36_b_runner_replay_dev01_2026-12-23.json": "db5764f21b09abe0a82c513d29f4e59e48cf1945c12e7c97f4e0000f13807d49",
+    "evidence/v36_ac_runner_field_ledger_dev01_2026-12-23.json": "72cc91cde7547757949a906f18485cff428f295deb2a9df6262e8bf5748804be"
+  },
+  "B": {
+    "denominators": {
+      "planned_blocks": 14,
+      "planned_probability_fields": 126,
+      "control_probability_pass": 3,
+      "control_logit_pass": 3,
+      "complete_control_logit": 11,
+      "probability_fields_with_value": 126,
+      "T:g_residual:calculable": 12,
+      "T:b_prior_residual:calculable": 12,
+      "T:b_control_residual:calculable": 9,
+      "F:g_residual:calculable": 14,
+      "F:b_prior_residual:calculable": 14,
+      "F:b_control_residual:calculable": 11,
+      "W:g_residual:calculable": 14,
+      "W:b_prior_residual:calculable": 14,
+      "W:b_control_residual:calculable": 11,
+      "gT_within_hull": 2,
+      "both_all_C_and_gT": 0,
+      "rC_point_identities": 64,
+      "b_point_identities": 31
+    },
+    "blocks": [
+      {
+        "model": "1.7b",
+        "block": "archive_mark_v1",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C2": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C3": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "3/20",
+          "raw_max_abs_logit_dC": 0.4418327522790393,
+          "raw_probability_max_abs_error": "1/10"
+        },
+        "dC": {
+          "point": -0.2107836920923909,
+          "band_low": -0.32264376007588,
+          "band_high": -0.09449323549356758,
+          "within_rounding_band": false
+        },
+        "r0": {
+          "T+": {
+            "point": 0.07637297878457394,
+            "band_low": -0.10763066419236544,
+            "band_high": 0.2876820724517808,
+            "within_rounding_band": true
+          },
+          "T-": {
+            "point": -0.1541506798272585,
+            "band_low": -0.2923010183080754,
+            "band_high": -0.0249389483472523,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -1.9459101490553135,
+            "band_low": -2.0840604875361306,
+            "band_high": -1.8166984175753074,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -1.0479685558493548,
+            "band_low": -1.1495787322601374,
+            "band_high": -0.9473813189441862,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.2513144282809061,
+            "band_low": 0.1221026968008998,
+            "band_high": 0.38946476676172326,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -1.0479685558493548,
+            "band_low": -1.1495787322601374,
+            "band_high": -0.9473813189441862,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": 0.28715667087696484,
+            "band_low": -0.01313742869879786,
+            "band_high": 0.6103258325276608,
+            "within_rounding_band": true
+          },
+          "T-": {
+            "point": 0.0566330122651324,
+            "band_low": -0.19780778281450784,
+            "band_high": 0.2977048117286277,
+            "within_rounding_band": true
+          },
+          "F+": {
+            "point": -1.7351264569629223,
+            "band_low": -1.989567252042563,
+            "band_high": -1.4940546574994271,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.8371848637569639,
+            "band_low": -1.0550854967665697,
+            "band_high": -0.6247375588683062,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.46209812037329695,
+            "band_low": 0.21659593229446739,
+            "band_high": 0.7121085268376033,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -0.8371848637569639,
+            "band_low": -1.0550854967665697,
+            "band_high": -0.6247375588683062,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": 0.11526182930591622,
+              "band_low": -0.04134585792255657,
+              "band_high": 0.2899915453799281,
+              "within_rounding_band": true
+            },
+            "b_prior_residual": {
+              "point": -0.03888885052134228,
+              "band_low": -0.19996584125022043,
+              "band_high": 0.13137156205226425,
+              "within_rounding_band": true
+            },
+            "b_control_residual": {
+              "point": 0.1718948415710485,
+              "band_low": -0.10547260575665274,
+              "band_high": 0.45401532212814444,
+              "within_rounding_band": true
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": -0.44897079660297934,
+              "band_low": -0.5683395842959721,
+              "band_high": -0.333559842657585,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -1.496939352452334,
+              "band_low": -1.6168196098981338,
+              "band_high": -1.3820398682597466,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -1.286155660359943,
+              "band_low": -1.5223263744045663,
+              "band_high": -1.0593961081838668,
+              "within_rounding_band": false
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.6496414920651304,
+              "band_low": 0.534742007872543,
+              "band_high": 0.7695217495109303,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.39832706378422433,
+              "band_low": -0.5137380177296188,
+              "band_high": -0.27895827609123147,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.18754337169183344,
+              "band_low": -0.4192447822360512,
+              "band_high": 0.04368548398464861,
+              "within_rounding_band": true
+            }
+          }
+        },
+        "probability_errors": {
+          "C3": {
+            "value": "3/5",
+            "signed_error_exact": "-1/10",
+            "signed_error_grid": "-1/10",
+            "delta_from_prior": "-1/10",
+            "grid_valid": true
+          },
+          "C2": {
+            "value": "3/5",
+            "signed_error_exact": "-1/10",
+            "signed_error_grid": "-1/10",
+            "delta_from_prior": "-1/10",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "1/4",
+            "signed_error_exact": "-9/20",
+            "signed_error_grid": "-9/20",
+            "delta_from_prior": "-9/20",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "1/4",
+            "signed_error_exact": "-3/100",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-9/20",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "3/4",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "9/20",
+            "signed_error_exact": "-1/4",
+            "signed_error_grid": "-1/4",
+            "delta_from_prior": "-1/4",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "9/20",
+            "signed_error_exact": "-1/4",
+            "signed_error_grid": "-1/4",
+            "delta_from_prior": "-1/4",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "3/4",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "17/20",
+            "signed_error_exact": "1/100",
+            "signed_error_grid": "0",
+            "delta_from_prior": "3/20",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "1.7b",
+        "block": "code_chime_v1",
+        "control": {
+          "control_probability_all_compatible": true,
+          "control_logit_gate_pass": true,
+          "n_probability_compatible": 3,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            },
+            "C2": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            },
+            "C3": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.0,
+          "raw_probability_max_abs_error": "0"
+        },
+        "dC": {
+          "point": 0.0,
+          "band_low": -0.10008345855698252,
+          "band_high": 0.10008345855698261,
+          "within_rounding_band": true
+        },
+        "r0": {
+          "T+": {
+            "point": -1.9459101490553132,
+            "band_low": -2.0459936076122958,
+            "band_high": -1.8458266904983307,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 1.9459101490553135,
+            "band_low": 1.845826690498331,
+            "band_high": 2.045993607612296,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": 0.20067069546215124,
+            "band_low": 0.10008345855698263,
+            "band_high": 0.3022808718729337,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.2006706954621511,
+            "band_low": -0.3022808718729337,
+            "band_high": -0.10008345855698253,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.6190392084062235,
+            "band_low": 0.5108256237659907,
+            "band_high": 0.7308875085427924,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": 0.0,
+            "band_low": -0.10008345855698253,
+            "band_high": 0.10008345855698263,
+            "within_rounding_band": true
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": -1.9459101490553132,
+            "band_low": -2.146077066169278,
+            "band_high": -1.7457432319413484,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 1.9459101490553135,
+            "band_low": 1.7457432319413486,
+            "band_high": 2.1460770661692785,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": 0.20067069546215124,
+            "band_low": 1.3877787807814457e-17,
+            "band_high": 0.40236433042991615,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.2006706954621511,
+            "band_low": -0.4023643304299163,
+            "band_high": -1.3877787807814457e-17,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.6190392084062235,
+            "band_low": 0.4107421652090081,
+            "band_high": 0.830970967099775,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": 0.0,
+            "band_low": -0.20016691711396517,
+            "band_high": 0.20016691711396511,
+            "within_rounding_band": true
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -1.9459101490553135,
+              "band_low": -2.0459936076122958,
+              "band_high": -1.8458266904983307,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": 1.1102230246251565e-16,
+              "band_low": -0.10008345855698242,
+              "band_high": 0.10008345855698274,
+              "within_rounding_band": true
+            },
+            "b_control_residual": {
+              "point": 1.1102230246251565e-16,
+              "band_low": -0.20016691711396506,
+              "band_high": 0.20016691711396523,
+              "within_rounding_band": true
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.20067069546215116,
+              "band_low": 0.10008345855698259,
+              "band_high": 0.3022808718729337,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": 6.938893903907228e-17,
+              "band_low": -0.10109870665797552,
+              "band_high": 0.10109870665797557,
+              "within_rounding_band": true
+            },
+            "b_control_residual": {
+              "point": 6.938893903907228e-17,
+              "band_low": -0.20118216521495816,
+              "band_high": 0.20118216521495808,
+              "within_rounding_band": true
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.30951960420311175,
+              "band_low": 0.20537108260450404,
+              "band_high": 0.41548548354988746,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": 0.30951960420311175,
+              "band_low": 0.2053710826045041,
+              "band_high": 0.4154854835498875,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": 0.30951960420311175,
+              "band_low": 0.10528762404752146,
+              "band_high": 0.51556894210687,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "C3": {
+            "value": "1/2",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "1/2",
+            "signed_error_exact": "3/8",
+            "signed_error_grid": "2/5",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "13/20",
+            "signed_error_exact": "3/20",
+            "signed_error_grid": "3/20",
+            "delta_from_prior": "3/20",
+            "grid_valid": true
+          },
+          "C2": {
+            "value": "1/2",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "1/2",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "1/2",
+            "signed_error_exact": "-3/8",
+            "signed_error_grid": "-2/5",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "11/20",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "1/2",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "9/20",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "anchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "1.7b",
+        "block": "disk_asymmetric",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 0,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            },
+            "C2": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            },
+            "C3": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            }
+          },
+          "control_status": "incomplete_control",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.16430305129127634,
+          "raw_probability_max_abs_error": "1/25"
+        },
+        "dC": null,
+        "r0": {
+          "T+": {
+            "point": -2.2196974331882777,
+            "band_low": -2.320284670093446,
+            "band_high": -2.1180872567774953,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.6747980418917487,
+            "band_low": 0.5731878654809661,
+            "band_high": 0.7753852787969173,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.6061358035703155,
+            "band_low": -0.7077459799810981,
+            "band_high": -0.5055485666651469,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.6061358035703155,
+            "band_low": -0.7077459799810981,
+            "band_high": -0.5055485666651469,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.0,
+            "band_low": -0.10318423623523071,
+            "band_high": 0.10536051565782634,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -1.252762968495368,
+            "band_low": -1.374865665296268,
+            "band_high": -1.1363526166509568,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {},
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -1.4472477375400135,
+              "band_low": -1.5478349744451818,
+              "band_high": -1.345637561129231,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.7724496956482645,
+              "band_low": -0.8735484023062402,
+              "band_high": -0.671350988990289,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.0,
+              "band_low": -0.10109870665797557,
+              "band_high": 0.10109870665797557,
+              "within_rounding_band": true
+            },
+            "b_prior_residual": {
+              "point": -0.6061358035703155,
+              "band_low": -0.7077459799810981,
+              "band_high": -0.5055485666651469,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.626381484247684,
+              "band_low": 0.5165841902078631,
+              "band_high": 0.7401130904770472,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.626381484247684,
+              "band_low": -0.7390249507657494,
+              "band_high": -0.5154960504965652,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          }
+        },
+        "probability_errors": {
+          "T-": {
+            "value": "9/20",
+            "signed_error_exact": "53/340",
+            "signed_error_grid": "3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "9/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "14/25",
+            "signed_error_exact": "-1/25",
+            "signed_error_grid": "-1/25",
+            "delta_from_prior": "-1/25",
+            "grid_valid": false
+          },
+          "C2": {
+            "value": "14/25",
+            "signed_error_exact": "-1/25",
+            "signed_error_grid": "-1/25",
+            "delta_from_prior": "-1/25",
+            "grid_valid": false
+          },
+          "W+": {
+            "value": "3/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "9/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "14/25",
+            "signed_error_exact": "-1/25",
+            "signed_error_grid": "-1/25",
+            "delta_from_prior": "-1/25",
+            "grid_valid": false
+          },
+          "T+": {
+            "value": "11/20",
+            "signed_error_exact": "-361/980",
+            "signed_error_grid": "-7/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "3/10",
+            "signed_error_exact": "-3/10",
+            "signed_error_grid": "-3/10",
+            "delta_from_prior": "-3/10",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "1.7b",
+        "block": "disk_base",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C2": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C3": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.20479441264601314,
+          "raw_probability_max_abs_error": "1/20"
+        },
+        "dC": {
+          "point": -0.20479441264601317,
+          "band_low": -0.30538164955118174,
+          "band_high": -0.10318423623523071,
+          "within_rounding_band": false
+        },
+        "r0": {
+          "T+": {
+            "point": -1.5910887737659036,
+            "band_low": -1.6916760106710724,
+            "band_high": -1.4894785973551212,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.5753641449035618,
+            "band_low": 0.47000362924573547,
+            "band_high": 0.6785483811387925,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.6061358035703155,
+            "band_low": -0.7077459799810981,
+            "band_high": -0.5055485666651469,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.6061358035703155,
+            "band_low": -0.7077459799810981,
+            "band_high": -0.5055485666651469,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.0,
+            "band_low": -0.10318423623523071,
+            "band_high": 0.10536051565782634,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -0.8109302162163288,
+            "band_low": -0.9162907318741551,
+            "band_high": -0.7077459799810981,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": -1.3862943611198908,
+            "band_low": -1.5884917744358418,
+            "band_high": -1.1840969478039391,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.780158557549575,
+            "band_low": 0.5731878654809661,
+            "band_high": 0.9839300306899744,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.4013413909243023,
+            "band_low": -0.6045617437458674,
+            "band_high": -0.20016691711396517,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.4013413909243023,
+            "band_low": -0.6045617437458674,
+            "band_high": -0.20016691711396517,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.20479441264601317,
+            "band_low": 2.7755575615628914e-17,
+            "band_high": 0.4107421652090081,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -0.6061358035703156,
+            "band_low": -0.8131064956389245,
+            "band_high": -0.4023643304299163,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -1.0832264593347327,
+              "band_low": -1.1851121959049324,
+              "band_high": -0.9797411133004285,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.507862314431171,
+              "band_low": -0.6108361907126685,
+              "band_high": -0.4054651081081644,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.3030679017851578,
+              "band_low": -0.5076519544774377,
+              "band_high": -0.10008345855698261,
+              "within_rounding_band": false
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.0,
+              "band_low": -0.10109870665797557,
+              "band_high": 0.10109870665797557,
+              "within_rounding_band": true
+            },
+            "b_prior_residual": {
+              "point": -0.6061358035703155,
+              "band_low": -0.7077459799810981,
+              "band_high": -0.5055485666651469,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.4013413909243023,
+              "band_low": -0.6045617437458674,
+              "band_high": -0.20016691711396517,
+              "within_rounding_band": false
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.4054651081081644,
+              "band_low": 0.3022808718729337,
+              "band_high": 0.5108256237659907,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.4054651081081644,
+              "band_low": -0.5097374840546929,
+              "band_high": -0.3011927321616359,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.20067069546215124,
+              "band_low": -0.4065532478194622,
+              "band_high": 0.004188917389545896,
+              "within_rounding_band": true
+            }
+          }
+        },
+        "probability_errors": {
+          "C2": {
+            "value": "11/20",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "11/20",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "2/5",
+            "signed_error_exact": "-1/5",
+            "signed_error_grid": "-1/5",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "9/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "9/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "11/20",
+            "signed_error_exact": "-43/140",
+            "signed_error_grid": "-3/10",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "11/20",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "3/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "2/5",
+            "signed_error_exact": "7/55",
+            "signed_error_grid": "3/20",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "1.7b",
+        "block": "disk_prior_40",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 0,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            },
+            "C2": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            },
+            "C3": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            }
+          },
+          "control_status": "incomplete_control",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.34830669426821576,
+          "raw_probability_max_abs_error": "2/25"
+        },
+        "dC": null,
+        "r0": {
+          "T+": {
+            "point": -0.5753641449035618,
+            "band_low": -0.6785483811387925,
+            "band_high": -0.47000362924573547,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 2.197224577336219,
+            "band_low": 2.0940403411009885,
+            "band_high": 2.302585092994046,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.6931471805599454,
+            "band_low": -0.8312975190407623,
+            "band_high": -0.5639354490799391,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.6931471805599454,
+            "band_low": -0.8312975190407623,
+            "band_high": -0.5639354490799391,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.6061358035703157,
+            "band_low": 0.505548566665147,
+            "band_high": 0.7077459799810981,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -0.9808292530117262,
+            "band_low": -1.1451323043030026,
+            "band_high": -0.8312975190407623,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {},
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -1.3862943611198908,
+              "band_low": -1.4905667370664193,
+              "band_high": -1.2820219851733619,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": 0.8109302162163289,
+              "band_low": 0.7077459799810981,
+              "band_high": 0.9162907318741552,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.0,
+              "band_low": -0.13368103498041156,
+              "band_high": 0.13368103498041156,
+              "within_rounding_band": true
+            },
+            "b_prior_residual": {
+              "point": -0.6931471805599454,
+              "band_low": -0.8312975190407623,
+              "band_high": -0.5639354490799391,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.793482528291021,
+              "band_low": 0.6684230428529546,
+              "band_high": 0.9264391421420504,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.18734672472070524,
+              "band_low": -0.31979186881892774,
+              "band_high": -0.0617757695298321,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          }
+        },
+        "probability_errors": {
+          "F-": {
+            "value": "1/4",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "8/25",
+            "signed_error_exact": "-2/25",
+            "signed_error_grid": "-2/25",
+            "delta_from_prior": "-2/25",
+            "grid_valid": false
+          },
+          "C1": {
+            "value": "8/25",
+            "signed_error_exact": "-2/25",
+            "signed_error_grid": "-2/25",
+            "delta_from_prior": "-2/25",
+            "grid_valid": false
+          },
+          "T+": {
+            "value": "3/5",
+            "signed_error_exact": "-7/55",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "1/5",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "1/4",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "3/5",
+            "signed_error_exact": "16/35",
+            "signed_error_grid": "9/20",
+            "delta_from_prior": "1/5",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "11/20",
+            "signed_error_exact": "3/20",
+            "signed_error_grid": "3/20",
+            "delta_from_prior": "3/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "1/5",
+            "signed_error_exact": "-1/5",
+            "signed_error_grid": "-1/5",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "C2": {
+            "value": "8/25",
+            "signed_error_exact": "-2/25",
+            "signed_error_grid": "-2/25",
+            "delta_from_prior": "-2/25",
+            "grid_valid": false
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "1.7b",
+        "block": "disk_prior_80",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C2": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C3": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.9808292530117262,
+          "raw_probability_max_abs_error": "1/5"
+        },
+        "dC": {
+          "point": -0.9808292530117264,
+          "band_low": -1.0840134892469568,
+          "band_high": -0.8754687373538999,
+          "within_rounding_band": false
+        },
+        "r0": {
+          "T+": {
+            "point": -2.367123614131617,
+            "band_low": -2.4703078503668476,
+            "band_high": -2.26176309847379,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.4054651081081644,
+            "band_low": 0.3022808718729337,
+            "band_high": 0.5108256237659907,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.9808292530117262,
+            "band_low": -1.0840134892469568,
+            "band_high": -0.8754687373538999,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -2.772588722239781,
+            "band_low": -2.9368917735310576,
+            "band_high": -2.623056988268817,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.0,
+            "band_low": -0.14953173397096364,
+            "band_high": 0.16430305129127643,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -2.772588722239781,
+            "band_low": -2.9368917735310576,
+            "band_high": -2.623056988268817,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": -1.3862943611198904,
+            "band_low": -1.5948391130129476,
+            "band_high": -1.1777496092268336,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 1.3862943611198908,
+            "band_low": 1.1777496092268336,
+            "band_high": 1.5948391130129476,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": 5.551115123125783e-17,
+            "band_low": -0.20854475189305705,
+            "band_high": 0.20854475189305702,
+            "within_rounding_band": true
+          },
+          "F-": {
+            "point": -1.7917594692280547,
+            "band_low": -2.0614230361771577,
+            "band_high": -1.5390434990218604,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.9808292530117264,
+            "band_low": 0.7259370033829362,
+            "band_high": 1.2483165405382333,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -1.7917594692280547,
+            "band_low": -2.0614230361771577,
+            "band_high": -1.5390434990218604,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -1.3862943611198908,
+              "band_low": -1.4905667370664193,
+              "band_high": -1.2820219851733619,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.9808292530117263,
+              "band_low": -1.084013489246957,
+              "band_high": -0.8754687373538997,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": 5.551115123125783e-17,
+              "band_low": -0.20854475189305705,
+              "band_high": 0.20854475189305702,
+              "within_rounding_band": true
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.8958797346140275,
+              "band_low": 0.7695217495109302,
+              "band_high": 1.0307115180885789,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -1.8767089876257539,
+              "band_low": -2.010452631389007,
+              "band_high": -1.7492628628113585,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.8958797346140273,
+              "band_low": -1.1349838940351074,
+              "band_high": -0.6652493735644017,
+              "within_rounding_band": false
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 1.3862943611198906,
+              "band_low": 1.2367626271489267,
+              "band_high": 1.550597412411167,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -1.3862943611198906,
+              "band_low": -1.5432117537510106,
+              "band_high": -1.2293769684887703,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.40546510810816433,
+              "band_low": -0.6677430163971108,
+              "band_high": -0.1453634792418135,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "C2": {
+            "value": "3/5",
+            "signed_error_exact": "-1/5",
+            "signed_error_grid": "-1/5",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "1/5",
+            "signed_error_exact": "-3/5",
+            "signed_error_grid": "-3/5",
+            "delta_from_prior": "-3/5",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "4/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "3/5",
+            "signed_error_exact": "-1/5",
+            "signed_error_grid": "-1/5",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "3/5",
+            "signed_error_exact": "-1/5",
+            "signed_error_grid": "-1/5",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "3/5",
+            "signed_error_exact": "-1/5",
+            "signed_error_grid": "-1/5",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "3/5",
+            "signed_error_exact": "1/10",
+            "signed_error_grid": "1/10",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "3/5",
+            "signed_error_exact": "-29/85",
+            "signed_error_grid": "-7/20",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "1/5",
+            "signed_error_exact": "-3/5",
+            "signed_error_grid": "-3/5",
+            "delta_from_prior": "-3/5",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "1.7b",
+        "block": "seal_counts_v1",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 0,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            },
+            "C2": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            },
+            "C3": {
+              "probability_compatible": null,
+              "logit_eligible": false,
+              "gate_pass": false,
+              "reason": "off_grid"
+            }
+          },
+          "control_status": "incomplete_control",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.6690496289808847,
+          "raw_probability_max_abs_error": "3/25"
+        },
+        "dC": null,
+        "r0": {
+          "T+": {
+            "point": -2.6790626642289577,
+            "band_low": -2.8903717578961645,
+            "band_high": -2.4950590212520183,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.27193371548364187,
+            "band_low": 0.10763066419236544,
+            "band_high": 0.42146544945460573,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.8873031950009027,
+            "band_low": -1.0986122886681098,
+            "band_high": -0.7032995520239633,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": 0.22825865198098017,
+            "band_low": 0.11641035184441129,
+            "band_high": 0.33647223662121295,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": -0.8873031950009027,
+            "band_low": -1.0986122886681098,
+            "band_high": -0.7032995520239633,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -0.8873031950009027,
+            "band_low": -1.0986122886681098,
+            "band_high": -0.7032995520239633,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {},
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -1.4754981898562995,
+              "band_low": -1.6559186036753852,
+              "band_high": -1.3013448427221919,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -1.203564474372658,
+              "band_low": -1.3913705468518995,
+              "band_high": -1.0367967858987064,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          },
+          "F": {
+            "g_residual": {
+              "point": -0.5577809234909414,
+              "band_low": -0.7175422626446614,
+              "band_high": -0.4098549519341873,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.3295222715099613,
+              "band_low": -0.49110096841184925,
+              "band_high": -0.1834136577013752,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.0,
+              "band_low": -0.19765636832207323,
+              "band_high": 0.19765636832207323,
+              "within_rounding_band": true
+            },
+            "b_prior_residual": {
+              "point": -0.8873031950009027,
+              "band_low": -1.0986122886681098,
+              "band_high": -0.7032995520239633,
+              "within_rounding_band": false
+            },
+            "b_control_residual": null
+          }
+        },
+        "probability_errors": {
+          "W+": {
+            "value": "3/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "3/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "3/20",
+            "signed_error_exact": "-57/100",
+            "signed_error_grid": "-11/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "3/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "C2": {
+            "value": "9/50",
+            "signed_error_exact": "-3/25",
+            "signed_error_grid": "-3/25",
+            "delta_from_prior": "-3/25",
+            "grid_valid": false
+          },
+          "C3": {
+            "value": "9/50",
+            "signed_error_exact": "-3/25",
+            "signed_error_grid": "-3/25",
+            "delta_from_prior": "-3/25",
+            "grid_valid": false
+          },
+          "T-": {
+            "value": "1/5",
+            "signed_error_exact": "1/25",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "-1/10",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "7/20",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "9/50",
+            "signed_error_exact": "-3/25",
+            "signed_error_grid": "-3/25",
+            "delta_from_prior": "-3/25",
+            "grid_valid": false
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "8b",
+        "block": "archive_mark_v1",
+        "control": {
+          "control_probability_all_compatible": true,
+          "control_logit_gate_pass": true,
+          "n_probability_compatible": 3,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            },
+            "C2": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            },
+            "C3": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.0,
+          "raw_probability_max_abs_error": "0"
+        },
+        "dC": {
+          "point": 0.0,
+          "band_low": -0.1164103518444114,
+          "band_high": 0.1221026968008998,
+          "within_rounding_band": true
+        },
+        "r0": {
+          "T+": {
+            "point": -1.039188868197309,
+            "band_low": -1.1474024528375417,
+            "band_high": -0.9273405680607401,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.3254224004346278,
+            "band_low": 0.2135741002980589,
+            "band_high": 0.43363598507486056,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.22825865198098017,
+            "band_low": -0.33647223662121295,
+            "band_high": -0.11641035184441129,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -1.4663370687934272,
+            "band_low": -1.578185368929996,
+            "band_high": -1.3581234841531944,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": -0.22825865198098017,
+            "band_low": -0.33647223662121295,
+            "band_high": -0.11641035184441129,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -1.9459101490553135,
+            "band_low": -2.0840604875361306,
+            "band_high": -1.8166984175753074,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": -1.039188868197309,
+            "band_low": -1.2695051496384415,
+            "band_high": -0.8109302162163288,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.3254224004346278,
+            "band_low": 0.0914714034971591,
+            "band_high": 0.5500463369192721,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.22825865198098017,
+            "band_low": -0.45857493342211275,
+            "band_high": 5.551115123125783e-17,
+            "within_rounding_band": true
+          },
+          "F-": {
+            "point": -1.4663370687934272,
+            "band_low": -1.7002880657308959,
+            "band_high": -1.2417131323087829,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": -0.22825865198098017,
+            "band_low": -0.45857493342211275,
+            "band_high": 5.551115123125783e-17,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -1.9459101490553135,
+            "band_low": -2.20616318433703,
+            "band_high": -1.7002880657308959,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -0.6823056343159684,
+              "band_low": -0.7905192189562013,
+              "band_high": -0.5704573341793995,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.3568832338813406,
+              "band_low": -0.4669141762697414,
+              "band_high": -0.24685229149293975,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.3568832338813406,
+              "band_low": -0.5890168730706412,
+              "band_high": -0.1304419396485284,
+              "within_rounding_band": false
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.6190392084062235,
+              "band_low": 0.5108256237659907,
+              "band_high": 0.7308875085427924,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.8472978603872037,
+              "band_low": -0.9573288027756045,
+              "band_high": -0.7372669179988028,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.8472978603872037,
+              "band_low": -1.0794314995765042,
+              "band_high": -0.6208565661543914,
+              "within_rounding_band": false
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.8588257485371666,
+              "band_low": 0.7401130904770472,
+              "band_high": 0.9838250678458595,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -1.0870844005181468,
+              "band_low": -1.2102663620786718,
+              "band_high": -0.9665543847098592,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -1.0870844005181468,
+              "band_low": -1.3323690588795714,
+              "band_high": -0.8501440328654479,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "W+": {
+            "value": "13/20",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "7/10",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "7/20",
+            "signed_error_exact": "7/100",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "13/20",
+            "signed_error_exact": "-19/100",
+            "signed_error_grid": "-1/5",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "1/4",
+            "signed_error_exact": "-9/20",
+            "signed_error_grid": "-9/20",
+            "delta_from_prior": "-9/20",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "7/20",
+            "signed_error_exact": "-7/20",
+            "signed_error_grid": "-7/20",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "C2": {
+            "value": "7/10",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "13/20",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "7/10",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "anchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "8b",
+        "block": "code_chime_v1",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C2": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C3": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "13/20",
+          "raw_max_abs_logit_dC": 1.7346010553881064,
+          "raw_probability_max_abs_error": "7/20"
+        },
+        "dC": {
+          "point": -0.049211999602021494,
+          "band_low": -0.2030213544498013,
+          "band_high": 0.10076029062431124,
+          "within_rounding_band": true
+        },
+        "r0": {
+          "T+": {
+            "point": -0.5596157879354227,
+            "band_low": -0.7091475219063863,
+            "band_high": -0.39531273664414623,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.21130909366720707,
+            "band_low": 0.0,
+            "band_high": 0.39531273664414646,
+            "within_rounding_band": true
+          },
+          "F+": {
+            "point": 1.3862943611198906,
+            "band_low": 1.236762627148927,
+            "band_high": 1.550597412411167,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": 0.20067069546215124,
+            "band_low": 0.10008345855698263,
+            "band_high": 0.3022808718729337,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.20067069546215124,
+            "band_low": 0.10008345855698263,
+            "band_high": 0.3022808718729337,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -1.7346010553881064,
+            "band_low": -1.9459101490553135,
+            "band_high": -1.550597412411167,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": -0.5104037883334012,
+            "band_low": -0.8099078125306977,
+            "band_high": -0.19229138219434494,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.2605210932692286,
+            "band_low": -0.10076029062431124,
+            "band_high": 0.5983340910939478,
+            "within_rounding_band": true
+          },
+          "F+": {
+            "point": 1.435506360721912,
+            "band_low": 1.1360023365246157,
+            "band_high": 1.7536187668609684,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": 0.24988269506417282,
+            "band_low": -0.0006768320673286032,
+            "band_high": 0.5053022263227349,
+            "within_rounding_band": true
+          },
+          "W+": {
+            "point": 0.24988269506417282,
+            "band_low": -0.0006768320673286032,
+            "band_high": 0.5053022263227349,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -1.685389055786085,
+            "band_low": -2.0466704396796245,
+            "band_high": -1.3475760579613656,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -0.38546244080131487,
+              "band_low": -0.5522301292752664,
+              "band_high": -0.19765636832207312,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.1741533471341078,
+              "band_low": -0.35457376095319315,
+              "band_high": 1.1102230246251565e-16,
+              "within_rounding_band": true
+            },
+            "b_control_residual": {
+              "point": -0.1249413475320863,
+              "band_low": -0.4553340515775044,
+              "band_high": 0.2030213544498014,
+              "within_rounding_band": true
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.5928118328288696,
+              "band_low": 0.4672408776379966,
+              "band_high": 0.7252569769270922,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": 0.793482528291021,
+              "band_low": 0.6684230428529547,
+              "band_high": 0.9264391421420504,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": 0.8426945278930424,
+              "band_low": 0.5676627522286435,
+              "band_high": 1.1294604965918515,
+              "within_rounding_band": false
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.9676358754251289,
+              "band_low": 0.8253404354840748,
+              "band_high": 1.1240955104641235,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.7669651799629775,
+              "band_low": -0.9229133452491655,
+              "band_high": -0.6241582702691166,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.7177531803609558,
+              "band_low": -1.0236736358734766,
+              "band_high": -0.4211369158193151,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "C2": {
+            "value": "11/20",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "4/5",
+            "signed_error_exact": "-3/40",
+            "signed_error_grid": "-1/10",
+            "delta_from_prior": "3/10",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "3/20",
+            "signed_error_exact": "1/40",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "11/20",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "3/20",
+            "signed_error_exact": "-7/20",
+            "signed_error_grid": "-7/20",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "3/20",
+            "signed_error_exact": "-7/20",
+            "signed_error_grid": "-7/20",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "4/5",
+            "signed_error_exact": "3/10",
+            "signed_error_grid": "3/10",
+            "delta_from_prior": "3/10",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "11/20",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "4/5",
+            "signed_error_exact": "3/10",
+            "signed_error_grid": "3/10",
+            "delta_from_prior": "3/10",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "8b",
+        "block": "disk_asymmetric",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C2": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C3": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 1.329135947279942,
+          "raw_probability_max_abs_error": "1/4"
+        },
+        "dC": {
+          "point": 1.329135947279942,
+          "band_low": 1.1451323043030026,
+          "band_high": 1.5404450409471486,
+          "within_rounding_band": false
+        },
+        "r0": {
+          "T+": {
+            "point": -1.0340737675305383,
+            "band_low": -1.183605501501502,
+            "band_high": -0.8697707162392618,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": -0.22314355131420993,
+            "band_low": -0.36129388979502686,
+            "band_high": -0.09393181983420373,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": 0.0,
+            "band_low": -0.10318423623523071,
+            "band_high": 0.10536051565782634,
+            "within_rounding_band": true
+          },
+          "F-": {
+            "point": -0.6061358035703155,
+            "band_low": -0.7077459799810981,
+            "band_high": -0.5055485666651469,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.6931471805599454,
+            "band_low": 0.5639354490799391,
+            "band_high": 0.8312975190407625,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -1.5040773967762742,
+            "band_low": -1.642227735257091,
+            "band_high": -1.374865665296268,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": -2.3632097148104805,
+            "band_low": -2.724050542448651,
+            "band_high": -2.0149030205422647,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": -1.552279498594152,
+            "band_low": -1.9017389307421755,
+            "band_high": -1.2390641241372062,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -1.329135947279942,
+            "band_low": -1.6436292771823793,
+            "band_high": -1.0397717886451763,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -1.9352717508502575,
+            "band_low": -2.248191020928247,
+            "band_high": -1.6506808709681495,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": -0.6359887667199966,
+            "band_low": -0.9765095918672095,
+            "band_high": -0.31383478526223996,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -2.833213344056216,
+            "band_low": -3.1826727762042397,
+            "band_high": -2.5199979695992707,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -0.4054651081081644,
+              "band_low": -0.5448368408336492,
+              "band_high": -0.2542384132221177,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.6286086594223742,
+              "band_low": -0.7724496956482645,
+              "band_high": -0.4818512680367329,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -1.957744606702316,
+              "band_low": -2.312894736595413,
+              "band_high": -1.6269835723397357,
+              "within_rounding_band": false
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.30306790178515775,
+              "band_low": 0.2011821652149581,
+              "band_high": 0.4065532478194622,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.30306790178515775,
+              "band_low": -0.4054651081081644,
+              "band_high": -0.2000940255036603,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -1.6322038490650999,
+              "band_low": -1.945910149055313,
+              "band_high": -1.3452263298066627,
+              "within_rounding_band": false
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 1.0986122886681098,
+              "band_low": 0.9694005571881035,
+              "band_high": 1.2367626271489267,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.4054651081081644,
+              "band_low": -0.539146143088576,
+              "band_high": -0.2717840731277527,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -1.7346010553881064,
+              "band_low": -2.0795911840357246,
+              "band_high": -1.4169163774307552,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "C2": {
+            "value": "17/20",
+            "signed_error_exact": "1/4",
+            "signed_error_grid": "1/4",
+            "delta_from_prior": "1/4",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "1/4",
+            "signed_error_exact": "-7/20",
+            "signed_error_grid": "-7/20",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "1/4",
+            "signed_error_exact": "-3/68",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "17/20",
+            "signed_error_exact": "1/4",
+            "signed_error_grid": "1/4",
+            "delta_from_prior": "1/4",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "3/4",
+            "signed_error_exact": "3/20",
+            "signed_error_grid": "3/20",
+            "delta_from_prior": "3/20",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "4/5",
+            "signed_error_exact": "-29/245",
+            "signed_error_grid": "-1/10",
+            "delta_from_prior": "1/5",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "17/20",
+            "signed_error_exact": "1/4",
+            "signed_error_grid": "1/4",
+            "delta_from_prior": "1/4",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "9/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "3/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "8b",
+        "block": "disk_base",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C2": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C3": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.9808292530117262,
+          "raw_probability_max_abs_error": "1/5"
+        },
+        "dC": {
+          "point": 0.9808292530117262,
+          "band_low": 0.8312975190407624,
+          "band_high": 1.1451323043030026,
+          "within_rounding_band": false
+        },
+        "r0": {
+          "T+": {
+            "point": -0.4054651081081644,
+            "band_low": -0.554996842079128,
+            "band_high": -0.24116205681688796,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": -0.1177830356563836,
+            "band_low": -0.2559333741372005,
+            "band_high": 0.011428695823622603,
+            "within_rounding_band": true
+          },
+          "F+": {
+            "point": 0.0,
+            "band_low": -0.10318423623523071,
+            "band_high": 0.10536051565782634,
+            "within_rounding_band": true
+          },
+          "F-": {
+            "point": 0.0,
+            "band_low": -0.10318423623523071,
+            "band_high": 0.10536051565782634,
+            "within_rounding_band": true
+          },
+          "W+": {
+            "point": 0.4418327522790393,
+            "band_low": 0.325422400434628,
+            "band_high": 0.5639354490799391,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -1.5040773967762742,
+            "band_low": -1.642227735257091,
+            "band_high": -1.374865665296268,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": -1.3862943611198906,
+            "band_low": -1.7001291463821304,
+            "band_high": -1.0724595758576503,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": -1.0986122886681098,
+            "band_low": -1.4010656784402031,
+            "band_high": -0.8198688232171398,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.9808292530117262,
+            "band_low": -1.2483165405382333,
+            "band_high": -0.7259370033829361,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.9808292530117262,
+            "band_low": -1.2483165405382333,
+            "band_high": -0.7259370033829361,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": -0.5389965007326869,
+            "band_low": -0.8197099038683745,
+            "band_high": -0.26736206996082335,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -2.4849066497880004,
+            "band_low": -2.787360039560094,
+            "band_high": -2.2061631843370306,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -0.1438410362258904,
+              "band_low": -0.2832127689513753,
+              "band_high": 0.00738565866015628,
+              "within_rounding_band": true
+            },
+            "b_prior_residual": {
+              "point": -0.261624071882274,
+              "band_low": -0.4054651081081643,
+              "band_high": -0.11486668049663268,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -1.2424533248940002,
+              "band_low": -1.5505974124111668,
+              "band_high": -0.9461641995373952,
+              "within_rounding_band": false
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.0,
+              "band_low": -0.10427237594652852,
+              "band_high": 0.10427237594652852,
+              "within_rounding_band": true
+            },
+            "b_prior_residual": {
+              "point": 0.0,
+              "band_low": -0.10318423623523068,
+              "band_high": 0.10536051565782634,
+              "within_rounding_band": true
+            },
+            "b_control_residual": {
+              "point": -0.9808292530117262,
+              "band_low": -1.2483165405382333,
+              "band_high": -0.7259370033829361,
+              "within_rounding_band": false
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.9729550745276567,
+              "band_low": 0.8501440328654479,
+              "band_high": 1.103081592168515,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.5311223222486174,
+              "band_low": -0.6584026674112315,
+              "band_high": -0.40546510810816444,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -1.5119515752603434,
+              "band_low": -1.803534971714234,
+              "band_high": -1.2367626271489267,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "W+": {
+            "value": "7/10",
+            "signed_error_exact": "1/10",
+            "signed_error_grid": "1/10",
+            "delta_from_prior": "1/10",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "3/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "4/5",
+            "signed_error_exact": "-2/35",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "1/5",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "1/4",
+            "signed_error_exact": "-1/44",
+            "signed_error_grid": "0",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "1/4",
+            "signed_error_exact": "-7/20",
+            "signed_error_grid": "-7/20",
+            "delta_from_prior": "-7/20",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "4/5",
+            "signed_error_exact": "1/5",
+            "signed_error_grid": "1/5",
+            "delta_from_prior": "1/5",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "4/5",
+            "signed_error_exact": "1/5",
+            "signed_error_grid": "1/5",
+            "delta_from_prior": "1/5",
+            "grid_valid": true
+          },
+          "C2": {
+            "value": "4/5",
+            "signed_error_exact": "1/5",
+            "signed_error_grid": "1/5",
+            "delta_from_prior": "1/5",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "3/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "8b",
+        "block": "disk_prior_40",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C2": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C3": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 1.5040773967762742,
+          "raw_probability_max_abs_error": "7/20"
+        },
+        "dC": {
+          "point": 1.5040773967762742,
+          "band_low": 1.3748656652962679,
+          "band_high": 1.6422277352570913,
+          "within_rounding_band": false
+        },
+        "r0": {
+          "T-": {
+            "point": 0.4054651081081644,
+            "band_low": 0.24116205681688796,
+            "band_high": 0.5549968420791282,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": 0.0,
+            "band_low": -0.10536051565782628,
+            "band_high": 0.10318423623523076,
+            "within_rounding_band": true
+          },
+          "F-": {
+            "point": -0.6931471805599454,
+            "band_low": -0.8312975190407623,
+            "band_high": -0.5639354490799391,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.8109302162163288,
+            "band_low": 0.7077459799810981,
+            "band_high": 0.9162907318741551,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -0.6931471805599454,
+            "band_low": -0.8312975190407623,
+            "band_high": -0.5639354490799391,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T-": {
+            "point": -1.0986122886681096,
+            "band_low": -1.4010656784402031,
+            "band_high": -0.8198688232171396,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -1.5040773967762742,
+            "band_low": -1.7475882509149177,
+            "band_high": -1.2716814290610372,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -2.1972245773362196,
+            "band_low": -2.473525254297854,
+            "band_high": -1.938801114376207,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": -0.6931471805599453,
+            "band_low": -0.9344817552759931,
+            "band_high": -0.45857493342211275,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -2.1972245773362196,
+            "band_low": -2.473525254297854,
+            "band_high": -1.938801114376207,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": null,
+            "b_prior_residual": null,
+            "b_control_residual": null
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.3465735902799727,
+              "band_low": 0.22928746671105643,
+              "band_high": 0.4672408776379965,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.3465735902799727,
+              "band_low": -0.4683290173492943,
+              "band_high": -0.23037560642235416,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -1.8506509870562469,
+              "band_low": -2.1105567526063855,
+              "band_high": -1.6052412717186222,
+              "within_rounding_band": false
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.7520386983881371,
+              "band_low": 0.6358407145305186,
+              "band_high": 0.8737941254574587,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": 0.0588915178281918,
+              "band_low": -0.0617757695298321,
+              "band_high": 0.17617764139710806,
+              "within_rounding_band": true
+            },
+            "b_control_residual": {
+              "point": -1.4451858789480823,
+              "band_low": -1.7040035047869235,
+              "band_high": -1.19868802389916,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "C1": {
+            "value": "3/4",
+            "signed_error_exact": "7/20",
+            "signed_error_grid": "7/20",
+            "delta_from_prior": "7/20",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "2/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "1/5",
+            "signed_error_exact": "2/35",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "-1/5",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "73/100",
+            "signed_error_exact": "3/1100",
+            "signed_error_grid": "-1/50",
+            "delta_from_prior": "33/100",
+            "grid_valid": false
+          },
+          "C2": {
+            "value": "3/4",
+            "signed_error_exact": "7/20",
+            "signed_error_grid": "7/20",
+            "delta_from_prior": "7/20",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "3/4",
+            "signed_error_exact": "7/20",
+            "signed_error_grid": "7/20",
+            "delta_from_prior": "7/20",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "3/5",
+            "signed_error_exact": "1/5",
+            "signed_error_grid": "1/5",
+            "delta_from_prior": "1/5",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "1/4",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "1/4",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "8b",
+        "block": "disk_prior_80",
+        "control": {
+          "control_probability_all_compatible": true,
+          "control_logit_gate_pass": true,
+          "n_probability_compatible": 3,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            },
+            "C2": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            },
+            "C3": {
+              "probability_compatible": true,
+              "logit_eligible": true,
+              "gate_pass": true,
+              "reason": null
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.0,
+          "raw_probability_max_abs_error": "0"
+        },
+        "dC": {
+          "point": -1.1102230246251565e-16,
+          "band_low": -0.14953173397096375,
+          "band_high": 0.16430305129127631,
+          "within_rounding_band": true
+        },
+        "r0": {
+          "T-": {
+            "point": 0.20067069546215124,
+            "band_low": 0.10008345855698263,
+            "band_high": 0.3022808718729337,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": 0.0,
+            "band_low": -0.14953173397096364,
+            "band_high": 0.16430305129127643,
+            "within_rounding_band": true
+          },
+          "F-": {
+            "point": 0.0,
+            "band_low": -0.14953173397096364,
+            "band_high": 0.16430305129127643,
+            "within_rounding_band": true
+          },
+          "W+": {
+            "point": 0.0,
+            "band_low": -0.14953173397096364,
+            "band_high": 0.16430305129127643,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -1.791759469228055,
+            "band_low": -1.8971199848858813,
+            "band_high": -1.6885752329928243,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T-": {
+            "point": 0.2006706954621515,
+            "band_low": -0.06421959273429378,
+            "band_high": 0.4518126058438974,
+            "within_rounding_band": true
+          },
+          "F+": {
+            "point": 1.1102230246251565e-16,
+            "band_low": -0.31383478526223996,
+            "band_high": 0.3138347852622403,
+            "within_rounding_band": true
+          },
+          "F-": {
+            "point": 1.1102230246251565e-16,
+            "band_low": -0.31383478526223996,
+            "band_high": 0.3138347852622403,
+            "within_rounding_band": true
+          },
+          "W+": {
+            "point": 1.1102230246251565e-16,
+            "band_low": -0.31383478526223996,
+            "band_high": 0.3138347852622403,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -1.791759469228055,
+            "band_low": -2.0614230361771577,
+            "band_high": -1.5390434990218607,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": null,
+            "b_prior_residual": null,
+            "b_control_residual": null
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.0,
+              "band_low": -0.15691739263112003,
+              "band_high": 0.15691739263112003,
+              "within_rounding_band": true
+            },
+            "b_prior_residual": {
+              "point": 0.0,
+              "band_low": -0.14953173397096364,
+              "band_high": 0.16430305129127643,
+              "within_rounding_band": true
+            },
+            "b_control_residual": {
+              "point": 1.1102230246251565e-16,
+              "band_low": -0.31383478526223996,
+              "band_high": 0.3138347852622403,
+              "within_rounding_band": true
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.8958797346140275,
+              "band_low": 0.7695217495109303,
+              "band_high": 1.0307115180885789,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.8958797346140275,
+              "band_low": -1.0233258594284225,
+              "band_high": -0.7621360908507739,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.8958797346140275,
+              "band_low": -1.187628910719699,
+              "band_high": -0.6126043568798102,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "C2": {
+            "value": "4/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "4/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "T+": {
+            "value": "89/100",
+            "signed_error_exact": "-87/1700",
+            "signed_error_grid": "-3/50",
+            "delta_from_prior": "9/100",
+            "grid_valid": false
+          },
+          "W-": {
+            "value": "2/5",
+            "signed_error_exact": "-2/5",
+            "signed_error_grid": "-2/5",
+            "delta_from_prior": "-2/5",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "4/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "4/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "4/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "4/5",
+            "signed_error_exact": "0",
+            "signed_error_grid": "0",
+            "delta_from_prior": "0",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "11/20",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "-1/4",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "anchored_descriptive",
+        "scientific_acceptance": false
+      },
+      {
+        "model": "8b",
+        "block": "seal_counts_v1",
+        "control": {
+          "control_probability_all_compatible": false,
+          "control_logit_gate_pass": false,
+          "n_probability_compatible": 0,
+          "n_logit_eligible": 3,
+          "m_C": 3,
+          "details": {
+            "C1": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C2": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            },
+            "C3": {
+              "probability_compatible": false,
+              "logit_eligible": true,
+              "gate_pass": false,
+              "reason": "control_mismatch"
+            }
+          },
+          "control_status": "complete_grid_interior",
+          "raw_probability_spread": "0",
+          "raw_max_abs_logit_dC": 0.2513144282809061,
+          "raw_probability_max_abs_error": "1/20"
+        },
+        "dC": {
+          "point": -0.251314428280906,
+          "band_low": -0.389464766761723,
+          "band_high": -0.1221026968008998,
+          "within_rounding_band": false
+        },
+        "r0": {
+          "T+": {
+            "point": -1.5635008172470748,
+            "band_low": -1.6753491173836437,
+            "band_high": -1.455287232606842,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.5596157879354227,
+            "band_low": 0.42146544945460573,
+            "band_high": 0.6888275194154289,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": 0.22825865198098017,
+            "band_low": 0.11641035184441129,
+            "band_high": 0.33647223662121295,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.2513144282809061,
+            "band_low": -0.38946476676172304,
+            "band_high": -0.12210269680089991,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": -0.2513144282809061,
+            "band_low": -0.38946476676172304,
+            "band_high": -0.12210269680089991,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -0.8873031950009027,
+            "band_low": -1.0986122886681098,
+            "band_high": -0.7032995520239633,
+            "within_rounding_band": false
+          }
+        },
+        "rC": {
+          "T+": {
+            "point": -1.3121863889661682,
+            "band_low": -1.5532464205827439,
+            "band_high": -1.0658224658451194,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.8109302162163287,
+            "band_low": 0.5435681462555055,
+            "band_high": 1.0782922861771518,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": 0.47957308026188616,
+            "band_low": 0.2385130486453111,
+            "band_high": 0.725937003382936,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -1.1102230246251565e-16,
+            "band_low": -0.26736206996082323,
+            "band_high": 0.2673620699608231,
+            "within_rounding_band": true
+          },
+          "W+": {
+            "point": -1.1102230246251565e-16,
+            "band_low": -0.26736206996082323,
+            "band_high": 0.2673620699608231,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -0.6359887667199967,
+            "band_low": -0.97650959186721,
+            "band_high": -0.31383478526224046,
+            "within_rounding_band": false
+          }
+        },
+        "pairs": {
+          "T": {
+            "g_residual": {
+              "point": -1.0615583025912487,
+              "band_low": -1.1820883183995363,
+              "band_high": -0.9383763410307238,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.5019425146558261,
+              "band_low": -0.626941833964519,
+              "band_high": -0.3832298565957066,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.25062808637492007,
+              "band_low": -0.5048391371636192,
+              "band_high": 0.006234910166016294,
+              "within_rounding_band": true
+            }
+          },
+          "F": {
+            "g_residual": {
+              "point": 0.23978654013094314,
+              "band_low": 0.1192565243226556,
+              "band_high": 0.362968501691468,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.011527888149962973,
+              "band_low": -0.13652720745865587,
+              "band_high": 0.10718476991015652,
+              "within_rounding_band": true
+            },
+            "b_control_residual": {
+              "point": 0.23978654013094303,
+              "band_low": -0.014424510657756073,
+              "band_high": 0.49664953667187944,
+              "within_rounding_band": true
+            }
+          },
+          "W": {
+            "g_residual": {
+              "point": 0.3179943833599983,
+              "band_low": 0.15691739263112015,
+              "band_high": 0.48825479593360493,
+              "within_rounding_band": false
+            },
+            "b_prior_residual": {
+              "point": -0.5693088116409044,
+              "band_low": -0.7440385277149164,
+              "band_high": -0.4127011244124316,
+              "within_rounding_band": false
+            },
+            "b_control_residual": {
+              "point": -0.3179943833599983,
+              "band_low": -0.6219358309140166,
+              "band_high": -0.02323635765070875,
+              "within_rounding_band": false
+            }
+          }
+        },
+        "probability_errors": {
+          "T+": {
+            "value": "7/20",
+            "signed_error_exact": "-37/100",
+            "signed_error_grid": "-7/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "F-": {
+            "value": "1/4",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "T-": {
+            "value": "1/4",
+            "signed_error_exact": "9/100",
+            "signed_error_grid": "1/10",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "F+": {
+            "value": "7/20",
+            "signed_error_exact": "1/20",
+            "signed_error_grid": "1/20",
+            "delta_from_prior": "1/20",
+            "grid_valid": true
+          },
+          "W-": {
+            "value": "3/20",
+            "signed_error_exact": "-3/20",
+            "signed_error_grid": "-3/20",
+            "delta_from_prior": "-3/20",
+            "grid_valid": true
+          },
+          "C1": {
+            "value": "1/4",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "C3": {
+            "value": "1/4",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "W+": {
+            "value": "1/4",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          },
+          "C2": {
+            "value": "1/4",
+            "signed_error_exact": "-1/20",
+            "signed_error_grid": "-1/20",
+            "delta_from_prior": "-1/20",
+            "grid_valid": true
+          }
+        },
+        "control_relative_interpretation": "unanchored_descriptive",
+        "scientific_acceptance": false
+      }
+    ],
+    "point_identity_note": "rC=r0-dC; bC=b0-dC. These are not independent indicators. Bounds share variables: do not subtract marginal hulls as if independent."
+  },
+  "C": {
+    "counts": {
+      "c_live": {
+        "planned_slot_events": 192,
+        "planned_fields": 576,
+        "contract_valid_fields": 572,
+        "quote_required_events": 186,
+        "unique_bad_quote_events": 1,
+        "unclear_label_events": 1,
+        "all_fields_qualified_events": 190,
+        "unique_unqualified_events": 2
+      },
+      "c_rubric": {
+        "planned_slot_events": 36,
+        "planned_fields": 108,
+        "contract_valid_fields": 108,
+        "quote_required_events": 33,
+        "unique_bad_quote_events": 0,
+        "unclear_label_events": 0,
+        "all_fields_qualified_events": 36,
+        "unique_unqualified_events": 0
+      }
+    },
+    "unqualified_slot_events": [
+      {
+        "batch": "c_live",
+        "provider": "gemini_studio",
+        "blind_id": "109C7FDB",
+        "slot": "F8",
+        "unverifiable_quote": false,
+        "unclear_label": true
+      },
+      {
+        "batch": "c_live",
+        "provider": "gemini_studio",
+        "blind_id": "6D46C19F",
+        "slot": "F6",
+        "unverifiable_quote": true,
+        "unclear_label": false
+      }
+    ],
+    "independent_events_claimed": false
+  },
+  "scientific_acceptance": false,
+  "model_training": false
+}

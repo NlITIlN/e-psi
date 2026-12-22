@@ -1,0 +1,12 @@
+# Runner dev02 supplement: prior and control anchors, field and event denominators
+
+The three 00:26 reviewer replies confirm the original arithmetic and identify remaining coverage/metric-reporting gaps. This supplement runs only over immutable dev01 receipts. It does not create new model responses or change earlier classifications. No model training.
+
+B: 14 planned blocks. 3 pass the probability control AND and the interior logit-control gate; 11 have calculable complete control logit vectors. The genuine-evidence spread gT and prior-anchored bT are calculable in 12 blocks each; control-anchored bT in 9. 2 gT rounding hulls overlap the oracle, none of those two pass all controls. F/W g and prior-anchored b calculable in 14 blocks; F/W control-anchored b in 11. All 126 parsed probabilities, including 11 off-grid, retain raw signed error from exact oracle and requested grid, and delta from the exact prior. These are descriptive quantities and not rerounded. Raw control spreads/logit distances explicitly separate from complete grid-control status. Boundary p0=.025 rounds to .00 and .975 to 1.00 by index parity, and these can be correct probabilities but not finite logit anchors.
+
+Point identities rC = r0 - dC (64 calculable arms), bC = b0 - dC (31 calculable pairs) checked to 1e-12. These are algebraically dependent quantities, not independent evidence. Intervals are directly evaluated on the shared variables; marginal hulls cannot be combined as if independent. All T/F/W prior-reference and control-reference residuals are separate. No scientific inference.
+
+C: unique provider-slot-event is (packet, reviewer, blind ID, slot), not three labels of one fact. Original C live has 192 events, 576 fields, 572 contract-valid fields, 186 quote-required events, 1 unique bad quote and 1 unclear label, 2 unique unqualified events. C prospective has 36 events, 108 fields, 33 quote-required events, zero quote issues and no unclear label. Agreement and truth are separate. This confirms the three field failures from one quotation are not three separate events.
+
+Next: append-only field backfill on old A004 cases; same frozen dossier and answer hashes, new opaque IDs, no prior ratings or author key in the prompt. No new independent examples, preserve old denominator and separately report added information. Consider source reuse permissions according to evaluation-only scope. 
+
