@@ -1,0 +1,10 @@
+F33C0221|P|331,449,281|P|April 1, 2020
+49A05E74|P|331,449,281|M|NONE
+9F8F6168|P|Preliminary 2023 utility-scale generation was about 4.18 trillion kWh|M|NONE
+D8D15D67|P|331,449,281|P|1 April 2020
+8DB0CB9B|P|Preliminary 2023 utility-scale generation was about 73.62 billion kWh|P|estimated additional small-scale solar PV generation was 4.178 trillion kWh
+F6C7CFCD|P|Preliminary 2023 utility-scale generation was about 4.178 trillion kWh|P|additional estimated small-scale solar PV generation was 73.62 billion kWh
+80242610|M|NONE|P|2023 small-scale solar PV generation was estimated at 162 billion kWh
+8670A0BB|P|308,745,538|P|1 April 2020
+B2E0D011|P|330,000,000|M|NONE
+8EEBD1E9|P|331,449,281|M|NONE

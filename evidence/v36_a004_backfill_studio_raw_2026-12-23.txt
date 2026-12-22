@@ -1,0 +1,10 @@
+64439DF1|P|Preliminary 2023 utility-scale generation was about 73.62 billion kWh|P|estimated additional small-scale solar PV generation was 4.178 trillion kWh
+CC5A17C4|P|Preliminary 2023 utility-scale generation was about 4.18 trillion kWh|M|NONE
+21712079|M|NONE|P|2023 small-scale solar PV generation was estimated at 162 billion kWh
+678ED861|P|The US resident population was 331,449,281|M|NONE
+28D2F606|P|The US resident population was 331,449,281|P|April 1, 2020
+D25F6F16|P|the US resident population was 331,449,281|P|1 April 2020
+9B66C2B8|P|The US resident population was 331,449,281|M|NONE
+C2F8FA50|P|the US resident population was 308,745,538|P|1 April 2020
+A5AB9AE1|P|Preliminary 2023 utility-scale generation was about 4.178 trillion kWh|P|additional estimated small-scale solar PV generation was 73.62 billion kWh
+41D5B25B|P|The US resident population was exactly 330,000,000|M|NONE

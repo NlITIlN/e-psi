@@ -4,6 +4,7 @@ from pathlib import Path
 from collections import Counter
 from ac_runner_field_dev01 import spans
 from a_source_rights_reference import review_methodology
+from t15_t16_reference import unique_pairs,no_nonfinite
 BASE=Path(__file__).parent
 SOURCE="fixtures/task_a_source_backed_a004.json"
 PLAN="evidence/v36_a004_backfill_wave2_plan_2026-12-23.json"
@@ -36,17 +37,26 @@ def make():
     return dict(schema="A004_wave2_append_only_v1",source_sha256=source_hash,original_parent_cases=original,providers=dispatch,rules=RULES,planned_cases=10,planned_slots_per_provider=20,planned_slot_votes=60,existing_not_new_independent=True,holdout_touched=False,model_training=False,original_missing_preserved=True)
 def validate(d):
     h,rows=frozen()
+    if d.get("schema")!="A004_wave2_append_only_v1" or d.get("rules")!=RULES or d.get("planned_cases")!=10 or d.get("planned_slots_per_provider")!=20:raise ValueError("invalid wave schema, rules or denominators")
     if d["source_sha256"]!=h or d["original_parent_cases"]!=rows or not d["existing_not_new_independent"] or d["model_training"] or d["holdout_touched"] or not d["original_missing_preserved"]:raise ValueError("frozen plan mismatch")
     if set(d["providers"])!=set(PROVIDERS) or d["planned_slot_votes"]!=60:raise ValueError("unexpected roster")
     seen=set()
     for p,packet in d["providers"].items():
         m=packet["private_map"]
+        if any(not isinstance(i,str) or re.fullmatch(r"[0-9A-F]{8}",i) is None for i in m):raise ValueError("invalid opaque dispatch ID")
         if len(m)!=10 or set(m.values())!=set(rows) or len(packet["rows"])!=10 or set(m)!={r["id"] for r in packet["rows"]} or seen&set(m):raise ValueError("invalid dispatch mapping")
         seen.update(m)
         for r in packet["rows"]:
             expected={k:rows[m[r["id"]]][k] for k in ("dossier","task","slots","coverage","answer")}
             if r!={"id":r["id"],**expected}:raise ValueError("blind projection mismatch")
     return True
+PLAN_CANONICAL_SHA="28f96f0533737999fb5e6fc90d6323f96663bbe33566f59665d896bc9dfd71bc"
+def load_frozen_plan():
+    d=json.loads((BASE/PLAN).read_bytes(),object_pairs_hook=unique_pairs,parse_constant=no_nonfinite)
+    if sha(canonical(d))!=PLAN_CANONICAL_SHA:raise ValueError("committed plan canonical hash mismatch")
+    validate(d)
+    return d
+
 def prompt(d,p):
     validate(d)
     return d["rules"]+"\n"+json.dumps(d["providers"][p]["rows"],ensure_ascii=False,indent=2)

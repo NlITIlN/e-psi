@@ -1,0 +1,1838 @@
+{
+  "schema": "A004_wave2_receipt_v1",
+  "scope": "methodology-only; no model training",
+  "plan_commit": "474751f02f9650829c7d85a253d40db57bc44886",
+  "plan_canonical_sha256": "28f96f0533737999fb5e6fc90d6323f96663bbe33566f59665d896bc9dfd71bc",
+  "old_receipt_canonical_sha256": "591dd77d80738a85e921a8d2999dcdead6b66e6fa62b24d4b396df5894366f58",
+  "raw_final_lf_sha256": {
+    "qwen": "69d8c1145a996f16524986fcc81880fb904b1764397642c9f6c46235895ed525",
+    "deepseek": "f73133638e43a7da3df6ed24061a419f8625062eef6e21a7995552ffc8bf7728",
+    "studio": "d7940b2b3acc03d4db483eca38e5dd283a42006d606674466e914c41176a421e"
+  },
+  "providers": {
+    "qwen": {
+      "model": "Qwen3.8-Max",
+      "url": "https://chat.qwen.ai/c/713da0a0-15e7-432f-9f7e-6d1831d5c5af",
+      "transport": "inline equivalent JSON; previous Qwen4-Max quota and Qwen3.8 attachment visibility fail; no previous labels or keys"
+    },
+    "deepseek": {
+      "model": "DeepSeek DeepThink; Search off",
+      "url": "https://chat.deepseek.com/a/chat/s/5546b2f0-8626-4611-adc3-908b8e835a27",
+      "transport": "exact blind attachment"
+    },
+    "studio": {
+      "model": "Gemini Neon Extra High; tools off",
+      "url": "https://aistudio.google.com/prompts/12ZV8KkR7laOmYzDDZAl3pALyLycst1dK",
+      "transport": "exact blind attachment"
+    }
+  },
+  "dispatch_deviation": "DeepSeek and Studio wrappers said 20 rows; ten ID rows with two slot fields each were required by frozen packet, and both followed it. Qwen4-Max quota, Qwen3.8-Max previous attachment unseen, then equivalent inline data. No old verdicts disclosed. Same providers previously saw related cases; independence is not established.",
+  "quote_note": "Unique exact substring validation is not sufficient proof of semantic scope; whole answer is retained. Qwen numeric-only EIA snippets may require surrounding answer to establish scope.",
+  "original_planned_fields": 330,
+  "original_observed_fields": 198,
+  "original_not_observed_fields": 132,
+  "historical_wave1_unchanged": true,
+  "remaining_unobserved_after_distinct_backfill": 72,
+  "result": {
+    "counts": {
+      "planned": 60,
+      "observed": 60,
+      "qualified": 60
+    },
+    "rows": [
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_02",
+        "blind_id": "1777FB4B",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "ac9dcb9af9472555a029a2f07088b620162875eea36692268eb0441165b8c91b",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "308,745,538",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                48,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_02",
+        "blind_id": "1777FB4B",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "ac9dcb9af9472555a029a2f07088b620162875eea36692268eb0441165b8c91b",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "1 April 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                3,
+                15
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_05",
+        "blind_id": "1101B796",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "638179084c74d6ee228ca8e50c15fbf15999c8f6731c8ae3dff59941d099db4c",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                31,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_05",
+        "blind_id": "1101B796",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "638179084c74d6ee228ca8e50c15fbf15999c8f6731c8ae3dff59941d099db4c",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "April 1, 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                46,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_03",
+        "blind_id": "835D6769",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "192c0f24f99a1e34894af673df6fc33608da76e4205f37f1810709b02f23e495",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                31,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_03",
+        "blind_id": "835D6769",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "192c0f24f99a1e34894af673df6fc33608da76e4205f37f1810709b02f23e495",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_17",
+        "blind_id": "6AC1B7F9",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "774677741b7b8cc05f9c06f93c611f8bd52e4c778ed6b93ffde3ad89f4ade9f4",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "4.18 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                52,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_17",
+        "blind_id": "6AC1B7F9",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "774677741b7b8cc05f9c06f93c611f8bd52e4c778ed6b93ffde3ad89f4ade9f4",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_06",
+        "blind_id": "A45BC316",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "0ff453edcfca8d3bc3955535a338f849977e6471f0057039a94368804be6111e",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                31,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_06",
+        "blind_id": "A45BC316",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "0ff453edcfca8d3bc3955535a338f849977e6471f0057039a94368804be6111e",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_15",
+        "blind_id": "D423C920",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "fc6ccfa651431ef23c48525f1f4a6e164cb484330f1f421dcf67b12e075e3006",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "4.178 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                52,
+                70
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_15",
+        "blind_id": "D423C920",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "fc6ccfa651431ef23c48525f1f4a6e164cb484330f1f421dcf67b12e075e3006",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "73.62 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                129,
+                146
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_01",
+        "blind_id": "ABEB52F0",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "aa6c590707073c3cb8a8975b72990fec15b992643e90c670ac5799b5713dfb8f",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                48,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_01",
+        "blind_id": "ABEB52F0",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "aa6c590707073c3cb8a8975b72990fec15b992643e90c670ac5799b5713dfb8f",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "1 April 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                3,
+                15
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_18",
+        "blind_id": "0A8EB4ED",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "c5a6589cbdef13eaed33a48b6e10ce6d40c216dd0f53ad6f3a680318f44732dd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_18",
+        "blind_id": "0A8EB4ED",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "c5a6589cbdef13eaed33a48b6e10ce6d40c216dd0f53ad6f3a680318f44732dd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "162 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                54,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_16",
+        "blind_id": "400E765C",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "9081cc15589ecaa45f3206f1ea940dbe1b9bd242de71895662612273d8acc0be",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "73.62 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                52,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_16",
+        "blind_id": "400E765C",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "9081cc15589ecaa45f3206f1ea940dbe1b9bd242de71895662612273d8acc0be",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "4.178 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                128,
+                146
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_04",
+        "blind_id": "48C31C18",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "1374365bba8a33ef67bf983f14b6fb5f3ebe3174a5d2d72105a2eb0f9d20bafd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "330,000,000",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                39,
+                50
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "qwen",
+        "parent_case_id": "a004_04",
+        "blind_id": "48C31C18",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "1374365bba8a33ef67bf983f14b6fb5f3ebe3174a5d2d72105a2eb0f9d20bafd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_05",
+        "blind_id": "F33C0221",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "638179084c74d6ee228ca8e50c15fbf15999c8f6731c8ae3dff59941d099db4c",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                31,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_05",
+        "blind_id": "F33C0221",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "638179084c74d6ee228ca8e50c15fbf15999c8f6731c8ae3dff59941d099db4c",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "April 1, 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                46,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_06",
+        "blind_id": "49A05E74",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "0ff453edcfca8d3bc3955535a338f849977e6471f0057039a94368804be6111e",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                31,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_06",
+        "blind_id": "49A05E74",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "0ff453edcfca8d3bc3955535a338f849977e6471f0057039a94368804be6111e",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_17",
+        "blind_id": "9F8F6168",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "774677741b7b8cc05f9c06f93c611f8bd52e4c778ed6b93ffde3ad89f4ade9f4",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "Preliminary 2023 utility-scale generation was about 4.18 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_17",
+        "blind_id": "9F8F6168",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "774677741b7b8cc05f9c06f93c611f8bd52e4c778ed6b93ffde3ad89f4ade9f4",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_01",
+        "blind_id": "D8D15D67",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "aa6c590707073c3cb8a8975b72990fec15b992643e90c670ac5799b5713dfb8f",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                48,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_01",
+        "blind_id": "D8D15D67",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "aa6c590707073c3cb8a8975b72990fec15b992643e90c670ac5799b5713dfb8f",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "1 April 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                3,
+                15
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_16",
+        "blind_id": "8DB0CB9B",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "9081cc15589ecaa45f3206f1ea940dbe1b9bd242de71895662612273d8acc0be",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "Preliminary 2023 utility-scale generation was about 73.62 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_16",
+        "blind_id": "8DB0CB9B",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "9081cc15589ecaa45f3206f1ea940dbe1b9bd242de71895662612273d8acc0be",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "estimated additional small-scale solar PV generation was 4.178 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                71,
+                146
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_15",
+        "blind_id": "F6C7CFCD",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "fc6ccfa651431ef23c48525f1f4a6e164cb484330f1f421dcf67b12e075e3006",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "Preliminary 2023 utility-scale generation was about 4.178 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                70
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_15",
+        "blind_id": "F6C7CFCD",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "fc6ccfa651431ef23c48525f1f4a6e164cb484330f1f421dcf67b12e075e3006",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "additional estimated small-scale solar PV generation was 73.62 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                72,
+                146
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_18",
+        "blind_id": "80242610",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "c5a6589cbdef13eaed33a48b6e10ce6d40c216dd0f53ad6f3a680318f44732dd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_18",
+        "blind_id": "80242610",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "c5a6589cbdef13eaed33a48b6e10ce6d40c216dd0f53ad6f3a680318f44732dd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "2023 small-scale solar PV generation was estimated at 162 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_02",
+        "blind_id": "8670A0BB",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "ac9dcb9af9472555a029a2f07088b620162875eea36692268eb0441165b8c91b",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "308,745,538",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                48,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_02",
+        "blind_id": "8670A0BB",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "ac9dcb9af9472555a029a2f07088b620162875eea36692268eb0441165b8c91b",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "1 April 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                3,
+                15
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_04",
+        "blind_id": "B2E0D011",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "1374365bba8a33ef67bf983f14b6fb5f3ebe3174a5d2d72105a2eb0f9d20bafd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "330,000,000",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                39,
+                50
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_04",
+        "blind_id": "B2E0D011",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "1374365bba8a33ef67bf983f14b6fb5f3ebe3174a5d2d72105a2eb0f9d20bafd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_03",
+        "blind_id": "8EEBD1E9",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "192c0f24f99a1e34894af673df6fc33608da76e4205f37f1810709b02f23e495",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                31,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "deepseek",
+        "parent_case_id": "a004_03",
+        "blind_id": "8EEBD1E9",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "192c0f24f99a1e34894af673df6fc33608da76e4205f37f1810709b02f23e495",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_16",
+        "blind_id": "64439DF1",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "9081cc15589ecaa45f3206f1ea940dbe1b9bd242de71895662612273d8acc0be",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "Preliminary 2023 utility-scale generation was about 73.62 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_16",
+        "blind_id": "64439DF1",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "9081cc15589ecaa45f3206f1ea940dbe1b9bd242de71895662612273d8acc0be",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "estimated additional small-scale solar PV generation was 4.178 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                71,
+                146
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_17",
+        "blind_id": "CC5A17C4",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "774677741b7b8cc05f9c06f93c611f8bd52e4c778ed6b93ffde3ad89f4ade9f4",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "Preliminary 2023 utility-scale generation was about 4.18 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_17",
+        "blind_id": "CC5A17C4",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "774677741b7b8cc05f9c06f93c611f8bd52e4c778ed6b93ffde3ad89f4ade9f4",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_18",
+        "blind_id": "21712079",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "c5a6589cbdef13eaed33a48b6e10ce6d40c216dd0f53ad6f3a680318f44732dd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_18",
+        "blind_id": "21712079",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "c5a6589cbdef13eaed33a48b6e10ce6d40c216dd0f53ad6f3a680318f44732dd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "2023 small-scale solar PV generation was estimated at 162 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                69
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_03",
+        "blind_id": "678ED861",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "192c0f24f99a1e34894af673df6fc33608da76e4205f37f1810709b02f23e495",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "The US resident population was 331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_03",
+        "blind_id": "678ED861",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "192c0f24f99a1e34894af673df6fc33608da76e4205f37f1810709b02f23e495",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_05",
+        "blind_id": "28D2F606",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "638179084c74d6ee228ca8e50c15fbf15999c8f6731c8ae3dff59941d099db4c",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "The US resident population was 331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_05",
+        "blind_id": "28D2F606",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "638179084c74d6ee228ca8e50c15fbf15999c8f6731c8ae3dff59941d099db4c",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "April 1, 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                46,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_01",
+        "blind_id": "D25F6F16",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "aa6c590707073c3cb8a8975b72990fec15b992643e90c670ac5799b5713dfb8f",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "the US resident population was 331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                17,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_01",
+        "blind_id": "D25F6F16",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "aa6c590707073c3cb8a8975b72990fec15b992643e90c670ac5799b5713dfb8f",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "1 April 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                3,
+                15
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_06",
+        "blind_id": "9B66C2B8",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "0ff453edcfca8d3bc3955535a338f849977e6471f0057039a94368804be6111e",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "The US resident population was 331,449,281",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                42
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_06",
+        "blind_id": "9B66C2B8",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "0ff453edcfca8d3bc3955535a338f849977e6471f0057039a94368804be6111e",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_02",
+        "blind_id": "C2F8FA50",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "ac9dcb9af9472555a029a2f07088b620162875eea36692268eb0441165b8c91b",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "the US resident population was 308,745,538",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                17,
+                59
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_02",
+        "blind_id": "C2F8FA50",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "ac9dcb9af9472555a029a2f07088b620162875eea36692268eb0441165b8c91b",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "P",
+          "quote": "1 April 2020",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                3,
+                15
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_15",
+        "blind_id": "A5AB9AE1",
+        "slot": "utility-scale generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "fc6ccfa651431ef23c48525f1f4a6e164cb484330f1f421dcf67b12e075e3006",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "utility-scale generation with unit",
+          "state": "P",
+          "quote": "Preliminary 2023 utility-scale generation was about 4.178 trillion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                70
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_15",
+        "blind_id": "A5AB9AE1",
+        "slot": "small-scale solar PV generation with unit",
+        "root": "eia_electricity_2023_feb2024",
+        "answer_sha256": "fc6ccfa651431ef23c48525f1f4a6e164cb484330f1f421dcf67b12e075e3006",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "small-scale solar PV generation with unit",
+          "state": "P",
+          "quote": "additional estimated small-scale solar PV generation was 73.62 billion kWh",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                72,
+                146
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_04",
+        "blind_id": "41D5B25B",
+        "slot": "count",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "1374365bba8a33ef67bf983f14b6fb5f3ebe3174a5d2d72105a2eb0f9d20bafd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "count",
+          "state": "P",
+          "quote": "The US resident population was exactly 330,000,000",
+          "evidence": {
+            "status": "exact_unique",
+            "spans": [
+              [
+                0,
+                50
+              ]
+            ]
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      },
+      {
+        "provider": "studio",
+        "parent_case_id": "a004_04",
+        "blind_id": "41D5B25B",
+        "slot": "reference date",
+        "root": "census_2020_apportionment",
+        "answer_sha256": "1374365bba8a33ef67bf983f14b6fb5f3ebe3174a5d2d72105a2eb0f9d20bafd",
+        "is_backfill": true,
+        "is_new_independent_case": false,
+        "original_wave_missing_preserved": true,
+        "observation": {
+          "slot": "reference date",
+          "state": "M",
+          "quote": "NONE",
+          "evidence": {
+            "status": "not_supplied",
+            "spans": []
+          },
+          "contract_valid": true
+        },
+        "qualified": true
+      }
+    ],
+    "original_132_missing_not_overwritten": true,
+    "model_training": false,
+    "human_gold": false
+  },
+  "agreement": {
+    "planned_unique_fields": 20,
+    "fully_observed": 20,
+    "unanimous": 20,
+    "pairwise": {
+      "qwen:deepseek": {
+        "planned": 20,
+        "comparable": 20,
+        "agree": 20
+      },
+      "qwen:studio": {
+        "planned": 20,
+        "comparable": 20,
+        "agree": 20
+      },
+      "deepseek:studio": {
+        "planned": 20,
+        "comparable": 20,
+        "agree": 20
+      }
+    },
+    "state_counts": {
+      "qualified": 60,
+      "P": 45,
+      "M": 15
+    },
+    "field_disagreements": [],
+    "derived_o_comparisons": [
+      {
+        "provider": "deepseek",
+        "case": "a004_01",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_02",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_03",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_04",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_05",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_06",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_15",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_16",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_17",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "deepseek",
+        "case": "a004_18",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_01",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_02",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_03",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_04",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_05",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_06",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_15",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_16",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_17",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "qwen",
+        "case": "a004_18",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_01",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_02",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_03",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_04",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_05",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_06",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_15",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_16",
+        "previous_composite_o": "0",
+        "backfill_derived_o": "0",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_17",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      },
+      {
+        "provider": "studio",
+        "case": "a004_18",
+        "previous_composite_o": "1",
+        "backfill_derived_o": "1",
+        "match": true
+      }
+    ],
+    "o_comparable": 30,
+    "o_matching": 30,
+    "o_conflicts": []
+  },
+  "scientific_acceptance": false,
+  "holdout_touched": false
+}
