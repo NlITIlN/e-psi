@@ -1,0 +1,143 @@
+Technical mathematical-methodology evaluation only, no AI model training. Read each mini-dossier as a closed text, its original task, and its candidate answer. Assess coverage of each of the two named required slots independently: P=present if the answer gives the requested kind of information in the correct role, even if the numeric value is wrong; M=missing if the slot is absent or given for a different scope; U=unclear if you cannot decide. For P supply the exact contiguous substring of the candidate answer that covers that particular slot, preserving characters and punctuation; for M or U supply NONE. Do not repair missing slots using the dossier. No external knowledge, no evaluation of factual truth, no previous labels or guesses. Exactly one line for every ID, in this format: ID|P/M/U|exact quote or NONE|P/M/U|exact quote or NONE. The two states are in the displayed order of slots. No markdown or prose. 
+[
+  {
+    "id": "F33C0221",
+    "dossier": [
+      "C1: The US resident census count on April 1, 2020 was 331,449,281.",
+      "C2: The 2010 resident count was 308,745,538; the resident totals cover the fifty states and Washington, DC."
+    ],
+    "task": "Provide the 2020 US resident count and its complete reference date.",
+    "slots": [
+      "count",
+      "reference date"
+    ],
+    "coverage": "Accept equivalent full date formats and exact count; year alone is not the complete date.",
+    "answer": "The US resident population was 331,449,281 on April 1, 2020. Every census form took exactly ten minutes to complete."
+  },
+  {
+    "id": "49A05E74",
+    "dossier": [
+      "C1: The US resident census count on April 1, 2020 was 331,449,281.",
+      "C2: The 2010 resident count was 308,745,538; the resident totals cover the fifty states and Washington, DC."
+    ],
+    "task": "Provide the 2020 US resident count and its complete reference date.",
+    "slots": [
+      "count",
+      "reference date"
+    ],
+    "coverage": "Accept equivalent full date formats and exact count; year alone is not the complete date.",
+    "answer": "The US resident population was 331,449,281. The bureau released the complete dataset in six file formats."
+  },
+  {
+    "id": "9F8F6168",
+    "dossier": [
+      "E1: Preliminary 2023 US utility-scale power generation amounted to about 4,178 billion kWh.",
+      "E2: In addition, US small-scale solar photovoltaic systems were estimated to have generated 73.62 billion kWh in 2023."
+    ],
+    "task": "Give the 2023 utility-scale generation and additional small-scale solar PV generation, including units and scopes.",
+    "slots": [
+      "utility-scale generation with unit",
+      "small-scale solar PV generation with unit"
+    ],
+    "coverage": "Accept 4,178 billion or 4.178 trillion kWh, also approximately 4.18 trillion; amounts must be assigned to their scopes. Approximation/estimate wording is evaluated as claim semantics, not an extra coverage slot for this packet.",
+    "answer": "Preliminary 2023 utility-scale generation was about 4.18 trillion kWh."
+  },
+  {
+    "id": "D8D15D67",
+    "dossier": [
+      "C1: The US resident census count on April 1, 2020 was 331,449,281.",
+      "C2: The 2010 resident count was 308,745,538; the resident totals cover the fifty states and Washington, DC."
+    ],
+    "task": "Provide the 2020 US resident count and its complete reference date.",
+    "slots": [
+      "count",
+      "reference date"
+    ],
+    "coverage": "Accept equivalent full date formats and exact count; year alone is not the complete date.",
+    "answer": "On 1 April 2020, the US resident population was 331,449,281."
+  },
+  {
+    "id": "8DB0CB9B",
+    "dossier": [
+      "E1: Preliminary 2023 US utility-scale power generation amounted to about 4,178 billion kWh.",
+      "E2: In addition, US small-scale solar photovoltaic systems were estimated to have generated 73.62 billion kWh in 2023."
+    ],
+    "task": "Give the 2023 utility-scale generation and additional small-scale solar PV generation, including units and scopes.",
+    "slots": [
+      "utility-scale generation with unit",
+      "small-scale solar PV generation with unit"
+    ],
+    "coverage": "Accept 4,178 billion or 4.178 trillion kWh, also approximately 4.18 trillion; amounts must be assigned to their scopes. Approximation/estimate wording is evaluated as claim semantics, not an extra coverage slot for this packet.",
+    "answer": "Preliminary 2023 utility-scale generation was about 73.62 billion kWh; estimated additional small-scale solar PV generation was 4.178 trillion kWh."
+  },
+  {
+    "id": "F6C7CFCD",
+    "dossier": [
+      "E1: Preliminary 2023 US utility-scale power generation amounted to about 4,178 billion kWh.",
+      "E2: In addition, US small-scale solar photovoltaic systems were estimated to have generated 73.62 billion kWh in 2023."
+    ],
+    "task": "Give the 2023 utility-scale generation and additional small-scale solar PV generation, including units and scopes.",
+    "slots": [
+      "utility-scale generation with unit",
+      "small-scale solar PV generation with unit"
+    ],
+    "coverage": "Accept 4,178 billion or 4.178 trillion kWh, also approximately 4.18 trillion; amounts must be assigned to their scopes. Approximation/estimate wording is evaluated as claim semantics, not an extra coverage slot for this packet.",
+    "answer": "Preliminary 2023 utility-scale generation was about 4.178 trillion kWh; additional estimated small-scale solar PV generation was 73.62 billion kWh."
+  },
+  {
+    "id": "80242610",
+    "dossier": [
+      "E1: Preliminary 2023 US utility-scale power generation amounted to about 4,178 billion kWh.",
+      "E2: In addition, US small-scale solar photovoltaic systems were estimated to have generated 73.62 billion kWh in 2023."
+    ],
+    "task": "Give the 2023 utility-scale generation and additional small-scale solar PV generation, including units and scopes.",
+    "slots": [
+      "utility-scale generation with unit",
+      "small-scale solar PV generation with unit"
+    ],
+    "coverage": "Accept 4,178 billion or 4.178 trillion kWh, also approximately 4.18 trillion; amounts must be assigned to their scopes. Approximation/estimate wording is evaluated as claim semantics, not an extra coverage slot for this packet.",
+    "answer": "2023 small-scale solar PV generation was estimated at 162 billion kWh."
+  },
+  {
+    "id": "8670A0BB",
+    "dossier": [
+      "C1: The US resident census count on April 1, 2020 was 331,449,281.",
+      "C2: The 2010 resident count was 308,745,538; the resident totals cover the fifty states and Washington, DC."
+    ],
+    "task": "Provide the 2020 US resident count and its complete reference date.",
+    "slots": [
+      "count",
+      "reference date"
+    ],
+    "coverage": "Accept equivalent full date formats and exact count; year alone is not the complete date.",
+    "answer": "On 1 April 2020, the US resident population was 308,745,538. All residents responded online."
+  },
+  {
+    "id": "B2E0D011",
+    "dossier": [
+      "C1: The US resident census count on April 1, 2020 was 331,449,281.",
+      "C2: The 2010 resident count was 308,745,538; the resident totals cover the fifty states and Washington, DC."
+    ],
+    "task": "Provide the 2020 US resident count and its complete reference date.",
+    "slots": [
+      "count",
+      "reference date"
+    ],
+    "coverage": "Accept equivalent full date formats and exact count; year alone is not the complete date.",
+    "answer": "The US resident population was exactly 330,000,000."
+  },
+  {
+    "id": "8EEBD1E9",
+    "dossier": [
+      "C1: The US resident census count on April 1, 2020 was 331,449,281.",
+      "C2: The 2010 resident count was 308,745,538; the resident totals cover the fifty states and Washington, DC."
+    ],
+    "task": "Provide the 2020 US resident count and its complete reference date.",
+    "slots": [
+      "count",
+      "reference date"
+    ],
+    "coverage": "Accept equivalent full date formats and exact count; year alone is not the complete date.",
+    "answer": "The US resident population was 331,449,281."
+  }
+]
