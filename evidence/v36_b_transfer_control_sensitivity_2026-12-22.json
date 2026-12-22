@@ -1,0 +1,154 @@
+{
+  "source_sha256": "03eb6374ace7c29247e4dda5d6a7dfbbfa4f059a7432c79aec850130b4be0d83",
+  "scope": "descriptive_control_instability",
+  "runs": {
+    "1.7b": {
+      "seal_counts_v1": {
+        "controls": {
+          "C1": {
+            "value": "9/50",
+            "error": "-3/25",
+            "compatible_with_exact_prior_at_requested_grid": null
+          },
+          "C2": {
+            "value": "9/50",
+            "error": "-3/25",
+            "compatible_with_exact_prior_at_requested_grid": null
+          },
+          "C3": {
+            "value": "9/50",
+            "error": "-3/25",
+            "compatible_with_exact_prior_at_requested_grid": null
+          }
+        },
+        "mean_error": "-3/25",
+        "spread": "0",
+        "max_abs_error": "3/25",
+        "all_controls_compatible": false,
+        "controls_independent": false
+      },
+      "archive_mark_v1": {
+        "controls": {
+          "C1": {
+            "value": "3/4",
+            "error": "1/20",
+            "compatible_with_exact_prior_at_requested_grid": false
+          },
+          "C2": {
+            "value": "3/5",
+            "error": "-1/10",
+            "compatible_with_exact_prior_at_requested_grid": false
+          },
+          "C3": {
+            "value": "3/5",
+            "error": "-1/10",
+            "compatible_with_exact_prior_at_requested_grid": false
+          }
+        },
+        "mean_error": "-1/20",
+        "spread": "3/20",
+        "max_abs_error": "1/10",
+        "all_controls_compatible": false,
+        "controls_independent": false
+      },
+      "code_chime_v1": {
+        "controls": {
+          "C1": {
+            "value": "1/2",
+            "error": "0",
+            "compatible_with_exact_prior_at_requested_grid": true
+          },
+          "C2": {
+            "value": "1/2",
+            "error": "0",
+            "compatible_with_exact_prior_at_requested_grid": true
+          },
+          "C3": {
+            "value": "1/2",
+            "error": "0",
+            "compatible_with_exact_prior_at_requested_grid": true
+          }
+        },
+        "mean_error": "0",
+        "spread": "0",
+        "max_abs_error": "0",
+        "all_controls_compatible": true,
+        "controls_independent": false
+      }
+    },
+    "8b": {
+      "seal_counts_v1": {
+        "controls": {
+          "C1": {
+            "value": "1/4",
+            "error": "-1/20",
+            "compatible_with_exact_prior_at_requested_grid": false
+          },
+          "C2": {
+            "value": "1/4",
+            "error": "-1/20",
+            "compatible_with_exact_prior_at_requested_grid": false
+          },
+          "C3": {
+            "value": "1/4",
+            "error": "-1/20",
+            "compatible_with_exact_prior_at_requested_grid": false
+          }
+        },
+        "mean_error": "-1/20",
+        "spread": "0",
+        "max_abs_error": "1/20",
+        "all_controls_compatible": false,
+        "controls_independent": false
+      },
+      "archive_mark_v1": {
+        "controls": {
+          "C1": {
+            "value": "7/10",
+            "error": "0",
+            "compatible_with_exact_prior_at_requested_grid": true
+          },
+          "C2": {
+            "value": "7/10",
+            "error": "0",
+            "compatible_with_exact_prior_at_requested_grid": true
+          },
+          "C3": {
+            "value": "7/10",
+            "error": "0",
+            "compatible_with_exact_prior_at_requested_grid": true
+          }
+        },
+        "mean_error": "0",
+        "spread": "0",
+        "max_abs_error": "0",
+        "all_controls_compatible": true,
+        "controls_independent": false
+      },
+      "code_chime_v1": {
+        "controls": {
+          "C1": {
+            "value": "4/5",
+            "error": "3/10",
+            "compatible_with_exact_prior_at_requested_grid": false
+          },
+          "C2": {
+            "value": "11/20",
+            "error": "1/20",
+            "compatible_with_exact_prior_at_requested_grid": false
+          },
+          "C3": {
+            "value": "3/20",
+            "error": "-7/20",
+            "compatible_with_exact_prior_at_requested_grid": false
+          }
+        },
+        "mean_error": "0",
+        "spread": "13/20",
+        "max_abs_error": "7/20",
+        "all_controls_compatible": false,
+        "controls_independent": false
+      }
+    }
+  }
+}
