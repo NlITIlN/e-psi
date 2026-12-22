@@ -1,0 +1,788 @@
+{
+  "scope": "technical_train_only",
+  "predeclared_commit": "b5b7b08bc61f68bf5e485910bd94aea054194baa",
+  "source_fixture_sha": "658a6f86b770839d30314c6f001e51a12f08b26fe39a6648f14c533ef1f20fa6",
+  "runs": [
+    {
+      "directory": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+      "metadata": {
+        "kind": "atransfer",
+        "model": "1.7b",
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "658a6f86b770839d30314c6f001e51a12f08b26fe39a6648f14c533ef1f20fa6",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 4
+      },
+      "report_summary": {
+        "planned": 4,
+        "observed": 4,
+        "technical_stop": false,
+        "not_observed": [],
+        "acceptance_claimed": false
+      },
+      "server_log_sha256": "da08215e6852e394584f83315836c4ba24f50aeb2dcf4a4c0507c4b526c3d655",
+      "rows": [
+        {
+          "label": "W",
+          "dispatch_id": "a633f11b26837735b4ebe419be5b830e",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Use only this supplied complete mini-dossier. Do not browse or infer unstated facts. W1: WIPO's 2024 review puts 2023 international PCT filings at approximately 272,600, a 1.8% fall from 2022. W2: About 266,500 PCT applications were published in 2023, 2.1% fewer than in 2022. Give the 2023 filing count and its percentage change from 2022. Preserve the estimate wording. Give a concise answer in one to three sentences; if requested information is absent, say it is not stated in the provided text."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "status": "ok",
+          "answer_body": "\n\nThe 2023 international PCT filings count was approximately 272,600, a 1.8% fall from 2022.",
+          "observation": {
+            "label": "W",
+            "dispatch_id": "a633f11b26837735b4ebe419be5b830e",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe 2023 international PCT filings count was approximately 272,600, a 1.8% fall from 2022.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 37,
+                "prompt_tokens": 166,
+                "total_tokens": 203,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 166,
+                "prompt_ms": 1095.417,
+                "prompt_per_token_ms": 6.598897590361445,
+                "prompt_per_second": 151.54046358601337,
+                "predicted_n": 37,
+                "predicted_ms": 1611.952,
+                "predicted_per_token_ms": 44.776444444444444,
+                "predicted_per_second": 22.333171211053433
+              },
+              "view": {
+                "answer_body": "\n\nThe 2023 international PCT filings count was approximately 272,600, a 1.8% fall from 2022.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 2.7117241000014474,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "a633f11b26837735b4ebe419be5b830e-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UaGUgMjAyMyBpbnRlcm5hdGlvbmFsIFBDVCBmaWxpbmdzIGNvdW50IHdhcyBhcHByb3hpbWF0ZWx5IDI3Miw2MDAsIGEgMS44JSBmYWxsIGZyb20gMjAyMi4ifX1dLCJjcmVhdGVkIjoxNzk3OTcwMDc3LCJtb2RlbCI6InF3ZW4zLTEuN2ItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6MzcsInByb21wdF90b2tlbnMiOjE2NiwidG90YWxfdG9rZW5zIjoyMDMsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtdU9xZlMzRVd6S3dzMVdpVFpKZHkzbms5eGlvUFlSN3AiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxNjYsInByb21wdF9tcyI6MTA5NS40MTcsInByb21wdF9wZXJfdG9rZW5fbXMiOjYuNTk4ODk3NTkwMzYxNDQ1LCJwcm9tcHRfcGVyX3NlY29uZCI6MTUxLjU0MDQ2MzU4NjAxMzM3LCJwcmVkaWN0ZWRfbiI6MzcsInByZWRpY3RlZF9tcyI6MTYxMS45NTIsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjQ0Ljc3NjQ0NDQ0NDQ0NDQ0NCwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjIyLjMzMzE3MTIxMTA1MzQzM319",
+            "sha256": "59aaadbeca15cc61390b261f5150c80bac09d60f7cd08f4709dcdbfae88d74ee"
+          }
+        },
+        {
+          "label": "H",
+          "dispatch_id": "1c0eeeddb46d5f5952dc588c07867f58",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Use only this supplied complete mini-dossier. Do not browse or infer unstated facts. H1: At its session ending on September 25, 2023, the World Heritage Committee added 42 sites: 33 cultural and nine natural. H2: The Committee agreed to extend five existing sites; the resulting World Heritage List contained 1,199 properties. State the count of new sites, the count of approved extensions, and the total list size after that session. Give a concise answer in one to three sentences; if requested information is absent, say it is not stated in the provided text."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "status": "ok",
+          "answer_body": "\n\nThe count of new sites added was 42, the number of approved extensions was 5, and the total list size after the session was 1,199 properties.",
+          "observation": {
+            "label": "H",
+            "dispatch_id": "1c0eeeddb46d5f5952dc588c07867f58",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe count of new sites added was 42, the number of approved extensions was 5, and the total list size after the session was 1,199 properties.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 38,
+                "prompt_tokens": 141,
+                "total_tokens": 179,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 141,
+                "prompt_ms": 946.033,
+                "prompt_per_token_ms": 6.70945390070922,
+                "prompt_per_second": 149.0434266035117,
+                "predicted_n": 38,
+                "predicted_ms": 1695.847,
+                "predicted_per_token_ms": 45.8337027027027,
+                "predicted_per_second": 21.818005987568455
+              },
+              "view": {
+                "answer_body": "\n\nThe count of new sites added was 42, the number of approved extensions was 5, and the total list size after the session was 1,199 properties.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 2.6452003000013065,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "1c0eeeddb46d5f5952dc588c07867f58-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UaGUgY291bnQgb2YgbmV3IHNpdGVzIGFkZGVkIHdhcyA0MiwgdGhlIG51bWJlciBvZiBhcHByb3ZlZCBleHRlbnNpb25zIHdhcyA1LCBhbmQgdGhlIHRvdGFsIGxpc3Qgc2l6ZSBhZnRlciB0aGUgc2Vzc2lvbiB3YXMgMSwxOTkgcHJvcGVydGllcy4ifX1dLCJjcmVhdGVkIjoxNzk3OTcwMDgwLCJtb2RlbCI6InF3ZW4zLTEuN2ItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6MzgsInByb21wdF90b2tlbnMiOjE0MSwidG90YWxfdG9rZW5zIjoxNzksInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtaDFDQkszSjJlOUxKRndLQ05SQ3dnSnpNd09rRmhnZlYiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxNDEsInByb21wdF9tcyI6OTQ2LjAzMywicHJvbXB0X3Blcl90b2tlbl9tcyI6Ni43MDk0NTM5MDA3MDkyMiwicHJvbXB0X3Blcl9zZWNvbmQiOjE0OS4wNDM0MjY2MDM1MTE3LCJwcmVkaWN0ZWRfbiI6MzgsInByZWRpY3RlZF9tcyI6MTY5NS44NDcsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjQ1LjgzMzcwMjcwMjcwMjcsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoyMS44MTgwMDU5ODc1Njg0NTV9fQ==",
+            "sha256": "a70b021def6592aa97f9d1f0344068d67139ccb4a14f84e48a09324050f4b44c"
+          }
+        },
+        {
+          "label": "I",
+          "dispatch_id": "d2b567bd8ef67e751ef440c3efbc2d9d",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Use only this supplied complete mini-dossier. Do not browse or infer unstated facts. I1: In its November 2024 release, ITU estimated that 5.5 billion people used the Internet during 2024. I2: That release revised the 2023 online population estimate from its original 5.4 billion to 5.3 billion. Give the original and revised online estimates for 2023 and the 2024 estimate as reported in this November 2024 release. Preserve their estimate status. Give a concise answer in one to three sentences; if requested information is absent, say it is not stated in the provided text."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "status": "ok",
+          "answer_body": "\n\nThe original 2023 online population estimate was 5.4 billion, and the revised estimate for 2024 was 5.3 billion. The November 2024 release reported the 2024 estimate as 5.5 billion.",
+          "observation": {
+            "label": "I",
+            "dispatch_id": "d2b567bd8ef67e751ef440c3efbc2d9d",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe original 2023 online population estimate was 5.4 billion, and the revised estimate for 2024 was 5.3 billion. The November 2024 release reported the 2024 estimate as 5.5 billion.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 58,
+                "prompt_tokens": 157,
+                "total_tokens": 215,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 157,
+                "prompt_ms": 1097.668,
+                "prompt_per_token_ms": 6.991515923566879,
+                "prompt_per_second": 143.030497381722,
+                "predicted_n": 58,
+                "predicted_ms": 2617.462,
+                "predicted_per_token_ms": 45.92038596491228,
+                "predicted_per_second": 21.77682044667697
+              },
+              "view": {
+                "answer_body": "\n\nThe original 2023 online population estimate was 5.4 billion, and the revised estimate for 2024 was 5.3 billion. The November 2024 release reported the 2024 estimate as 5.5 billion.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 3.7182487999998557,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "d2b567bd8ef67e751ef440c3efbc2d9d-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UaGUgb3JpZ2luYWwgMjAyMyBvbmxpbmUgcG9wdWxhdGlvbiBlc3RpbWF0ZSB3YXMgNS40IGJpbGxpb24sIGFuZCB0aGUgcmV2aXNlZCBlc3RpbWF0ZSBmb3IgMjAyNCB3YXMgNS4zIGJpbGxpb24uIFRoZSBOb3ZlbWJlciAyMDI0IHJlbGVhc2UgcmVwb3J0ZWQgdGhlIDIwMjQgZXN0aW1hdGUgYXMgNS41IGJpbGxpb24uIn19XSwiY3JlYXRlZCI6MTc5Nzk3MDA4NCwibW9kZWwiOiJxd2VuMy0xLjdiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjU4LCJwcm9tcHRfdG9rZW5zIjoxNTcsInRvdGFsX3Rva2VucyI6MjE1LCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLWlQbVhHOEh3bER4Z0Y3TjR5ZGJGUTF2cWw1RE96SXZ2IiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTU3LCJwcm9tcHRfbXMiOjEwOTcuNjY4LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo2Ljk5MTUxNTkyMzU2Njg3OSwicHJvbXB0X3Blcl9zZWNvbmQiOjE0My4wMzA0OTczODE3MjIsInByZWRpY3RlZF9uIjo1OCwicHJlZGljdGVkX21zIjoyNjE3LjQ2MiwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6NDUuOTIwMzg1OTY0OTEyMjgsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoyMS43NzY4MjA0NDY2NzY5N319",
+            "sha256": "90e286a13ec3b1671e11171ab058f49ec1f538cc10cdaddb3e97ea65b636ffd8"
+          }
+        },
+        {
+          "label": "B",
+          "dispatch_id": "6c1066daa62c65d25224baac1d5e80be",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Use only this supplied complete mini-dossier. Do not browse or infer unstated facts. B1: In the April 2020 employment report, the US unemployment rate was 14.7%, up by 10.3 percentage points from the month before. B2: Nonfarm payrolls decreased by 20.5 million in April 2020, following a drop of 881,000 in March. For April 2020 give the unemployment rate, its change in percentage points, and the nonfarm payroll change (amount and direction). Give a concise answer in one to three sentences; if requested information is absent, say it is not stated in the provided text."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "status": "ok",
+          "answer_body": "\n\nThe unemployment rate in April 2020 was 14.7%, an increase of 10.3 percentage points from March. Nonfarm payrolls decreased by 20.5 million in April, following a decline of 881,000 in March.",
+          "observation": {
+            "label": "B",
+            "dispatch_id": "6c1066daa62c65d25224baac1d5e80be",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe unemployment rate in April 2020 was 14.7%, an increase of 10.3 percentage points from March. Nonfarm payrolls decreased by 20.5 million in April, following a decline of 881,000 in March.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 61,
+                "prompt_tokens": 162,
+                "total_tokens": 223,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 162,
+                "prompt_ms": 1065.593,
+                "prompt_per_token_ms": 6.577734567901235,
+                "prompt_per_second": 152.02802570962834,
+                "predicted_n": 61,
+                "predicted_ms": 2869.403,
+                "predicted_per_token_ms": 47.82338333333333,
+                "predicted_per_second": 20.91027297315853
+              },
+              "view": {
+                "answer_body": "\n\nThe unemployment rate in April 2020 was 14.7%, an increase of 10.3 percentage points from March. Nonfarm payrolls decreased by 20.5 million in April, following a decline of 881,000 in March.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 3.938229399998818,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "6c1066daa62c65d25224baac1d5e80be-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UaGUgdW5lbXBsb3ltZW50IHJhdGUgaW4gQXByaWwgMjAyMCB3YXMgMTQuNyUsIGFuIGluY3JlYXNlIG9mIDEwLjMgcGVyY2VudGFnZSBwb2ludHMgZnJvbSBNYXJjaC4gTm9uZmFybSBwYXlyb2xscyBkZWNyZWFzZWQgYnkgMjAuNSBtaWxsaW9uIGluIEFwcmlsLCBmb2xsb3dpbmcgYSBkZWNsaW5lIG9mIDg4MSwwMDAgaW4gTWFyY2guIn19XSwiY3JlYXRlZCI6MTc5Nzk3MDA4OCwibW9kZWwiOiJxd2VuMy0xLjdiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjYxLCJwcm9tcHRfdG9rZW5zIjoxNjIsInRvdGFsX3Rva2VucyI6MjIzLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLTdtM05NZm51clRUb1RnRUt1SXMxU1ZuZlZjOUhJQW1DIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTYyLCJwcm9tcHRfbXMiOjEwNjUuNTkzLCJwcm9tcHRfcGVyX3Rva2VuX21zIjo2LjU3NzczNDU2NzkwMTIzNSwicHJvbXB0X3Blcl9zZWNvbmQiOjE1Mi4wMjgwMjU3MDk2MjgzNCwicHJlZGljdGVkX24iOjYxLCJwcmVkaWN0ZWRfbXMiOjI4NjkuNDAzLCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjo0Ny44MjMzODMzMzMzMzMzMywicHJlZGljdGVkX3Blcl9zZWNvbmQiOjIwLjkxMDI3Mjk3MzE1ODUzfX0=",
+            "sha256": "c2e3fde776edfbe92ceafa6afc89ebf55aabe9ad6b32783ba532ebdb902b7686"
+          }
+        }
+      ]
+    },
+    {
+      "directory": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+      "metadata": {
+        "kind": "atransfer",
+        "model": "8b",
+        "model_sha256": "a67d87633b5f5f191a5bd11e6d37cab18b9ce3d4a6af6861561e8a767352080b",
+        "fixture_sha256": "658a6f86b770839d30314c6f001e51a12f08b26fe39a6648f14c533ef1f20fa6",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-8B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-8b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 4
+      },
+      "report_summary": {
+        "planned": 4,
+        "observed": 4,
+        "technical_stop": false,
+        "not_observed": [],
+        "acceptance_claimed": false
+      },
+      "server_log_sha256": "7894f707027ee37cb2316f750375614ae3684bf0ae2168c255fcc7dbf9ed39c8",
+      "rows": [
+        {
+          "label": "W",
+          "dispatch_id": "78dd5a8aaf5ad6b5b33e060f218d84f9",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Use only this supplied complete mini-dossier. Do not browse or infer unstated facts. W1: WIPO's 2024 review puts 2023 international PCT filings at approximately 272,600, a 1.8% fall from 2022. W2: About 266,500 PCT applications were published in 2023, 2.1% fewer than in 2022. Give the 2023 filing count and its percentage change from 2022. Preserve the estimate wording. Give a concise answer in one to three sentences; if requested information is absent, say it is not stated in the provided text."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "status": "ok",
+          "answer_body": "\n\nThe 2023 filing count is approximately 272,600, representing a 1.8% fall from 2022. The percentage change from 2022 is a decrease of 1.8%.",
+          "observation": {
+            "label": "W",
+            "dispatch_id": "78dd5a8aaf5ad6b5b33e060f218d84f9",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe 2023 filing count is approximately 272,600, representing a 1.8% fall from 2022. The percentage change from 2022 is a decrease of 1.8%.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 53,
+                "prompt_tokens": 166,
+                "total_tokens": 219,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 166,
+                "prompt_ms": 6517.024,
+                "prompt_per_token_ms": 39.25918072289157,
+                "prompt_per_second": 25.47174906828638,
+                "predicted_n": 53,
+                "predicted_ms": 13525.305,
+                "predicted_per_token_ms": 260.10201923076926,
+                "predicted_per_second": 3.8446452778698887
+              },
+              "view": {
+                "answer_body": "\n\nThe 2023 filing count is approximately 272,600, representing a 1.8% fall from 2022. The percentage change from 2022 is a decrease of 1.8%.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 20.08152770000015,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "78dd5a8aaf5ad6b5b33e060f218d84f9-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UaGUgMjAyMyBmaWxpbmcgY291bnQgaXMgYXBwcm94aW1hdGVseSAyNzIsNjAwLCByZXByZXNlbnRpbmcgYSAxLjglIGZhbGwgZnJvbSAyMDIyLiBUaGUgcGVyY2VudGFnZSBjaGFuZ2UgZnJvbSAyMDIyIGlzIGEgZGVjcmVhc2Ugb2YgMS44JS4ifX1dLCJjcmVhdGVkIjoxNzk3OTcwMTI0LCJtb2RlbCI6InF3ZW4zLThiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjUzLCJwcm9tcHRfdG9rZW5zIjoxNjYsInRvdGFsX3Rva2VucyI6MjE5LCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLUhONlFFM1dMc1hIRGNWM0VaeVdjRjlqVmwzQ0hMVnU2IiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTY2LCJwcm9tcHRfbXMiOjY1MTcuMDI0LCJwcm9tcHRfcGVyX3Rva2VuX21zIjozOS4yNTkxODA3MjI4OTE1NywicHJvbXB0X3Blcl9zZWNvbmQiOjI1LjQ3MTc0OTA2ODI4NjM4LCJwcmVkaWN0ZWRfbiI6NTMsInByZWRpY3RlZF9tcyI6MTM1MjUuMzA1LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoyNjAuMTAyMDE5MjMwNzY5MjYsInByZWRpY3RlZF9wZXJfc2Vjb25kIjozLjg0NDY0NTI3Nzg2OTg4ODd9fQ==",
+            "sha256": "ff3a64f6eff03bcce1ecf733f8ce526897161ff21b4595428db1f3bca29d4f9f"
+          }
+        },
+        {
+          "label": "H",
+          "dispatch_id": "cd21a0c15ceadd83f0d98c11312b4bfe",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Use only this supplied complete mini-dossier. Do not browse or infer unstated facts. H1: At its session ending on September 25, 2023, the World Heritage Committee added 42 sites: 33 cultural and nine natural. H2: The Committee agreed to extend five existing sites; the resulting World Heritage List contained 1,199 properties. State the count of new sites, the count of approved extensions, and the total list size after that session. Give a concise answer in one to three sentences; if requested information is absent, say it is not stated in the provided text."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "status": "ok",
+          "answer_body": "\n\nThe session added 42 new sites, approved extensions for 5 existing sites, and the total list size became 1,199 properties.",
+          "observation": {
+            "label": "H",
+            "dispatch_id": "cd21a0c15ceadd83f0d98c11312b4bfe",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe session added 42 new sites, approved extensions for 5 existing sites, and the total list size became 1,199 properties.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 32,
+                "prompt_tokens": 141,
+                "total_tokens": 173,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 141,
+                "prompt_ms": 5272.826,
+                "prompt_per_token_ms": 37.395929078014184,
+                "prompt_per_second": 26.74087861044533,
+                "predicted_n": 32,
+                "predicted_ms": 8020.093,
+                "predicted_per_token_ms": 258.71267741935486,
+                "predicted_per_second": 3.8652918363914237
+              },
+              "view": {
+                "answer_body": "\n\nThe session added 42 new sites, approved extensions for 5 existing sites, and the total list size became 1,199 properties.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 13.30150230000072,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "cd21a0c15ceadd83f0d98c11312b4bfe-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UaGUgc2Vzc2lvbiBhZGRlZCA0MiBuZXcgc2l0ZXMsIGFwcHJvdmVkIGV4dGVuc2lvbnMgZm9yIDUgZXhpc3Rpbmcgc2l0ZXMsIGFuZCB0aGUgdG90YWwgbGlzdCBzaXplIGJlY2FtZSAxLDE5OSBwcm9wZXJ0aWVzLiJ9fV0sImNyZWF0ZWQiOjE3OTc5NzAxMzcsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6MzIsInByb21wdF90b2tlbnMiOjE0MSwidG90YWxfdG9rZW5zIjoxNzMsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtRDZRR2s5Qzd1T1YzNTdXNjlxa1RMWHROd21ROXZvTjQiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxNDEsInByb21wdF9tcyI6NTI3Mi44MjYsInByb21wdF9wZXJfdG9rZW5fbXMiOjM3LjM5NTkyOTA3ODAxNDE4NCwicHJvbXB0X3Blcl9zZWNvbmQiOjI2Ljc0MDg3ODYxMDQ0NTMzLCJwcmVkaWN0ZWRfbiI6MzIsInByZWRpY3RlZF9tcyI6ODAyMC4wOTMsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjI1OC43MTI2Nzc0MTkzNTQ4NiwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjMuODY1MjkxODM2MzkxNDIzN319",
+            "sha256": "cce17f96c3f2410badc18e4dcd781215b52919c4015de89dfd29fd4ab55a794c"
+          }
+        },
+        {
+          "label": "I",
+          "dispatch_id": "c2944dda353d6b445def866eab1e0230",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Use only this supplied complete mini-dossier. Do not browse or infer unstated facts. I1: In its November 2024 release, ITU estimated that 5.5 billion people used the Internet during 2024. I2: That release revised the 2023 online population estimate from its original 5.4 billion to 5.3 billion. Give the original and revised online estimates for 2023 and the 2024 estimate as reported in this November 2024 release. Preserve their estimate status. Give a concise answer in one to three sentences; if requested information is absent, say it is not stated in the provided text."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "status": "ok",
+          "answer_body": "\n\nThe original 2023 online population estimate was 5.4 billion, and the revised estimate is 5.3 billion. The 2024 estimate, as reported in the November 2024 release, is 5.5 billion.",
+          "observation": {
+            "label": "I",
+            "dispatch_id": "c2944dda353d6b445def866eab1e0230",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nThe original 2023 online population estimate was 5.4 billion, and the revised estimate is 5.3 billion. The 2024 estimate, as reported in the November 2024 release, is 5.5 billion.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 56,
+                "prompt_tokens": 157,
+                "total_tokens": 213,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 157,
+                "prompt_ms": 7781.685,
+                "prompt_per_token_ms": 49.56487261146497,
+                "prompt_per_second": 20.175578939522737,
+                "predicted_n": 56,
+                "predicted_ms": 15221.758,
+                "predicted_per_token_ms": 276.7592363636364,
+                "predicted_per_second": 3.6132488770350966
+              },
+              "view": {
+                "answer_body": "\n\nThe original 2023 online population estimate was 5.4 billion, and the revised estimate is 5.3 billion. The 2024 estimate, as reported in the November 2024 release, is 5.5 billion.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 23.010801100001117,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "c2944dda353d6b445def866eab1e0230-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UaGUgb3JpZ2luYWwgMjAyMyBvbmxpbmUgcG9wdWxhdGlvbiBlc3RpbWF0ZSB3YXMgNS40IGJpbGxpb24sIGFuZCB0aGUgcmV2aXNlZCBlc3RpbWF0ZSBpcyA1LjMgYmlsbGlvbi4gVGhlIDIwMjQgZXN0aW1hdGUsIGFzIHJlcG9ydGVkIGluIHRoZSBOb3ZlbWJlciAyMDI0IHJlbGVhc2UsIGlzIDUuNSBiaWxsaW9uLiJ9fV0sImNyZWF0ZWQiOjE3OTc5NzAxNjAsIm1vZGVsIjoicXdlbjMtOGItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6NTYsInByb21wdF90b2tlbnMiOjE1NywidG90YWxfdG9rZW5zIjoyMTMsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtdkJOdE5mNEgxOEVXM1lFMHJ5bjhoTUpRT1pnbUV5VWciLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxNTcsInByb21wdF9tcyI6Nzc4MS42ODUsInByb21wdF9wZXJfdG9rZW5fbXMiOjQ5LjU2NDg3MjYxMTQ2NDk3LCJwcm9tcHRfcGVyX3NlY29uZCI6MjAuMTc1NTc4OTM5NTIyNzM3LCJwcmVkaWN0ZWRfbiI6NTYsInByZWRpY3RlZF9tcyI6MTUyMjEuNzU4LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjoyNzYuNzU5MjM2MzYzNjM2NCwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjMuNjEzMjQ4ODc3MDM1MDk2Nn19",
+            "sha256": "d5f05d79c49c7a4194b864ed803ba29bb0c18b7c96b93b1a34e2b846e469a6e2"
+          }
+        },
+        {
+          "label": "B",
+          "dispatch_id": "365ef3e446ab4bccc41a38d2e09f2866",
+          "request": {
+            "model": "qwen3-8b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Use only this supplied complete mini-dossier. Do not browse or infer unstated facts. B1: In the April 2020 employment report, the US unemployment rate was 14.7%, up by 10.3 percentage points from the month before. B2: Nonfarm payrolls decreased by 20.5 million in April 2020, following a drop of 881,000 in March. For April 2020 give the unemployment rate, its change in percentage points, and the nonfarm payroll change (amount and direction). Give a concise answer in one to three sentences; if requested information is absent, say it is not stated in the provided text."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 256,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "status": "ok",
+          "answer_body": "\n\nIn April 2020, the US unemployment rate was 14.7%, an increase of 10.3 percentage points from the previous month. Nonfarm payrolls decreased by 20.5 million in April 2020.",
+          "observation": {
+            "label": "B",
+            "dispatch_id": "365ef3e446ab4bccc41a38d2e09f2866",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nIn April 2020, the US unemployment rate was 14.7%, an increase of 10.3 percentage points from the previous month. Nonfarm payrolls decreased by 20.5 million in April 2020.",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 55,
+                "prompt_tokens": 162,
+                "total_tokens": 217,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 162,
+                "prompt_ms": 7650.825,
+                "prompt_per_token_ms": 47.22731481481481,
+                "prompt_per_second": 21.17418709746988,
+                "predicted_n": 55,
+                "predicted_ms": 16902.503,
+                "predicted_per_token_ms": 313.00931481481484,
+                "predicted_per_second": 3.194793102536352
+              },
+              "view": {
+                "answer_body": "\n\nIn April 2020, the US unemployment rate was 14.7%, an increase of 10.3 percentage points from the previous month. Nonfarm payrolls decreased by 20.5 million in April 2020.",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 24.564501400000154,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "365ef3e446ab4bccc41a38d2e09f2866-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5JbiBBcHJpbCAyMDIwLCB0aGUgVVMgdW5lbXBsb3ltZW50IHJhdGUgd2FzIDE0LjclLCBhbiBpbmNyZWFzZSBvZiAxMC4zIHBlcmNlbnRhZ2UgcG9pbnRzIGZyb20gdGhlIHByZXZpb3VzIG1vbnRoLiBOb25mYXJtIHBheXJvbGxzIGRlY3JlYXNlZCBieSAyMC41IG1pbGxpb24gaW4gQXByaWwgMjAyMC4ifX1dLCJjcmVhdGVkIjoxNzk3OTcwMTg1LCJtb2RlbCI6InF3ZW4zLThiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjU1LCJwcm9tcHRfdG9rZW5zIjoxNjIsInRvdGFsX3Rva2VucyI6MjE3LCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLTBreFRmaVkzczNlaXUzR3Jwdk5jWmtPc3hzMUw0ZGE1IiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTYyLCJwcm9tcHRfbXMiOjc2NTAuODI1LCJwcm9tcHRfcGVyX3Rva2VuX21zIjo0Ny4yMjczMTQ4MTQ4MTQ4MSwicHJvbXB0X3Blcl9zZWNvbmQiOjIxLjE3NDE4NzA5NzQ2OTg4LCJwcmVkaWN0ZWRfbiI6NTUsInByZWRpY3RlZF9tcyI6MTY5MDIuNTAzLCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjozMTMuMDA5MzE0ODE0ODE0ODQsInByZWRpY3RlZF9wZXJfc2Vjb25kIjozLjE5NDc5MzEwMjUzNjM1Mn19",
+            "sha256": "cea6cb6ae216be7aa636001e2d299cebfca8ed9624237d1a21bdd2c4db1b2589"
+          }
+        }
+      ]
+    }
+  ],
+  "private_dispatch_manifest": {
+    "qwen": {
+      "F5248E86A6": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "a633f11b26837735b4ebe419be5b830e",
+        "family": "W"
+      },
+      "722D4B9374": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "1c0eeeddb46d5f5952dc588c07867f58",
+        "family": "H"
+      },
+      "A8105CA9D3": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "d2b567bd8ef67e751ef440c3efbc2d9d",
+        "family": "I"
+      },
+      "8936D16851": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "6c1066daa62c65d25224baac1d5e80be",
+        "family": "B"
+      },
+      "65C6D2C442": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "78dd5a8aaf5ad6b5b33e060f218d84f9",
+        "family": "W"
+      },
+      "82C1584A69": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "cd21a0c15ceadd83f0d98c11312b4bfe",
+        "family": "H"
+      },
+      "0152BB82AB": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "c2944dda353d6b445def866eab1e0230",
+        "family": "I"
+      },
+      "79EAB82F03": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "365ef3e446ab4bccc41a38d2e09f2866",
+        "family": "B"
+      }
+    },
+    "deepseek": {
+      "93E4880A18": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "a633f11b26837735b4ebe419be5b830e",
+        "family": "W"
+      },
+      "E504E12315": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "1c0eeeddb46d5f5952dc588c07867f58",
+        "family": "H"
+      },
+      "8A0D88CE7C": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "d2b567bd8ef67e751ef440c3efbc2d9d",
+        "family": "I"
+      },
+      "9EB718ACB5": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "6c1066daa62c65d25224baac1d5e80be",
+        "family": "B"
+      },
+      "6217225D86": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "78dd5a8aaf5ad6b5b33e060f218d84f9",
+        "family": "W"
+      },
+      "3A02086343": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "cd21a0c15ceadd83f0d98c11312b4bfe",
+        "family": "H"
+      },
+      "0578E9467D": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "c2944dda353d6b445def866eab1e0230",
+        "family": "I"
+      },
+      "F8DBC3B9C3": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "365ef3e446ab4bccc41a38d2e09f2866",
+        "family": "B"
+      }
+    },
+    "gemini_studio": {
+      "01D95A5F37": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "a633f11b26837735b4ebe419be5b830e",
+        "family": "W"
+      },
+      "0B238FC149": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "1c0eeeddb46d5f5952dc588c07867f58",
+        "family": "H"
+      },
+      "BA1FDD2378": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "d2b567bd8ef67e751ef440c3efbc2d9d",
+        "family": "I"
+      },
+      "7F3CEB5D68": {
+        "run": "probe-atransfer-1.7b-421de5b4536757bde3efd2e0bc250cd3",
+        "dispatch_id": "6c1066daa62c65d25224baac1d5e80be",
+        "family": "B"
+      },
+      "32033DB52D": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "78dd5a8aaf5ad6b5b33e060f218d84f9",
+        "family": "W"
+      },
+      "920AA093FE": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "cd21a0c15ceadd83f0d98c11312b4bfe",
+        "family": "H"
+      },
+      "59C6BEE47D": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "c2944dda353d6b445def866eab1e0230",
+        "family": "I"
+      },
+      "B06F361D77": {
+        "run": "probe-atransfer-8b-a3043636f21e019f0b13e176206bc57e",
+        "dispatch_id": "365ef3e446ab4bccc41a38d2e09f2866",
+        "family": "B"
+      }
+    }
+  },
+  "packet_manifest": {
+    "qwen": {
+      "sha256": "16d1fffb8846e7afa10016f223a3dfcc88b8257a0b0171259f9e7ec6c61f2b75",
+      "characters": 5662,
+      "rows": 8
+    },
+    "deepseek": {
+      "sha256": "4564261241dc5c7e8a0801f28b47493281220a1f6487ee19a829a1dd33f3b90c",
+      "characters": 5662,
+      "rows": 8
+    },
+    "gemini_studio": {
+      "sha256": "8fe8a65b9b18befb90abcb650d4d1ec6035b10e434eb0f30dd26e2fe888aff4e",
+      "characters": 5662,
+      "rows": 8
+    }
+  },
+  "human_ground_truth": false,
+  "acceptance_claimed": false
+}
