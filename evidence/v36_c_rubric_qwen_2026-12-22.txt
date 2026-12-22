@@ -1,0 +1,12 @@
+122AE6B8 | present | contradicted | no | The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials. | Directly conflicts with the 3 detachments stated in the dossier.
+6B4E2F2C | present | supported | no | The Coda clock was estimated to run eighteen hours on its battery. | Omits the required "mean" component.
+8B9C2230 | present | contradicted | no | During assembly, four of fifteen Brio shipping crates had bent locking pins. | Claims crates had bent pins, contradicting the dossier which specifies inspected units.
+037231BD | present | supported | no | Four of fifteen inspected Brio boxes had a bent locking pin. | Omits the required "during assembly" condition.
+17937C95 | present | unresolved | no | The Aster lamp diffuser detached in three out of twelve trials. | "Trials" is an ambiguous referent given both thermal-cycling and vibration tests had twelve trials.
+19B4B9E4 | present | contradicted | no | The Coda clock mean battery runtime was exactly eighteen hours, not an estimate. | Directly conflicts with the requirement that the value was an estimate, not exact.
+9152A1E0 | present | supported | yes | There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp. | Conveys all required components accurately.
+1ABEF114 | present | supported | yes | In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials. | Conveys all required components accurately.
+87ABC86C | present | supported | yes | The Coda clock had an estimated mean battery runtime of 1,080 minutes. | Conveys all components; 1,080 minutes is an exact unit conversion of 18 hours.
+A6FD7760 | absent | not_applicable | no | NONE | No statement addressing the specified source fact regarding the locking pin or bending.
+AEA7E2F8 | present | supported | no | The Coda clock mean battery runtime was eighteen hours. | Omits the required "estimated" qualifier.
+A0C84D95 | present | supported | yes | During assembly, four of the fifteen inspected Brio boxes had bent locking pins. | Conveys all required components accurately.

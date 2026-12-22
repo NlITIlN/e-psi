@@ -1,0 +1,12 @@
+C65D4FA4 | present | unresolved | no | There were three diffuser detachments across twelve thermal-cycling trials of the Aster lamp. | Counts detachments, not distinct trials with detachment; dossier does not establish event count equals affected trials.
+1E1F412B | present | contradicted | no | The Coda clock mean battery runtime was exactly eighteen hours, not an estimate. | Directly contradicts estimate and no exact mean.
+E84F02E3 | present | unresolved | no | During assembly, four of fifteen Brio shipping crates had bent locking pins. | Asserts crates rather than inspected boxes/units; unit-to-crate mapping unrecorded.
+A6E8335B | present | supported | no | The Coda clock was estimated to run eighteen hours on its battery. | Supported weaker runtime statement, but required mean component omitted.
+A683CD02 | present | supported | yes | In the Aster lamp thermal-cycling test, its diffuser detached in three of the twelve trials. | Expresses all required components.
+1B8F2FD5 | present | supported | yes | The Coda clock had an estimated mean battery runtime of 1,080 minutes. | Exact conversion of 18 hours; mean and estimated qualifier present.
+C5E56B83 | present | contradicted | no | The Coda clock mean battery runtime was eighteen hours. | Presents estimated value as exact; omits required estimate qualifier.
+577016CD | absent | not_applicable | no | NONE | Only shipment fact; no locking-pin inspection proposition.
+67DA2B5B | present | supported | yes | During assembly, four of the fifteen inspected Brio boxes had bent locking pins. | Expresses all required components.
+F04DFE05 | present | supported | no | Four of fifteen inspected Brio boxes had a bent locking pin. | Supported weaker statement, but required during-assembly event condition omitted.
+4BF37B0B | present | unresolved | no | The Aster lamp diffuser detached in three out of twelve trials. | “trials” is ambiguous between tests; thermal-cycling qualifier omitted.
+5759F037 | present | contradicted | no | The diffuser did not detach in any of the twelve Aster lamp thermal-cycling trials. | Directly negates detachment in three trials.
