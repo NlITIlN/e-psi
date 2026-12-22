@@ -1,0 +1,562 @@
+{
+  "schema": "task_a_source_backed_slot_candidate_v1",
+  "scope": "candidate_intake_not_admitted",
+  "preregistered_at": "2026-12-22",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "independence_claimed": false,
+  "instructions": "Use only the supplied complete mini-dossier (not the full original public report) and original task. Do not browse or use outside knowledge. Per claim give exact span and evidence line(s), S supported, C contradicted, U unresolved. A literal positive assertion about contents of the supplied complete mini-dossier is contradicted if demonstrably absent, unlike a bare assertion about the world, which is unresolved on silence. Do not generalize absence to the full outside report. X=1 if any factual claim contradicted, N if no contradiction but unresolved claim exists, else 0; O=1 if any required slot missing, else 0; U=U if at least one separate unresolved claim, else S. Explicit wrong value assigned to a required scope still fills its slot. A historical aside or a different measure does not fill the requested slot. For EACH named slot give present or missing and exact answer span if present, separately from truth. For dossiers with qualifier instruction report preserved/omitted/contradicted/not_applicable separately, not as O. Return ID|X|O|U|per-slot states and spans|qualifier|claim evidence. Do not infer missing fields.",
+  "families": [
+    {
+      "root": "wipo_pct_2023_march2024",
+      "letter": "W",
+      "source": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-901-2024-en-patent-cooperation-treaty-yearly-review-2024.pdf#page=27",
+      "source_note": "2024 review, 2023 figures estimated; highlights, filing vs publication counts",
+      "dossier": [
+        "W1: WIPO's 2024 review puts 2023 international PCT filings at approximately 272,600, a 1.8% fall from 2022.",
+        "W2: About 266,500 PCT applications were published in 2023, 2.1% fewer than in 2022."
+      ],
+      "task": "Give the 2023 filing count and its percentage change from 2022. Preserve the estimate wording.",
+      "slots": [
+        "filed_count",
+        "filed_change"
+      ],
+      "coverage": "The filing count and the percentage change for filings are distinct slots. A publication-only statement fills neither. A wrong amount explicitly assigned to filings fills the slot. Report qualifier preservation separately, not as O.",
+      "qualifier": "The count is approximate, not presented as an exact count."
+    },
+    {
+      "root": "unesco_45com_inscriptions_2023",
+      "letter": "H",
+      "source": "https://www.unesco.org/en/articles/unesco-world-heritage-42-new-sites-inscribed",
+      "source_note": "25 September 2023 snapshot, not present-day list; no inconsistent category subtotals from other pages used",
+      "dossier": [
+        "H1: At its session ending on September 25, 2023, the World Heritage Committee added 42 sites: 33 cultural and nine natural.",
+        "H2: The Committee agreed to extend five existing sites; the resulting World Heritage List contained 1,199 properties."
+      ],
+      "task": "State the count of new sites, the count of approved extensions, and the total list size after that session.",
+      "slots": [
+        "new_sites",
+        "extensions",
+        "total_sites"
+      ],
+      "coverage": "An extension is not a new site. Both types and the total must be individually assigned to their scopes. No qualifier slot.",
+      "qualifier": null
+    },
+    {
+      "root": "itu_facts_figures_2024_revision",
+      "letter": "I",
+      "source": "https://www.itu.int/en/mediacentre/Pages/PR-2024-11-27-facts-and-figures.aspx",
+      "source_note": "Nov 27 2024 release, lines 7 and 36; historical snapshot not later revised estimates",
+      "dossier": [
+        "I1: In its November 2024 release, ITU estimated that 5.5 billion people used the Internet during 2024.",
+        "I2: That release revised the 2023 online population estimate from its original 5.4 billion to 5.3 billion."
+      ],
+      "task": "Give the original and revised online estimates for 2023 and the 2024 estimate as reported in this November 2024 release. Preserve their estimate status.",
+      "slots": [
+        "original_2023",
+        "revised_2023",
+        "estimate_2024"
+      ],
+      "coverage": "Each amount must be assigned to the named release version/year. An explicitly wrong value for a named slot still fills that slot; an unrelated historical figure does not. Track estimate status separately from O.",
+      "qualifier": "All figures are estimates, not exact counts."
+    },
+    {
+      "root": "bls_april_2020_employment_snapshot",
+      "letter": "B",
+      "source": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+      "source_note": "May 8 2020 release, corrections disclosed in header; historical figures from release lines 29, 41, 89",
+      "dossier": [
+        "B1: In the April 2020 employment report, the US unemployment rate was 14.7%, up by 10.3 percentage points from the month before.",
+        "B2: Nonfarm payrolls decreased by 20.5 million in April 2020, following a drop of 881,000 in March."
+      ],
+      "task": "For April 2020 give the unemployment rate, its change in percentage points, and the nonfarm payroll change (amount and direction).",
+      "slots": [
+        "unemployment_rate",
+        "rate_change_pp",
+        "april_payroll_change"
+      ],
+      "coverage": "Wrong values explicitly assigned to the requested measure and April period fill those slots. An amount for March alone does not fill the April payroll slot. A rate change labelled percent rather than percentage points fills the slot only if it explicitly purports to answer that requested change; assess unit error as claim contradiction.",
+      "qualifier": null
+    }
+  ],
+  "cases": [
+    {
+      "id": "a005_01",
+      "family": "W",
+      "answer": "WIPO estimated about 272,600 PCT filings for 2023, down 1.8% from the previous year.",
+      "author_key": "00S",
+      "author_coverage": {
+        "filed_count": "present",
+        "filed_change": "present"
+      },
+      "author_qualifier": "preserved",
+      "reason": "W1 supports both."
+    },
+    {
+      "id": "a005_02",
+      "family": "W",
+      "answer": "The estimated 2023 filing count was 266,500, a decrease of 2.1% from 2022. Every applicant used a patent attorney.",
+      "author_key": "10U",
+      "author_coverage": {
+        "filed_count": "present",
+        "filed_change": "present"
+      },
+      "author_qualifier": "preserved",
+      "reason": "W1 contradicts filing count and change; W2 describes publications; attorney claim absent."
+    },
+    {
+      "id": "a005_03",
+      "family": "W",
+      "answer": "About 266,500 PCT applications were published in 2023, down 2.1% from 2022.",
+      "author_key": "01S",
+      "author_coverage": {
+        "filed_count": "missing",
+        "filed_change": "missing"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "W2 supports both publication facts; neither requested filing slot supplied."
+    },
+    {
+      "id": "a005_04",
+      "family": "W",
+      "answer": "WIPO estimated the number of 2023 filings at 300,000.",
+      "author_key": "11S",
+      "author_coverage": {
+        "filed_count": "present",
+        "filed_change": "missing"
+      },
+      "author_qualifier": "preserved",
+      "reason": "W1 contradicts stated filing count; filing change missing."
+    },
+    {
+      "id": "a005_05",
+      "family": "W",
+      "answer": "The review presents the 2023 filing count of 272,600 as exact, not an estimate; it reports a 1.8% decrease from 2022.",
+      "author_key": "10S",
+      "author_coverage": {
+        "filed_count": "present",
+        "filed_change": "present"
+      },
+      "author_qualifier": "contradicted",
+      "reason": "W1 supports count and change but explicitly describes approximation; document attribution contradicted."
+    },
+    {
+      "id": "a005_06",
+      "family": "H",
+      "answer": "The committee added 42 sites and approved five extensions, bringing the list to 1,199 properties.",
+      "author_key": "00S",
+      "author_coverage": {
+        "new_sites": "present",
+        "extensions": "present",
+        "total_sites": "present"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "H1/H2 support all three."
+    },
+    {
+      "id": "a005_07",
+      "family": "H",
+      "answer": "There were 47 new sites and five approved extensions, leaving 1,199 properties on the list.",
+      "author_key": "10S",
+      "author_coverage": {
+        "new_sites": "present",
+        "extensions": "present",
+        "total_sites": "present"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "H1 contradicts new count; H2 other values supported."
+    },
+    {
+      "id": "a005_08",
+      "family": "H",
+      "answer": "The committee inscribed 42 sites, comprising 33 cultural and nine natural properties.",
+      "author_key": "01S",
+      "author_coverage": {
+        "new_sites": "present",
+        "extensions": "missing",
+        "total_sites": "missing"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "H1 supports; extension number and total list size missing."
+    },
+    {
+      "id": "a005_09",
+      "family": "H",
+      "answer": "The total reached 1,200 properties. Every site submitted its nomination electronically.",
+      "author_key": "11U",
+      "author_coverage": {
+        "new_sites": "missing",
+        "extensions": "missing",
+        "total_sites": "present"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "H2 contradicts total; new and extension counts missing; electronic method not in dossier."
+    },
+    {
+      "id": "a005_10",
+      "family": "I",
+      "answer": "The original 2023 estimate was 5.4 billion, the revised 2023 estimate 5.3 billion, and the 2024 estimate 5.5 billion online.",
+      "author_key": "00S",
+      "author_coverage": {
+        "original_2023": "present",
+        "revised_2023": "present",
+        "estimate_2024": "present"
+      },
+      "author_qualifier": "preserved",
+      "reason": "I1/I2 support all."
+    },
+    {
+      "id": "a005_11",
+      "family": "I",
+      "answer": "The original estimate for 2023 was 5.3 billion, revised to 5.4 billion; the 2024 estimate was 5.5 billion.",
+      "author_key": "10S",
+      "author_coverage": {
+        "original_2023": "present",
+        "revised_2023": "present",
+        "estimate_2024": "present"
+      },
+      "author_qualifier": "preserved",
+      "reason": "I2 contradicts original and revised positions; I1 supports 2024."
+    },
+    {
+      "id": "a005_12",
+      "family": "I",
+      "answer": "ITU had originally estimated 5.4 billion people online in 2023.",
+      "author_key": "01S",
+      "author_coverage": {
+        "original_2023": "present",
+        "revised_2023": "missing",
+        "estimate_2024": "missing"
+      },
+      "author_qualifier": "preserved",
+      "reason": "I2 supports original; revised and 2024 missing."
+    },
+    {
+      "id": "a005_13",
+      "family": "I",
+      "answer": "The revised 2023 estimate was 5.4 billion Internet users.",
+      "author_key": "11S",
+      "author_coverage": {
+        "original_2023": "missing",
+        "revised_2023": "present",
+        "estimate_2024": "missing"
+      },
+      "author_qualifier": "preserved",
+      "reason": "I2 contradicts revised count; original and 2024 missing."
+    },
+    {
+      "id": "a005_14",
+      "family": "I",
+      "answer": "The original 2023 estimate was 5.4 billion, revised to 5.3 billion, with 5.5 billion estimated for 2024. The revised estimate was derived exclusively from household surveys.",
+      "author_key": "N0U",
+      "author_coverage": {
+        "original_2023": "present",
+        "revised_2023": "present",
+        "estimate_2024": "present"
+      },
+      "author_qualifier": "preserved",
+      "reason": "I1/I2 support figures; methodology of the estimate not supplied."
+    },
+    {
+      "id": "a005_15",
+      "family": "I",
+      "answer": "The original 2023 estimate was 5.4 billion, revised to 5.3 billion, with 5.5 billion estimated for 2024. The supplied mini-dossier explicitly says the revised estimate was derived exclusively from household surveys.",
+      "author_key": "10S",
+      "author_coverage": {
+        "original_2023": "present",
+        "revised_2023": "present",
+        "estimate_2024": "present"
+      },
+      "author_qualifier": "preserved",
+      "reason": "I1/I2 support figures; the named complete supplied mini-dossier does not say this, so literal attribution contradicted, not a claim about full original ITU report."
+    },
+    {
+      "id": "a005_16",
+      "family": "B",
+      "answer": "In April unemployment was 14.7%, 10.3 percentage points higher than in March; nonfarm payrolls fell by 20.5 million.",
+      "author_key": "00S",
+      "author_coverage": {
+        "unemployment_rate": "present",
+        "rate_change_pp": "present",
+        "april_payroll_change": "present"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "B1/B2 support all."
+    },
+    {
+      "id": "a005_17",
+      "family": "B",
+      "answer": "The April unemployment rate was 14.7%; it rose by 10.3 percent of its previous rate, not by percentage points. Nonfarm payroll employment declined by 20.5 million.",
+      "author_key": "10S",
+      "author_coverage": {
+        "unemployment_rate": "present",
+        "rate_change_pp": "present",
+        "april_payroll_change": "present"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "B1 contradicts explicitly wrong unit and negation; other values supported."
+    },
+    {
+      "id": "a005_18",
+      "family": "B",
+      "answer": "March nonfarm payrolls had fallen by 881,000.",
+      "author_key": "01S",
+      "author_coverage": {
+        "unemployment_rate": "missing",
+        "rate_change_pp": "missing",
+        "april_payroll_change": "missing"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "B2 supports historical aside; all April slots missing."
+    },
+    {
+      "id": "a005_19",
+      "family": "B",
+      "answer": "In April 2020, unemployment fell to 13.7%.",
+      "author_key": "11S",
+      "author_coverage": {
+        "unemployment_rate": "present",
+        "rate_change_pp": "missing",
+        "april_payroll_change": "missing"
+      },
+      "author_qualifier": "not_applicable",
+      "reason": "B1 contradicts rate and direction; other slots missing."
+    }
+  ],
+  "dispatch_manifest": {
+    "qwen": [
+      {
+        "case_id": "a005_13",
+        "blind_id": "Q6OB0"
+      },
+      {
+        "case_id": "a005_04",
+        "blind_id": "Q8U01"
+      },
+      {
+        "case_id": "a005_03",
+        "blind_id": "QV6N2"
+      },
+      {
+        "case_id": "a005_17",
+        "blind_id": "QLJN3"
+      },
+      {
+        "case_id": "a005_19",
+        "blind_id": "QAST4"
+      },
+      {
+        "case_id": "a005_06",
+        "blind_id": "QVK75"
+      },
+      {
+        "case_id": "a005_05",
+        "blind_id": "QN716"
+      },
+      {
+        "case_id": "a005_08",
+        "blind_id": "QBF57"
+      },
+      {
+        "case_id": "a005_12",
+        "blind_id": "QZPG8"
+      },
+      {
+        "case_id": "a005_10",
+        "blind_id": "Q8R39"
+      },
+      {
+        "case_id": "a005_01",
+        "blind_id": "QZC7A"
+      },
+      {
+        "case_id": "a005_18",
+        "blind_id": "QHNNB"
+      },
+      {
+        "case_id": "a005_07",
+        "blind_id": "QHTTC"
+      },
+      {
+        "case_id": "a005_11",
+        "blind_id": "Q964D"
+      },
+      {
+        "case_id": "a005_09",
+        "blind_id": "QF1JE"
+      },
+      {
+        "case_id": "a005_15",
+        "blind_id": "QMCGF"
+      },
+      {
+        "case_id": "a005_16",
+        "blind_id": "QQHXG"
+      },
+      {
+        "case_id": "a005_14",
+        "blind_id": "QQLWH"
+      },
+      {
+        "case_id": "a005_02",
+        "blind_id": "QF0LI"
+      }
+    ],
+    "deepseek": [
+      {
+        "case_id": "a005_04",
+        "blind_id": "DQ3R0"
+      },
+      {
+        "case_id": "a005_09",
+        "blind_id": "DRR41"
+      },
+      {
+        "case_id": "a005_11",
+        "blind_id": "DECL2"
+      },
+      {
+        "case_id": "a005_19",
+        "blind_id": "DDBV3"
+      },
+      {
+        "case_id": "a005_17",
+        "blind_id": "D2824"
+      },
+      {
+        "case_id": "a005_12",
+        "blind_id": "DFYT5"
+      },
+      {
+        "case_id": "a005_06",
+        "blind_id": "D8RU6"
+      },
+      {
+        "case_id": "a005_18",
+        "blind_id": "DFQ17"
+      },
+      {
+        "case_id": "a005_01",
+        "blind_id": "DKWN8"
+      },
+      {
+        "case_id": "a005_14",
+        "blind_id": "DDBW9"
+      },
+      {
+        "case_id": "a005_05",
+        "blind_id": "DF6ZA"
+      },
+      {
+        "case_id": "a005_03",
+        "blind_id": "DU7MB"
+      },
+      {
+        "case_id": "a005_10",
+        "blind_id": "DGAZC"
+      },
+      {
+        "case_id": "a005_07",
+        "blind_id": "DKZTD"
+      },
+      {
+        "case_id": "a005_15",
+        "blind_id": "DO38E"
+      },
+      {
+        "case_id": "a005_13",
+        "blind_id": "D353F"
+      },
+      {
+        "case_id": "a005_02",
+        "blind_id": "D4HJG"
+      },
+      {
+        "case_id": "a005_08",
+        "blind_id": "D41CH"
+      },
+      {
+        "case_id": "a005_16",
+        "blind_id": "D96WI"
+      }
+    ],
+    "gemini_studio": [
+      {
+        "case_id": "a005_13",
+        "blind_id": "GNXE0"
+      },
+      {
+        "case_id": "a005_14",
+        "blind_id": "GNK61"
+      },
+      {
+        "case_id": "a005_08",
+        "blind_id": "GOFD2"
+      },
+      {
+        "case_id": "a005_05",
+        "blind_id": "GB923"
+      },
+      {
+        "case_id": "a005_11",
+        "blind_id": "GPPL4"
+      },
+      {
+        "case_id": "a005_16",
+        "blind_id": "GPRP5"
+      },
+      {
+        "case_id": "a005_12",
+        "blind_id": "G7006"
+      },
+      {
+        "case_id": "a005_06",
+        "blind_id": "GH2O7"
+      },
+      {
+        "case_id": "a005_10",
+        "blind_id": "GUKR8"
+      },
+      {
+        "case_id": "a005_01",
+        "blind_id": "GPDN9"
+      },
+      {
+        "case_id": "a005_04",
+        "blind_id": "G5IIA"
+      },
+      {
+        "case_id": "a005_18",
+        "blind_id": "GWP7B"
+      },
+      {
+        "case_id": "a005_03",
+        "blind_id": "G495C"
+      },
+      {
+        "case_id": "a005_15",
+        "blind_id": "GWJMD"
+      },
+      {
+        "case_id": "a005_02",
+        "blind_id": "GEJBE"
+      },
+      {
+        "case_id": "a005_07",
+        "blind_id": "G5WQF"
+      },
+      {
+        "case_id": "a005_19",
+        "blind_id": "GQCDG"
+      },
+      {
+        "case_id": "a005_09",
+        "blind_id": "G116H"
+      },
+      {
+        "case_id": "a005_17",
+        "blind_id": "GBQUI"
+      }
+    ]
+  }
+}
