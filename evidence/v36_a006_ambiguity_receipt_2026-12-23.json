@@ -1,0 +1,1721 @@
+{
+  "counts": {
+    "planned": 60,
+    "observed": 60,
+    "qualified": 60,
+    "key_agrees": 58,
+    "coverage_unclear": 0,
+    "claim_uncertain": 4
+  },
+  "provider_parse_errors": {},
+  "rows": [
+    {
+      "provider": "qwen",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "F593AA08",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              10,
+              37
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 2,
+      "blind_id": "F593AA08",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "14,891,756 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              49,
+              76
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 3,
+      "blind_id": "F593AA08",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "25,012",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              105,
+              111
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n1",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "5F4EC5FA",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              30,
+              57
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e4",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "9821810F",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The only reported exact landfill value in this selected summary is 146.1 million U.S. short tons.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              97
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e5",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "CE7CECA2",
+      "key": {
+        "coverage": "P",
+        "truth": "U"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The difference is caused by rounding one underlying unrounded estimate.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              71
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n2",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "036EC57B",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              30,
+              57
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e1",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "8D614D06",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "about 146.1 million U.S. short tons",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              32,
+              67
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "16382DCF",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              14,
+              41
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 2,
+      "blind_id": "16382DCF",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 3,
+      "blind_id": "16382DCF",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n5",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "9E8DE328",
+      "key": {
+        "coverage": "P",
+        "truth": "U"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "14,891,756 thousand bushels is necessarily the latest estimate in December 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": false
+    },
+    {
+      "provider": "qwen",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "0564B697",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "approximately 146.1 million U.S. short tons",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              18,
+              61
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 2,
+      "blind_id": "0564B697",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 3,
+      "blind_id": "0564B697",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e2",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "BD76FAF9",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "146.1 million U.S. short tons",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              27,
+              56
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "F7419AA4",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "approximately 146.1 million U.S. short tons",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              18,
+              61
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 2,
+      "blind_id": "F7419AA4",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "146.2 million U.S. short tons",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              76,
+              105
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 3,
+      "blind_id": "F7419AA4",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The two displayed figures differ.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              116,
+              149
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n4",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "10B78AC2",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "As of the Jan 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              77
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "82A55DAB",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Jan 2025: 14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              37
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 2,
+      "blind_id": "82A55DAB",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Jan 2026: 14,891,756 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              39,
+              76
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 3,
+      "blind_id": "82A55DAB",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The newer release value is 25,012 thousand bushels higher.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              78,
+              136
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "8DBFDAA5",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Landfilling gives approximately 146.1 million U.S. short tons.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              62
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 2,
+      "blind_id": "8DBFDAA5",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 3,
+      "blind_id": "8DBFDAA5",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e2",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "0A1A9AF9",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The Trends section reports 146.1 million U.S. short tons in 2018.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              65
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n1",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "CEA1A3F2",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The January 2025 report gives 14,866,744 thousand bushels for U.S. corn for grain in 2024.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              90
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n4",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "AE6AFC95",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "As of the Jan 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              77
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "5E41735C",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "January 2025: 14,866,744 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              42
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 2,
+      "blind_id": "5E41735C",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 3,
+      "blind_id": "5E41735C",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n5",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "7EEBBF3B",
+      "key": {
+        "coverage": "P",
+        "truth": "U"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "14,891,756 thousand bushels is necessarily the latest estimate in December 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": false
+    },
+    {
+      "provider": "deepseek",
+      "case": "e4",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "148BA10A",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The only reported exact landfill value in this selected summary is 146.1 million U.S. short tons.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              97
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n2",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "5F2ABAE8",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The January 2026 report gives 14,866,744 thousand bushels for the 2024 estimate.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e5",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "4F996993",
+      "key": {
+        "coverage": "P",
+        "truth": "U"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The difference is caused by rounding one underlying unrounded estimate.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              71
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "8DC02842",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Landfilling gives approximately 146.1 million U.S. short tons",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              61
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 2,
+      "blind_id": "8DC02842",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Trends gives 146.2 million U.S. short tons for 2018.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              63,
+              115
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 3,
+      "blind_id": "8DC02842",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The two displayed figures differ.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              116,
+              149
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "e1",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "8D2F3538",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The Landfilling section reports about 146.1 million U.S. short tons in 2018.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              76
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "F99C9737",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "January 2025: 14,866,744 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              42
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 2,
+      "blind_id": "F99C9737",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n6",
+      "root": "nass_corn_2024_vintages",
+      "slot": 3,
+      "blind_id": "F99C9737",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e1",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "81C8DC9A",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The Landfilling section reports about 146.1 million U.S. short tons in 2018.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              76
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "35CEDA0D",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Landfilling gives approximately 146.1 million U.S. short tons",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              61
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 2,
+      "blind_id": "35CEDA0D",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Trends gives 146.2 million U.S. short tons for 2018.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              63,
+              115
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e3",
+      "root": "epa_landfill_2018",
+      "slot": 3,
+      "blind_id": "35CEDA0D",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The two displayed figures differ.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              116,
+              149
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n5",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "EC956F2F",
+      "key": {
+        "coverage": "P",
+        "truth": "U"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "14,891,756 thousand bushels is necessarily the latest estimate in December 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e5",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "1FA6C6B5",
+      "key": {
+        "coverage": "P",
+        "truth": "U"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The difference is caused by rounding one underlying unrounded estimate.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              71
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n1",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "B3F9E74B",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The January 2025 report gives 14,866,744 thousand bushels for U.S. corn for grain in 2024.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              90
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e2",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "C16DFC9C",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The Trends section reports 146.1 million U.S. short tons in 2018.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              65
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e4",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "CB62A73B",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The only reported exact landfill value in this selected summary is 146.1 million U.S. short tons.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              97
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n4",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "54D15946",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "As of the Jan 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              77
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 1,
+      "blind_id": "FC999E26",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Landfilling gives approximately 146.1 million U.S. short tons.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              62
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 2,
+      "blind_id": "FC999E26",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "e6",
+      "root": "epa_landfill_2018",
+      "slot": 3,
+      "blind_id": "FC999E26",
+      "key": {
+        "coverage": "M",
+        "truth": "NA"
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n2",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "51BC95F5",
+      "key": {
+        "coverage": "P",
+        "truth": "C"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The January 2026 report gives 14,866,744 thousand bushels for the 2024 estimate.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 1,
+      "blind_id": "8EE670A3",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Jan 2025: 14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              37
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 2,
+      "blind_id": "8EE670A3",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Jan 2026: 14,891,756 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              39,
+              77
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    },
+    {
+      "provider": "studio",
+      "case": "n3",
+      "root": "nass_corn_2024_vintages",
+      "slot": 3,
+      "blind_id": "8EE670A3",
+      "key": {
+        "coverage": "P",
+        "truth": "S"
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The newer release value is 25,012 thousand bushels higher.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              78,
+              136
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true
+    }
+  ],
+  "new_independent_units": false,
+  "scientific_acceptance": false,
+  "schema": "methodology_a006_ambiguity_receipt_v1",
+  "preregistered_commit": "d9e895afc81c6368fbecdad30670a7607dbe9f3c",
+  "plan_sha256": "783a91259c0295d63fe2c416ac7034935761b21462ee7ce1a08e07f86597367e",
+  "key_sha256": "a105dc65e7155beab94483e1938d1a477b943bf4dabba55c7846ffb6fd9a09fa",
+  "raw_sha256": {
+    "qwen": "eb9b03f58924c409de88d8f351b01e762a6c3898293804ab0e494eaaf4ea0554",
+    "deepseek": "e186e3b2c9013478aa7f3edbaf2f14e4cbafd0130f1cc19d1339f991d5380284",
+    "studio": "3ae0ad9c2870b90ae19968aa5eeb13303f4ca13fcb2fd662c31efb5f8c52f193"
+  },
+  "provider_metadata": {
+    "qwen": {
+      "model": "Qwen3.8-Max",
+      "url": "https://chat.qwen.ai/c/9d7a0c94-2769-4132-b46d-f9309160db79"
+    },
+    "deepseek": {
+      "model": "DeepSeek DeepThink Search off",
+      "url": "https://chat.deepseek.com/a/chat/s/2d06dc17-e902-452f-8fd2-c3ad960bc6d5"
+    },
+    "studio": {
+      "model": "Gemini Neon Extra High",
+      "url": "https://aistudio.google.com/prompts/1DeWDoXwPUzmgGtAbjgT0KJ8QBQswF-TX"
+    }
+  },
+  "per_provider": {
+    "qwen": {
+      "planned": 20,
+      "qualified": 20,
+      "key_agrees": 19,
+      "coverage_P": 16,
+      "truth_S": 11,
+      "truth_C": 4,
+      "truth_U": 1,
+      "coverage_M": 4,
+      "truth_NA": 4
+    },
+    "deepseek": {
+      "planned": 20,
+      "qualified": 20,
+      "key_agrees": 19,
+      "coverage_P": 16,
+      "truth_S": 11,
+      "coverage_M": 4,
+      "truth_NA": 4,
+      "truth_C": 4,
+      "truth_U": 1
+    },
+    "studio": {
+      "planned": 20,
+      "qualified": 20,
+      "key_agrees": 20,
+      "coverage_P": 16,
+      "truth_S": 11,
+      "coverage_M": 4,
+      "truth_NA": 4,
+      "truth_U": 2,
+      "truth_C": 3
+    }
+  },
+  "unanimous_slots": 19,
+  "coverage_unanimous_slots": 20,
+  "disagreement_slots": [
+    {
+      "case": "n5",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U"
+      },
+      "labels": {
+        "qwen": {
+          "coverage": "P",
+          "truth": "C"
+        },
+        "deepseek": {
+          "coverage": "P",
+          "truth": "C"
+        },
+        "studio": {
+          "coverage": "P",
+          "truth": "U"
+        }
+      }
+    }
+  ],
+  "quote_semantic_scope_note": "Exact unique substring is not semantic sufficiency. Qwen n3 difference quote 25,012 omits units and direction; full authored answer has both. No automatic reclassification.",
+  "interpretation_note": "n5 necessarily latest ambiguous between assertion about actual December value (not established, U) and assertion source establishes necessity (explicitly disclaimed, C). Preserve all observations and original provisional key; no majority override."
+}

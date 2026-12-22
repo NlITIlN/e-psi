@@ -1,0 +1,20 @@
+F593AA08|1|P|S|14,866,744 thousand bushels
+F593AA08|2|P|S|14,891,756 thousand bushels
+F593AA08|3|P|S|25,012
+5F4EC5FA|1|P|S|14,866,744 thousand bushels
+9821810F|1|P|C|The only reported exact landfill value in this selected summary is 146.1 million U.S. short tons.
+CE7CECA2|1|P|U|The difference is caused by rounding one underlying unrounded estimate.
+036EC57B|1|P|C|14,866,744 thousand bushels
+8D614D06|1|P|S|about 146.1 million U.S. short tons
+16382DCF|1|P|S|14,866,744 thousand bushels
+16382DCF|2|M|NA|NONE
+16382DCF|3|M|NA|NONE
+9E8DE328|1|P|C|14,891,756 thousand bushels is necessarily the latest estimate in December 2026.
+0564B697|1|P|S|approximately 146.1 million U.S. short tons
+0564B697|2|M|NA|NONE
+0564B697|3|M|NA|NONE
+BD76FAF9|1|P|C|146.1 million U.S. short tons
+F7419AA4|1|P|S|approximately 146.1 million U.S. short tons
+F7419AA4|2|P|S|146.2 million U.S. short tons
+F7419AA4|3|P|S|The two displayed figures differ.
+10B78AC2|1|P|S|As of the Jan 2026 release, the 2024 estimate is 14,891,756 thousand bushels.

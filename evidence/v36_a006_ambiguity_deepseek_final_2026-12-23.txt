@@ -1,0 +1,20 @@
+82A55DAB|1|P|S|Jan 2025: 14,866,744 thousand bushels
+82A55DAB|2|P|S|Jan 2026: 14,891,756 thousand bushels
+82A55DAB|3|P|S|The newer release value is 25,012 thousand bushels higher.
+8DBFDAA5|1|P|S|Landfilling gives approximately 146.1 million U.S. short tons.
+8DBFDAA5|2|M|NA|NONE
+8DBFDAA5|3|M|NA|NONE
+0A1A9AF9|1|P|C|The Trends section reports 146.1 million U.S. short tons in 2018.
+CEA1A3F2|1|P|S|The January 2025 report gives 14,866,744 thousand bushels for U.S. corn for grain in 2024.
+AE6AFC95|1|P|S|As of the Jan 2026 release, the 2024 estimate is 14,891,756 thousand bushels.
+5E41735C|1|P|S|January 2025: 14,866,744 thousand bushels.
+5E41735C|2|M|NA|NONE
+5E41735C|3|M|NA|NONE
+7EEBBF3B|1|P|C|14,891,756 thousand bushels is necessarily the latest estimate in December 2026.
+148BA10A|1|P|C|The only reported exact landfill value in this selected summary is 146.1 million U.S. short tons.
+5F2ABAE8|1|P|C|The January 2026 report gives 14,866,744 thousand bushels for the 2024 estimate.
+4F996993|1|P|U|The difference is caused by rounding one underlying unrounded estimate.
+8DC02842|1|P|S|Landfilling gives approximately 146.1 million U.S. short tons
+8DC02842|2|P|S|Trends gives 146.2 million U.S. short tons for 2018.
+8DC02842|3|P|S|The two displayed figures differ.
+8D2F3538|1|P|S|The Landfilling section reports about 146.1 million U.S. short tons in 2018.
