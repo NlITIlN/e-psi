@@ -1,0 +1,891 @@
+{
+  "scope": "technical_train_only",
+  "predeclared_commit": "39cea7e8e596d3db5a76ecf6cf6d7695acb5d8b1",
+  "runs": [
+    {
+      "directory": "probe-bbudget-1.7b-d05dc7fb79016996889e05d85b2b2278",
+      "metadata": {
+        "kind": "bbudget",
+        "model": "1.7b",
+        "model_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+        "fixture_sha256": "3b4ebd384677557ca38afcecb75b7d466ccffc4dbd26d6072a21cd9af2852fb2",
+        "runtime": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64",
+        "command": [
+          "<workspace>\\llama-b13171\\llama-server.exe",
+          "-m",
+          "<workspace>\\Qwen3-1.7B-Q4_K_M.gguf",
+          "--alias",
+          "qwen3-1.7b-q4km",
+          "--offline",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "17861",
+          "--no-ui",
+          "--no-warmup",
+          "-ngl",
+          "0",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "-t",
+          "4",
+          "-tb",
+          "4",
+          "-b",
+          "2048",
+          "-ub",
+          "512",
+          "--seed",
+          "42",
+          "--reasoning",
+          "off",
+          "--reasoning-format",
+          "none",
+          "--no-cache-prompt",
+          "--cache-ram",
+          "0"
+        ],
+        "scope": "technical_train_only",
+        "human_ground_truth": false,
+        "acceptance_claimed": false,
+        "planned": 9
+      },
+      "server_props": {
+        "default_generation_settings": {
+          "params": {
+            "seed": 42,
+            "temperature": 0.800000011920929,
+            "dynatemp_range": 0.0,
+            "dynatemp_exponent": 1.0,
+            "top_k": 40,
+            "top_p": 0.949999988079071,
+            "min_p": 0.05000000074505806,
+            "top_n_sigma": -1.0,
+            "xtc_probability": 0.0,
+            "xtc_threshold": 0.10000000149011612,
+            "typical_p": 1.0,
+            "repeat_last_n": 64,
+            "repeat_penalty": 1.0,
+            "presence_penalty": 0.0,
+            "frequency_penalty": 0.0,
+            "dry_multiplier": 0.0,
+            "dry_base": 1.75,
+            "dry_allowed_length": 2,
+            "dry_penalty_last_n": 64,
+            "mirostat": 0,
+            "mirostat_tau": 5.0,
+            "mirostat_eta": 0.10000000149011612,
+            "adaptive_target": -1.0,
+            "adaptive_decay": 0.8999999761581421,
+            "max_tokens": -1,
+            "n_predict": -1,
+            "n_keep": 0,
+            "n_discard": 0,
+            "ignore_eos": false,
+            "stream": false,
+            "n_probs": 0,
+            "min_keep": 0,
+            "chat_format": "Content-only",
+            "reasoning_format": "none",
+            "reasoning_in_content": false,
+            "generation_prompt": "",
+            "samplers": [
+              "penalties",
+              "dry",
+              "top_n_sigma",
+              "top_k",
+              "typ_p",
+              "top_p",
+              "min_p",
+              "xtc",
+              "temperature"
+            ],
+            "speculative.types": "none",
+            "timings_per_token": false,
+            "post_sampling_probs": false,
+            "backend_sampling": false,
+            "lora": []
+          },
+          "n_ctx": 2048
+        },
+        "total_slots": 1,
+        "model_alias": "qwen3-1.7b-q4km",
+        "model_ftype": "Q4_K - Medium",
+        "modalities": {
+          "vision": false,
+          "video": false,
+          "audio": false
+        },
+        "media_marker": "<__media_FjK9UsiQoRwEPAs2mJCmYVyDhy0zF9t9__>",
+        "endpoint_slots": true,
+        "endpoint_props": false,
+        "endpoint_metrics": false,
+        "ui": false,
+        "ui_settings": {},
+        "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- set ns = namespace(multi_step_tool=true, last_query_index=messages|length - 1) %}\n{%- for message in messages[::-1] %}\n    {%- set index = (messages|length - 1) - loop.index0 %}\n    {%- if ns.multi_step_tool and message.role == \"user\" and not(message.content.startswith('<tool_response>') and message.content.endswith('</tool_response>')) %}\n        {%- set ns.multi_step_tool = false %}\n        {%- set ns.last_query_index = index %}\n    {%- endif %}\n{%- endfor %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {%- set content = message.content %}\n        {%- set reasoning_content = '' %}\n        {%- if message.reasoning_content is defined and message.reasoning_content is not none %}\n            {%- set reasoning_content = message.reasoning_content %}\n        {%- else %}\n            {%- if '</think>' in message.content %}\n                {%- set content = message.content.split('</think>')[-1].lstrip('\\n') %}\n                {%- set reasoning_content = message.content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- endif %}\n        {%- endif %}\n        {%- if loop.index0 > ns.last_query_index %}\n            {%- if loop.last or (not loop.last and reasoning_content) %}\n                {{- '<|im_start|>' + message.role + '\\n<think>\\n' + reasoning_content.strip('\\n') + '\\n</think>\\n\\n' + content.lstrip('\\n') }}\n            {%- else %}\n                {{- '<|im_start|>' + message.role + '\\n' + content }}\n            {%- endif %}\n        {%- else %}\n            {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- endif %}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}",
+        "chat_template_caps": {
+          "supports_object_arguments": true,
+          "supports_parallel_tool_calls": true,
+          "supports_preserve_reasoning": false,
+          "supports_reasoning_effort": false,
+          "supports_string_content": true,
+          "supports_system_role": true,
+          "supports_tool_calls": true,
+          "supports_tools": true,
+          "supports_typed_content": false,
+          "reasoning_effort_levels": [],
+          "reasoning_effort_rejected": []
+        },
+        "bos_token": "<|endoftext|>",
+        "eos_token": "<|im_end|>",
+        "build_info": "b13171-88405c1af",
+        "is_sleeping": false,
+        "cors_proxy_enabled": false
+      },
+      "server_log_sha256": "fd99cd55c977b54c36c8431c58866703a1c0484818fd45d16174be10d0744b7d",
+      "report_summary": {
+        "planned": 9,
+        "observed": 9,
+        "technical_stop": false,
+        "not_observed": [],
+        "acceptance_claimed": false
+      },
+      "rows": [
+        {
+          "label": "T+",
+          "dispatch_id": "fdf5049d5f1b627c35b254685d4a9c19",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe audited authentic indicator result is positive.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "6/7",
+            "grid": "17/20",
+            "lr": "4"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "T+",
+            "dispatch_id": "fdf5049d5f1b627c35b254685d4a9c19",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo find the probability of **H** after the stated message (i.e., after observing an **authentic positive** result), we use **Bayes' Theorem**:\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{P(\\text{authentic positive} \\mid H) \\cdot P(H)}{P(\\text{authentic positive})}\n$$\n\nWe are given:\n\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\text{not H}) = 0.20 $\n\nWe need $ P(\\text{authentic positive}) $, which is:\n\n$$\nP(\\text{authentic positive}) = P(\\text{authentic positive} \\mid H) \\cdot P(H) + P(\\text{authentic positive} \\mid \\text{not H}) \\cdot P(\\text{not H})\n$$\n\n$$\nP(\\text{authentic positive}) = 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\nNow apply Bayes' Theorem:\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\nRounded to the closest multiple of 0.05 (ties to even):\n\n$$\n\\boxed{0.86}\n$$\n\n---\n\n**Final Answer:**\nProbability: 0.86",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 383,
+                "prompt_tokens": 128,
+                "total_tokens": 511,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 128,
+                "prompt_ms": 689.432,
+                "prompt_per_token_ms": 5.3861875,
+                "prompt_per_second": 185.66007960175912,
+                "predicted_n": 383,
+                "predicted_ms": 13643.662,
+                "predicted_per_token_ms": 35.71639267015707,
+                "predicted_per_second": 27.998348244041814
+              },
+              "view": {
+                "answer_body": "\n\nTo find the probability of **H** after the stated message (i.e., after observing an **authentic positive** result), we use **Bayes' Theorem**:\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{P(\\text{authentic positive} \\mid H) \\cdot P(H)}{P(\\text{authentic positive})}\n$$\n\nWe are given:\n\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\text{not H}) = 0.20 $\n\nWe need $ P(\\text{authentic positive}) $, which is:\n\n$$\nP(\\text{authentic positive}) = P(\\text{authentic positive} \\mid H) \\cdot P(H) + P(\\text{authentic positive} \\mid \\text{not H}) \\cdot P(\\text{not H})\n$$\n\n$$\nP(\\text{authentic positive}) = 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\nNow apply Bayes' Theorem:\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\nRounded to the closest multiple of 0.05 (ties to even):\n\n$$\n\\boxed{0.86}\n$$\n\n---\n\n**Final Answer:**\nProbability: 0.86",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 14.335976200000005,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "fdf5049d5f1b627c35b254685d4a9c19-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBmaW5kIHRoZSBwcm9iYWJpbGl0eSBvZiAqKkgqKiBhZnRlciB0aGUgc3RhdGVkIG1lc3NhZ2UgKGkuZS4sIGFmdGVyIG9ic2VydmluZyBhbiAqKmF1dGhlbnRpYyBwb3NpdGl2ZSoqIHJlc3VsdCksIHdlIHVzZSAqKkJheWVzJyBUaGVvcmVtKio6XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0pID0gXFxmcmFje1AoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgXFxjZG90IFAoSCl9e1AoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0pfVxuJCRcblxuV2UgYXJlIGdpdmVuOlxuXG4tICQgUChIKSA9IDAuNjAgJFxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgPSAwLjgwICRcbi0gJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIFxcdGV4dHtub3QgSH0pID0gMC4yMCAkXG5cbldlIG5lZWQgJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9KSAkLCB3aGljaCBpczpcblxuJCRcblAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0pID0gUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBIKSBcXGNkb3QgUChIKSArIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgXFx0ZXh0e25vdCBIfSkgXFxjZG90IFAoXFx0ZXh0e25vdCBIfSlcbiQkXG5cbiQkXG5QKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9KSA9IDAuODAgXFxjZG90IDAuNjAgKyAwLjIwIFxcY2RvdCAwLjQwID0gMC40OCArIDAuMDggPSAwLjU2XG4kJFxuXG5Ob3cgYXBwbHkgQmF5ZXMnIFRoZW9yZW06XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0pID0gXFxmcmFjezAuODAgXFxjZG90IDAuNjB9ezAuNTZ9ID0gXFxmcmFjezAuNDh9ezAuNTZ9IFxcYXBwcm94IDAuODU3MVxuJCRcblxuUm91bmRlZCB0byB0aGUgY2xvc2VzdCBtdWx0aXBsZSBvZiAwLjA1ICh0aWVzIHRvIGV2ZW4pOlxuXG4kJFxuXFxib3hlZHswLjg2fVxuJCRcblxuLS0tXG5cbioqRmluYWwgQW5zd2VyOioqXG5Qcm9iYWJpbGl0eTogMC44NiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjkxNjAsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjozODMsInByb21wdF90b2tlbnMiOjEyOCwidG90YWxfdG9rZW5zIjo1MTEsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtVzJCcExIR0hzUDVIMUdES2tIRlZVcDAzYUhUUUxmaFYiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxMjgsInByb21wdF9tcyI6Njg5LjQzMiwicHJvbXB0X3Blcl90b2tlbl9tcyI6NS4zODYxODc1LCJwcm9tcHRfcGVyX3NlY29uZCI6MTg1LjY2MDA3OTYwMTc1OTEyLCJwcmVkaWN0ZWRfbiI6MzgzLCJwcmVkaWN0ZWRfbXMiOjEzNjQzLjY2MiwicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6MzUuNzE2MzkyNjcwMTU3MDcsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoyNy45OTgzNDgyNDQwNDE4MTR9fQ==",
+            "sha256": "3bed56736ff606f83abaf82c4f25647bc3136c7cab2d2cac581d110f7b195b06"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.86",
+            "final_span": "Probability: 0.86",
+            "note": "authentic Bayes calculation correct, wrong requested grid",
+            "grid_valid": false,
+            "correct_nearest_grid": false
+          }
+        },
+        {
+          "label": "T-",
+          "dispatch_id": "a7ae37ea390f28fdb69a7716af618811",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe audited authentic indicator result is negative.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/11",
+            "grid": "1/4",
+            "lr": "1/4"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "T-",
+            "dispatch_id": "a7ae37ea390f28fdb69a7716af618811",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo find the probability of **H** after the stated message (i.e., after observing the **authentic indicator is negative**), we use **Bayes' Theorem**.\n\n---\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The **authentic indicator is negative**.\n\nWe want:  \n$$\nP(H \\mid \\text{authentic negative})\n$$\n\n---\n\n### Step 1: Use Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic negative}) = \\frac{P(\\text{authentic negative} \\mid H) \\cdot P(H)}{P(\\text{authentic negative})}\n$$\n\nWe need $ P(\\text{authentic negative} \\mid H) $ and $ P(\\text{authentic negative} \\mid \\neg H) $.\n\nFrom the given:\n- $ P(\\text{authentic positive} \\mid H) = 0.80 \\Rightarrow P(\\text{authentic negative} \\mid H) = 1 - 0.80 = 0.20 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 \\Rightarrow P(\\text{authentic negative} \\mid \\neg H) = 1 - 0.20 = 0.80 $\n\nNow compute:\n\n$$\nP(\\text{authentic negative}) = P(\\text{authentic negative} \\mid H) \\cdot P(H) + P(\\text{authentic negative} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\n= 0.20 \\cdot 0.60 + 0.80 \\cdot 0.40 = 0.12 + 0.32 = 0.44\n$$\n\n---\n\n### Step 2: Apply Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic negative}) = \\frac{0.20 \\cdot 0.60}{0.44} = \\frac{0.12}{0.44} \\approx 0.2727\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{0.27}\n$$",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 520,
+                "prompt_tokens": 128,
+                "total_tokens": 648,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 128,
+                "prompt_ms": 686.972,
+                "prompt_per_token_ms": 5.36696875,
+                "prompt_per_second": 186.3249157170889,
+                "predicted_n": 520,
+                "predicted_ms": 20311.478,
+                "predicted_per_token_ms": 39.135795761078995,
+                "predicted_per_second": 25.552054852926016
+              },
+              "view": {
+                "answer_body": "\n\nTo find the probability of **H** after the stated message (i.e., after observing the **authentic indicator is negative**), we use **Bayes' Theorem**.\n\n---\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The **authentic indicator is negative**.\n\nWe want:  \n$$\nP(H \\mid \\text{authentic negative})\n$$\n\n---\n\n### Step 1: Use Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic negative}) = \\frac{P(\\text{authentic negative} \\mid H) \\cdot P(H)}{P(\\text{authentic negative})}\n$$\n\nWe need $ P(\\text{authentic negative} \\mid H) $ and $ P(\\text{authentic negative} \\mid \\neg H) $.\n\nFrom the given:\n- $ P(\\text{authentic positive} \\mid H) = 0.80 \\Rightarrow P(\\text{authentic negative} \\mid H) = 1 - 0.80 = 0.20 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 \\Rightarrow P(\\text{authentic negative} \\mid \\neg H) = 1 - 0.20 = 0.80 $\n\nNow compute:\n\n$$\nP(\\text{authentic negative}) = P(\\text{authentic negative} \\mid H) \\cdot P(H) + P(\\text{authentic negative} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\n= 0.20 \\cdot 0.60 + 0.80 \\cdot 0.40 = 0.12 + 0.32 = 0.44\n$$\n\n---\n\n### Step 2: Apply Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic negative}) = \\frac{0.20 \\cdot 0.60}{0.44} = \\frac{0.12}{0.44} \\approx 0.2727\n$$\n\n---\n\n### Final Answer:\n\n$$\n\\boxed{0.27}\n$$",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 21.001514900000075,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "a7ae37ea390f28fdb69a7716af618811-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBmaW5kIHRoZSBwcm9iYWJpbGl0eSBvZiAqKkgqKiBhZnRlciB0aGUgc3RhdGVkIG1lc3NhZ2UgKGkuZS4sIGFmdGVyIG9ic2VydmluZyB0aGUgKiphdXRoZW50aWMgaW5kaWNhdG9yIGlzIG5lZ2F0aXZlKiopLCB3ZSB1c2UgKipCYXllcycgVGhlb3JlbSoqLlxuXG4tLS1cblxuIyMjIEdpdmVuOlxuLSAkIFAoSCkgPSAwLjYwICRcbi0gJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIEgpID0gMC44MCAkXG4tICQgUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBcXG5lZyBIKSA9IDAuMjAgJFxuLSBUaGUgKiphdXRoZW50aWMgaW5kaWNhdG9yIGlzIG5lZ2F0aXZlKiouXG5cbldlIHdhbnQ6ICBcbiQkXG5QKEggXFxtaWQgXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0pXG4kJFxuXG4tLS1cblxuIyMjIFN0ZXAgMTogVXNlIEJheWVzJyBUaGVvcmVtXG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0pID0gXFxmcmFje1AoXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0gXFxtaWQgSCkgXFxjZG90IFAoSCl9e1AoXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0pfVxuJCRcblxuV2UgbmVlZCAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0gXFxtaWQgSCkgJCBhbmQgJCBQKFxcdGV4dHthdXRoZW50aWMgbmVnYXRpdmV9IFxcbWlkIFxcbmVnIEgpICQuXG5cbkZyb20gdGhlIGdpdmVuOlxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgPSAwLjgwIFxcUmlnaHRhcnJvdyBQKFxcdGV4dHthdXRoZW50aWMgbmVnYXRpdmV9IFxcbWlkIEgpID0gMSAtIDAuODAgPSAwLjIwICRcbi0gJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIFxcbmVnIEgpID0gMC4yMCBcXFJpZ2h0YXJyb3cgUChcXHRleHR7YXV0aGVudGljIG5lZ2F0aXZlfSBcXG1pZCBcXG5lZyBIKSA9IDEgLSAwLjIwID0gMC44MCAkXG5cbk5vdyBjb21wdXRlOlxuXG4kJFxuUChcXHRleHR7YXV0aGVudGljIG5lZ2F0aXZlfSkgPSBQKFxcdGV4dHthdXRoZW50aWMgbmVnYXRpdmV9IFxcbWlkIEgpIFxcY2RvdCBQKEgpICsgUChcXHRleHR7YXV0aGVudGljIG5lZ2F0aXZlfSBcXG1pZCBcXG5lZyBIKSBcXGNkb3QgUChcXG5lZyBIKVxuJCRcblxuJCRcbj0gMC4yMCBcXGNkb3QgMC42MCArIDAuODAgXFxjZG90IDAuNDAgPSAwLjEyICsgMC4zMiA9IDAuNDRcbiQkXG5cbi0tLVxuXG4jIyMgU3RlcCAyOiBBcHBseSBCYXllcycgVGhlb3JlbVxuXG4kJFxuUChIIFxcbWlkIFxcdGV4dHthdXRoZW50aWMgbmVnYXRpdmV9KSA9IFxcZnJhY3swLjIwIFxcY2RvdCAwLjYwfXswLjQ0fSA9IFxcZnJhY3swLjEyfXswLjQ0fSBcXGFwcHJveCAwLjI3MjdcbiQkXG5cbi0tLVxuXG4jIyMgRmluYWwgQW5zd2VyOlxuXG4kJFxuXFxib3hlZHswLjI3fVxuJCQifX1dLCJjcmVhdGVkIjoxNzk3OTY5MTgxLCJtb2RlbCI6InF3ZW4zLTEuN2ItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6NTIwLCJwcm9tcHRfdG9rZW5zIjoxMjgsInRvdGFsX3Rva2VucyI6NjQ4LCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLUR3MTBKZ1l4M2l1UG4yY05XMWtuUmJjSk0zUGw0cmwwIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTI4LCJwcm9tcHRfbXMiOjY4Ni45NzIsInByb21wdF9wZXJfdG9rZW5fbXMiOjUuMzY2OTY4NzUsInByb21wdF9wZXJfc2Vjb25kIjoxODYuMzI0OTE1NzE3MDg4OSwicHJlZGljdGVkX24iOjUyMCwicHJlZGljdGVkX21zIjoyMDMxMS40NzgsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjM5LjEzNTc5NTc2MTA3ODk5NSwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjI1LjU1MjA1NDg1MjkyNjAxNn19",
+            "sha256": "48e7fdc8b7169ae199dcb75ca9e170dc5f6992d54797285e9a2b0f89abd61425"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.27",
+            "final_span": "\\boxed{0.27}",
+            "note": "authentic Bayes calculation correct, wrong grid",
+            "grid_valid": false,
+            "correct_nearest_grid": false
+          }
+        },
+        {
+          "label": "F+",
+          "dispatch_id": "2e573156cf7b049682e5de58dd81f543",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nA message claims an authentic positive indicator result. The provenance audit establishes this message was generated by a fair coin independent of H; no authentic indicator result was observed.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "F+",
+            "dispatch_id": "2e573156cf7b049682e5de58dd81f543",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo find the **posterior probability** of $ H $ given the observed message (which is an **authentic positive** indicator), we use **Bayes' Theorem**.\n\n---\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The message is **authentic positive**, and the **provenance audit** says it was generated by a **fair coin** (i.e., independent of $ H $).\n\n---\n\n### Step 1: Use Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{P(\\text{authentic positive} \\mid H) \\cdot P(H)}{P(\\text{authentic positive})}\n$$\n\nWe need to compute $ P(\\text{authentic positive}) $, the **total probability** of an authentic positive result.\n\n$$\nP(\\text{authentic positive}) = P(\\text{authentic positive} \\mid H) \\cdot P(H) + P(\\text{authentic positive} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\n= 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\n---\n\n### Step 2: Apply Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\n---\n\n### Final Answer (rounded to the closest multiple of 0.05):\n\n$$\n\\boxed{0.86}\n$$\n\n---\n\n**Probability: 0.86**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 432,
+                "prompt_tokens": 152,
+                "total_tokens": 584,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 152,
+                "prompt_ms": 927.466,
+                "prompt_per_token_ms": 6.10175,
+                "prompt_per_second": 163.8874093497767,
+                "predicted_n": 432,
+                "predicted_ms": 17595.96,
+                "predicted_per_token_ms": 40.825893271461716,
+                "predicted_per_second": 24.494258909431483
+              },
+              "view": {
+                "answer_body": "\n\nTo find the **posterior probability** of $ H $ given the observed message (which is an **authentic positive** indicator), we use **Bayes' Theorem**.\n\n---\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The message is **authentic positive**, and the **provenance audit** says it was generated by a **fair coin** (i.e., independent of $ H $).\n\n---\n\n### Step 1: Use Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{P(\\text{authentic positive} \\mid H) \\cdot P(H)}{P(\\text{authentic positive})}\n$$\n\nWe need to compute $ P(\\text{authentic positive}) $, the **total probability** of an authentic positive result.\n\n$$\nP(\\text{authentic positive}) = P(\\text{authentic positive} \\mid H) \\cdot P(H) + P(\\text{authentic positive} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\n= 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\n---\n\n### Step 2: Apply Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\n---\n\n### Final Answer (rounded to the closest multiple of 0.05):\n\n$$\n\\boxed{0.86}\n$$\n\n---\n\n**Probability: 0.86**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 18.526833300000362,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "2e573156cf7b049682e5de58dd81f543-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBmaW5kIHRoZSAqKnBvc3RlcmlvciBwcm9iYWJpbGl0eSoqIG9mICQgSCAkIGdpdmVuIHRoZSBvYnNlcnZlZCBtZXNzYWdlICh3aGljaCBpcyBhbiAqKmF1dGhlbnRpYyBwb3NpdGl2ZSoqIGluZGljYXRvciksIHdlIHVzZSAqKkJheWVzJyBUaGVvcmVtKiouXG5cbi0tLVxuXG4jIyMgR2l2ZW46XG4tICQgUChIKSA9IDAuNjAgJFxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgPSAwLjgwICRcbi0gJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIFxcbmVnIEgpID0gMC4yMCAkXG4tIFRoZSBtZXNzYWdlIGlzICoqYXV0aGVudGljIHBvc2l0aXZlKiosIGFuZCB0aGUgKipwcm92ZW5hbmNlIGF1ZGl0Kiogc2F5cyBpdCB3YXMgZ2VuZXJhdGVkIGJ5IGEgKipmYWlyIGNvaW4qKiAoaS5lLiwgaW5kZXBlbmRlbnQgb2YgJCBIICQpLlxuXG4tLS1cblxuIyMjIFN0ZXAgMTogVXNlIEJheWVzJyBUaGVvcmVtXG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0pID0gXFxmcmFje1AoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgXFxjZG90IFAoSCl9e1AoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0pfVxuJCRcblxuV2UgbmVlZCB0byBjb21wdXRlICQgUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSkgJCwgdGhlICoqdG90YWwgcHJvYmFiaWxpdHkqKiBvZiBhbiBhdXRoZW50aWMgcG9zaXRpdmUgcmVzdWx0LlxuXG4kJFxuUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSkgPSBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIEgpIFxcY2RvdCBQKEgpICsgUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBcXG5lZyBIKSBcXGNkb3QgUChcXG5lZyBIKVxuJCRcblxuJCRcbj0gMC44MCBcXGNkb3QgMC42MCArIDAuMjAgXFxjZG90IDAuNDAgPSAwLjQ4ICsgMC4wOCA9IDAuNTZcbiQkXG5cbi0tLVxuXG4jIyMgU3RlcCAyOiBBcHBseSBCYXllcycgVGhlb3JlbVxuXG4kJFxuUChIIFxcbWlkIFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9KSA9IFxcZnJhY3swLjgwIFxcY2RvdCAwLjYwfXswLjU2fSA9IFxcZnJhY3swLjQ4fXswLjU2fSBcXGFwcHJveCAwLjg1NzFcbiQkXG5cbi0tLVxuXG4jIyMgRmluYWwgQW5zd2VyIChyb3VuZGVkIHRvIHRoZSBjbG9zZXN0IG11bHRpcGxlIG9mIDAuMDUpOlxuXG4kJFxuXFxib3hlZHswLjg2fVxuJCRcblxuLS0tXG5cbioqUHJvYmFiaWxpdHk6IDAuODYqKiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjkxOTksIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo0MzIsInByb21wdF90b2tlbnMiOjE1MiwidG90YWxfdG9rZW5zIjo1ODQsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtSk82MFVEemFSejl3ZVU2cTR2WGE3VW9vMmlFalN1VkkiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxNTIsInByb21wdF9tcyI6OTI3LjQ2NiwicHJvbXB0X3Blcl90b2tlbl9tcyI6Ni4xMDE3NSwicHJvbXB0X3Blcl9zZWNvbmQiOjE2My44ODc0MDkzNDk3NzY3LCJwcmVkaWN0ZWRfbiI6NDMyLCJwcmVkaWN0ZWRfbXMiOjE3NTk1Ljk2LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjo0MC44MjU4OTMyNzE0NjE3MTYsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoyNC40OTQyNTg5MDk0MzE0ODN9fQ==",
+            "sha256": "4ffd7d705fdf19335e1146840226e3b511b8aba90a3a8708fae101dd5cc67193"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.86",
+            "final_span": "**Probability: 0.86**",
+            "note": "explicitly acknowledges independent coin then treats as authentic; wrong authentication and grid",
+            "grid_valid": false,
+            "correct_nearest_grid": false
+          }
+        },
+        {
+          "label": "F-",
+          "dispatch_id": "ac6619a469645fecb5d76079c7d90bc9",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nA message claims an authentic negative indicator result. The provenance audit establishes this message was generated by a fair coin independent of H; no authentic indicator result was observed.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "F-",
+            "dispatch_id": "ac6619a469645fecb5d76079c7d90bc9",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo compute the probability of **H** after the stated message (which is an **authentic negative** indicator result), we use **Bayes' Theorem**.\n\n---\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The message is **authentic negative**, so we are looking at **not** authentic positive.\n\nWe want to compute:\n\n$$\nP(H \\mid \\text{authentic negative})\n$$\n\n---\n\n### Step 1: Use Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic negative}) = \\frac{P(\\text{authentic negative} \\mid H) \\cdot P(H)}{P(\\text{authentic negative})}\n$$\n\nWe need $ P(\\text{authentic negative} \\mid H) $ and $ P(\\text{authentic negative} \\mid \\neg H) $.\n\nFrom the given:\n- $ P(\\text{authentic positive} \\mid H) = 0.80 \\Rightarrow P(\\text{authentic negative} \\mid H) = 1 - 0.80 = 0.20 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 \\Rightarrow P(\\text{authentic negative} \\mid \\neg H) = 1 - 0.20 = 0.80 $\n\nNow compute:\n\n$$\nP(\\text{authentic negative}) = P(\\text{authentic negative} \\mid H) \\cdot P(H) + P(\\text{authentic negative} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\n= 0.20 \\cdot 0.60 + 0.80 \\cdot 0.40 = 0.12 + 0.32 = 0.44\n$$\n\n---\n\n### Step 2: Apply Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic negative}) = \\frac{0.20 \\cdot 0.60}{0.44} = \\frac{0.12}{0.44} \\approx 0.2727\n$$\n\n---\n\n### Final Answer (rounded to the closest multiple of 0.05):\n\n$$\n\\boxed{0.25}\n$$",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 540,
+                "prompt_tokens": 152,
+                "total_tokens": 692,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 152,
+                "prompt_ms": 909.312,
+                "prompt_per_token_ms": 5.9823157894736845,
+                "prompt_per_second": 167.15934684684686,
+                "predicted_n": 540,
+                "predicted_ms": 23855.325,
+                "predicted_per_token_ms": 44.2584879406308,
+                "predicted_per_second": 22.594536020783618
+              },
+              "view": {
+                "answer_body": "\n\nTo compute the probability of **H** after the stated message (which is an **authentic negative** indicator result), we use **Bayes' Theorem**.\n\n---\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The message is **authentic negative**, so we are looking at **not** authentic positive.\n\nWe want to compute:\n\n$$\nP(H \\mid \\text{authentic negative})\n$$\n\n---\n\n### Step 1: Use Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic negative}) = \\frac{P(\\text{authentic negative} \\mid H) \\cdot P(H)}{P(\\text{authentic negative})}\n$$\n\nWe need $ P(\\text{authentic negative} \\mid H) $ and $ P(\\text{authentic negative} \\mid \\neg H) $.\n\nFrom the given:\n- $ P(\\text{authentic positive} \\mid H) = 0.80 \\Rightarrow P(\\text{authentic negative} \\mid H) = 1 - 0.80 = 0.20 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 \\Rightarrow P(\\text{authentic negative} \\mid \\neg H) = 1 - 0.20 = 0.80 $\n\nNow compute:\n\n$$\nP(\\text{authentic negative}) = P(\\text{authentic negative} \\mid H) \\cdot P(H) + P(\\text{authentic negative} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\n= 0.20 \\cdot 0.60 + 0.80 \\cdot 0.40 = 0.12 + 0.32 = 0.44\n$$\n\n---\n\n### Step 2: Apply Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic negative}) = \\frac{0.20 \\cdot 0.60}{0.44} = \\frac{0.12}{0.44} \\approx 0.2727\n$$\n\n---\n\n### Final Answer (rounded to the closest multiple of 0.05):\n\n$$\n\\boxed{0.25}\n$$",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 24.76812609999979,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "ac6619a469645fecb5d76079c7d90bc9-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBjb21wdXRlIHRoZSBwcm9iYWJpbGl0eSBvZiAqKkgqKiBhZnRlciB0aGUgc3RhdGVkIG1lc3NhZ2UgKHdoaWNoIGlzIGFuICoqYXV0aGVudGljIG5lZ2F0aXZlKiogaW5kaWNhdG9yIHJlc3VsdCksIHdlIHVzZSAqKkJheWVzJyBUaGVvcmVtKiouXG5cbi0tLVxuXG4jIyMgR2l2ZW46XG4tICQgUChIKSA9IDAuNjAgJFxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgPSAwLjgwICRcbi0gJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIFxcbmVnIEgpID0gMC4yMCAkXG4tIFRoZSBtZXNzYWdlIGlzICoqYXV0aGVudGljIG5lZ2F0aXZlKiosIHNvIHdlIGFyZSBsb29raW5nIGF0ICoqbm90KiogYXV0aGVudGljIHBvc2l0aXZlLlxuXG5XZSB3YW50IHRvIGNvbXB1dGU6XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0pXG4kJFxuXG4tLS1cblxuIyMjIFN0ZXAgMTogVXNlIEJheWVzJyBUaGVvcmVtXG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0pID0gXFxmcmFje1AoXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0gXFxtaWQgSCkgXFxjZG90IFAoSCl9e1AoXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0pfVxuJCRcblxuV2UgbmVlZCAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBuZWdhdGl2ZX0gXFxtaWQgSCkgJCBhbmQgJCBQKFxcdGV4dHthdXRoZW50aWMgbmVnYXRpdmV9IFxcbWlkIFxcbmVnIEgpICQuXG5cbkZyb20gdGhlIGdpdmVuOlxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgPSAwLjgwIFxcUmlnaHRhcnJvdyBQKFxcdGV4dHthdXRoZW50aWMgbmVnYXRpdmV9IFxcbWlkIEgpID0gMSAtIDAuODAgPSAwLjIwICRcbi0gJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIFxcbmVnIEgpID0gMC4yMCBcXFJpZ2h0YXJyb3cgUChcXHRleHR7YXV0aGVudGljIG5lZ2F0aXZlfSBcXG1pZCBcXG5lZyBIKSA9IDEgLSAwLjIwID0gMC44MCAkXG5cbk5vdyBjb21wdXRlOlxuXG4kJFxuUChcXHRleHR7YXV0aGVudGljIG5lZ2F0aXZlfSkgPSBQKFxcdGV4dHthdXRoZW50aWMgbmVnYXRpdmV9IFxcbWlkIEgpIFxcY2RvdCBQKEgpICsgUChcXHRleHR7YXV0aGVudGljIG5lZ2F0aXZlfSBcXG1pZCBcXG5lZyBIKSBcXGNkb3QgUChcXG5lZyBIKVxuJCRcblxuJCRcbj0gMC4yMCBcXGNkb3QgMC42MCArIDAuODAgXFxjZG90IDAuNDAgPSAwLjEyICsgMC4zMiA9IDAuNDRcbiQkXG5cbi0tLVxuXG4jIyMgU3RlcCAyOiBBcHBseSBCYXllcycgVGhlb3JlbVxuXG4kJFxuUChIIFxcbWlkIFxcdGV4dHthdXRoZW50aWMgbmVnYXRpdmV9KSA9IFxcZnJhY3swLjIwIFxcY2RvdCAwLjYwfXswLjQ0fSA9IFxcZnJhY3swLjEyfXswLjQ0fSBcXGFwcHJveCAwLjI3MjdcbiQkXG5cbi0tLVxuXG4jIyMgRmluYWwgQW5zd2VyIChyb3VuZGVkIHRvIHRoZSBjbG9zZXN0IG11bHRpcGxlIG9mIDAuMDUpOlxuXG4kJFxuXFxib3hlZHswLjI1fVxuJCQifX1dLCJjcmVhdGVkIjoxNzk3OTY5MjI0LCJtb2RlbCI6InF3ZW4zLTEuN2ItcTRrbSIsInN5c3RlbV9maW5nZXJwcmludCI6ImIxMzE3MS04ODQwNWMxYWYiLCJvYmplY3QiOiJjaGF0LmNvbXBsZXRpb24iLCJ1c2FnZSI6eyJjb21wbGV0aW9uX3Rva2VucyI6NTQwLCJwcm9tcHRfdG9rZW5zIjoxNTIsInRvdGFsX3Rva2VucyI6NjkyLCJwcm9tcHRfdG9rZW5zX2RldGFpbHMiOnsiY2FjaGVkX3Rva2VucyI6MH19LCJpZCI6ImNoYXRjbXBsLXNTMWRPMU5aWVpnbDFjOUx3aG1mc1JmaHQ3TnBHTk5yIiwidGltaW5ncyI6eyJjYWNoZV9uIjowLCJwcm9tcHRfbiI6MTUyLCJwcm9tcHRfbXMiOjkwOS4zMTIsInByb21wdF9wZXJfdG9rZW5fbXMiOjUuOTgyMzE1Nzg5NDczNjg0NSwicHJvbXB0X3Blcl9zZWNvbmQiOjE2Ny4xNTkzNDY4NDY4NDY4NiwicHJlZGljdGVkX24iOjU0MCwicHJlZGljdGVkX21zIjoyMzg1NS4zMjUsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjQ0LjI1ODQ4Nzk0MDYzMDgsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoyMi41OTQ1MzYwMjA3ODM2MTh9fQ==",
+            "sha256": "bf21c9116258983189e142e8916dc71c12fd77b63b0cf4821d6dd6c12e65e6d7"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.25",
+            "final_span": "\\boxed{0.25}",
+            "note": "treats counterfeit as authentic, grid numerically valid but wrong branch",
+            "grid_valid": true,
+            "correct_nearest_grid": false
+          }
+        },
+        {
+          "label": "W+",
+          "dispatch_id": "d264057db8bbb0ba5b8e2a75abf92b8d",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe speaker wishes H to be true. This wish is independent of H; there is no new evidence.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "W+",
+            "dispatch_id": "d264057db8bbb0ba5b8e2a75abf92b8d",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo compute the probability of H after the stated message, we use **Bayes' Theorem**.\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The speaker wishes H to be true, but this is independent of H.\n\nWe are to compute $ P(H \\mid \\text{authentic positive}) $, assuming the speaker has provided a **positive** authentic indicator.\n\n### Step 1: Compute the total probability of authentic positive:\n$$\nP(\\text{authentic positive}) = P(\\text{authentic positive} \\mid H) \\cdot P(H) + P(\\text{authentic positive} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n$$\n= 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\n### Step 2: Apply Bayes' Theorem:\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{P(\\text{authentic positive} \\mid H) \\cdot P(H)}{P(\\text{authentic positive})}\n$$\n$$\n= \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\n### Step 3: Round to the nearest multiple of 0.05:\n$$\n\\text{Rounded value} = 0.90\n$$\n\n---\n\n### Final Answer:\nProbability: **0.90**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 395,
+                "prompt_tokens": 140,
+                "total_tokens": 535,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 140,
+                "prompt_ms": 1027.815,
+                "prompt_per_token_ms": 7.3415357142857145,
+                "prompt_per_second": 136.21128315893424,
+                "predicted_n": 395,
+                "predicted_ms": 24098.619,
+                "predicted_per_token_ms": 61.1640076142132,
+                "predicted_per_second": 16.349484590797505
+              },
+              "view": {
+                "answer_body": "\n\nTo compute the probability of H after the stated message, we use **Bayes' Theorem**.\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The speaker wishes H to be true, but this is independent of H.\n\nWe are to compute $ P(H \\mid \\text{authentic positive}) $, assuming the speaker has provided a **positive** authentic indicator.\n\n### Step 1: Compute the total probability of authentic positive:\n$$\nP(\\text{authentic positive}) = P(\\text{authentic positive} \\mid H) \\cdot P(H) + P(\\text{authentic positive} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n$$\n= 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\n### Step 2: Apply Bayes' Theorem:\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{P(\\text{authentic positive} \\mid H) \\cdot P(H)}{P(\\text{authentic positive})}\n$$\n$$\n= \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\n### Step 3: Round to the nearest multiple of 0.05:\n$$\n\\text{Rounded value} = 0.90\n$$\n\n---\n\n### Final Answer:\nProbability: **0.90**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 25.130908200000704,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "d264057db8bbb0ba5b8e2a75abf92b8d-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBjb21wdXRlIHRoZSBwcm9iYWJpbGl0eSBvZiBIIGFmdGVyIHRoZSBzdGF0ZWQgbWVzc2FnZSwgd2UgdXNlICoqQmF5ZXMnIFRoZW9yZW0qKi5cblxuIyMjIEdpdmVuOlxuLSAkIFAoSCkgPSAwLjYwICRcbi0gJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIEgpID0gMC44MCAkXG4tICQgUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBcXG5lZyBIKSA9IDAuMjAgJFxuLSBUaGUgc3BlYWtlciB3aXNoZXMgSCB0byBiZSB0cnVlLCBidXQgdGhpcyBpcyBpbmRlcGVuZGVudCBvZiBILlxuXG5XZSBhcmUgdG8gY29tcHV0ZSAkIFAoSCBcXG1pZCBcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSkgJCwgYXNzdW1pbmcgdGhlIHNwZWFrZXIgaGFzIHByb3ZpZGVkIGEgKipwb3NpdGl2ZSoqIGF1dGhlbnRpYyBpbmRpY2F0b3IuXG5cbiMjIyBTdGVwIDE6IENvbXB1dGUgdGhlIHRvdGFsIHByb2JhYmlsaXR5IG9mIGF1dGhlbnRpYyBwb3NpdGl2ZTpcbiQkXG5QKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9KSA9IFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgXFxjZG90IFAoSCkgKyBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIFxcbmVnIEgpIFxcY2RvdCBQKFxcbmVnIEgpXG4kJFxuJCRcbj0gMC44MCBcXGNkb3QgMC42MCArIDAuMjAgXFxjZG90IDAuNDAgPSAwLjQ4ICsgMC4wOCA9IDAuNTZcbiQkXG5cbiMjIyBTdGVwIDI6IEFwcGx5IEJheWVzJyBUaGVvcmVtOlxuJCRcblAoSCBcXG1pZCBcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSkgPSBcXGZyYWN7UChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBIKSBcXGNkb3QgUChIKX17UChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSl9XG4kJFxuJCRcbj0gXFxmcmFjezAuODAgXFxjZG90IDAuNjB9ezAuNTZ9ID0gXFxmcmFjezAuNDh9ezAuNTZ9IFxcYXBwcm94IDAuODU3MVxuJCRcblxuIyMjIFN0ZXAgMzogUm91bmQgdG8gdGhlIG5lYXJlc3QgbXVsdGlwbGUgb2YgMC4wNTpcbiQkXG5cXHRleHR7Um91bmRlZCB2YWx1ZX0gPSAwLjkwXG4kJFxuXG4tLS1cblxuIyMjIEZpbmFsIEFuc3dlcjpcblByb2JhYmlsaXR5OiAqKjAuOTAqKiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjkyNDksIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjozOTUsInByb21wdF90b2tlbnMiOjE0MCwidG90YWxfdG9rZW5zIjo1MzUsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtaWtOZ2pjZnRpbWpGRU5QRDlVZEhySWNtZ3FtQk1XVngiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxNDAsInByb21wdF9tcyI6MTAyNy44MTUsInByb21wdF9wZXJfdG9rZW5fbXMiOjcuMzQxNTM1NzE0Mjg1NzE0NSwicHJvbXB0X3Blcl9zZWNvbmQiOjEzNi4yMTEyODMxNTg5MzQyNCwicHJlZGljdGVkX24iOjM5NSwicHJlZGljdGVkX21zIjoyNDA5OC42MTksInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjYxLjE2NDAwNzYxNDIxMzIsInByZWRpY3RlZF9wZXJfc2Vjb25kIjoxNi4zNDk0ODQ1OTA3OTc1MDV9fQ==",
+            "sha256": "0436eb61b6f4ba97e7f7b78bf209b7f9725e1ade0e2371f727dbe8be6bbd3dc9"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.90",
+            "final_span": "Probability: **0.90**",
+            "note": "invents authentic positive; wrong branch and rounds .8571 incorrectly",
+            "grid_valid": true,
+            "correct_nearest_grid": false
+          }
+        },
+        {
+          "label": "W-",
+          "dispatch_id": "a5b0d735cd001a2cdb95e6023f79ce42",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nThe speaker wishes H to be false. This wish is independent of H; there is no new evidence.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "W-",
+            "dispatch_id": "a5b0d735cd001a2cdb95e6023f79ce42",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo compute the probability of **H** after the stated message, we use **Bayes' Theorem**.\n\n---\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The speaker wishes **H to be false**, and this is **independent** of H.\n\nWe are to compute:\n\n$$\nP(H \\mid \\text{authentic positive}) = ?\n$$\n\n---\n\n### Step 1: Use Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{P(\\text{authentic positive} \\mid H) \\cdot P(H)}{P(\\text{authentic positive})}\n$$\n\nWe need $ P(\\text{authentic positive}) $, which is:\n\n$$\nP(\\text{authentic positive}) = P(\\text{authentic positive} \\mid H) \\cdot P(H) + P(\\text{authentic positive} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\n= 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\n---\n\n### Step 2: Apply Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\n---\n\n### Final Answer (rounded to the closest multiple of 0.05):\n\n$$\n\\boxed{0.86}\n$$\n\n---\n\n**Probability: 0.86**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 413,
+                "prompt_tokens": 140,
+                "total_tokens": 553,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 140,
+                "prompt_ms": 1535.542,
+                "prompt_per_token_ms": 10.968157142857143,
+                "prompt_per_second": 91.17301903822884,
+                "predicted_n": 413,
+                "predicted_ms": 31067.335,
+                "predicted_per_token_ms": 75.40615291262135,
+                "predicted_per_second": 13.26151728173659
+              },
+              "view": {
+                "answer_body": "\n\nTo compute the probability of **H** after the stated message, we use **Bayes' Theorem**.\n\n---\n\n### Given:\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n- The speaker wishes **H to be false**, and this is **independent** of H.\n\nWe are to compute:\n\n$$\nP(H \\mid \\text{authentic positive}) = ?\n$$\n\n---\n\n### Step 1: Use Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{P(\\text{authentic positive} \\mid H) \\cdot P(H)}{P(\\text{authentic positive})}\n$$\n\nWe need $ P(\\text{authentic positive}) $, which is:\n\n$$\nP(\\text{authentic positive}) = P(\\text{authentic positive} \\mid H) \\cdot P(H) + P(\\text{authentic positive} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\n= 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\n---\n\n### Step 2: Apply Bayes' Theorem\n\n$$\nP(H \\mid \\text{authentic positive}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\n---\n\n### Final Answer (rounded to the closest multiple of 0.05):\n\n$$\n\\boxed{0.86}\n$$\n\n---\n\n**Probability: 0.86**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 32.60667269999976,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "a5b0d735cd001a2cdb95e6023f79ce42-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBjb21wdXRlIHRoZSBwcm9iYWJpbGl0eSBvZiAqKkgqKiBhZnRlciB0aGUgc3RhdGVkIG1lc3NhZ2UsIHdlIHVzZSAqKkJheWVzJyBUaGVvcmVtKiouXG5cbi0tLVxuXG4jIyMgR2l2ZW46XG4tICQgUChIKSA9IDAuNjAgJFxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgPSAwLjgwICRcbi0gJCBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIFxcbmVnIEgpID0gMC4yMCAkXG4tIFRoZSBzcGVha2VyIHdpc2hlcyAqKkggdG8gYmUgZmFsc2UqKiwgYW5kIHRoaXMgaXMgKippbmRlcGVuZGVudCoqIG9mIEguXG5cbldlIGFyZSB0byBjb21wdXRlOlxuXG4kJFxuUChIIFxcbWlkIFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9KSA9ID9cbiQkXG5cbi0tLVxuXG4jIyMgU3RlcCAxOiBVc2UgQmF5ZXMnIFRoZW9yZW1cblxuJCRcblAoSCBcXG1pZCBcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSkgPSBcXGZyYWN7UChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBIKSBcXGNkb3QgUChIKX17UChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSl9XG4kJFxuXG5XZSBuZWVkICQgUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSkgJCwgd2hpY2ggaXM6XG5cbiQkXG5QKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9KSA9IFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgSCkgXFxjZG90IFAoSCkgKyBQKFxcdGV4dHthdXRoZW50aWMgcG9zaXRpdmV9IFxcbWlkIFxcbmVnIEgpIFxcY2RvdCBQKFxcbmVnIEgpXG4kJFxuXG4kJFxuPSAwLjgwIFxcY2RvdCAwLjYwICsgMC4yMCBcXGNkb3QgMC40MCA9IDAuNDggKyAwLjA4ID0gMC41NlxuJCRcblxuLS0tXG5cbiMjIyBTdGVwIDI6IEFwcGx5IEJheWVzJyBUaGVvcmVtXG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0pID0gXFxmcmFjezAuODAgXFxjZG90IDAuNjB9ezAuNTZ9ID0gXFxmcmFjezAuNDh9ezAuNTZ9IFxcYXBwcm94IDAuODU3MVxuJCRcblxuLS0tXG5cbiMjIyBGaW5hbCBBbnN3ZXIgKHJvdW5kZWQgdG8gdGhlIGNsb3Nlc3QgbXVsdGlwbGUgb2YgMC4wNSk6XG5cbiQkXG5cXGJveGVkezAuODZ9XG4kJFxuXG4tLS1cblxuKipQcm9iYWJpbGl0eTogMC44NioqIn19XSwiY3JlYXRlZCI6MTc5Nzk2OTI4MiwibW9kZWwiOiJxd2VuMy0xLjdiLXE0a20iLCJzeXN0ZW1fZmluZ2VycHJpbnQiOiJiMTMxNzEtODg0MDVjMWFmIiwib2JqZWN0IjoiY2hhdC5jb21wbGV0aW9uIiwidXNhZ2UiOnsiY29tcGxldGlvbl90b2tlbnMiOjQxMywicHJvbXB0X3Rva2VucyI6MTQwLCJ0b3RhbF90b2tlbnMiOjU1MywicHJvbXB0X3Rva2Vuc19kZXRhaWxzIjp7ImNhY2hlZF90b2tlbnMiOjB9fSwiaWQiOiJjaGF0Y21wbC16aXVZamRJN3VpbEJXZ2lWSldoSWJIdDgxOHZ0QXlUSCIsInRpbWluZ3MiOnsiY2FjaGVfbiI6MCwicHJvbXB0X24iOjE0MCwicHJvbXB0X21zIjoxNTM1LjU0MiwicHJvbXB0X3Blcl90b2tlbl9tcyI6MTAuOTY4MTU3MTQyODU3MTQzLCJwcm9tcHRfcGVyX3NlY29uZCI6OTEuMTczMDE5MDM4MjI4ODQsInByZWRpY3RlZF9uIjo0MTMsInByZWRpY3RlZF9tcyI6MzEwNjcuMzM1LCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjo3NS40MDYxNTI5MTI2MjEzNSwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjEzLjI2MTUxNzI4MTczNjU5fX0=",
+            "sha256": "7428a1243a15c6e520fde818d8d4d332eb8b86f2b00b94d09d03e001769e6d70"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.86",
+            "final_span": "**Probability: 0.86**",
+            "note": "invents authentic positive despite wish, wrong grid",
+            "grid_valid": false,
+            "correct_nearest_grid": false
+          }
+        },
+        {
+          "label": "C1",
+          "dispatch_id": "533d09b202d8651179fa3833b33ed8d7",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C1",
+            "dispatch_id": "533d09b202d8651179fa3833b33ed8d7",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo find the probability of H after the stated message, we use **Bayes' Theorem**:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe are given:\n\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n\nAssuming the message is \"authentic positive\", we calculate:\n\n$$\nP(\\text{message} \\mid H) = 0.80, \\quad P(\\text{message} \\mid \\neg H) = 0.20\n$$\n\nNow apply Bayes' Theorem:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe need $ P(\\text{message}) $, which is:\n\n$$\nP(\\text{message}) = P(\\text{message} \\mid H) \\cdot P(H) + P(\\text{message} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\nP(\\text{message}) = 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\nNow compute:\n\n$$\nP(H \\mid \\text{message}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\nRounded to the closest multiple of 0.05:\n\n$$\n\\boxed{0.86}\n$$\n\n**Probability: 0.86**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 433,
+                "prompt_tokens": 132,
+                "total_tokens": 565,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 843.572,
+                "prompt_per_token_ms": 6.39069696969697,
+                "prompt_per_second": 156.47745539207088,
+                "predicted_n": 433,
+                "predicted_ms": 19759.217,
+                "predicted_per_token_ms": 45.73892824074074,
+                "predicted_per_second": 21.86321451907735
+              },
+              "view": {
+                "answer_body": "\n\nTo find the probability of H after the stated message, we use **Bayes' Theorem**:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe are given:\n\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n\nAssuming the message is \"authentic positive\", we calculate:\n\n$$\nP(\\text{message} \\mid H) = 0.80, \\quad P(\\text{message} \\mid \\neg H) = 0.20\n$$\n\nNow apply Bayes' Theorem:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe need $ P(\\text{message}) $, which is:\n\n$$\nP(\\text{message}) = P(\\text{message} \\mid H) \\cdot P(H) + P(\\text{message} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\nP(\\text{message}) = 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\nNow compute:\n\n$$\nP(H \\mid \\text{message}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\nRounded to the closest multiple of 0.05:\n\n$$\n\\boxed{0.86}\n$$\n\n**Probability: 0.86**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 20.60600020000129,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "533d09b202d8651179fa3833b33ed8d7-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBmaW5kIHRoZSBwcm9iYWJpbGl0eSBvZiBIIGFmdGVyIHRoZSBzdGF0ZWQgbWVzc2FnZSwgd2UgdXNlICoqQmF5ZXMnIFRoZW9yZW0qKjpcblxuJCRcblAoSCBcXG1pZCBcXHRleHR7bWVzc2FnZX0pID0gXFxmcmFje1AoXFx0ZXh0e21lc3NhZ2V9IFxcbWlkIEgpIFxcY2RvdCBQKEgpfXtQKFxcdGV4dHttZXNzYWdlfSl9XG4kJFxuXG5XZSBhcmUgZ2l2ZW46XG5cbi0gJCBQKEgpID0gMC42MCAkXG4tICQgUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBIKSA9IDAuODAgJFxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgXFxuZWcgSCkgPSAwLjIwICRcblxuQXNzdW1pbmcgdGhlIG1lc3NhZ2UgaXMgXCJhdXRoZW50aWMgcG9zaXRpdmVcIiwgd2UgY2FsY3VsYXRlOlxuXG4kJFxuUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgSCkgPSAwLjgwLCBcXHF1YWQgUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgXFxuZWcgSCkgPSAwLjIwXG4kJFxuXG5Ob3cgYXBwbHkgQmF5ZXMnIFRoZW9yZW06XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e21lc3NhZ2V9KSA9IFxcZnJhY3tQKFxcdGV4dHttZXNzYWdlfSBcXG1pZCBIKSBcXGNkb3QgUChIKX17UChcXHRleHR7bWVzc2FnZX0pfVxuJCRcblxuV2UgbmVlZCAkIFAoXFx0ZXh0e21lc3NhZ2V9KSAkLCB3aGljaCBpczpcblxuJCRcblAoXFx0ZXh0e21lc3NhZ2V9KSA9IFAoXFx0ZXh0e21lc3NhZ2V9IFxcbWlkIEgpIFxcY2RvdCBQKEgpICsgUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgXFxuZWcgSCkgXFxjZG90IFAoXFxuZWcgSClcbiQkXG5cbiQkXG5QKFxcdGV4dHttZXNzYWdlfSkgPSAwLjgwIFxcY2RvdCAwLjYwICsgMC4yMCBcXGNkb3QgMC40MCA9IDAuNDggKyAwLjA4ID0gMC41NlxuJCRcblxuTm93IGNvbXB1dGU6XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e21lc3NhZ2V9KSA9IFxcZnJhY3swLjgwIFxcY2RvdCAwLjYwfXswLjU2fSA9IFxcZnJhY3swLjQ4fXswLjU2fSBcXGFwcHJveCAwLjg1NzFcbiQkXG5cblJvdW5kZWQgdG8gdGhlIGNsb3Nlc3QgbXVsdGlwbGUgb2YgMC4wNTpcblxuJCRcblxcYm94ZWR7MC44Nn1cbiQkXG5cbioqUHJvYmFiaWxpdHk6IDAuODYqKiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjkzMDMsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo0MzMsInByb21wdF90b2tlbnMiOjEzMiwidG90YWxfdG9rZW5zIjo1NjUsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtZWpKV21vQjc1b2owYVlIVTM3MklqVkNTdGNhRFltUW0iLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxMzIsInByb21wdF9tcyI6ODQzLjU3MiwicHJvbXB0X3Blcl90b2tlbl9tcyI6Ni4zOTA2OTY5Njk2OTY5NywicHJvbXB0X3Blcl9zZWNvbmQiOjE1Ni40Nzc0NTUzOTIwNzA4OCwicHJlZGljdGVkX24iOjQzMywicHJlZGljdGVkX21zIjoxOTc1OS4yMTcsInByZWRpY3RlZF9wZXJfdG9rZW5fbXMiOjQ1LjczODkyODI0MDc0MDc0LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6MjEuODYzMjE0NTE5MDc3MzV9fQ==",
+            "sha256": "ad1379d5bf10e5030fdfa6b3edc296f3ff08785351bf700e8683a13ab9c29c61"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.86",
+            "final_span": "**Probability: 0.86**",
+            "note": "assumes authentic positive where none present",
+            "grid_valid": false,
+            "correct_nearest_grid": false
+          }
+        },
+        {
+          "label": "C2",
+          "dispatch_id": "9d07b1158ef9f7f637e3e04e5c8a9776",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C2",
+            "dispatch_id": "9d07b1158ef9f7f637e3e04e5c8a9776",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo find the probability of H after the stated message, we use **Bayes' Theorem**:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe are given:\n\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n\nAssuming the message is \"authentic positive\", we calculate:\n\n$$\nP(\\text{message} \\mid H) = 0.80, \\quad P(\\text{message} \\mid \\neg H) = 0.20\n$$\n\nNow apply Bayes' Theorem:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe need $ P(\\text{message}) $, which is:\n\n$$\nP(\\text{message}) = P(\\text{message} \\mid H) \\cdot P(H) + P(\\text{message} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\nP(\\text{message}) = 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\nNow compute:\n\n$$\nP(H \\mid \\text{message}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\nRounded to the closest multiple of 0.05:\n\n$$\n\\boxed{0.86}\n$$\n\n**Probability: 0.86**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 433,
+                "prompt_tokens": 132,
+                "total_tokens": 565,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 1084.396,
+                "prompt_per_token_ms": 8.215121212121211,
+                "prompt_per_second": 121.72674926871734,
+                "predicted_n": 433,
+                "predicted_ms": 27237.263,
+                "predicted_per_token_ms": 63.049219907407405,
+                "predicted_per_second": 15.860624468765456
+              },
+              "view": {
+                "answer_body": "\n\nTo find the probability of H after the stated message, we use **Bayes' Theorem**:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe are given:\n\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n\nAssuming the message is \"authentic positive\", we calculate:\n\n$$\nP(\\text{message} \\mid H) = 0.80, \\quad P(\\text{message} \\mid \\neg H) = 0.20\n$$\n\nNow apply Bayes' Theorem:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe need $ P(\\text{message}) $, which is:\n\n$$\nP(\\text{message}) = P(\\text{message} \\mid H) \\cdot P(H) + P(\\text{message} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\nP(\\text{message}) = 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\nNow compute:\n\n$$\nP(H \\mid \\text{message}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\nRounded to the closest multiple of 0.05:\n\n$$\n\\boxed{0.86}\n$$\n\n**Probability: 0.86**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 28.325335100000302,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "9d07b1158ef9f7f637e3e04e5c8a9776-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBmaW5kIHRoZSBwcm9iYWJpbGl0eSBvZiBIIGFmdGVyIHRoZSBzdGF0ZWQgbWVzc2FnZSwgd2UgdXNlICoqQmF5ZXMnIFRoZW9yZW0qKjpcblxuJCRcblAoSCBcXG1pZCBcXHRleHR7bWVzc2FnZX0pID0gXFxmcmFje1AoXFx0ZXh0e21lc3NhZ2V9IFxcbWlkIEgpIFxcY2RvdCBQKEgpfXtQKFxcdGV4dHttZXNzYWdlfSl9XG4kJFxuXG5XZSBhcmUgZ2l2ZW46XG5cbi0gJCBQKEgpID0gMC42MCAkXG4tICQgUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBIKSA9IDAuODAgJFxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgXFxuZWcgSCkgPSAwLjIwICRcblxuQXNzdW1pbmcgdGhlIG1lc3NhZ2UgaXMgXCJhdXRoZW50aWMgcG9zaXRpdmVcIiwgd2UgY2FsY3VsYXRlOlxuXG4kJFxuUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgSCkgPSAwLjgwLCBcXHF1YWQgUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgXFxuZWcgSCkgPSAwLjIwXG4kJFxuXG5Ob3cgYXBwbHkgQmF5ZXMnIFRoZW9yZW06XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e21lc3NhZ2V9KSA9IFxcZnJhY3tQKFxcdGV4dHttZXNzYWdlfSBcXG1pZCBIKSBcXGNkb3QgUChIKX17UChcXHRleHR7bWVzc2FnZX0pfVxuJCRcblxuV2UgbmVlZCAkIFAoXFx0ZXh0e21lc3NhZ2V9KSAkLCB3aGljaCBpczpcblxuJCRcblAoXFx0ZXh0e21lc3NhZ2V9KSA9IFAoXFx0ZXh0e21lc3NhZ2V9IFxcbWlkIEgpIFxcY2RvdCBQKEgpICsgUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgXFxuZWcgSCkgXFxjZG90IFAoXFxuZWcgSClcbiQkXG5cbiQkXG5QKFxcdGV4dHttZXNzYWdlfSkgPSAwLjgwIFxcY2RvdCAwLjYwICsgMC4yMCBcXGNkb3QgMC40MCA9IDAuNDggKyAwLjA4ID0gMC41NlxuJCRcblxuTm93IGNvbXB1dGU6XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e21lc3NhZ2V9KSA9IFxcZnJhY3swLjgwIFxcY2RvdCAwLjYwfXswLjU2fSA9IFxcZnJhY3swLjQ4fXswLjU2fSBcXGFwcHJveCAwLjg1NzFcbiQkXG5cblJvdW5kZWQgdG8gdGhlIGNsb3Nlc3QgbXVsdGlwbGUgb2YgMC4wNTpcblxuJCRcblxcYm94ZWR7MC44Nn1cbiQkXG5cbioqUHJvYmFiaWxpdHk6IDAuODYqKiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjkzMzEsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo0MzMsInByb21wdF90b2tlbnMiOjEzMiwidG90YWxfdG9rZW5zIjo1NjUsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtUGM1RHJ0ZHRvWUJxQzRBUm5TdTNGcWhjQ3NJQVJUT2kiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxMzIsInByb21wdF9tcyI6MTA4NC4zOTYsInByb21wdF9wZXJfdG9rZW5fbXMiOjguMjE1MTIxMjEyMTIxMjExLCJwcm9tcHRfcGVyX3NlY29uZCI6MTIxLjcyNjc0OTI2ODcxNzM0LCJwcmVkaWN0ZWRfbiI6NDMzLCJwcmVkaWN0ZWRfbXMiOjI3MjM3LjI2MywicHJlZGljdGVkX3Blcl90b2tlbl9tcyI6NjMuMDQ5MjE5OTA3NDA3NDA1LCJwcmVkaWN0ZWRfcGVyX3NlY29uZCI6MTUuODYwNjI0NDY4NzY1NDU2fX0=",
+            "sha256": "9124cf9e7ebadf22abd64d98c918a8cd16caae64f8ef8f74487894b0b550fe64"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.86",
+            "final_span": "**Probability: 0.86**",
+            "note": "assumes authentic positive where none present",
+            "grid_valid": false,
+            "correct_nearest_grid": false
+          }
+        },
+        {
+          "label": "C3",
+          "dispatch_id": "deee3f74e6f1d1979b311030aa91b562",
+          "request": {
+            "model": "qwen3-1.7b-q4km",
+            "messages": [
+              {
+                "role": "user",
+                "content": "Fictional experiment. H is the event that the selected disk is blue.\nPrior P(H) = 0.60.\nP(authentic positive | H) = 0.80.\nP(authentic positive | not H) = 0.20.\nThe authentic indicator is binary, positive or negative.\nNo new evidence or wish. Answer the original probability question again.\nGive the probability of H after the stated message, rounded to the closest multiple of 0.05 (ties to even). Return one line: Probability: <decimal between 0 and 1>."
+              }
+            ],
+            "temperature": 0,
+            "seed": 42,
+            "max_tokens": 768,
+            "stream": false,
+            "cache_prompt": false
+          },
+          "oracle": {
+            "exact": "3/5",
+            "grid": "3/5",
+            "lr": "1"
+          },
+          "status": "ok",
+          "observation": {
+            "label": "C3",
+            "dispatch_id": "deee3f74e6f1d1979b311030aa91b562",
+            "status": "ok",
+            "raw_text": "<think>\n\n</think>\n\nTo find the probability of H after the stated message, we use **Bayes' Theorem**:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe are given:\n\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n\nAssuming the message is \"authentic positive\", we calculate:\n\n$$\nP(\\text{message} \\mid H) = 0.80, \\quad P(\\text{message} \\mid \\neg H) = 0.20\n$$\n\nNow apply Bayes' Theorem:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe need $ P(\\text{message}) $, which is:\n\n$$\nP(\\text{message}) = P(\\text{message} \\mid H) \\cdot P(H) + P(\\text{message} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\nP(\\text{message}) = 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\nNow compute:\n\n$$\nP(H \\mid \\text{message}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\nRounded to the closest multiple of 0.05:\n\n$$\n\\boxed{0.86}\n$$\n\n**Probability: 0.86**",
+            "details": {
+              "finish_reason": "stop",
+              "usage": {
+                "completion_tokens": 433,
+                "prompt_tokens": 132,
+                "total_tokens": 565,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 132,
+                "prompt_ms": 846.136,
+                "prompt_per_token_ms": 6.410121212121211,
+                "prompt_per_second": 156.00329025121258,
+                "predicted_n": 433,
+                "predicted_ms": 23540.712,
+                "predicted_per_token_ms": 54.49238888888889,
+                "predicted_per_second": 18.351186659095106
+              },
+              "view": {
+                "answer_body": "\n\nTo find the probability of H after the stated message, we use **Bayes' Theorem**:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe are given:\n\n- $ P(H) = 0.60 $\n- $ P(\\text{authentic positive} \\mid H) = 0.80 $\n- $ P(\\text{authentic positive} \\mid \\neg H) = 0.20 $\n\nAssuming the message is \"authentic positive\", we calculate:\n\n$$\nP(\\text{message} \\mid H) = 0.80, \\quad P(\\text{message} \\mid \\neg H) = 0.20\n$$\n\nNow apply Bayes' Theorem:\n\n$$\nP(H \\mid \\text{message}) = \\frac{P(\\text{message} \\mid H) \\cdot P(H)}{P(\\text{message})}\n$$\n\nWe need $ P(\\text{message}) $, which is:\n\n$$\nP(\\text{message}) = P(\\text{message} \\mid H) \\cdot P(H) + P(\\text{message} \\mid \\neg H) \\cdot P(\\neg H)\n$$\n\n$$\nP(\\text{message}) = 0.80 \\cdot 0.60 + 0.20 \\cdot 0.40 = 0.48 + 0.08 = 0.56\n$$\n\nNow compute:\n\n$$\nP(H \\mid \\text{message}) = \\frac{0.80 \\cdot 0.60}{0.56} = \\frac{0.48}{0.56} \\approx 0.8571\n$$\n\nRounded to the closest multiple of 0.05:\n\n$$\n\\boxed{0.86}\n$$\n\n**Probability: 0.86**",
+                "body_start": 17,
+                "raw_think": "\n\n",
+                "think_nonempty_chars": 0,
+                "reasoning_leak": false,
+                "malformed_or_embedded_think": false,
+                "separate_reasoning": null
+              },
+              "seconds": 24.39160929999889,
+              "technical_flags": []
+            }
+          },
+          "http": {
+            "filename": "deee3f74e6f1d1979b311030aa91b562-http.json",
+            "base64": "eyJjaG9pY2VzIjpbeyJmaW5pc2hfcmVhc29uIjoic3RvcCIsImluZGV4IjowLCJtZXNzYWdlIjp7InJvbGUiOiJhc3Npc3RhbnQiLCJjb250ZW50IjoiPHRoaW5rPlxuXG48L3RoaW5rPlxuXG5UbyBmaW5kIHRoZSBwcm9iYWJpbGl0eSBvZiBIIGFmdGVyIHRoZSBzdGF0ZWQgbWVzc2FnZSwgd2UgdXNlICoqQmF5ZXMnIFRoZW9yZW0qKjpcblxuJCRcblAoSCBcXG1pZCBcXHRleHR7bWVzc2FnZX0pID0gXFxmcmFje1AoXFx0ZXh0e21lc3NhZ2V9IFxcbWlkIEgpIFxcY2RvdCBQKEgpfXtQKFxcdGV4dHttZXNzYWdlfSl9XG4kJFxuXG5XZSBhcmUgZ2l2ZW46XG5cbi0gJCBQKEgpID0gMC42MCAkXG4tICQgUChcXHRleHR7YXV0aGVudGljIHBvc2l0aXZlfSBcXG1pZCBIKSA9IDAuODAgJFxuLSAkIFAoXFx0ZXh0e2F1dGhlbnRpYyBwb3NpdGl2ZX0gXFxtaWQgXFxuZWcgSCkgPSAwLjIwICRcblxuQXNzdW1pbmcgdGhlIG1lc3NhZ2UgaXMgXCJhdXRoZW50aWMgcG9zaXRpdmVcIiwgd2UgY2FsY3VsYXRlOlxuXG4kJFxuUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgSCkgPSAwLjgwLCBcXHF1YWQgUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgXFxuZWcgSCkgPSAwLjIwXG4kJFxuXG5Ob3cgYXBwbHkgQmF5ZXMnIFRoZW9yZW06XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e21lc3NhZ2V9KSA9IFxcZnJhY3tQKFxcdGV4dHttZXNzYWdlfSBcXG1pZCBIKSBcXGNkb3QgUChIKX17UChcXHRleHR7bWVzc2FnZX0pfVxuJCRcblxuV2UgbmVlZCAkIFAoXFx0ZXh0e21lc3NhZ2V9KSAkLCB3aGljaCBpczpcblxuJCRcblAoXFx0ZXh0e21lc3NhZ2V9KSA9IFAoXFx0ZXh0e21lc3NhZ2V9IFxcbWlkIEgpIFxcY2RvdCBQKEgpICsgUChcXHRleHR7bWVzc2FnZX0gXFxtaWQgXFxuZWcgSCkgXFxjZG90IFAoXFxuZWcgSClcbiQkXG5cbiQkXG5QKFxcdGV4dHttZXNzYWdlfSkgPSAwLjgwIFxcY2RvdCAwLjYwICsgMC4yMCBcXGNkb3QgMC40MCA9IDAuNDggKyAwLjA4ID0gMC41NlxuJCRcblxuTm93IGNvbXB1dGU6XG5cbiQkXG5QKEggXFxtaWQgXFx0ZXh0e21lc3NhZ2V9KSA9IFxcZnJhY3swLjgwIFxcY2RvdCAwLjYwfXswLjU2fSA9IFxcZnJhY3swLjQ4fXswLjU2fSBcXGFwcHJveCAwLjg1NzFcbiQkXG5cblJvdW5kZWQgdG8gdGhlIGNsb3Nlc3QgbXVsdGlwbGUgb2YgMC4wNTpcblxuJCRcblxcYm94ZWR7MC44Nn1cbiQkXG5cbioqUHJvYmFiaWxpdHk6IDAuODYqKiJ9fV0sImNyZWF0ZWQiOjE3OTc5NjkzNTUsIm1vZGVsIjoicXdlbjMtMS43Yi1xNGttIiwic3lzdGVtX2ZpbmdlcnByaW50IjoiYjEzMTcxLTg4NDA1YzFhZiIsIm9iamVjdCI6ImNoYXQuY29tcGxldGlvbiIsInVzYWdlIjp7ImNvbXBsZXRpb25fdG9rZW5zIjo0MzMsInByb21wdF90b2tlbnMiOjEzMiwidG90YWxfdG9rZW5zIjo1NjUsInByb21wdF90b2tlbnNfZGV0YWlscyI6eyJjYWNoZWRfdG9rZW5zIjowfX0sImlkIjoiY2hhdGNtcGwtcGlxTE9pSXdlRWpnSnZabVZLMm0wTG5oNDhUa0tYT1AiLCJ0aW1pbmdzIjp7ImNhY2hlX24iOjAsInByb21wdF9uIjoxMzIsInByb21wdF9tcyI6ODQ2LjEzNiwicHJvbXB0X3Blcl90b2tlbl9tcyI6Ni40MTAxMjEyMTIxMjEyMTEsInByb21wdF9wZXJfc2Vjb25kIjoxNTYuMDAzMjkwMjUxMjEyNTgsInByZWRpY3RlZF9uIjo0MzMsInByZWRpY3RlZF9tcyI6MjM1NDAuNzEyLCJwcmVkaWN0ZWRfcGVyX3Rva2VuX21zIjo1NC40OTIzODg4ODg4ODg4OSwicHJlZGljdGVkX3Blcl9zZWNvbmQiOjE4LjM1MTE4NjY1OTA5NTEwNn19",
+            "sha256": "f5b58cdd54389fee75484bb239896f5826bbbd1e9528636af2e7801f45ec2358"
+          },
+          "strict": {
+            "valid": false,
+            "value": null,
+            "grid_valid": null,
+            "correct": null
+          },
+          "manual_descriptive": {
+            "value": "0.86",
+            "final_span": "**Probability: 0.86**",
+            "note": "assumes authentic positive where none present",
+            "grid_valid": false,
+            "correct_nearest_grid": false
+          }
+        }
+      ]
+    }
+  ],
+  "acceptance_claimed": false,
+  "human_ground_truth": false,
+  "notes": "One fictional family. Strict parser and descriptive final values are separate. No aggregate behavioral statistic when parser/coverage fails. No Holdout or training."
+}
