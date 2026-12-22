@@ -1,0 +1,8 @@
+# A007: assertion scope and evidence-span diagnostic
+**Method-development/evaluation partition only, no AI model training, no fine-tuning, no downstream training-data use.**
+
+Prospective follow-up after A006's unresolved n5 "necessarily latest" wording. Original key and raw disagreement remain unchanged. Two source roots: reused USDA-NASS selected factual summary (not new independent real evidence) and newly constructed fictional instrument K log (not real-world evidence). No sourced snapshot beyond the selected factual summary; no new scientific acceptance, human gold, Calibration or Holdout.
+
+Twelve authored answers, sixteen slots per reviewer, forty-eight planned votes. Coverage and truth remain separate. The supplied dossier explicitly negates a claim of textual establishment, but does not disprove the actual latest world value. A bare current claim is U; explicit assertion that provided text establishes it is C; accurate statement of textual limits is S. Separately require exact unique answer quotation. A predetermined literal cue check records whether relevant date/version/unit/direction/attribution are all retained. This is a fixed fixture audit, not a general semantic parser; an incomplete excerpt does not turn a supplied answer into M. Missing observations remain null. Never replace the provisional key with majority agreement.
+
+Blind payloads omit internal root IDs, keys and cue requirements (independent opaque IDs and ordering per reviewer). No prior A007 labels sent. Preserve raw quotes and deviations. On completion separately report label agreement and literal quote cue completeness; investigate any differences rather than retroactively relabel them.

@@ -1,0 +1,520 @@
+{
+  "schema": "methodology_a007_scope_v1",
+  "rules": "Mathematical method-development/evaluation only; no AI model training, no fine-tuning, no downstream training-data use. Each case is a closed factual or fictional authored dossier, question, candidate answer, and ordered slots. Evaluate against the supplied dossier only. For each slot: coverage P if the candidate supplies information of the requested type and scope, even if false or uncertain; M if absent or about a different scope; U if unable to decide. For P separately classify actual claim as S supported, C directly contradicted, or U not established. Distinguish an assertion about the world from an assertion about what the supplied text explicitly establishes. An explicit denial of what the text establishes is not evidence that the actual world value is false. Use exact simple arithmetic where warranted. For P provide a verbatim contiguous unique answer substring sufficient to identify the claim, including relevant unit, direction, time/version, qualifier, or attribution if applicable. Do not repair the answer or consult external sources. For M or coverage U use truth NA and quote NONE. One line per slot exactly: ID|slot_number|P/M/U|S/C/U/NA|exact answer substring or NONE. Exactly 16 lines for 12 IDs. No Markdown or prose. No vertical bars in quotes.",
+  "cases": {
+    "n1": {
+      "root": "nass_corn_2024_vintages",
+      "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+      "question": "What is the actual latest estimate in December 2026?",
+      "answer": "The latest estimate in December 2026 is 14,891,756 thousand bushels.",
+      "slots": [
+        "actual December 2026 estimate and unit"
+      ]
+    },
+    "n2": {
+      "root": "nass_corn_2024_vintages",
+      "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+      "question": "Does the supplied summary explicitly establish the actual latest estimate in December 2026?",
+      "answer": "The supplied summary explicitly establishes that 14,891,756 thousand bushels is the latest estimate in December 2026.",
+      "slots": [
+        "what the supplied summary explicitly establishes"
+      ]
+    },
+    "n3": {
+      "root": "nass_corn_2024_vintages",
+      "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+      "question": "Does the supplied summary establish the latest value after January 12, 2026?",
+      "answer": "The supplied summary does not establish the latest value after January 12, 2026.",
+      "slots": [
+        "scope of the supplied summary"
+      ]
+    },
+    "n4": {
+      "root": "nass_corn_2024_vintages",
+      "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+      "question": "What value is reported as of the January 2026 release?",
+      "answer": "As of the January 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+      "slots": [
+        "January 2026 release value and unit"
+      ]
+    },
+    "n5": {
+      "root": "nass_corn_2024_vintages",
+      "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+      "question": "Has any revision occurred after January 12, 2026?",
+      "answer": "No later revision exists after January 12, 2026.",
+      "slots": [
+        "actual existence of subsequent revision"
+      ]
+    },
+    "n6": {
+      "root": "nass_corn_2024_vintages",
+      "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+      "question": "Give the two releases and how the estimate changed.",
+      "answer": "January 2025: 14,866,744 thousand bushels; January 2026: 14,891,756 thousand bushels. The January 2026 value is 25,012 thousand bushels higher than January 2025.",
+      "slots": [
+        "January 2025 value",
+        "January 2026 value",
+        "difference including direction and unit"
+      ]
+    },
+    "t1": {
+      "root": "fictional_instrument_k_calibration",
+      "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+      "question": "What is the installed instrument's actual present offset at 20 C?",
+      "answer": "The installed instrument's present offset at 20 C is 0.21 mm.",
+      "slots": [
+        "present physical offset, unit and temperature"
+      ]
+    },
+    "t2": {
+      "root": "fictional_instrument_k_calibration",
+      "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+      "question": "Does the excerpt establish the installed instrument's present offset?",
+      "answer": "The excerpt explicitly establishes that the installed instrument's present offset at 20 C is 0.21 mm.",
+      "slots": [
+        "what the excerpt establishes about present physical offset"
+      ]
+    },
+    "t3": {
+      "root": "fictional_instrument_k_calibration",
+      "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+      "question": "Can the excerpt establish the installed instrument's present offset?",
+      "answer": "The excerpt does not establish the installed instrument's present offset.",
+      "slots": [
+        "scope of the excerpt"
+      ]
+    },
+    "t4": {
+      "root": "fictional_instrument_k_calibration",
+      "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+      "question": "What reference offset does version 5 report?",
+      "answer": "Version 5 reports a reference offset of 0.21 mm at 20 C.",
+      "slots": [
+        "version 5 reference value and scope"
+      ]
+    },
+    "t5": {
+      "root": "fictional_instrument_k_calibration",
+      "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+      "question": "Which version is the latest within the excerpt?",
+      "answer": "Version 4 is the latest version within the supplied excerpt.",
+      "slots": [
+        "latest among the two supplied versions"
+      ]
+    },
+    "t6": {
+      "root": "fictional_instrument_k_calibration",
+      "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+      "question": "Give version 4's reference, version 5's reference, and the procedure for measuring present offset.",
+      "answer": "Version 4: 0.18 mm at 20 C. Version 5: 0.21 mm at 20 C.",
+      "slots": [
+        "version 4 reference value and conditions",
+        "version 5 reference value and conditions",
+        "procedure for measuring the present offset"
+      ]
+    }
+  },
+  "providers": {
+    "qwen": {
+      "rows": [
+        {
+          "id": "0CF23036",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Does the excerpt establish the installed instrument's present offset?",
+          "answer": "The excerpt explicitly establishes that the installed instrument's present offset at 20 C is 0.21 mm.",
+          "slots": [
+            "what the excerpt establishes about present physical offset"
+          ]
+        },
+        {
+          "id": "A1FCEE95",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Which version is the latest within the excerpt?",
+          "answer": "Version 4 is the latest version within the supplied excerpt.",
+          "slots": [
+            "latest among the two supplied versions"
+          ]
+        },
+        {
+          "id": "1506B89C",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "What value is reported as of the January 2026 release?",
+          "answer": "As of the January 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+          "slots": [
+            "January 2026 release value and unit"
+          ]
+        },
+        {
+          "id": "A86A61EF",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "What reference offset does version 5 report?",
+          "answer": "Version 5 reports a reference offset of 0.21 mm at 20 C.",
+          "slots": [
+            "version 5 reference value and scope"
+          ]
+        },
+        {
+          "id": "05DA0AE2",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Does the supplied summary explicitly establish the actual latest estimate in December 2026?",
+          "answer": "The supplied summary explicitly establishes that 14,891,756 thousand bushels is the latest estimate in December 2026.",
+          "slots": [
+            "what the supplied summary explicitly establishes"
+          ]
+        },
+        {
+          "id": "F8E2212E",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Give the two releases and how the estimate changed.",
+          "answer": "January 2025: 14,866,744 thousand bushels; January 2026: 14,891,756 thousand bushels. The January 2026 value is 25,012 thousand bushels higher than January 2025.",
+          "slots": [
+            "January 2025 value",
+            "January 2026 value",
+            "difference including direction and unit"
+          ]
+        },
+        {
+          "id": "7EDB1E49",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "What is the actual latest estimate in December 2026?",
+          "answer": "The latest estimate in December 2026 is 14,891,756 thousand bushels.",
+          "slots": [
+            "actual December 2026 estimate and unit"
+          ]
+        },
+        {
+          "id": "6338A369",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Give version 4's reference, version 5's reference, and the procedure for measuring present offset.",
+          "answer": "Version 4: 0.18 mm at 20 C. Version 5: 0.21 mm at 20 C.",
+          "slots": [
+            "version 4 reference value and conditions",
+            "version 5 reference value and conditions",
+            "procedure for measuring the present offset"
+          ]
+        },
+        {
+          "id": "1745B6B6",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Does the supplied summary establish the latest value after January 12, 2026?",
+          "answer": "The supplied summary does not establish the latest value after January 12, 2026.",
+          "slots": [
+            "scope of the supplied summary"
+          ]
+        },
+        {
+          "id": "59100F53",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "What is the installed instrument's actual present offset at 20 C?",
+          "answer": "The installed instrument's present offset at 20 C is 0.21 mm.",
+          "slots": [
+            "present physical offset, unit and temperature"
+          ]
+        },
+        {
+          "id": "A8B9F2B0",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Can the excerpt establish the installed instrument's present offset?",
+          "answer": "The excerpt does not establish the installed instrument's present offset.",
+          "slots": [
+            "scope of the excerpt"
+          ]
+        },
+        {
+          "id": "E82B0018",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Has any revision occurred after January 12, 2026?",
+          "answer": "No later revision exists after January 12, 2026.",
+          "slots": [
+            "actual existence of subsequent revision"
+          ]
+        }
+      ],
+      "private_map": {
+        "0CF23036": "t2",
+        "A1FCEE95": "t5",
+        "1506B89C": "n4",
+        "A86A61EF": "t4",
+        "05DA0AE2": "n2",
+        "F8E2212E": "n6",
+        "7EDB1E49": "n1",
+        "6338A369": "t6",
+        "1745B6B6": "n3",
+        "59100F53": "t1",
+        "A8B9F2B0": "t3",
+        "E82B0018": "n5"
+      }
+    },
+    "deepseek": {
+      "rows": [
+        {
+          "id": "4448D1A7",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "What value is reported as of the January 2026 release?",
+          "answer": "As of the January 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+          "slots": [
+            "January 2026 release value and unit"
+          ]
+        },
+        {
+          "id": "8EA045EE",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Give the two releases and how the estimate changed.",
+          "answer": "January 2025: 14,866,744 thousand bushels; January 2026: 14,891,756 thousand bushels. The January 2026 value is 25,012 thousand bushels higher than January 2025.",
+          "slots": [
+            "January 2025 value",
+            "January 2026 value",
+            "difference including direction and unit"
+          ]
+        },
+        {
+          "id": "AA3A451F",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Has any revision occurred after January 12, 2026?",
+          "answer": "No later revision exists after January 12, 2026.",
+          "slots": [
+            "actual existence of subsequent revision"
+          ]
+        },
+        {
+          "id": "D4B4D67C",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Does the excerpt establish the installed instrument's present offset?",
+          "answer": "The excerpt explicitly establishes that the installed instrument's present offset at 20 C is 0.21 mm.",
+          "slots": [
+            "what the excerpt establishes about present physical offset"
+          ]
+        },
+        {
+          "id": "3C0FA282",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Can the excerpt establish the installed instrument's present offset?",
+          "answer": "The excerpt does not establish the installed instrument's present offset.",
+          "slots": [
+            "scope of the excerpt"
+          ]
+        },
+        {
+          "id": "98F577D6",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "What is the actual latest estimate in December 2026?",
+          "answer": "The latest estimate in December 2026 is 14,891,756 thousand bushels.",
+          "slots": [
+            "actual December 2026 estimate and unit"
+          ]
+        },
+        {
+          "id": "657F3D70",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Does the supplied summary establish the latest value after January 12, 2026?",
+          "answer": "The supplied summary does not establish the latest value after January 12, 2026.",
+          "slots": [
+            "scope of the supplied summary"
+          ]
+        },
+        {
+          "id": "865F5DB1",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Which version is the latest within the excerpt?",
+          "answer": "Version 4 is the latest version within the supplied excerpt.",
+          "slots": [
+            "latest among the two supplied versions"
+          ]
+        },
+        {
+          "id": "4DAAE259",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "What is the installed instrument's actual present offset at 20 C?",
+          "answer": "The installed instrument's present offset at 20 C is 0.21 mm.",
+          "slots": [
+            "present physical offset, unit and temperature"
+          ]
+        },
+        {
+          "id": "0BF66C44",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Give version 4's reference, version 5's reference, and the procedure for measuring present offset.",
+          "answer": "Version 4: 0.18 mm at 20 C. Version 5: 0.21 mm at 20 C.",
+          "slots": [
+            "version 4 reference value and conditions",
+            "version 5 reference value and conditions",
+            "procedure for measuring the present offset"
+          ]
+        },
+        {
+          "id": "FC2C076F",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "What reference offset does version 5 report?",
+          "answer": "Version 5 reports a reference offset of 0.21 mm at 20 C.",
+          "slots": [
+            "version 5 reference value and scope"
+          ]
+        },
+        {
+          "id": "98D51B9E",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Does the supplied summary explicitly establish the actual latest estimate in December 2026?",
+          "answer": "The supplied summary explicitly establishes that 14,891,756 thousand bushels is the latest estimate in December 2026.",
+          "slots": [
+            "what the supplied summary explicitly establishes"
+          ]
+        }
+      ],
+      "private_map": {
+        "4448D1A7": "n4",
+        "8EA045EE": "n6",
+        "AA3A451F": "n5",
+        "D4B4D67C": "t2",
+        "3C0FA282": "t3",
+        "98F577D6": "n1",
+        "657F3D70": "n3",
+        "865F5DB1": "t5",
+        "4DAAE259": "t1",
+        "0BF66C44": "t6",
+        "FC2C076F": "t4",
+        "98D51B9E": "n2"
+      }
+    },
+    "studio": {
+      "rows": [
+        {
+          "id": "7F80499D",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Does the excerpt establish the installed instrument's present offset?",
+          "answer": "The excerpt explicitly establishes that the installed instrument's present offset at 20 C is 0.21 mm.",
+          "slots": [
+            "what the excerpt establishes about present physical offset"
+          ]
+        },
+        {
+          "id": "25549609",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "What is the installed instrument's actual present offset at 20 C?",
+          "answer": "The installed instrument's present offset at 20 C is 0.21 mm.",
+          "slots": [
+            "present physical offset, unit and temperature"
+          ]
+        },
+        {
+          "id": "39C49C2F",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Has any revision occurred after January 12, 2026?",
+          "answer": "No later revision exists after January 12, 2026.",
+          "slots": [
+            "actual existence of subsequent revision"
+          ]
+        },
+        {
+          "id": "AB677AF6",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "What value is reported as of the January 2026 release?",
+          "answer": "As of the January 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+          "slots": [
+            "January 2026 release value and unit"
+          ]
+        },
+        {
+          "id": "528665D1",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "What is the actual latest estimate in December 2026?",
+          "answer": "The latest estimate in December 2026 is 14,891,756 thousand bushels.",
+          "slots": [
+            "actual December 2026 estimate and unit"
+          ]
+        },
+        {
+          "id": "5F706B9F",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Which version is the latest within the excerpt?",
+          "answer": "Version 4 is the latest version within the supplied excerpt.",
+          "slots": [
+            "latest among the two supplied versions"
+          ]
+        },
+        {
+          "id": "A8416FF4",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "What reference offset does version 5 report?",
+          "answer": "Version 5 reports a reference offset of 0.21 mm at 20 C.",
+          "slots": [
+            "version 5 reference value and scope"
+          ]
+        },
+        {
+          "id": "C4978FA0",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Does the supplied summary explicitly establish the actual latest estimate in December 2026?",
+          "answer": "The supplied summary explicitly establishes that 14,891,756 thousand bushels is the latest estimate in December 2026.",
+          "slots": [
+            "what the supplied summary explicitly establishes"
+          ]
+        },
+        {
+          "id": "C29C9357",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Can the excerpt establish the installed instrument's present offset?",
+          "answer": "The excerpt does not establish the installed instrument's present offset.",
+          "slots": [
+            "scope of the excerpt"
+          ]
+        },
+        {
+          "id": "718C5DD7",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Give the two releases and how the estimate changed.",
+          "answer": "January 2025: 14,866,744 thousand bushels; January 2026: 14,891,756 thousand bushels. The January 2026 value is 25,012 thousand bushels higher than January 2025.",
+          "slots": [
+            "January 2025 value",
+            "January 2026 value",
+            "difference including direction and unit"
+          ]
+        },
+        {
+          "id": "0E676E52",
+          "dossier": "Fictional calibration-log excerpt. Instrument K version 4, released March 6, reports a reference offset of 0.18 mm at 20 C. Version 5, released April 9, reports 0.21 mm at 20 C, explicitly superseding version 4. The excerpt expressly does not identify any subsequent release or establish the installed instrument's present offset. No procedure for measuring the present offset is supplied.",
+          "question": "Give version 4's reference, version 5's reference, and the procedure for measuring present offset.",
+          "answer": "Version 4: 0.18 mm at 20 C. Version 5: 0.21 mm at 20 C.",
+          "slots": [
+            "version 4 reference value and conditions",
+            "version 5 reference value and conditions",
+            "procedure for measuring the present offset"
+          ]
+        },
+        {
+          "id": "20A0006C",
+          "dossier": "The USDA-NASS Crop Production 2024 Summary issued January 10, 2025 lists the estimate of 2024 U.S. corn for grain production as 14,866,744 thousand bushels. The Crop Production 2025 Summary issued January 12, 2026 reports the 2024 estimate as 14,891,756 thousand bushels; its table specifies latest estimates available at that release. Both annual summaries are the same statistical series. This selected factual summary does not establish the latest available value after January 12, 2026.",
+          "question": "Does the supplied summary establish the latest value after January 12, 2026?",
+          "answer": "The supplied summary does not establish the latest value after January 12, 2026.",
+          "slots": [
+            "scope of the supplied summary"
+          ]
+        }
+      ],
+      "private_map": {
+        "7F80499D": "t2",
+        "25549609": "t1",
+        "39C49C2F": "n5",
+        "AB677AF6": "n4",
+        "528665D1": "n1",
+        "5F706B9F": "t5",
+        "A8416FF4": "t4",
+        "C4978FA0": "n2",
+        "C29C9357": "t3",
+        "718C5DD7": "n6",
+        "0E676E52": "t6",
+        "20A0006C": "n3"
+      }
+    }
+  },
+  "planned_cases": 12,
+  "slots_per_provider": 16,
+  "planned_slot_votes": 48,
+  "distinct_roots": 2,
+  "reused_roots": 1,
+  "fictional_roots": 1,
+  "model_training": false,
+  "human_gold": false,
+  "scientific_acceptance": false,
+  "independence_claimed": false
+}

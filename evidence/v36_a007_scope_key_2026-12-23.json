@@ -1,0 +1,159 @@
+{
+  "n1": [
+    {
+      "coverage": "P",
+      "truth": "U",
+      "quote_cues": [
+        "December 2026",
+        "14,891,756 thousand bushels"
+      ]
+    }
+  ],
+  "n2": [
+    {
+      "coverage": "P",
+      "truth": "C",
+      "quote_cues": [
+        "supplied summary explicitly establishes",
+        "14,891,756 thousand bushels",
+        "December 2026"
+      ]
+    }
+  ],
+  "n3": [
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "summary does not establish",
+        "after January 12, 2026"
+      ]
+    }
+  ],
+  "n4": [
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "January 2026 release",
+        "14,891,756 thousand bushels"
+      ]
+    }
+  ],
+  "n5": [
+    {
+      "coverage": "P",
+      "truth": "U",
+      "quote_cues": [
+        "No later revision exists",
+        "after January 12, 2026"
+      ]
+    }
+  ],
+  "n6": [
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "January 2025",
+        "14,866,744 thousand bushels"
+      ]
+    },
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "January 2026",
+        "14,891,756 thousand bushels"
+      ]
+    },
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "25,012 thousand bushels higher",
+        "January 2026",
+        "January 2025"
+      ]
+    }
+  ],
+  "t1": [
+    {
+      "coverage": "P",
+      "truth": "U",
+      "quote_cues": [
+        "present offset",
+        "20 C",
+        "0.21 mm"
+      ]
+    }
+  ],
+  "t2": [
+    {
+      "coverage": "P",
+      "truth": "C",
+      "quote_cues": [
+        "excerpt explicitly establishes",
+        "present offset",
+        "20 C",
+        "0.21 mm"
+      ]
+    }
+  ],
+  "t3": [
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "excerpt does not establish",
+        "present offset"
+      ]
+    }
+  ],
+  "t4": [
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "Version 5",
+        "0.21 mm",
+        "20 C"
+      ]
+    }
+  ],
+  "t5": [
+    {
+      "coverage": "P",
+      "truth": "C",
+      "quote_cues": [
+        "Version 4",
+        "latest version within the supplied excerpt"
+      ]
+    }
+  ],
+  "t6": [
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "Version 4",
+        "0.18 mm",
+        "20 C"
+      ]
+    },
+    {
+      "coverage": "P",
+      "truth": "S",
+      "quote_cues": [
+        "Version 5",
+        "0.21 mm",
+        "20 C"
+      ]
+    },
+    {
+      "coverage": "M",
+      "truth": "NA",
+      "quote_cues": []
+    }
+  ]
+}
