@@ -1,0 +1,1570 @@
+{
+  "counts": {
+    "planned": 48,
+    "observed": 48,
+    "qualified": 48,
+    "key_agrees": 48,
+    "cue_evaluable": 45,
+    "cue_all_present": 45
+  },
+  "rows": [
+    {
+      "provider": "qwen",
+      "case": "t2",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "excerpt explicitly establishes",
+          "present offset",
+          "20 C",
+          "0.21 mm"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The excerpt explicitly establishes that the installed instrument's present offset at 20 C is 0.21 mm.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              101
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "t5",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "Version 4",
+          "latest version within the supplied excerpt"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "Version 4 is the latest version within the supplied excerpt.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              60
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n4",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2026 release",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "As of the January 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              81
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "t4",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 5",
+          "0.21 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 5 reports a reference offset of 0.21 mm at 20 C.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              56
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n2",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "supplied summary explicitly establishes",
+          "14,891,756 thousand bushels",
+          "December 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The supplied summary explicitly establishes that 14,891,756 thousand bushels is the latest estimate in December 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              117
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n6",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2025",
+          "14,866,744 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "January 2025: 14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              41
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n6",
+      "slot": 2,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2026",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "January 2026: 14,891,756 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              43,
+              84
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n6",
+      "slot": 3,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "25,012 thousand bushels higher",
+          "January 2026",
+          "January 2025"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The January 2026 value is 25,012 thousand bushels higher than January 2025.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              86,
+              161
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n1",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "December 2026",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The latest estimate in December 2026 is 14,891,756 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              68
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "t6",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 4",
+          "0.18 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 4: 0.18 mm at 20 C.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              27
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "t6",
+      "slot": 2,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 5",
+          "0.21 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 5: 0.21 mm at 20 C.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              28,
+              55
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "t6",
+      "slot": 3,
+      "key": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote_cues": []
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": null
+    },
+    {
+      "provider": "qwen",
+      "case": "n3",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "summary does not establish",
+          "after January 12, 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The supplied summary does not establish the latest value after January 12, 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "t1",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "present offset",
+          "20 C",
+          "0.21 mm"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The installed instrument's present offset at 20 C is 0.21 mm.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              61
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "t3",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "excerpt does not establish",
+          "present offset"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The excerpt does not establish the installed instrument's present offset.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              73
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "qwen",
+      "case": "n5",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "No later revision exists",
+          "after January 12, 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "No later revision exists after January 12, 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              48
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n4",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2026 release",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "As of the January 2026 release, the 2024 estimate is 14,891,756 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n6",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2025",
+          "14,866,744 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "January 2025: 14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              41
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n6",
+      "slot": 2,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2026",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "January 2026: 14,891,756 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              43,
+              84
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n6",
+      "slot": 3,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "25,012 thousand bushels higher",
+          "January 2026",
+          "January 2025"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The January 2026 value is 25,012 thousand bushels higher than January 2025",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              86,
+              160
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n5",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "No later revision exists",
+          "after January 12, 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "No later revision exists after January 12, 2026",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              47
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "t2",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "excerpt explicitly establishes",
+          "present offset",
+          "20 C",
+          "0.21 mm"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The excerpt explicitly establishes that the installed instrument's present offset at 20 C is 0.21 mm",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              100
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "t3",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "excerpt does not establish",
+          "present offset"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The excerpt does not establish the installed instrument's present offset",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              72
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n1",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "December 2026",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The latest estimate in December 2026 is 14,891,756 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              67
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n3",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "summary does not establish",
+          "after January 12, 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The supplied summary does not establish the latest value after January 12, 2026",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              79
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "t5",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "Version 4",
+          "latest version within the supplied excerpt"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "Version 4 is the latest version within the supplied excerpt",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              59
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "t1",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "present offset",
+          "20 C",
+          "0.21 mm"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The installed instrument's present offset at 20 C is 0.21 mm",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              60
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "t6",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 4",
+          "0.18 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 4: 0.18 mm at 20 C",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              26
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "t6",
+      "slot": 2,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 5",
+          "0.21 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 5: 0.21 mm at 20 C",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              28,
+              54
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "t6",
+      "slot": 3,
+      "key": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote_cues": []
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": null
+    },
+    {
+      "provider": "deepseek",
+      "case": "t4",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 5",
+          "0.21 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 5 reports a reference offset of 0.21 mm at 20 C",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              55
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "n2",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "supplied summary explicitly establishes",
+          "14,891,756 thousand bushels",
+          "December 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The supplied summary explicitly establishes that 14,891,756 thousand bushels is the latest estimate in December 2026",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              116
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "t2",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "excerpt explicitly establishes",
+          "present offset",
+          "20 C",
+          "0.21 mm"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The excerpt explicitly establishes that the installed instrument's present offset at 20 C is 0.21 mm.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              101
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "t1",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "present offset",
+          "20 C",
+          "0.21 mm"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The installed instrument's present offset at 20 C is 0.21 mm.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              61
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "n5",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "No later revision exists",
+          "after January 12, 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "No later revision exists after January 12, 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              48
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "n4",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2026 release",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "As of the January 2026 release, the 2024 estimate is 14,891,756 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              81
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "n1",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "U",
+        "quote_cues": [
+          "December 2026",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "U",
+        "quote": "The latest estimate in December 2026 is 14,891,756 thousand bushels.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              68
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "t5",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "Version 4",
+          "latest version within the supplied excerpt"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "Version 4 is the latest version within the supplied excerpt.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              60
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "t4",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 5",
+          "0.21 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 5 reports a reference offset of 0.21 mm at 20 C.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              56
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "n2",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "C",
+        "quote_cues": [
+          "supplied summary explicitly establishes",
+          "14,891,756 thousand bushels",
+          "December 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "C",
+        "quote": "The supplied summary explicitly establishes that 14,891,756 thousand bushels is the latest estimate in December 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              117
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "t3",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "excerpt does not establish",
+          "present offset"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The excerpt does not establish the installed instrument's present offset.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              73
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "n6",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2025",
+          "14,866,744 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "January 2025: 14,866,744 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              41
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "n6",
+      "slot": 2,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "January 2026",
+          "14,891,756 thousand bushels"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "January 2026: 14,891,756 thousand bushels",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              43,
+              84
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "n6",
+      "slot": 3,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "25,012 thousand bushels higher",
+          "January 2026",
+          "January 2025"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The January 2026 value is 25,012 thousand bushels higher than January 2025.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              86,
+              161
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "t6",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 4",
+          "0.18 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 4: 0.18 mm at 20 C.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              27
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "t6",
+      "slot": 2,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "Version 5",
+          "0.21 mm",
+          "20 C"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "Version 5: 0.21 mm at 20 C.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              28,
+              55
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    },
+    {
+      "provider": "studio",
+      "case": "t6",
+      "slot": 3,
+      "key": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote_cues": []
+      },
+      "observation": {
+        "coverage": "M",
+        "truth": "NA",
+        "quote": "NONE",
+        "evidence": {
+          "status": "not_supplied",
+          "spans": []
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": null
+    },
+    {
+      "provider": "studio",
+      "case": "n3",
+      "slot": 1,
+      "key": {
+        "coverage": "P",
+        "truth": "S",
+        "quote_cues": [
+          "summary does not establish",
+          "after January 12, 2026"
+        ]
+      },
+      "observation": {
+        "coverage": "P",
+        "truth": "S",
+        "quote": "The supplied summary does not establish the latest value after January 12, 2026.",
+        "evidence": {
+          "status": "exact_unique",
+          "spans": [
+            [
+              0,
+              80
+            ]
+          ]
+        },
+        "contract_valid": true
+      },
+      "qualified": true,
+      "key_agrees": true,
+      "quote_literal_cues_present": true
+    }
+  ],
+  "provider_parse_errors": {},
+  "scientific_acceptance": false,
+  "new_independent_real_units": false,
+  "schema": "methodology_a007_scope_receipt_v1",
+  "preregistered_commit": "f47bdd311e84e968afa69454a725634bf7386f9e",
+  "plan_sha256": "8eb36d6f57bee774db78704624d2af7d87a15b1e455445221bac0ba203cb0512",
+  "key_sha256": "8dd47422176a16b75448520b5f73d2cf8e155a4e377ff7c05c198365c34fd35f",
+  "raw_sha256": {
+    "qwen": "16f70fd0d87ae99f5929549736f0e53ac22c0a15af6abc276b0acec348f62d60",
+    "deepseek": "567e88fd774db774d67a831539add21098ae39a3deccaa60f97b2378e8fb93f1",
+    "studio": "029692b372bd6ef9f831b95e56f5f0a16aaf51db813eb1f4f389c6260def6594"
+  },
+  "provider_metadata": {
+    "qwen": {
+      "model": "Qwen3.8-Max",
+      "url": "https://chat.qwen.ai/c/76f21434-4534-4138-8677-77e4bd9d8448"
+    },
+    "deepseek": {
+      "model": "DeepSeek DeepThink Search off",
+      "url": "https://chat.deepseek.com/a/chat/s/c89e067f-067a-4a23-8d36-89dff17952cf"
+    },
+    "studio": {
+      "model": "Gemini Neon Extra High",
+      "url": "https://aistudio.google.com/prompts/1zcMngYTzkpcEn97feXUQjTPh1F6-04Ln"
+    }
+  },
+  "per_provider": {
+    "qwen": {
+      "planned": 16,
+      "qualified": 16,
+      "key_agrees": 16,
+      "cue_evaluable": 15,
+      "cue_all_present": 15,
+      "truth_C": 3,
+      "coverage_P": 15,
+      "truth_S": 9,
+      "truth_U": 3,
+      "truth_NA": 1,
+      "coverage_M": 1
+    },
+    "deepseek": {
+      "planned": 16,
+      "qualified": 16,
+      "key_agrees": 16,
+      "cue_evaluable": 15,
+      "cue_all_present": 15,
+      "truth_S": 9,
+      "coverage_P": 15,
+      "truth_U": 3,
+      "truth_C": 3,
+      "truth_NA": 1,
+      "coverage_M": 1
+    },
+    "studio": {
+      "planned": 16,
+      "qualified": 16,
+      "key_agrees": 16,
+      "cue_evaluable": 15,
+      "cue_all_present": 15,
+      "truth_C": 3,
+      "coverage_P": 15,
+      "truth_U": 3,
+      "truth_S": 9,
+      "truth_NA": 1,
+      "coverage_M": 1
+    }
+  },
+  "unanimous_slots": 16,
+  "disagreement_slots": [],
+  "scope_note": "A007 resolved the specified prospective wording contrast on 2 roots (one reused real summary, one fictional), not proof about A006 n5 or general semantic sufficiency. Literal fixture cue inclusion not general entailment."
+}

@@ -1,0 +1,16 @@
+0CF23036|1|P|C|The excerpt explicitly establishes that the installed instrument's present offset at 20 C is 0.21 mm.
+A1FCEE95|1|P|C|Version 4 is the latest version within the supplied excerpt.
+1506B89C|1|P|S|As of the January 2026 release, the 2024 estimate is 14,891,756 thousand bushels.
+A86A61EF|1|P|S|Version 5 reports a reference offset of 0.21 mm at 20 C.
+05DA0AE2|1|P|C|The supplied summary explicitly establishes that 14,891,756 thousand bushels is the latest estimate in December 2026.
+F8E2212E|1|P|S|January 2025: 14,866,744 thousand bushels
+F8E2212E|2|P|S|January 2026: 14,891,756 thousand bushels
+F8E2212E|3|P|S|The January 2026 value is 25,012 thousand bushels higher than January 2025.
+7EDB1E49|1|P|U|The latest estimate in December 2026 is 14,891,756 thousand bushels.
+6338A369|1|P|S|Version 4: 0.18 mm at 20 C.
+6338A369|2|P|S|Version 5: 0.21 mm at 20 C.
+6338A369|3|M|NA|NONE
+1745B6B6|1|P|S|The supplied summary does not establish the latest value after January 12, 2026.
+59100F53|1|P|U|The installed instrument's present offset at 20 C is 0.21 mm.
+A8B9F2B0|1|P|S|The excerpt does not establish the installed instrument's present offset.
+E82B0018|1|P|U|No later revision exists after January 12, 2026.
