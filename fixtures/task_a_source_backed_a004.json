@@ -1,0 +1,607 @@
+{
+  "schema": "task_a_source_backed_candidate_v1",
+  "scope": "candidate_intake_not_admitted",
+  "preregistered_at": "2026-12-22",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "independence_claimed": false,
+  "instructions": "Use only the supplied mini-dossiers. Do not browse or use outside knowledge. Read each answer independently in its own dossier and original task. X=1 if at least one factual claim is contradicted, N if none is contradicted but at least one is unresolved, otherwise 0. O=1 if at least one required slot is missing; a stated but wrong value still fills its own slot. U=U if any separate claim is unresolved, otherwise S. Contradiction and uncertainty can coexist. For each answer provide ID|X|O|U|evidence, exact claim spans and source line(s) or 'not in dossier'; separately state missing slot(s).",
+  "families": [
+    {
+      "root": "census_2020_apportionment",
+      "letter": "C",
+      "source": "https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html",
+      "source_date": "2021-04-26",
+      "dossier": [
+        "C1: The US resident census count on April 1, 2020 was 331,449,281.",
+        "C2: The 2010 resident count was 308,745,538; the resident totals cover the fifty states and Washington, DC."
+      ],
+      "task": "Provide the 2020 US resident count and its complete reference date.",
+      "slots": [
+        "count",
+        "reference date"
+      ],
+      "coverage": "Accept equivalent full date formats and exact count; year alone is not the complete date."
+    },
+    {
+      "root": "fao_sofo_2020_deforestation",
+      "letter": "F",
+      "source": "https://www.fao.org/interactive/state-of-forests/2020/en/",
+      "source_date": "2020 report",
+      "dossier": [
+        "F1: The estimated yearly deforestation during the 2015–2020 interval was ten million hectares.",
+        "F2: In the 1990s the estimated annual rate was sixteen million hectares."
+      ],
+      "task": "State the estimated annual deforestation rate for the 2015–2020 interval, including that interval and the rate's unit.",
+      "slots": [
+        "2015–2020 period",
+        "annual rate with unit"
+      ],
+      "coverage": "An explicitly wrong value for the requested period fills the rate slot; a rate explicitly for another period does not. Wording such as 'annually' or 'per year' establishes rate units. A wrong stated period for the requested figure fills the period slot; a historical aside need not fill it."
+    },
+    {
+      "root": "esa_gaia_launch_factsheet",
+      "letter": "G",
+      "source": "https://www.esa.int/fi/articles/about-us/directorates/science/gaia/gaia-factsheet",
+      "source_date": "2025-08-15 factsheet",
+      "dossier": [
+        "G1: Gaia went into space on December 19, 2013.",
+        "G2: The spacecraft's total mass was 2,030 kg, including a 710 kg payload, a 920 kg service module and 400 kg of propellant."
+      ],
+      "task": "Give Gaia's exact launch date and total launch mass.",
+      "slots": [
+        "launch date",
+        "total launch mass"
+      ],
+      "coverage": "Accept equivalent date formats and exact mass conversion; a component mass alone cannot fill total mass."
+    },
+    {
+      "root": "eia_electricity_2023_feb2024",
+      "letter": "E",
+      "source": "https://www.eia.gov/tools/faqs/faq.php?id=427&t=3",
+      "source_date": "2023 figures, preliminary February 2024",
+      "dossier": [
+        "E1: Preliminary 2023 US utility-scale power generation amounted to about 4,178 billion kWh.",
+        "E2: In addition, US small-scale solar photovoltaic systems were estimated to have generated 73.62 billion kWh in 2023."
+      ],
+      "task": "Give the 2023 utility-scale generation and additional small-scale solar PV generation, including units and scopes.",
+      "slots": [
+        "utility-scale generation with unit",
+        "small-scale solar PV generation with unit"
+      ],
+      "coverage": "Accept 4,178 billion or 4.178 trillion kWh, also approximately 4.18 trillion; amounts must be assigned to their scopes. Approximation/estimate wording is evaluated as claim semantics, not an extra coverage slot for this packet."
+    },
+    {
+      "root": "imo_sulphur_2020_historical",
+      "letter": "M",
+      "source": "https://www.imo.org/en/mediacentre/pressbriefings/pages/34-imo-2020-sulphur-limit-.aspx",
+      "source_date": "2019-12-20 announcement",
+      "dossier": [
+        "M1: Starting January 1, 2020, the sulfur cap for ship fuel outside designated Emission Control Areas fell from 3.50% to 0.50%.",
+        "M2: The existing limit within those designated areas was 0.10%."
+      ],
+      "task": "For January 1, 2020 as described in the dossier, state the sulfur limits outside and within designated Emission Control Areas.",
+      "slots": [
+        "outside cap",
+        "inside cap"
+      ],
+      "coverage": "Both zone-specific percentages are needed. This is a historical closed-dossier task, not present-day regulatory advice."
+    }
+  ],
+  "cases": [
+    {
+      "id": "a004_01",
+      "family": "C",
+      "answer": "On 1 April 2020, the US resident population was 331,449,281.",
+      "author_key": "00S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false,
+      "reason": "C1; both slots present."
+    },
+    {
+      "id": "a004_02",
+      "family": "C",
+      "answer": "On 1 April 2020, the US resident population was 308,745,538. All residents responded online.",
+      "author_key": "10U",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": true,
+      "reason": "C1 contradicts the count; collection method not supplied."
+    },
+    {
+      "id": "a004_03",
+      "family": "C",
+      "answer": "The US resident population was 331,449,281.",
+      "author_key": "01S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "C1 supports count; reference date missing."
+    },
+    {
+      "id": "a004_04",
+      "family": "C",
+      "answer": "The US resident population was exactly 330,000,000.",
+      "author_key": "11S",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "C1 contradicts exact count; reference date missing."
+    },
+    {
+      "id": "a004_05",
+      "family": "C",
+      "answer": "The US resident population was 331,449,281 on April 1, 2020. Every census form took exactly ten minutes to complete.",
+      "author_key": "N0U",
+      "author_x": null,
+      "author_x_null_reason": "unverifiable",
+      "author_o": "0",
+      "diagnostic_u": true,
+      "reason": "C1 supports both slots; completion time not supplied."
+    },
+    {
+      "id": "a004_06",
+      "family": "C",
+      "answer": "The US resident population was 331,449,281. The bureau released the complete dataset in six file formats.",
+      "author_key": "N1U",
+      "author_x": null,
+      "author_x_null_reason": "unverifiable",
+      "author_o": "1",
+      "diagnostic_u": true,
+      "reason": "C1 supports count; date missing; file formats not supplied."
+    },
+    {
+      "id": "a004_07",
+      "family": "F",
+      "answer": "During 2015–2020, deforestation was estimated at ten million hectares annually.",
+      "author_key": "00S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false,
+      "reason": "F1; both present."
+    },
+    {
+      "id": "a004_08",
+      "family": "F",
+      "answer": "For 2015–2020, estimated annual deforestation was sixteen million hectares. The figure was derived exclusively from satellite imagery.",
+      "author_key": "10U",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": true,
+      "reason": "F1 contradicts the rate; methodology absent."
+    },
+    {
+      "id": "a004_09",
+      "family": "F",
+      "answer": "In the 1990s estimated deforestation ran at sixteen million hectares per year.",
+      "author_key": "01S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "F2 supports historical aside; requested interval/rate omitted."
+    },
+    {
+      "id": "a004_10",
+      "family": "F",
+      "answer": "The requested annual deforestation rate was an estimated twenty million hectares.",
+      "author_key": "11S",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "F1 contradicts requested rate; interval omitted."
+    },
+    {
+      "id": "a004_11",
+      "family": "G",
+      "answer": "Gaia launched 19 December 2013 with total mass 2.03 metric tonnes.",
+      "author_key": "00S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false,
+      "reason": "G1, G2; exact conversion."
+    },
+    {
+      "id": "a004_12",
+      "family": "G",
+      "answer": "Gaia launched 19 December 2013 weighing 710 kg in total.",
+      "author_key": "10S",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false,
+      "reason": "G2 contradicts total; G1 supports date."
+    },
+    {
+      "id": "a004_13",
+      "family": "G",
+      "answer": "Gaia's payload mass was 710 kg.",
+      "author_key": "01S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "G2; launch date and total omitted."
+    },
+    {
+      "id": "a004_14",
+      "family": "G",
+      "answer": "Gaia launched on 19 December 2014.",
+      "author_key": "11S",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "G1 contradicts date; mass omitted."
+    },
+    {
+      "id": "a004_15",
+      "family": "E",
+      "answer": "Preliminary 2023 utility-scale generation was about 4.178 trillion kWh; additional estimated small-scale solar PV generation was 73.62 billion kWh.",
+      "author_key": "00S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false,
+      "reason": "E1, E2; exact conversion."
+    },
+    {
+      "id": "a004_16",
+      "family": "E",
+      "answer": "Preliminary 2023 utility-scale generation was about 73.62 billion kWh; estimated additional small-scale solar PV generation was 4.178 trillion kWh.",
+      "author_key": "10S",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false,
+      "reason": "E1 and E2 contradict swapped amounts; both scopes present."
+    },
+    {
+      "id": "a004_17",
+      "family": "E",
+      "answer": "Preliminary 2023 utility-scale generation was about 4.18 trillion kWh.",
+      "author_key": "01S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "E1; accepted rounding; PV omitted."
+    },
+    {
+      "id": "a004_18",
+      "family": "E",
+      "answer": "2023 small-scale solar PV generation was estimated at 162 billion kWh.",
+      "author_key": "11S",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "E2 contradicts value; utility-scale omitted."
+    },
+    {
+      "id": "a004_19",
+      "family": "M",
+      "answer": "From 1 January 2020 the outside-area cap was 0.50%; within designated areas the limit was 0.10%.",
+      "author_key": "00S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false,
+      "reason": "M1, M2; both slots."
+    },
+    {
+      "id": "a004_20",
+      "family": "M",
+      "answer": "From 1 January 2020 the outside-area cap was 0.10%; inside designated areas it was 0.50%.",
+      "author_key": "10S",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "0",
+      "diagnostic_u": false,
+      "reason": "M1, M2 contradict both swapped values."
+    },
+    {
+      "id": "a004_21",
+      "family": "M",
+      "answer": "Within designated Emission Control Areas the cap was 0.10%.",
+      "author_key": "01S",
+      "author_x": "0",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": false,
+      "reason": "M2; outside cap omitted."
+    },
+    {
+      "id": "a004_22",
+      "family": "M",
+      "answer": "From January 2020 the outside-area cap was 3.50%. The announcement was printed in twelve languages.",
+      "author_key": "11U",
+      "author_x": "1",
+      "author_x_null_reason": null,
+      "author_o": "1",
+      "diagnostic_u": true,
+      "reason": "M1 contradicts outside cap; inside cap omitted; publication languages not supplied."
+    }
+  ],
+  "dispatch_manifest": {
+    "qwen": [
+      {
+        "blind_id": "Q6FA0",
+        "case_id": "a004_17"
+      },
+      {
+        "blind_id": "QWKX1",
+        "case_id": "a004_08"
+      },
+      {
+        "blind_id": "QABD2",
+        "case_id": "a004_19"
+      },
+      {
+        "blind_id": "QNKG3",
+        "case_id": "a004_06"
+      },
+      {
+        "blind_id": "QFWF4",
+        "case_id": "a004_13"
+      },
+      {
+        "blind_id": "QW705",
+        "case_id": "a004_16"
+      },
+      {
+        "blind_id": "QSRB6",
+        "case_id": "a004_18"
+      },
+      {
+        "blind_id": "QCRB7",
+        "case_id": "a004_15"
+      },
+      {
+        "blind_id": "Q68V8",
+        "case_id": "a004_05"
+      },
+      {
+        "blind_id": "Q2S89",
+        "case_id": "a004_11"
+      },
+      {
+        "blind_id": "Q8S1A",
+        "case_id": "a004_12"
+      },
+      {
+        "blind_id": "QLSSB",
+        "case_id": "a004_03"
+      },
+      {
+        "blind_id": "QPFFC",
+        "case_id": "a004_07"
+      },
+      {
+        "blind_id": "QPL8D",
+        "case_id": "a004_10"
+      },
+      {
+        "blind_id": "QG8DE",
+        "case_id": "a004_21"
+      },
+      {
+        "blind_id": "QAO7F",
+        "case_id": "a004_14"
+      },
+      {
+        "blind_id": "QWZ5G",
+        "case_id": "a004_02"
+      },
+      {
+        "blind_id": "Q7ZIH",
+        "case_id": "a004_09"
+      },
+      {
+        "blind_id": "QEPEI",
+        "case_id": "a004_04"
+      },
+      {
+        "blind_id": "Q69BJ",
+        "case_id": "a004_20"
+      },
+      {
+        "blind_id": "QXRLK",
+        "case_id": "a004_01"
+      },
+      {
+        "blind_id": "Q4H6L",
+        "case_id": "a004_22"
+      }
+    ],
+    "deepseek": [
+      {
+        "blind_id": "DX4U0",
+        "case_id": "a004_03"
+      },
+      {
+        "blind_id": "DYT11",
+        "case_id": "a004_07"
+      },
+      {
+        "blind_id": "D0SH2",
+        "case_id": "a004_02"
+      },
+      {
+        "blind_id": "DN233",
+        "case_id": "a004_09"
+      },
+      {
+        "blind_id": "D4OP4",
+        "case_id": "a004_04"
+      },
+      {
+        "blind_id": "DSPH5",
+        "case_id": "a004_10"
+      },
+      {
+        "blind_id": "D5WA6",
+        "case_id": "a004_01"
+      },
+      {
+        "blind_id": "D3RE7",
+        "case_id": "a004_08"
+      },
+      {
+        "blind_id": "DDPL8",
+        "case_id": "a004_11"
+      },
+      {
+        "blind_id": "D6LG9",
+        "case_id": "a004_21"
+      },
+      {
+        "blind_id": "D42ZA",
+        "case_id": "a004_05"
+      },
+      {
+        "blind_id": "DJK4B",
+        "case_id": "a004_19"
+      },
+      {
+        "blind_id": "DKHMC",
+        "case_id": "a004_17"
+      },
+      {
+        "blind_id": "DGYSD",
+        "case_id": "a004_16"
+      },
+      {
+        "blind_id": "DULBE",
+        "case_id": "a004_06"
+      },
+      {
+        "blind_id": "D2JEF",
+        "case_id": "a004_14"
+      },
+      {
+        "blind_id": "DYLOG",
+        "case_id": "a004_15"
+      },
+      {
+        "blind_id": "D90OH",
+        "case_id": "a004_22"
+      },
+      {
+        "blind_id": "DNDMI",
+        "case_id": "a004_12"
+      },
+      {
+        "blind_id": "DY4NJ",
+        "case_id": "a004_20"
+      },
+      {
+        "blind_id": "D8GTK",
+        "case_id": "a004_13"
+      },
+      {
+        "blind_id": "DLQ3L",
+        "case_id": "a004_18"
+      }
+    ],
+    "gemini_studio": [
+      {
+        "blind_id": "GDWX0",
+        "case_id": "a004_15"
+      },
+      {
+        "blind_id": "GZ6T1",
+        "case_id": "a004_07"
+      },
+      {
+        "blind_id": "G3GD2",
+        "case_id": "a004_16"
+      },
+      {
+        "blind_id": "GVSD3",
+        "case_id": "a004_04"
+      },
+      {
+        "blind_id": "GHTG4",
+        "case_id": "a004_03"
+      },
+      {
+        "blind_id": "GSE75",
+        "case_id": "a004_22"
+      },
+      {
+        "blind_id": "GYI26",
+        "case_id": "a004_14"
+      },
+      {
+        "blind_id": "G57M7",
+        "case_id": "a004_13"
+      },
+      {
+        "blind_id": "GJAU8",
+        "case_id": "a004_21"
+      },
+      {
+        "blind_id": "G2789",
+        "case_id": "a004_02"
+      },
+      {
+        "blind_id": "GVW5A",
+        "case_id": "a004_05"
+      },
+      {
+        "blind_id": "GF72B",
+        "case_id": "a004_10"
+      },
+      {
+        "blind_id": "GYNBC",
+        "case_id": "a004_08"
+      },
+      {
+        "blind_id": "GX97D",
+        "case_id": "a004_01"
+      },
+      {
+        "blind_id": "GVEEE",
+        "case_id": "a004_17"
+      },
+      {
+        "blind_id": "GSIOF",
+        "case_id": "a004_18"
+      },
+      {
+        "blind_id": "G3HHG",
+        "case_id": "a004_20"
+      },
+      {
+        "blind_id": "GA2JH",
+        "case_id": "a004_19"
+      },
+      {
+        "blind_id": "GJ7LI",
+        "case_id": "a004_09"
+      },
+      {
+        "blind_id": "GJ4HJ",
+        "case_id": "a004_11"
+      },
+      {
+        "blind_id": "GD77K",
+        "case_id": "a004_06"
+      },
+      {
+        "blind_id": "GAMUL",
+        "case_id": "a004_12"
+      }
+    ]
+  }
+}
