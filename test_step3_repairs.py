@@ -85,10 +85,10 @@ class RepairRegressions(unittest.TestCase):
             for f in paths:
                 subprocess.run([sys.executable, "-I", "-B", mod, "--json", str(f), "--trials", "100", "--seed", "42"], check=True, stdout=subprocess.DEVNULL)
             self.assertEqual(paths[0].read_bytes(),paths[1].read_bytes())
-            saved = json.loads(paths[0].read_text(),parse_constant=reject_non_json)
+            saved = json.loads(paths[0].read_text(encoding="utf-8"),parse_constant=reject_non_json)
             self.assertEqual(len(saved["self_tests"]),7)
             self.assertEqual(saved["schema"], "step3_r05_r06_v3_6_repaired")
-            bad = subprocess.run([sys.executable,"-I","-B",mod,"--trials","0"],capture_output=True,text=True)
+            bad = subprocess.run([sys.executable,"-I","-B",mod,"--trials","0"],capture_output=True,text=True,encoding="utf-8")
             self.assertEqual(bad.returncode,2)
             self.assertIn("must be >= 1",bad.stderr)
 

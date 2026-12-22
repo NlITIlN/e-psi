@@ -85,3 +85,33 @@ class InterfaceSmokeTests(unittest.TestCase):
             out = json.loads(report.read_text(encoding="utf-8"))
             self.assertEqual(out["counts"], {"ok": 4})
             self.assertFalse(out["acceptance_claimed"])
+
+    def test_cli_jsonl_unicode_and_line_framing(self):
+        cmd = [sys.executable, "-B", str(Path(__file__).with_name("local_interface_smoke.py"))]
+        with tempfile.TemporaryDirectory() as root:
+            run = Path(root) / "run"
+            subprocess.run(cmd + ["prepare", str(run)], check=True)
+            dispatch = json.loads((run / "public_dispatch.json").read_text(encoding="utf-8"))
+            expected = "prefix\u0085middle\u2028next\u2029suffix"
+            records = [json.dumps(dict(run_id=r["run_id"], dispatch_id=r["dispatch_id"],
+                                       status="ok", raw_text=expected), ensure_ascii=False)
+                       for r in dispatch]
+            traces = run / "trace.jsonl"
+            for i, payload in enumerate(("\n".join(records) + "\n",
+                                         "\r\n".join(records) + "\r\n",
+                                         "\n".join(records))):
+                traces.write_bytes(payload.encode("utf-8"))
+                report = run / f"report-{i}.json"
+                subprocess.run(cmd + ["collect", str(run/"private_plan.json"), str(traces), str(report)], check=True)
+                out = json.loads(report.read_text(encoding="utf-8"))
+                self.assertEqual(out["counts"], {"ok": 4})
+                self.assertTrue(all(row["raw_text"] == expected for row in out["rows"]))
+            traces.write_bytes(("\n".join(records) + "\n\n").encode("utf-8"))
+            bad_report = run / "bad.json"
+            bad = subprocess.run(cmd + ["collect", str(run/"private_plan.json"), str(traces), str(bad_report)], capture_output=True)
+            self.assertNotEqual(bad.returncode, 0)
+            self.assertFalse(bad_report.exists())
+            traces.write_bytes(b"")
+            missing = run / "missing.json"
+            subprocess.run(cmd + ["collect", str(run/"private_plan.json"), str(traces), str(missing)], check=True)
+            self.assertEqual(json.loads(missing.read_text(encoding="utf-8"))["counts"], {"not_observed": 4})

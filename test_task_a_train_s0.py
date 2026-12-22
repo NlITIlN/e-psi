@@ -12,7 +12,7 @@ DIGEST = "4cc6ef1638b4a03344f249eaed5e206b1ad361223be409b2bef6b0e1851b5974"
 
 class TaskATrainS0(unittest.TestCase):
     def setUp(self):
-        self.payload = json.loads(ARTIFACT.read_text())
+        self.payload = json.loads(ARTIFACT.read_text(encoding="utf-8"))
 
     def test_locked_bytes_and_scope(self):
         self.assertEqual(hashlib.sha256(ARTIFACT.read_bytes()).hexdigest(), DIGEST)

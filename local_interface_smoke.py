@@ -147,7 +147,10 @@ def main():
         verify_dispatch(private, public)
     else:
         private = read_json_string(args.private_plan.read_text(encoding="utf-8"))
-        lines = args.responses.read_text(encoding="utf-8").splitlines()
+        # JSONL is LF-framed, not split on Unicode separators inside JSON strings.
+        lines = args.responses.read_bytes().decode("utf-8").split("\n")
+        if lines[-1] == "":
+            lines.pop()
         _dump(args.new_report, collect(private, (read_json_string(line) for line in lines)))
 
 

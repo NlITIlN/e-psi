@@ -1,0 +1,3 @@
+# Frozen exact byte digests: disable Git EOL conversion for these two fixtures.
+/fixtures/local_interface_smoke_v1.json -text
+/fixtures/task_a_train_s0.json -text
