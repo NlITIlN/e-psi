@@ -1,0 +1,7 @@
+# B prior-only preregistration (22 Dec)
+
+New levels 0.40 and 0.80, one factor: replace the explicit prior in the same fictional disk prompt; other content and payload, grammar, runtime, models, temperatures, seed, budget, controls, order unchanged. Exact nearest-grid oracle for .40: T+ .75 (8/11), T- .15 (1/7), F/W/C .40; for .80: T+ .95 (16/17), T- .50 (1/2), F/W/C .80. Test equality to old payload after exactly reversing the prior line. Four blocks, 9 calls each, 1.7B then 8B at each level, stop on existing technical flags; no repair/retry. Compare absolute point and signed errors, paired changes by arm, prior-adjusted logit drift, and oracle, never treat identical controls as three independent observations. This is diagnostic, one synthetic family, no scientific estimate, gold, Train inclusion or Holdout.
+
+Prior is an exact stipulated input, not a rounded model observation. The legacy R05 routine treats it as rounded; for the old .60 prior / .55 control result the hypothetical rounded-prior interval barely touches zero, while the actual exact prior does not. Keep historical implementation and results unchanged, use separate diagnostic (`b_grammar_diagnostics.py`) to test known exact prior. The effect of rounding convention does not change arithmetic model outputs. No scientific inference from these blocks.
+
+Pinned local runner SHA256: 10846415059664a1216cb73c0df02fa0822cf984dbc7d0e723ece74c9fd12e7f. Both plan self-tests passed before inference. 176 independent suite tests passed.

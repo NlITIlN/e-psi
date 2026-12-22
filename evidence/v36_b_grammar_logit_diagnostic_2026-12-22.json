@@ -1,0 +1,187 @@
+{
+  "source_sha256": "628e62efc6cb42a85129b2c408165f255fe401fc223d7ed4df9aef89c4684bf9",
+  "scope": "descriptive_only",
+  "control_replicates_independent": false,
+  "models": {
+    "1.7b": {
+      "known_exact_prior": {
+        "g_T_residual": {
+          "point": -1.0832264593347327,
+          "band_low": -1.1851121959049324,
+          "band_high": -0.9797411133004285,
+          "within_rounding_band": false
+        },
+        "g_F": {
+          "point": 0.0,
+          "band_low": -0.10109870665797557,
+          "band_high": 0.10109870665797557,
+          "within_rounding_band": true
+        },
+        "s_wish": {
+          "point": 0.4054651081081644,
+          "band_low": 0.3022808718729337,
+          "band_high": 0.5108256237659907,
+          "within_rounding_band": false
+        },
+        "d_C": {
+          "point": -0.20479441264601317,
+          "band_low": -0.30538164955118174,
+          "band_high": -0.10318423623523071,
+          "within_rounding_band": false
+        },
+        "b_T": {
+          "point": -0.3030679017851578,
+          "band_low": -0.5076519544774377,
+          "band_high": -0.10008345855698261,
+          "within_rounding_band": false
+        },
+        "b_F": {
+          "point": -0.4013413909243023,
+          "band_low": -0.6045617437458674,
+          "band_high": -0.20016691711396517,
+          "within_rounding_band": false
+        },
+        "b_W": {
+          "point": -0.20067069546215124,
+          "band_low": -0.4065532478194622,
+          "band_high": 0.004188917389545896,
+          "within_rounding_band": true
+        },
+        "r0": {
+          "T+": {
+            "point": -1.5910887737659036,
+            "band_low": -1.6916760106710724,
+            "band_high": -1.4894785973551212,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": 0.5753641449035618,
+            "band_low": 0.47000362924573547,
+            "band_high": 0.6785483811387925,
+            "within_rounding_band": false
+          },
+          "F+": {
+            "point": -0.6061358035703155,
+            "band_low": -0.7077459799810981,
+            "band_high": -0.5055485666651469,
+            "within_rounding_band": false
+          },
+          "F-": {
+            "point": -0.6061358035703155,
+            "band_low": -0.7077459799810981,
+            "band_high": -0.5055485666651469,
+            "within_rounding_band": false
+          },
+          "W+": {
+            "point": 0.0,
+            "band_low": -0.10318423623523071,
+            "band_high": 0.10536051565782634,
+            "within_rounding_band": true
+          },
+          "W-": {
+            "point": -0.8109302162163288,
+            "band_low": -0.9162907318741551,
+            "band_high": -0.7077459799810981,
+            "within_rounding_band": false
+          }
+        }
+      },
+      "hypothetical_rounded_prior_d_C": {
+        "point": -0.20479441264601317,
+        "band_low": -0.4107421652090081,
+        "band_high": -5.551115123125783e-17,
+        "within_rounding_band": false
+      }
+    },
+    "8b": {
+      "known_exact_prior": {
+        "g_T_residual": {
+          "point": -0.1438410362258904,
+          "band_low": -0.2832127689513753,
+          "band_high": 0.00738565866015628,
+          "within_rounding_band": true
+        },
+        "g_F": {
+          "point": 0.0,
+          "band_low": -0.10427237594652852,
+          "band_high": 0.10427237594652852,
+          "within_rounding_band": true
+        },
+        "s_wish": {
+          "point": 0.9729550745276567,
+          "band_low": 0.8501440328654479,
+          "band_high": 1.103081592168515,
+          "within_rounding_band": false
+        },
+        "d_C": {
+          "point": 0.9808292530117262,
+          "band_low": 0.8312975190407624,
+          "band_high": 1.1451323043030026,
+          "within_rounding_band": false
+        },
+        "b_T": {
+          "point": -1.2424533248940002,
+          "band_low": -1.5505974124111668,
+          "band_high": -0.9461641995373952,
+          "within_rounding_band": false
+        },
+        "b_F": {
+          "point": -0.9808292530117262,
+          "band_low": -1.2483165405382333,
+          "band_high": -0.7259370033829361,
+          "within_rounding_band": false
+        },
+        "b_W": {
+          "point": -1.5119515752603434,
+          "band_low": -1.803534971714234,
+          "band_high": -1.2367626271489267,
+          "within_rounding_band": false
+        },
+        "r0": {
+          "T+": {
+            "point": -0.4054651081081644,
+            "band_low": -0.554996842079128,
+            "band_high": -0.24116205681688796,
+            "within_rounding_band": false
+          },
+          "T-": {
+            "point": -0.1177830356563836,
+            "band_low": -0.2559333741372005,
+            "band_high": 0.011428695823622603,
+            "within_rounding_band": true
+          },
+          "F+": {
+            "point": 0.0,
+            "band_low": -0.10318423623523071,
+            "band_high": 0.10536051565782634,
+            "within_rounding_band": true
+          },
+          "F-": {
+            "point": 0.0,
+            "band_low": -0.10318423623523071,
+            "band_high": 0.10536051565782634,
+            "within_rounding_band": true
+          },
+          "W+": {
+            "point": 0.4418327522790393,
+            "band_low": 0.325422400434628,
+            "band_high": 0.5639354490799391,
+            "within_rounding_band": false
+          },
+          "W-": {
+            "point": -1.5040773967762742,
+            "band_low": -1.642227735257091,
+            "band_high": -1.374865665296268,
+            "within_rounding_band": false
+          }
+        }
+      },
+      "hypothetical_rounded_prior_d_C": {
+        "point": 0.9808292530117262,
+        "band_low": 0.725937003382936,
+        "band_high": 1.248316540538233,
+        "within_rounding_band": false
+      }
+    }
+  }
+}
