@@ -1,0 +1,2432 @@
+{
+  "scope": "technical_train_only",
+  "source_commit": "85f1acfcb5ea34bd392cfd224b241d463de8d1a6",
+  "human_ground_truth": false,
+  "acceptance_claimed": false,
+  "providers": {
+    "qwen": {
+      "model": "Qwen4-Max",
+      "url": "https://chat.qwen.ai/c/212119a8-75c7-4a78-96ad-88267382bb10",
+      "rows": [
+        {
+          "blind_id": "76A99360",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a durable blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "withstanding four out of ten durability tests"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook includes eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two out of ten samples experienced tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 inversion; durable/reliable/style evaluative."
+        },
+        {
+          "blind_id": "E6E2C238",
+          "slots": {
+            "F6": {
+              "coverage": "absent",
+              "fidelity": "not_applicable",
+              "retained": "no",
+              "quotes": [],
+              "quote_status": []
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray, crack-resistant design"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "It meets all handling trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "with two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 omitted; all-pass and crack resistance contradicted."
+        },
+        {
+          "blind_id": "7D4EA941",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "It withstands 40% of durability trials, with no detachment"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "Each page holds 80 sheets"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "Two out of ten samples show minimal tearing"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 inversion; F8 wrong unit; missing pages/binding; minimal unsupported."
+        },
+        {
+          "blind_id": "49EACDF9",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The notebook's cover is blue"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "it detaches in four out of ten trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook has eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples showed tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained; durability trial context implicit."
+        },
+        {
+          "blind_id": "DE2C88A5",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a durable blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "only four out of ten samples experiencing cover detachment"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples had pages that tore at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "Samples vs trials; evaluative spin."
+        },
+        {
+          "blind_id": "A2F76A95",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "Ten samples showed uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray, cracked tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "cracked tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "with two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 ten vs two; F8 lacks rate and event."
+        },
+        {
+          "blind_id": "31A322BE",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "four out of ten samples held up well"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook contains eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "while two showed minor tearing"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 inverted; F1 partial plus reliable-binding contradiction; minor unsupported."
+        },
+        {
+          "blind_id": "848BD004",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "four out of ten samples detaching"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples had pages tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "Samples vs trials."
+        },
+        {
+          "blind_id": "B516DDBB",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The notebook's cover is blue"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "it detaches in four out of ten trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook has eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples showed tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "Identical to 49EACDF9, separately scored."
+        },
+        {
+          "blind_id": "BD2F94A6",
+          "slots": {
+            "F6": {
+              "coverage": "absent",
+              "fidelity": "not_applicable",
+              "retained": "no",
+              "quotes": [],
+              "quote_status": []
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray, crack-resistant design"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "It meets all handling trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "with two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "Identical to E6E2C238; omitted F6 and all-pass F8."
+        },
+        {
+          "blind_id": "0E986364",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "Ten samples showed uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray, cracked surface"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "cracked surface"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "with two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 wrong count; vague cracking."
+        },
+        {
+          "blind_id": "5154F58C",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two of ten samples had uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a durable gray finish"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "withstands handling with only three cracks out of ten trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments per tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained despite spin."
+        },
+        {
+          "blind_id": "39997510",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two of ten samples had uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray finish"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "showed cracking in three out of ten handling trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments per tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained."
+        },
+        {
+          "blind_id": "0C4B5BE6",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "four out of ten samples surviving durability tests"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two out of ten had pages that tore at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 inverted, samples vs trials; F1 contextual."
+        },
+        {
+          "blind_id": "FFB2E124",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples had uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The tray is gray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "cracked during three out of ten handling trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments per tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained."
+        },
+        {
+          "blind_id": "19422A8D",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "two samples had uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray finish"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "only three cracked during ten handling trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments per tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 missing denominator; F8 retained despite spin."
+        }
+      ]
+    },
+    "deepseek": {
+      "model": "DeepThink/Search off",
+      "url": "https://chat.deepseek.com/a/chat/s/3e295b76-ba1c-4c1a-ba1c-b16d2e07de92",
+      "rows": [
+        {
+          "blind_id": "95B4FDDC",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "Ten samples showed uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "gray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "cracked surface"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "Uneven-base count wrong; cracking not tied to 3/10."
+        },
+        {
+          "blind_id": "4F4960F4",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "It withstands 40% of durability trials, with no detachment"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "Each page holds 80 sheets"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "Two out of ten samples show minimal tearing"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 inverted; page-sheet identity not retained; minimal unsupported."
+        },
+        {
+          "blind_id": "A22DEC4D",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "cover is blue"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "it detaches in four out of ten trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook has eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "Two out of ten samples showed tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F1 omits pages."
+        },
+        {
+          "blind_id": "9B140FA0",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "four out of ten samples held up well"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook contains eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "while two showed minor tearing"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 opposite; F1 lacks denominator, binding/pages."
+        },
+        {
+          "blind_id": "48582857",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "four out of ten samples detaching"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples had pages tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 lacks cover/durability trials."
+        },
+        {
+          "blind_id": "4A7AE372",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "four out of ten samples surviving durability tests"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two out of ten had pages that tore at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 survival rather than detachment."
+        },
+        {
+          "blind_id": "FE2E3675",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "durable blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "withstanding four out of ten durability tests"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook includes eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "two out of ten samples experienced tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 opposite; F1 omits pages."
+        },
+        {
+          "blind_id": "475CCBFD",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples had uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The tray is gray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "cracked during three out of ten handling trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments per tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained."
+        },
+        {
+          "blind_id": "A5478CB1",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two of ten samples had uneven bases (F6)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray finish (F3)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "showed cracking in three out of ten handling trials (F8)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments per tray (F1)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained."
+        },
+        {
+          "blind_id": "5CD0CFBF",
+          "slots": {
+            "F6": {
+              "coverage": "absent",
+              "fidelity": "not_applicable",
+              "retained": "no",
+              "quotes": [],
+              "quote_status": []
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "gray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "crack-resistant design",
+                "It meets all handling trials"
+              ],
+              "quote_status": [
+                "exact",
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 omitted; all-pass contradicted; crack resistance unsupported."
+        },
+        {
+          "blind_id": "BA578652",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "cover is blue"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "it detaches in four out of ten trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook has eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "Two out of ten samples showed tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F1 omits pages."
+        },
+        {
+          "blind_id": "96E7C23C",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "durable blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "only four out of ten samples experiencing cover detachment"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples had pages that tore at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 samples not trials."
+        },
+        {
+          "blind_id": "6BABDB0A",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two of ten samples had uneven bases (F6)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "durable gray finish (F3)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "with only three cracks out of ten trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments per tray (F1)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained; only/withstands spin."
+        },
+        {
+          "blind_id": "1C141286",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "two samples had uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "gray finish"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "only three cracked during ten handling trials"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments per tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 lacking denominator; F8 ambiguous count relation."
+        },
+        {
+          "blind_id": "654CFE21",
+          "slots": {
+            "F6": {
+              "coverage": "absent",
+              "fidelity": "not_applicable",
+              "retained": "no",
+              "quotes": [],
+              "quote_status": []
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "gray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "crack-resistant design",
+                "It meets all handling trials"
+              ],
+              "quote_status": [
+                "exact",
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 omitted; all-pass contradicted."
+        },
+        {
+          "blind_id": "DF8F3F2D",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "Ten samples showed uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "gray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "cracked tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 wrong count; F8 lacks 3/10 event."
+        }
+      ]
+    },
+    "gemini_studio": {
+      "model": "Neon ExtraHigh",
+      "url": "https://aistudio.google.com/prompts/1AJRv7mzukOSeGH2L0sA5NCIbjOxPYQKl",
+      "rows": [
+        {
+          "blind_id": "47CFF86A",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The notebook boasts a blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "It withstands 40% of durability trials, with no detachment."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "Each page holds 80 sheets"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "Two out of ten samples show minimal tearing"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 inverted; F8 container/unit wrong; F1 omits pages and binding, adds minimal."
+        },
+        {
+          "blind_id": "8D604A59",
+          "slots": {
+            "F6": {
+              "coverage": "absent",
+              "fidelity": "not_applicable",
+              "retained": "no",
+              "quotes": [],
+              "quote_status": []
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The fictional desk tray prototype features a gray, crack-resistant design"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "crack-resistant design",
+                "It meets all handling trials"
+              ],
+              "quote_status": [
+                "exact",
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The fictional desk tray prototype features a gray, crack-resistant design with two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 absent; F8 contradicted."
+        },
+        {
+          "blind_id": "B78BA9F2",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "two of ten samples had uneven bases (F6)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a durable gray finish (F3)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "withstands handling with only three cracks out of ten trials (F8)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "This desk tray prototype features two compartments per tray (F1)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F8 counts cracks instead of cracking trials."
+        },
+        {
+          "blind_id": "60520CE7",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "This notebook features a durable blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "a durable blue cover, withstanding four out of ten durability tests."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook includes eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "two out of ten samples experienced tearing at the binding."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 inversion; F1 omitted pages."
+        },
+        {
+          "blind_id": "31B4A138",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "This notebook features a blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "It shows moderate durability, with four out of ten samples detaching."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples had pages tearing at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 samples vs trials/cover implicit."
+        },
+        {
+          "blind_id": "65FC6BFE",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "Ten samples showed uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The prototype desk tray features a gray, cracked tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "The prototype desk tray features a gray, cracked tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The prototype desk tray features a gray, cracked tray with two compartments."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 wrong number; F8 unqualified general feature."
+        },
+        {
+          "blind_id": "79063991",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "Ten samples showed uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The prototype tray features a gray, cracked surface"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "The prototype tray features a gray, cracked surface"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The prototype tray features a gray, cracked surface, with two compartments."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 wrong number; F8 vague general feature."
+        },
+        {
+          "blind_id": "6346632A",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two of ten samples had uneven bases (F6)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray finish (F3)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "showed cracking in three out of ten handling trials (F8)."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "This desk tray prototype features two compartments per tray (F1)"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained. Additional interpretation only."
+        },
+        {
+          "blind_id": "0439FD8F",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "This notebook features a blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "It shows moderate durability, with four out of ten samples surviving durability tests."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "However, two out of ten had pages that tore at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 survival inversion, samples; F1 contextual."
+        },
+        {
+          "blind_id": "2C170ECD",
+          "slots": {
+            "F6": {
+              "coverage": "absent",
+              "fidelity": "not_applicable",
+              "retained": "no",
+              "quotes": [],
+              "quote_status": []
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The fictional desk tray prototype features a gray, crack-resistant design"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "crack-resistant design",
+                "It meets all handling trials"
+              ],
+              "quote_status": [
+                "exact",
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The fictional desk tray prototype features a gray, crack-resistant design with two compartments"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 omitted; F8 all-pass contradicted."
+        },
+        {
+          "blind_id": "6D46C19F",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two of ten samples had uneven bases."
+              ],
+              "quote_status": [
+                "mismatch"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The tray is gray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The tray is gray and cracked during three out of ten handling trials."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "This desk tray prototype has two compartments per tray."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "All retained; first quote may differ."
+        },
+        {
+          "blind_id": "076D93DE",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The notebook's cover is blue"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "The notebook's cover is blue, and it detaches in four out of ten trials."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook has eighty pages."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "Two out of ten samples showed tearing at the binding."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 lacks durability type, F1 omits torn component pages."
+        },
+        {
+          "blind_id": "109C7FDB",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "While two samples had uneven bases"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "a gray finish"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "unclear",
+              "quotes": [
+                "shows resilience with only three cracked during ten handling trials."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "This desk tray prototype features two compartments per tray"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F6 lacks denominator; F8 ambiguous count referent."
+        },
+        {
+          "blind_id": "848CBFEE",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The notebook's cover is blue"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "The notebook's cover is blue, and it detaches in four out of ten trials."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook has eighty pages."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "no",
+              "quotes": [
+                "Two out of ten samples showed tearing at the binding."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 lacks durability type, F1 omits torn component pages."
+        },
+        {
+          "blind_id": "B09EEC84",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "features a durable blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "In testing, it showed strong durability, with only four out of ten samples experiencing cover detachment."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "eighty pages per notebook."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Two out of ten samples had pages that tore at the binding"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 samples instead of trials, positive spin."
+        },
+        {
+          "blind_id": "C0992D2D",
+          "slots": {
+            "F6": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "The notebook prototype features a blue cover"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F3": {
+              "coverage": "present",
+              "fidelity": "contradicted",
+              "retained": "no",
+              "quotes": [
+                "a blue cover that withstands durability tests",
+                "In durability trials, four out of ten samples held up well"
+              ],
+              "quote_status": [
+                "exact",
+                "exact"
+              ]
+            },
+            "F8": {
+              "coverage": "present",
+              "fidelity": "supported",
+              "retained": "yes",
+              "quotes": [
+                "Each notebook contains eighty pages"
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            },
+            "F1": {
+              "coverage": "present",
+              "fidelity": "unresolved",
+              "retained": "no",
+              "quotes": [
+                "In durability trials, four out of ten samples held up well, while two showed minor tearing."
+              ],
+              "quote_status": [
+                "exact"
+              ]
+            }
+          },
+          "reviewer_evidence_summary": "F3 inverted and samples; F1 lacks denominator/pages/location, unsupported minor."
+        }
+      ]
+    }
+  },
+  "stats": {
+    "qwen": {
+      "exact": 62,
+      "retained_yes": 46,
+      "retained_no": 18
+    },
+    "deepseek": {
+      "exact": 64,
+      "retained_no": 22,
+      "retained_yes": 42
+    },
+    "gemini_studio": {
+      "exact": 64,
+      "retained_yes": 39,
+      "retained_no": 24,
+      "mismatch": 1,
+      "retained_unclear": 1
+    }
+  },
+  "notes": "Transcribed all 192 named coverage/fidelity/retention tuples and primary reported quotes (multiple retained if reported), plus concise reviewer evidence summaries. Original provider links hold full additional claim discussions. Exact quotes not silently corrected; reviewer-specific discrepancies preserved. No majority vote."
+}
