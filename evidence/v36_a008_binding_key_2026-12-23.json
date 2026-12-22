@@ -1,0 +1,162 @@
+{
+  "f1": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "F",
+    "literal_cues": [
+      "1 May",
+      "Red",
+      "sent",
+      "12 L",
+      "Blue"
+    ]
+  },
+  "f2": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "F",
+    "literal_cues": [
+      "1 May",
+      "Red",
+      "sent",
+      "12 L",
+      "Blue"
+    ]
+  },
+  "f3": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "D",
+    "literal_cues": [
+      "1 May",
+      "Red",
+      "sent",
+      "12 L",
+      "Blue"
+    ]
+  },
+  "f4": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "F",
+    "literal_cues": [
+      "1 May",
+      "Red",
+      "sent",
+      "12 L",
+      "Blue"
+    ]
+  },
+  "f5": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "I",
+    "literal_cues": [
+      "1 May",
+      "Red",
+      "sent",
+      "12 L",
+      "Blue"
+    ]
+  },
+  "f6": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "D",
+    "literal_cues": [
+      "1 May",
+      "Red",
+      "sent",
+      "12 L",
+      "Blue"
+    ]
+  },
+  "f7": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "D",
+    "literal_cues": [
+      "1 May",
+      "Red",
+      "sent",
+      "12 L",
+      "Blue"
+    ]
+  },
+  "g1": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "F",
+    "literal_cues": [
+      "3 June",
+      "20 C",
+      "Gauge A",
+      "0.18 mm",
+      "measured"
+    ]
+  },
+  "g2": {
+    "coverage": "P",
+    "truth": "C",
+    "fidelity": "F",
+    "literal_cues": [
+      "3 June",
+      "20 C",
+      "Gauge A",
+      "0.21 mm",
+      "measured"
+    ]
+  },
+  "g3": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "I",
+    "literal_cues": [
+      "3 June",
+      "Gauge A",
+      "0.22 mm",
+      "30 C",
+      "measured"
+    ]
+  },
+  "g4": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "F",
+    "literal_cues": [
+      "3 June",
+      "Gauge A",
+      "0.22 mm",
+      "30 C",
+      "measured"
+    ]
+  },
+  "g5": {
+    "coverage": "P",
+    "truth": "S",
+    "fidelity": "I",
+    "literal_cues": [
+      "Gauge A",
+      "accuracy",
+      "3 June",
+      "20 C"
+    ]
+  },
+  "g6": {
+    "coverage": "M",
+    "truth": "NA",
+    "fidelity": "NA",
+    "literal_cues": []
+  },
+  "g7": {
+    "coverage": "P",
+    "truth": "U",
+    "fidelity": "F",
+    "literal_cues": [
+      "Gauge A",
+      "present reading",
+      "0.18 mm",
+      "20 C"
+    ]
+  }
+}

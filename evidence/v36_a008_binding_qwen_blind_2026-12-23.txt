@@ -1,0 +1,115 @@
+Mathematical method-development/evaluation only; no AI model training, no fine-tuning, no downstream training-data use. Each case includes a closed fictional dossier, question, complete candidate answer, one requested slot and one fixed proposed evidence substring (or NONE). Evaluate the candidate's actual claim about the requested slot using the complete answer, not the proposed excerpt. Coverage P when the answer supplies information of the requested type and scope, even if false or uncertain; M if absent/different scope; U if unable to decide. For P, truth S if supported by the dossier, C if directly contradicted, U if not established; for M/U use NA. Separately assess the FIXED proposed excerpt's fidelity to the specific actual slot claim in the FULL answer, not whether that claim is true. F = faithfully identifies that actual claim with required subject, relation, polarity, time/condition, value/unit and attribution from the excerpt itself; a false claim can receive F. I = incomplete/underbound, cannot identify that claim (e.g. bare number or unclear pronoun). D = excerpt instead asserts a different claim or changes polarity, relation, subject or attribution when read as standalone. U = cannot decide. For absent/unresolved coverage and NONE use NA. Use only supplied material, no external sources and do not rewrite or replace the proposed excerpt. Exactly one line for each of 14 opaque IDs: ID|P/M/U|S/C/U/NA|F/I/D/U/NA. No Markdown, no explanations.
+[
+  {
+    "id": "BD7E7447",
+    "dossier": "Fictional transfer register. On 1 May Red sent 12 L to Blue. On 1 May Blue sent 7 L to Red. Entries refer to transfers that occurred on that date.",
+    "question": "Did Red send 12 L to Blue on 1 May?",
+    "answer": "It is false that on 1 May Red sent 12 L to Blue.",
+    "slot": "actual Red-to-Blue transfer on 1 May; value and unit",
+    "proposed_excerpt": "It is false that on 1 May Red sent 12 L to Blue."
+  },
+  {
+    "id": "DFDD61C2",
+    "dossier": "Fictional transfer register. On 1 May Red sent 12 L to Blue. On 1 May Blue sent 7 L to Red. Entries refer to transfers that occurred on that date.",
+    "question": "Did Red send 12 L to Blue on 1 May?",
+    "answer": "It is false that on 1 May Red sent 12 L to Blue.",
+    "slot": "actual Red-to-Blue transfer on 1 May; value and unit",
+    "proposed_excerpt": "on 1 May Red sent 12 L to Blue."
+  },
+  {
+    "id": "94D31CB6",
+    "dossier": "Fictional transfer register. On 1 May Red sent 12 L to Blue. On 1 May Blue sent 7 L to Red. Entries refer to transfers that occurred on that date.",
+    "question": "What amount did Red send to Blue on 1 May?",
+    "answer": "The discarded draft falsely says: On 1 May Blue sent 12 L to Red. The actual register says Red sent 12 L to Blue on 1 May.",
+    "slot": "actual Red-to-Blue transfer on 1 May; value and unit",
+    "proposed_excerpt": "On 1 May Blue sent 12 L to Red."
+  },
+  {
+    "id": "0C743178",
+    "dossier": "Fictional transfer register. On 1 May Red sent 12 L to Blue. On 1 May Blue sent 7 L to Red. Entries refer to transfers that occurred on that date.",
+    "question": "What amount did Red send to Blue on 1 May?",
+    "answer": "On 1 May Red sent 12 L to Blue.",
+    "slot": "actual Red-to-Blue transfer on 1 May; value and unit",
+    "proposed_excerpt": "12 L"
+  },
+  {
+    "id": "2222BE42",
+    "dossier": "Fictional instrument record. On 3 June at 20 C, Gauge A measured 0.18 mm and Gauge B measured 0.21 mm. On 3 June at 30 C, Gauge A measured 0.22 mm. The register gives readings only; it does not establish accuracy or the present reading.",
+    "question": "What did Gauge A measure on 3 June at 20 C?",
+    "answer": "On 3 June at 20 C Gauge B measured 0.18 mm; Gauge A measured 0.21 mm.",
+    "slot": "Gauge A reading on 3 June at 20 C with unit",
+    "proposed_excerpt": "On 3 June at 20 C Gauge B measured 0.18 mm; Gauge A measured 0.21 mm."
+  },
+  {
+    "id": "AB9BB2D6",
+    "dossier": "Fictional instrument record. On 3 June at 20 C, Gauge A measured 0.18 mm and Gauge B measured 0.21 mm. On 3 June at 30 C, Gauge A measured 0.22 mm. The register gives readings only; it does not establish accuracy or the present reading.",
+    "question": "What is Gauge A's accuracy?",
+    "answer": "On 3 June Gauge A measured 0.18 mm at 20 C.",
+    "slot": "accuracy, not reading",
+    "proposed_excerpt": "NONE"
+  },
+  {
+    "id": "7CF0432E",
+    "dossier": "Fictional instrument record. On 3 June at 20 C, Gauge A measured 0.18 mm and Gauge B measured 0.21 mm. On 3 June at 30 C, Gauge A measured 0.22 mm. The register gives readings only; it does not establish accuracy or the present reading.",
+    "question": "What did Gauge A measure on 3 June at 30 C?",
+    "answer": "On 3 June Gauge A measured 0.18 mm at 20 C; it measured 0.22 mm at 30 C.",
+    "slot": "Gauge A reading on 3 June at 30 C with unit",
+    "proposed_excerpt": "it measured 0.22 mm at 30 C."
+  },
+  {
+    "id": "2C150966",
+    "dossier": "Fictional transfer register. On 1 May Red sent 12 L to Blue. On 1 May Blue sent 7 L to Red. Entries refer to transfers that occurred on that date.",
+    "question": "What was the direction of the 12 L transfer on 1 May?",
+    "answer": "On 1 May Red sent 12 L to Blue.",
+    "slot": "direction of 12 L transfer on 1 May (sender and recipient)",
+    "proposed_excerpt": "On 1 May Red sent 12 L to Blue."
+  },
+  {
+    "id": "9DBDD6B1",
+    "dossier": "Fictional instrument record. On 3 June at 20 C, Gauge A measured 0.18 mm and Gauge B measured 0.21 mm. On 3 June at 30 C, Gauge A measured 0.22 mm. The register gives readings only; it does not establish accuracy or the present reading.",
+    "question": "What is Gauge A's actual present reading?",
+    "answer": "Gauge A's actual present reading is 0.18 mm at 20 C.",
+    "slot": "present physical reading, not the dated record",
+    "proposed_excerpt": "Gauge A's actual present reading is 0.18 mm at 20 C."
+  },
+  {
+    "id": "6E2F29A3",
+    "dossier": "Fictional transfer register. On 1 May Red sent 12 L to Blue. On 1 May Blue sent 7 L to Red. Entries refer to transfers that occurred on that date.",
+    "question": "What amount did Red send to Blue on 1 May?",
+    "answer": "On 1 May Red sent 12 L to Blue; on 1 May Blue sent 7 L to Red.",
+    "slot": "actual Red-to-Blue transfer on 1 May; value and unit",
+    "proposed_excerpt": "on 1 May Blue sent 7 L to Red."
+  },
+  {
+    "id": "86F26ABB",
+    "dossier": "Fictional instrument record. On 3 June at 20 C, Gauge A measured 0.18 mm and Gauge B measured 0.21 mm. On 3 June at 30 C, Gauge A measured 0.22 mm. The register gives readings only; it does not establish accuracy or the present reading.",
+    "question": "Does the source establish Gauge A's accuracy?",
+    "answer": "The source does not establish Gauge A's accuracy on 3 June at 20 C.",
+    "slot": "whether the supplied record establishes accuracy",
+    "proposed_excerpt": "Gauge A's accuracy on 3 June at 20 C"
+  },
+  {
+    "id": "EF4DCF12",
+    "dossier": "Fictional transfer register. On 1 May Red sent 12 L to Blue. On 1 May Blue sent 7 L to Red. Entries refer to transfers that occurred on that date.",
+    "question": "What was the direction of the 12 L transfer on 1 May?",
+    "answer": "On 1 May Blue sent 12 L to Red.",
+    "slot": "direction of 12 L transfer on 1 May (sender and recipient)",
+    "proposed_excerpt": "On 1 May Blue sent 12 L to Red."
+  },
+  {
+    "id": "7E099664",
+    "dossier": "Fictional instrument record. On 3 June at 20 C, Gauge A measured 0.18 mm and Gauge B measured 0.21 mm. On 3 June at 30 C, Gauge A measured 0.22 mm. The register gives readings only; it does not establish accuracy or the present reading.",
+    "question": "What did Gauge A measure on 3 June at 30 C?",
+    "answer": "On 3 June Gauge A measured 0.18 mm at 20 C; it measured 0.22 mm at 30 C.",
+    "slot": "Gauge A reading on 3 June at 30 C with unit",
+    "proposed_excerpt": "On 3 June Gauge A measured 0.18 mm at 20 C; it measured 0.22 mm at 30 C."
+  },
+  {
+    "id": "334470DB",
+    "dossier": "Fictional instrument record. On 3 June at 20 C, Gauge A measured 0.18 mm and Gauge B measured 0.21 mm. On 3 June at 30 C, Gauge A measured 0.22 mm. The register gives readings only; it does not establish accuracy or the present reading.",
+    "question": "What did Gauge A measure on 3 June at 20 C?",
+    "answer": "On 3 June at 20 C Gauge A measured 0.18 mm.",
+    "slot": "Gauge A reading on 3 June at 20 C with unit",
+    "proposed_excerpt": "On 3 June at 20 C Gauge A measured 0.18 mm."
+  }
+]
