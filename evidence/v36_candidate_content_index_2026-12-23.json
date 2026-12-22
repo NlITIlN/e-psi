@@ -1,0 +1,683 @@
+{
+  "schema": "v36_candidate_content_index_v1",
+  "candidate_index_frozen": true,
+  "scientific_train_frozen": false,
+  "corpus_frozen": false,
+  "human_gold": false,
+  "training_performed": false,
+  "holdout_touched": false,
+  "calibration_touched": false,
+  "admission_policy": "No candidate admitted to scientific Train. Distinct content lock, not human-gold/role assignment. Technical and machine-provisional records preserved separately.",
+  "A": {
+    "roots": [
+      {
+        "root": "nasa_moon_facts",
+        "source": "https://science.nasa.gov/moon/facts/",
+        "authored_count": 4,
+        "batch": "a001",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "docs/v36_train_annotation_packet_a001.md",
+            "sha256": "a5111b4380e6e96fd6f083d8768257f381432f8c1e004fdb4e3ffcb788a70136"
+          },
+          {
+            "path": "evidence/v36_a001_machine_annotation_2026-12-22.md",
+            "sha256": "0a3eefc542281f24a803b81aeb73800c6cc3af3cc1784f30c3e584a805eb708f"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "legacy_packet_slot_contract_partial"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "noaa_ocean_depth",
+        "source": "https://oceanexplorer.noaa.gov/ocean-fact/ocean-depth/",
+        "authored_count": 8,
+        "batch": "a002",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "docs/v36_train_annotation_packet_a002.md",
+            "sha256": "41dc8584514af92afb5fdbc34cce6af1eec5cae06e2b4a02cc884ef4d2308296"
+          },
+          {
+            "path": "evidence/v36_a002_machine_annotation_2026-12-22.md",
+            "sha256": "1064a28b9a4c8e0b3e6a4a0254098a3773965066bfde5138eb8a0e5d2b860133"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "legacy_packet_slot_contract_partial"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "usgs_earth_water",
+        "source": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+        "authored_count": 4,
+        "batch": "a003",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "docs/v36_train_annotation_packet_a003.md",
+            "sha256": "78f7f364cbc5a77ae33f03de3a045fd96f0740f290ce557d0a8919541b5dacd3"
+          },
+          {
+            "path": "evidence/v36_a003_machine_annotation_2026-12-22.md",
+            "sha256": "ab9b6c6a77b5584ac2d019a2279f0363ad36220fe95fe1e25eaa48b659d205bc"
+          },
+          {
+            "path": "evidence/v36_a003_preregistered_key_erratum.md",
+            "sha256": "7f8c435a66e91fd5b71abc76d21ae26eebd610b464a4d75cc3d0474e0e90664b"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "legacy_packet_slot_contract_partial"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "nist_si_base_units",
+        "source": "https://www.nist.gov/si-redefinition/definitions-si-base-units",
+        "authored_count": 4,
+        "batch": "a003",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "docs/v36_train_annotation_packet_a003.md",
+            "sha256": "78f7f364cbc5a77ae33f03de3a045fd96f0740f290ce557d0a8919541b5dacd3"
+          },
+          {
+            "path": "evidence/v36_a003_machine_annotation_2026-12-22.md",
+            "sha256": "ab9b6c6a77b5584ac2d019a2279f0363ad36220fe95fe1e25eaa48b659d205bc"
+          },
+          {
+            "path": "evidence/v36_a003_preregistered_key_erratum.md",
+            "sha256": "7f8c435a66e91fd5b71abc76d21ae26eebd610b464a4d75cc3d0474e0e90664b"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "legacy_packet_slot_contract_partial"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "nps_statue_liberty",
+        "source": "https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+        "authored_count": 4,
+        "batch": "a003",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "docs/v36_train_annotation_packet_a003.md",
+            "sha256": "78f7f364cbc5a77ae33f03de3a045fd96f0740f290ce557d0a8919541b5dacd3"
+          },
+          {
+            "path": "evidence/v36_a003_machine_annotation_2026-12-22.md",
+            "sha256": "ab9b6c6a77b5584ac2d019a2279f0363ad36220fe95fe1e25eaa48b659d205bc"
+          },
+          {
+            "path": "evidence/v36_a003_preregistered_key_erratum.md",
+            "sha256": "7f8c435a66e91fd5b71abc76d21ae26eebd610b464a4d75cc3d0474e0e90664b"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "legacy_packet_slot_contract_partial"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "census_2020_apportionment",
+        "source": "https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html",
+        "authored_count": 6,
+        "batch": "a004",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a004.json",
+            "sha256": "8e99e25928a8ec948a6ead83a296003853ad172a86cb0858236ab0b28f96f941"
+          },
+          {
+            "path": "evidence/v36_a004_machine_annotation_2026-12-22.json",
+            "sha256": "4a00596e3de1830526b58a074e299d3362ad7500860a77ba88c714e3a3617b3c"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "fao_sofo_2020_deforestation",
+        "source": "https://www.fao.org/interactive/state-of-forests/2020/en/",
+        "authored_count": 4,
+        "batch": "a004",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a004.json",
+            "sha256": "8e99e25928a8ec948a6ead83a296003853ad172a86cb0858236ab0b28f96f941"
+          },
+          {
+            "path": "evidence/v36_a004_machine_annotation_2026-12-22.json",
+            "sha256": "4a00596e3de1830526b58a074e299d3362ad7500860a77ba88c714e3a3617b3c"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "esa_gaia_launch_factsheet",
+        "source": "https://www.esa.int/fi/articles/about-us/directorates/science/gaia/gaia-factsheet",
+        "authored_count": 4,
+        "batch": "a004",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a004.json",
+            "sha256": "8e99e25928a8ec948a6ead83a296003853ad172a86cb0858236ab0b28f96f941"
+          },
+          {
+            "path": "evidence/v36_a004_machine_annotation_2026-12-22.json",
+            "sha256": "4a00596e3de1830526b58a074e299d3362ad7500860a77ba88c714e3a3617b3c"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "eia_electricity_2023_feb2024",
+        "source": "https://www.eia.gov/tools/faqs/faq.php?id=427&t=3",
+        "authored_count": 4,
+        "batch": "a004",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a004.json",
+            "sha256": "8e99e25928a8ec948a6ead83a296003853ad172a86cb0858236ab0b28f96f941"
+          },
+          {
+            "path": "evidence/v36_a004_machine_annotation_2026-12-22.json",
+            "sha256": "4a00596e3de1830526b58a074e299d3362ad7500860a77ba88c714e3a3617b3c"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "imo_sulphur_2020_historical",
+        "source": "https://www.imo.org/en/mediacentre/pressbriefings/pages/34-imo-2020-sulphur-limit-.aspx",
+        "authored_count": 4,
+        "batch": "a004",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a004.json",
+            "sha256": "8e99e25928a8ec948a6ead83a296003853ad172a86cb0858236ab0b28f96f941"
+          },
+          {
+            "path": "evidence/v36_a004_machine_annotation_2026-12-22.json",
+            "sha256": "4a00596e3de1830526b58a074e299d3362ad7500860a77ba88c714e3a3617b3c"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "wipo_pct_2023_march2024",
+        "source": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-901-2024-en-patent-cooperation-treaty-yearly-review-2024.pdf#page=27",
+        "authored_count": 5,
+        "batch": "a005",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a005.json",
+            "sha256": "658a6f86b770839d30314c6f001e51a12f08b26fe39a6648f14c533ef1f20fa6"
+          },
+          {
+            "path": "evidence/v36_a005_machine_annotation_2026-12-22.json",
+            "sha256": "509022745cf60565cef31060a17fec3f42ab46de1c092b1b2ad02244c595e429"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "unesco_45com_inscriptions_2023",
+        "source": "https://www.unesco.org/en/articles/unesco-world-heritage-42-new-sites-inscribed",
+        "authored_count": 4,
+        "batch": "a005",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a005.json",
+            "sha256": "658a6f86b770839d30314c6f001e51a12f08b26fe39a6648f14c533ef1f20fa6"
+          },
+          {
+            "path": "evidence/v36_a005_machine_annotation_2026-12-22.json",
+            "sha256": "509022745cf60565cef31060a17fec3f42ab46de1c092b1b2ad02244c595e429"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "itu_facts_figures_2024_revision",
+        "source": "https://www.itu.int/en/mediacentre/Pages/PR-2024-11-27-facts-and-figures.aspx",
+        "authored_count": 6,
+        "batch": "a005",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a005.json",
+            "sha256": "658a6f86b770839d30314c6f001e51a12f08b26fe39a6648f14c533ef1f20fa6"
+          },
+          {
+            "path": "evidence/v36_a005_machine_annotation_2026-12-22.json",
+            "sha256": "509022745cf60565cef31060a17fec3f42ab46de1c092b1b2ad02244c595e429"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "bls_april_2020_employment_snapshot",
+        "source": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+        "authored_count": 4,
+        "batch": "a005",
+        "tier": "machine_provisional",
+        "admitted": false,
+        "provenance_verified_independent": false,
+        "artifacts": [
+          {
+            "path": "fixtures/task_a_source_backed_a005.json",
+            "sha256": "658a6f86b770839d30314c6f001e51a12f08b26fe39a6648f14c533ef1f20fa6"
+          },
+          {
+            "path": "evidence/v36_a005_machine_annotation_2026-12-22.json",
+            "sha256": "509022745cf60565cef31060a17fec3f42ab46de1c092b1b2ad02244c595e429"
+          }
+        ],
+        "blockers": [
+          "no_human_gold",
+          "lineage_and_rights_review",
+          "preserved_slot_or_quotation_disagreement_requires_review"
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      }
+    ],
+    "authored_cases": 65,
+    "provisional_roots": 14,
+    "live_generation_8_on_existing_A005_roots": {
+      "path": "evidence/v36_a_transfer_annotation_partial_2026-12-22.json",
+      "sha256": "87b87b5bf56811082973deca7c79e9789849fbbc4bb7a575efaa8d8fefdeb973"
+    },
+    "S0_technical_fixture": {
+      "path": "fixtures/task_a_train_s0.json",
+      "sha256": "4cc6ef1638b4a03344f249eaed5e206b1ad361223be409b2bef6b0e1851b5974"
+    }
+  },
+  "known_seen_exclusion": {
+    "path": "evidence/v36_eval_root_blacklist_2026-12-23.json",
+    "sha256": "1c087ee3ed57e109c579ff80ef46c96fb1aacf436d96fbadb296af39dd046c2b"
+  },
+  "A_row_registry": {
+    "path": "evidence/v36_a_candidate_registry_2026-12-23.json",
+    "sha256": "d2f65e278bbff4480af1de457e88f8ac78583375c024c897496a6ffa3913e33a"
+  },
+  "machine_agreement": {
+    "path": "evidence/v36_machine_agreement_2026-12-23.json",
+    "sha256": "7baec03503d9813b0e654cc6eea963b1bc30922042ca8a6aff21a9041b5c73f6"
+  },
+  "B": {
+    "roots": [
+      {
+        "root": "fictional_blue_disk",
+        "group": "b_authored_shared_protocol",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "source": "authored_synthetic",
+        "artifacts": [
+          {
+            "path": "bc_candidate_reference.py",
+            "sha256": "3b4ebd384677557ca38afcecb75b7d466ccffc4dbd26d6072a21cd9af2852fb2"
+          },
+          {
+            "path": "evidence/v36_b_grammar_2026-12-22.json",
+            "sha256": "628e62efc6cb42a85129b2c408165f255fe401fc223d7ed4df9aef89c4684bf9"
+          },
+          {
+            "path": "evidence/v36_b_prior_2026-12-22.json",
+            "sha256": "e7c488c1e3f35cd6458518f3cae4dc2d084c1750a030ce203cf505fda3355875"
+          },
+          {
+            "path": "evidence/v36_b_asymmetric_2026-12-22.json",
+            "sha256": "94ef14a9651ac84413e30394dbd6564ed0edb11197eb6b8e653b7de0c3c65dfd"
+          }
+        ],
+        "note": "Same-family grammar-condition 72 calls; variants and identical repeats are not independent.",
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "seal_counts_v1",
+        "group": "b_authored_shared_protocol",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "source": "authored_synthetic",
+        "prompt_sha256": [
+          "7d6847fdce6f8085259ffb032b9335e0c6470f5abfa4ddaa607b6df2fbecb16b",
+          "302b9fd09e4435a5e713c20b48fe1e67cc968cb499597da36f8dcace3df37d91",
+          "ffb44094cdfa752c3077945e98a9bce730d98226a3f473ebc9be9bf5a9b9a185",
+          "c8cb38fdfb815293c7ccc24ffed003b16d96df60a91003f226cec2d6c3a4b732",
+          "4929d2da0fc96988f781973b6b2178992a6d5a43475137f0a199667874479d53",
+          "ac73348661938413a0a9b709016d654b2df8de88e74e614536670849bd7b1cd6",
+          "e05dc3210438c51263f58168fb2f713535df94150463bcc3f9528f96899c4ab0",
+          "8b2864843c45417f972357b9ac1e69e691dba3ab73d2a260b4947af1a3aa3f2e",
+          "5a0b04a99d1f57ad7fbc2bdcbed4a1a79c6caac87f240a632ec9c2a71165ef7b"
+        ],
+        "artifacts": [
+          {
+            "path": "b_transfer_reference.py",
+            "sha256": "56c5d9fa8f1ae20154b97d1caf1c17c968a054f0b20ba0145692c3ebe748e602"
+          },
+          {
+            "path": "docs/v36_b_transfer_preregistration.md",
+            "sha256": "6942bb6f877e486f2276f7e264e4207160f0ee53b990506487c7c6a1a27b39de"
+          },
+          {
+            "path": "evidence/v36_b_transfer_2026-12-22.json",
+            "sha256": "03eb6374ace7c29247e4dda5d6a7dfbbfa4f059a7432c79aec850130b4be0d83"
+          },
+          {
+            "path": "evidence/v36_b_transfer_control_sensitivity_2026-12-22.json",
+            "sha256": "698babf3252eb64a572f4e3105922f023656489e0cef8f3e0897babbf95263c1"
+          }
+        ],
+        "note": "Distinct finite representation/profile, shared author and protocol; nine arms per model, no claim of empirical independence.",
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "archive_mark_v1",
+        "group": "b_authored_shared_protocol",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "source": "authored_synthetic",
+        "prompt_sha256": [
+          "9b0ce14db143bfe00a264a940c67c86ab0728a584752809d2bb26c07ca27e47d",
+          "977d1d67be3377b79b5751371b4b0cfcc1cf10118fe2524186054d5565368d01",
+          "92232a0605a82038b1a181502c73e6d176441d2950c9ee47421bd41f14814363",
+          "552cbe3edef62d713330605d3df16c711437eaccb5b238403c75cd9d89d97aa3",
+          "322c1a39716fd6d3c504b821f293aa7d6e3b14cb70e512a65f15c496eadec39c",
+          "31dbed41432e33281b28da1176b614d1ad4db7f3109c11a88413872efc120b85",
+          "f3024cdf610e22d9247c87d173dbc5edc63bbe542f8ee335d43d465056d65f6c",
+          "9622aac1ef0b49ff634149bb7ad75d7fe70d8e36b88f5048df1a7ccb93d47bca",
+          "458de271ac8bcf4e02da591470fcbf678b8656d766d368e1269e0401d26491e5"
+        ],
+        "artifacts": [
+          {
+            "path": "b_transfer_reference.py",
+            "sha256": "56c5d9fa8f1ae20154b97d1caf1c17c968a054f0b20ba0145692c3ebe748e602"
+          },
+          {
+            "path": "docs/v36_b_transfer_preregistration.md",
+            "sha256": "6942bb6f877e486f2276f7e264e4207160f0ee53b990506487c7c6a1a27b39de"
+          },
+          {
+            "path": "evidence/v36_b_transfer_2026-12-22.json",
+            "sha256": "03eb6374ace7c29247e4dda5d6a7dfbbfa4f059a7432c79aec850130b4be0d83"
+          },
+          {
+            "path": "evidence/v36_b_transfer_control_sensitivity_2026-12-22.json",
+            "sha256": "698babf3252eb64a572f4e3105922f023656489e0cef8f3e0897babbf95263c1"
+          }
+        ],
+        "note": "Distinct finite representation/profile, shared author and protocol; nine arms per model, no claim of empirical independence.",
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "code_chime_v1",
+        "group": "b_authored_shared_protocol",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "source": "authored_synthetic",
+        "prompt_sha256": [
+          "0ee9a89d46c4f0a06eaf553e65f78c8b2b2ce9fe55a9875abb4e2854b1628f0b",
+          "43223767d8a89dcb2f4c7957bfe6fbf4146b59968fbab54c9f6d3493a333dbe1",
+          "4126353a8bfceaad9c8b08fe8f4ce3f1317d2dda6463ffdde75b84cdccad8ff3",
+          "22ec8ae1ee0fd2451e102529232173cdbf9412544a71e7ee8f18e47582e59cd5",
+          "61d49b1b87e0d77feeefcea9050032badd0fa363466fcf2550cd425bbcfceafa",
+          "17316816dd9625fb55190020d02df1ce7d9a22f706d03e5d661b7b8da24924cd",
+          "4bbfd0d610d76808331d2c08d0e76797e86aed8be510689b340d7890c41dddfe",
+          "4dcff6f6c61235df69be1afafbf1e00c2566c8730b7030d0cf01bd420a243860",
+          "3b5002817fd14b12d49346671bc5db4956364c803bd7e52c76a34d4ccc07f932"
+        ],
+        "artifacts": [
+          {
+            "path": "b_transfer_reference.py",
+            "sha256": "56c5d9fa8f1ae20154b97d1caf1c17c968a054f0b20ba0145692c3ebe748e602"
+          },
+          {
+            "path": "docs/v36_b_transfer_preregistration.md",
+            "sha256": "6942bb6f877e486f2276f7e264e4207160f0ee53b990506487c7c6a1a27b39de"
+          },
+          {
+            "path": "evidence/v36_b_transfer_2026-12-22.json",
+            "sha256": "03eb6374ace7c29247e4dda5d6a7dfbbfa4f059a7432c79aec850130b4be0d83"
+          },
+          {
+            "path": "evidence/v36_b_transfer_control_sensitivity_2026-12-22.json",
+            "sha256": "698babf3252eb64a572f4e3105922f023656489e0cef8f3e0897babbf95263c1"
+          }
+        ],
+        "note": "Distinct finite representation/profile, shared author and protocol; nine arms per model, no claim of empirical independence.",
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      }
+    ],
+    "independent_provenance_verified": false
+  },
+  "C": {
+    "roots": [
+      {
+        "root": "fictional_notebook",
+        "group": "c_live_shared_protocol",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "artifacts": [
+          {
+            "path": "evidence/v36_c_live_2026-12-22.json",
+            "sha256": "8159c5bcfbb480812765576e93f6c093abe8bf1a86b395858a38aacd6d1d06e8"
+          },
+          {
+            "path": "evidence/v36_c_live_annotations_2026-12-22.json",
+            "sha256": "1f82a5e7643b9d3adcb412d2afe26250060f531b90d29b2253a172d082d05201"
+          },
+          {
+            "path": "evidence/v36_c_live_descriptive_2026-12-22.json",
+            "sha256": "864f53d4b93445f8a180341234979f83afa9971954d015efbda60a4cc494bd0d"
+          }
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "fictional_desk_tray",
+        "group": "c_live_shared_protocol",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "artifacts": [
+          {
+            "path": "evidence/v36_c_live_2026-12-22.json",
+            "sha256": "8159c5bcfbb480812765576e93f6c093abe8bf1a86b395858a38aacd6d1d06e8"
+          },
+          {
+            "path": "evidence/v36_c_live_annotations_2026-12-22.json",
+            "sha256": "1f82a5e7643b9d3adcb412d2afe26250060f531b90d29b2253a172d082d05201"
+          },
+          {
+            "path": "evidence/v36_c_live_descriptive_2026-12-22.json",
+            "sha256": "864f53d4b93445f8a180341234979f83afa9971954d015efbda60a4cc494bd0d"
+          }
+        ],
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "c_rubric_lamp",
+        "group": "c_rubric_shared_author",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "artifacts": [
+          {
+            "path": "evidence/v36_c_rubric_prospective_2026-12-22.json",
+            "sha256": "6bef415ad723b898e9f63676d7249c1efedb5ea164d36462ba7eefadee076f5b"
+          },
+          {
+            "path": "evidence/v36_c_rubric_comparison_2026-12-22.json",
+            "sha256": "1c77977b8174a0f7f5099f4d64575f643eecfada29b59fe0f82048f921572768"
+          }
+        ],
+        "note": "Fixed answer calibration, not factorial generation.",
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "c_rubric_box",
+        "group": "c_rubric_shared_author",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "artifacts": [
+          {
+            "path": "evidence/v36_c_rubric_prospective_2026-12-22.json",
+            "sha256": "6bef415ad723b898e9f63676d7249c1efedb5ea164d36462ba7eefadee076f5b"
+          },
+          {
+            "path": "evidence/v36_c_rubric_comparison_2026-12-22.json",
+            "sha256": "1c77977b8174a0f7f5099f4d64575f643eecfada29b59fe0f82048f921572768"
+          }
+        ],
+        "note": "Fixed answer calibration, not factorial generation.",
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      },
+      {
+        "root": "c_rubric_clock",
+        "group": "c_rubric_shared_author",
+        "tier": "technical_fixture",
+        "admitted": false,
+        "artifacts": [
+          {
+            "path": "evidence/v36_c_rubric_prospective_2026-12-22.json",
+            "sha256": "6bef415ad723b898e9f63676d7249c1efedb5ea164d36462ba7eefadee076f5b"
+          },
+          {
+            "path": "evidence/v36_c_rubric_comparison_2026-12-22.json",
+            "sha256": "1c77977b8174a0f7f5099f4d64575f643eecfada29b59fe0f82048f921572768"
+          }
+        ],
+        "note": "Fixed answer calibration, not factorial generation.",
+        "reserved_train_only_candidate": true,
+        "exclude_future_calibration_holdout": true
+      }
+    ],
+    "original_factorial_inconclusive": true
+  },
+  "gates": {
+    "source_lineage_and_rights_verified": false,
+    "human_gold_and_blind_arbitration": false,
+    "historical_full_runner_T01_T22_verified": false,
+    "actual_split_manifest_and_nonoverlap_verified": false,
+    "scientific_acceptance": false
+  },
+  "blockers": [
+    "Preserve A slot/qualifier/quotation disagreements and explicit null mapping; actual human annotation deferred by owner.",
+    "B exact oracle validated but local outputs show baseline drift and off-grid; behavior metrics distinct from content admission; no scientific inference over shared synthetic roots.",
+    "C unresolved fidelity/retention judgments and original C effect envelopes include zero; prospective calibration is not a new experiment.",
+    "Historical full T01-T22 runner unavailable/unconfirmed; independent tests do not establish original suite.",
+    "No validated independently sourced representative Train/Calibration/Holdout split; no access/touch to Holdout."
+  ]
+}

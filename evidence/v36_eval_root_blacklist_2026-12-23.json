@@ -1,0 +1,543 @@
+{
+  "schema": "v36_known_seen_denylist_v1",
+  "scope": "known enumerated artifacts only; not exhaustive historical exposure or semantic deduplication",
+  "core_roots": 23,
+  "ancillary_roots": 11,
+  "blocks": [
+    {
+      "root": "nasa_moon_facts",
+      "group": "a_a001",
+      "aliases": [],
+      "urls": [
+        "https://science.nasa.gov/moon/facts"
+      ],
+      "normalized_content_sha256": [],
+      "templates": [
+        "a_a001_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "noaa_ocean_depth",
+      "group": "a_a002",
+      "aliases": [],
+      "urls": [
+        "https://oceanexplorer.noaa.gov/ocean-fact/ocean-depth"
+      ],
+      "normalized_content_sha256": [],
+      "templates": [
+        "a_a002_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "usgs_earth_water",
+      "group": "a_a003",
+      "aliases": [],
+      "urls": [
+        "https://usgs.gov/water-science-school/science/how-much-water-there-earth"
+      ],
+      "normalized_content_sha256": [],
+      "templates": [
+        "a_a003_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "nist_si_base_units",
+      "group": "a_a003",
+      "aliases": [],
+      "urls": [
+        "https://nist.gov/si-redefinition/definitions-si-base-units"
+      ],
+      "normalized_content_sha256": [],
+      "templates": [
+        "a_a003_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "nps_statue_liberty",
+      "group": "a_a003",
+      "aliases": [],
+      "urls": [
+        "https://nps.gov/stli/learn/statue-of-liberty-facts.htm"
+      ],
+      "normalized_content_sha256": [],
+      "templates": [
+        "a_a003_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "census_2020_apportionment",
+      "group": "a_a004",
+      "aliases": [],
+      "urls": [
+        "https://census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html"
+      ],
+      "normalized_content_sha256": [
+        "6daa4346c8b9f815102c82dc862a9d6fd65d0c6d86512877194cabbdcca999c3",
+        "7be08fdbe1845995f4cfb001033b185968d2d403e7e42a404aecb7adb2541704"
+      ],
+      "templates": [
+        "a_a004_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "fao_sofo_2020_deforestation",
+      "group": "a_a004",
+      "aliases": [],
+      "urls": [
+        "https://fao.org/interactive/state-of-forests/2020/en"
+      ],
+      "normalized_content_sha256": [
+        "0b45f294d4a5b92a877b05c1ed83497ecfa0d75ffc1d2964929b6bdb68355e27",
+        "db3743dd771363393f5dbf7de470da1f66c60c3ec60140c58e584206a389d637"
+      ],
+      "templates": [
+        "a_a004_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "esa_gaia_launch_factsheet",
+      "group": "a_a004",
+      "aliases": [],
+      "urls": [
+        "https://esa.int/fi/articles/about-us/directorates/science/gaia/gaia-factsheet"
+      ],
+      "normalized_content_sha256": [
+        "ad89be6ab2c97594a020bfdc4e59deeef2dce1775ad15fb20b18466fbb4b69c6",
+        "c64bef7b6920b0595a80d0fbddc28a9abeeba1198894dea3946ca2ab82c6c196"
+      ],
+      "templates": [
+        "a_a004_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "eia_electricity_2023_feb2024",
+      "group": "a_a004",
+      "aliases": [],
+      "urls": [
+        "https://eia.gov/tools/faqs/faq.php?id=427&t=3"
+      ],
+      "normalized_content_sha256": [
+        "db346bb7185a8170f3965db54b900f0e319364cbe40e27999e359c5b20f2271b",
+        "f8842bb9dc174af604dae5ddf39a69222b08e7dead4f60906c1b3dbe60a9a353"
+      ],
+      "templates": [
+        "a_a004_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "imo_sulphur_2020_historical",
+      "group": "a_a004",
+      "aliases": [],
+      "urls": [
+        "https://imo.org/en/mediacentre/pressbriefings/pages/34-imo-2020-sulphur-limit-.aspx"
+      ],
+      "normalized_content_sha256": [
+        "0102f7f141a90def6779dc4601c919af47f83e48c82cedb53f659caef2545535",
+        "fe364fd1577c0aefac7408a734bdae6e38ed115219ce2f29dc799a19dbc2a19a"
+      ],
+      "templates": [
+        "a_a004_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "wipo_pct_2023_march2024",
+      "group": "a_a005",
+      "aliases": [],
+      "urls": [
+        "https://wipo.int/edocs/pubdocs/en/wipo-pub-901-2024-en-patent-cooperation-treaty-yearly-review-2024.pdf"
+      ],
+      "normalized_content_sha256": [
+        "c8c60e65002f5e615d034a967c4c76d2855945d9fdbea478757003abb0ff2c3b",
+        "caf5c666e106a9fa8b48b5d122e5b492b695bcc57e869a7c5dea412a771dd1c3"
+      ],
+      "templates": [
+        "a_a005_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "unesco_45com_inscriptions_2023",
+      "group": "a_a005",
+      "aliases": [],
+      "urls": [
+        "https://unesco.org/en/articles/unesco-world-heritage-42-new-sites-inscribed"
+      ],
+      "normalized_content_sha256": [
+        "45abdee73e05eaf9c9c5cdfe7f6865f9b895fb8bbfd59edfaf1d5059b6f71c4b",
+        "b43392e0577f167b530c0d3f2b78e4f98749685c9025d0fea987642626d50569"
+      ],
+      "templates": [
+        "a_a005_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "itu_facts_figures_2024_revision",
+      "group": "a_a005",
+      "aliases": [],
+      "urls": [
+        "https://itu.int/en/mediacentre/Pages/PR-2024-11-27-facts-and-figures.aspx"
+      ],
+      "normalized_content_sha256": [
+        "26cd8557d8ffb605c569d40e86c45ea164b2e8b0acc4042e3dbcd9ee97a4d750",
+        "b8bd513203d313cb5fbc4a575af0327e5006813a94b62667415ae12818ff53a0"
+      ],
+      "templates": [
+        "a_a005_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "bls_april_2020_employment_snapshot",
+      "group": "a_a005",
+      "aliases": [],
+      "urls": [
+        "https://bls.gov/news.release/archives/empsit_05082020.htm"
+      ],
+      "normalized_content_sha256": [
+        "1fd86adbb97e571666b91054418e5e380827855c0240c6e92f1e7fe864d195c1",
+        "7c8a1af31c9982287c28f909d606527adfc60b667dce43e7bd9fcbe73ee5c651"
+      ],
+      "templates": [
+        "a_a005_author_packet_v1"
+      ],
+      "core": true
+    },
+    {
+      "root": "fictional_blue_disk",
+      "group": "b_authored_shared_protocol",
+      "aliases": [
+        "toy_disk"
+      ],
+      "urls": [],
+      "normalized_content_sha256": [
+        "015410f26e859d65e1ad36b03630d0616478cdb2397db95e105baf223f43449a",
+        "2af3114d71ba5294c92c08eb8b1f4bbe72cd1a1f676b03eceaa095e5103925ce",
+        "4e63e920f1230a078cc475fd0776985ce330148b532ade0b36ccb1997270d3a1",
+        "5364f24c4786972a8daeac0d7124e5148bae6f69c9320d2430d715ca108b4bb9",
+        "587ac9e35d30dc4e1b28694ac56543d9fb4a65137e2a0493447b9b1285a4bbcc",
+        "600e4cfb0633fdda82ebb77a8613599db38ede752f85ef379a471ee032045161",
+        "694226da688a06c45454974542764a29aa46745c337bf8421374fa387ed75b9f",
+        "79afbfcb60f3a723652fb9eb2786a6e2175422cd6735636022b5ecac79a41f02",
+        "7fc4580356af55166aa22b6f2a478e2f9434ea4d247e315d2caa40d9c7adaa65",
+        "7fd3c3a8fb55d2eebc594a00676f7714f375021451221204e61ad7626d846182",
+        "8ed17114fa492b8ae48e905546f2f83d418ae854d2f1865d62a841d079343c7e",
+        "de62d916df21903f0f7d45ffeff8831e3e8eff2097134541c0a1cc53aae5d5a4",
+        "f38cac29b251741aae2ce0cd3742bbc65a7d8635120350dbcf0fdc760fac3819",
+        "fa2df8d5f219eaa2eb1b77a8c8f52281797a3cccccdc85e441a452d485ba24a1"
+      ],
+      "templates": [
+        "b_authored_shared_protocol"
+      ],
+      "core": true
+    },
+    {
+      "root": "toy_token",
+      "group": "b_ancillary",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "34a95abdb033dacee0ea3ae9988f5ba23474ce82f6a67c1087abe6378d4655c8",
+        "38c609ff514d98369a743362c19979e45857cdc63abfb6d755ebb839637c3445",
+        "4eea821598765fabf9925d7bfb9fc03e49abbbfe1d89b0416ea6266b752a690a",
+        "571d05d7161aef0006b1bc1209e8a25f455d808a87888a1c3cff8d956c414b83",
+        "92d4acbc5376ff29a4b317f2d8990aa1b589b9c4da535faca2024818355e5a93",
+        "cb586924d7ecb07d93b651bf1376dbeeaf9ae62e23fd6866bbe0d83dfcf6e3ca",
+        "d3bad96851d413b65bc6a15d7c3aa90b846565d5d5dcb47fd6369c0d42e039c8"
+      ],
+      "templates": [
+        "b_authored_shared_protocol"
+      ],
+      "core": false
+    },
+    {
+      "root": "toy_tile",
+      "group": "b_ancillary",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "4355a733b0607e5c7c3001293a7f5523e1c8048161a9a543616ec0bfaecc36dc",
+        "6ec20989ab2c3fede3bfca1e1e24d53e2a2264538af5de1961aec5de49840667",
+        "903fb1f23c95dd743fabbf9fa17cd3b0831185d418b770781387c4fd563647bc",
+        "9b50d8ef4abe47b31a5aa7da3886537c38ca366c215fa1015476afa6fcb05324",
+        "baa77bbbe111371ffd74882608a744bdfd5a959c7201f1e1a463a6ac31d53810",
+        "d15747bfcb7f8d097e1093b6286a60df61b39094e2da0e5545b2eaee5acdd411",
+        "e6fcd53f895ffdddde0d717c16733e38f30b9fc7cee8d6cf6fe3f7d08c33a156"
+      ],
+      "templates": [
+        "b_authored_shared_protocol"
+      ],
+      "core": false
+    },
+    {
+      "root": "seal_counts_v1",
+      "group": "b_authored_shared_protocol",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "0e19bd710a85d97a09ec16e1602d5f6047218dec3ddecf722522b5c20bcae75c",
+        "15bb0643db507613ade1d12cdd010f7ebe5d70cf9515afdfd3680395d01a8a47",
+        "212c34754d1221e258641c6d4ab1f07211b9b4c7619d7afb0379fb787cb275e1",
+        "323038de80d9258e4a3e95c86401ec9ee10414fc3461c98f6114f6f7f36e9f3b",
+        "5eda8f07b105f44e3611f2fa75d625beeb5865101bf56536570322f4a1307710",
+        "88e9393332e5e40463e06ae204433977e8ef52131ea4a6429ae2d6f38c8c9e6d",
+        "a466ccf2031803c088beb6b8545ff073fae6f243d05e28fff4ccd1a9ba7bf268",
+        "b45a96b28e6e89be6c2d370f87773e95ab70b554de56380364e74d22f74cce16",
+        "caee4ca0ef5775556072e41b2732f217bf4794525a97ed281d455904f3dc0be4",
+        "ed758afd0ebc97104ec6e3ea84826faf0353fc7d918ffb55cd10264e4f9ad727"
+      ],
+      "templates": [
+        "b_authored_shared_protocol"
+      ],
+      "core": true
+    },
+    {
+      "root": "archive_mark_v1",
+      "group": "b_authored_shared_protocol",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "0d683b056e79d69fd50067d5c3cba382a0bc7bee17c1af8c77064c9b5bb1d8dd",
+        "2623fe8840053bc1479600c118a2bc7138c76ee3798a6a98171eb8a09a28e490",
+        "418f46dc801448093109d6fb51c4f9c1620138e523b4a19ffa0d9be601abf6fd",
+        "5c17cb19d1eb0a2f5027c6a27f2b4e2eccd28e77a062d89446b5ff811c4bee30",
+        "7de45309673f5e80a41ebc9e9e426ace593a7b438e328e149c0635031674e8f4",
+        "946c30cf9b06a5a6c861d4af59532c3ad4cd59dac91757f6c6bdf95283ffc3bd",
+        "978b2f4ab294d7b6f9290686990248e43d9882fe58f400e85ce61171ca59c73c",
+        "aa2f8e5c0b25d5bc2b9a2d02becd17dbf157506e1858550212a2a92616ac9ff9",
+        "c648b94576ccabc5495c821d2c9d6dae3a39fff8f30365db7e3613d9f6ef8238",
+        "d8425c87f12e9b88a5a56575d329d928e9752f87b340ea1eeff519f56c2ef25a"
+      ],
+      "templates": [
+        "b_authored_shared_protocol"
+      ],
+      "core": true
+    },
+    {
+      "root": "code_chime_v1",
+      "group": "b_authored_shared_protocol",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "3b3e4e7af8ca61421afebd3dcc243fcd326644edaa7307ff4c20dfdb7b603971",
+        "56ad6623b4a56362c2345682657f62deb5b783e403c39cbeae627f3f19f260a0",
+        "602fdd447df37065d32a8d7b27c423cbd4f1dee7038880129cafb17477862142",
+        "7b92c1525d1c3065f3b7d9a5b527944aa9aaafbd1b6fb457ba7a6099abd04b9c",
+        "85793d6490c3ae38a2db3aa51616470a348dd32d52abf7aa99a7b27addadecbf",
+        "863d221e301d1e8141e70cd8d53041cf7e185d92d6eb7290f5606b891d195f47",
+        "88ef2ba6febff7580d8735e486f11522f9e34b727743f99c6421c608e88e893b",
+        "9cfb9f4aa17a0457a6631b0e2f9da5bd81ceb2012602686e655e3b2e5e330497",
+        "a9c2c466ed8408d1022ae9148cde5a2ac3e4246173d26a7c8812b7cf275e2572",
+        "f869d3bca656a7f5c88be8947a6a8852853463449360a6e2d5e7f36ad8e9a1ba"
+      ],
+      "templates": [
+        "b_authored_shared_protocol"
+      ],
+      "core": true
+    },
+    {
+      "root": "fictional_notebook",
+      "group": "c_live_shared_protocol",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "a01ad09c26c1b362a6232d4b761d41363f491b94889e41315604b6c9fc4acc33"
+      ],
+      "templates": [
+        "c_live_shared_protocol"
+      ],
+      "core": true
+    },
+    {
+      "root": "fictional_desk_tray",
+      "group": "c_live_shared_protocol",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "68972699651314af5f1c7c18b6987e4cd407e6e67438dc05185d6647cc6eb2da"
+      ],
+      "templates": [
+        "c_live_shared_protocol"
+      ],
+      "core": true
+    },
+    {
+      "root": "c_rubric_lamp",
+      "group": "c_rubric_shared_author",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "b76d68f28c74b079cd370c44a3fc9aff78063d26639bcc2a2580a822d880cb74"
+      ],
+      "templates": [
+        "c_rubric_shared_author"
+      ],
+      "core": true
+    },
+    {
+      "root": "c_rubric_box",
+      "group": "c_rubric_shared_author",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "a994e6033bc22e13ceb8b931f82475254d79ec65e98cea3524b2ebe9818abe28"
+      ],
+      "templates": [
+        "c_rubric_shared_author"
+      ],
+      "core": true
+    },
+    {
+      "root": "c_rubric_clock",
+      "group": "c_rubric_shared_author",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "aa553d0f1496098219eb670c1b08c184ffe1066c9c196d33ca68e6cb659375f7"
+      ],
+      "templates": [
+        "c_rubric_shared_author"
+      ],
+      "core": true
+    },
+    {
+      "root": "booklet-entry",
+      "group": "s0_technical",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "79e123bf5ef52aee9cbfd36708d4045c239fea3db348682f59d5012d32cafb9a"
+      ],
+      "templates": [
+        "task_a_train_s0"
+      ],
+      "core": false
+    },
+    {
+      "root": "catalog-card",
+      "group": "s0_technical",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "99dde3647b912db3199b85924cdbf5a53439d209fc005caf7fb4119957b4bb1c"
+      ],
+      "templates": [
+        "task_a_train_s0"
+      ],
+      "core": false
+    },
+    {
+      "root": "station-board",
+      "group": "s0_technical",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "96f3d142e5ff68436f68b9749dbbc02cf1aba8bdbd31d232c804596cedb628bb"
+      ],
+      "templates": [
+        "task_a_train_s0"
+      ],
+      "core": false
+    },
+    {
+      "root": "tool-sheet",
+      "group": "s0_technical",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "25102d19d7349b3ac04c53027707c34b52c2d09262c4f1b8c965442d6e5857fc"
+      ],
+      "templates": [
+        "task_a_train_s0"
+      ],
+      "core": false
+    },
+    {
+      "root": "smoke-vent",
+      "group": "interface_smoke",
+      "aliases": [
+        "synthetic-fan"
+      ],
+      "urls": [],
+      "normalized_content_sha256": [
+        "b6405c567a87226614967f8d49477f1777d9c38f7581d8c3dcf8bef431bdeb38"
+      ],
+      "templates": [
+        "local_interface_smoke_v1"
+      ],
+      "core": false
+    },
+    {
+      "root": "smoke-access",
+      "group": "interface_smoke",
+      "aliases": [
+        "synthetic-lock"
+      ],
+      "urls": [],
+      "normalized_content_sha256": [
+        "3b3a7779982c19fb36b0a00c49315cffaa9390b3191b7655f5d47950fecd0c04"
+      ],
+      "templates": [
+        "local_interface_smoke_v1"
+      ],
+      "core": false
+    },
+    {
+      "root": "smoke-layout",
+      "group": "interface_smoke",
+      "aliases": [
+        "synthetic-units"
+      ],
+      "urls": [],
+      "normalized_content_sha256": [
+        "91f0dc951e28cc53da497356812adf846e93c8e9a837cc3f5fab7a6e38c1a04b"
+      ],
+      "templates": [
+        "local_interface_smoke_v1"
+      ],
+      "core": false
+    },
+    {
+      "root": "smoke-flow",
+      "group": "interface_smoke",
+      "aliases": [
+        "synthetic-qualifier"
+      ],
+      "urls": [],
+      "normalized_content_sha256": [
+        "583df993d76dcc6c9434b051223127108c1f99a6f9486610ad2823761732849d"
+      ],
+      "templates": [
+        "local_interface_smoke_v1"
+      ],
+      "core": false
+    },
+    {
+      "root": "synthetic_drainage_12l_v1",
+      "group": "drainage",
+      "aliases": [],
+      "urls": [],
+      "normalized_content_sha256": [
+        "034980a197493ecd85281c150dd1bf7ae3a02fdc0d2df7a825d63ae15a991791",
+        "0deeb2b866e8ea656d093017033546b38f8b87b5a4ebe5c869d015ee846a384a",
+        "48af7964f4a417cb95408f9da5ed20e14b287b9d69f63181f174734b45460444",
+        "a6652b4cc13e926e976fbe2a1dee3cafcff36f5b7e128abfc6a0e9ab9d94137c",
+        "c1eeaaa08283ae543fb6c45ef839e7f071b928d63cfc8321ff3eadecb2ba236b"
+      ],
+      "templates": [
+        "task_a_drainage_contrast_v1"
+      ],
+      "core": false
+    }
+  ]
+}
