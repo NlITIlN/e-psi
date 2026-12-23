@@ -1,0 +1,25 @@
+{
+  "elapsed_seconds": 437.071,
+  "exit_code": 0,
+  "exit_file": {
+    "base64": "MA==",
+    "bytes": 1,
+    "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  "head": "7fbb86bbd5267ca2ffbe1a478bcd67fc6c6133ef",
+  "model_dispatch": false,
+  "model_training": false,
+  "schema": "v36_dev97_screen_raw_execution_v1",
+  "scientific_acceptance": false,
+  "screen_sha256": "9ff2411e07ab43a2c03f2f4a64b64c845cb40c7a12305d0b45ebc924d4aa2665",
+  "stderr": {
+    "base64": "",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stdout": {
+    "base64": "OWZmMjQxMWUwN2FiNDNhMmMwM2YyZjRhNjRiNjRjODQ1Y2I0MGM3YTEyMzA1ZDBiNDVlYmM5MjRkNGFhMjY2NSB7J2V4Y2x1ZGVkJzogRmFsc2UsICdkaXJlY3RfY29sbGlzaW9ucyc6IFtdLCAnbGlua2VkX2NvbGxpc2lvbnMnOiBbXSwgJ2luZGVwZW5kZW5jZV92ZXJpZmllZCc6IEZhbHNlLCAnYWRtaXR0ZWQnOiBGYWxzZX0geydleGNsdWRlZCc6IEZhbHNlLCAnY29sbGlzaW9ucyc6IFtdLCAnaW5kZXBlbmRlbmNlX3ZlcmlmaWVkJzogRmFsc2UsICdhZG1pdHRlZCc6IEZhbHNlfSA0MzcuMDcxDQo=",
+    "bytes": 284,
+    "sha256": "a65f941e8bce75c9bfc242387ee4025c23149b6db693329e3c9d07a73b5d0b7b"
+  }
+}
