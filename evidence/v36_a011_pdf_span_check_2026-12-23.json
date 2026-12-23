@@ -1,0 +1,125 @@
+{
+  "schema": "a011_pdf_span_source_check_v1",
+  "source_sha256": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b",
+  "source_bytes": 746901,
+  "reader_version": "2.3",
+  "printed_page": 111,
+  "verified_span_pairs": [
+    {
+      "flattened": "57,000,000",
+      "marker": "5",
+      "number": "7,000,000",
+      "spans": [
+        {
+          "text": "5",
+          "font_pt": 6.48,
+          "flags": 0,
+          "origin": [
+            477.6,
+            351.48
+          ],
+          "bbox": [
+            477.6,
+            344.741,
+            481.203,
+            353.586
+          ]
+        },
+        {
+          "text": "7,000,000",
+          "font_pt": 10.02,
+          "flags": 0,
+          "origin": [
+            481.2,
+            354.96
+          ],
+          "bbox": [
+            481.2,
+            344.539,
+            528.506,
+            358.216
+          ]
+        }
+      ]
+    },
+    {
+      "flattened": "7204,000",
+      "marker": "7",
+      "number": "204,000",
+      "spans": [
+        {
+          "text": "7",
+          "font_pt": 6.48,
+          "flags": 0,
+          "origin": [
+            279.66,
+            450.48
+          ],
+          "bbox": [
+            279.66,
+            443.741,
+            283.263,
+            452.586
+          ]
+        },
+        {
+          "text": "204,000",
+          "font_pt": 10.02,
+          "flags": 0,
+          "origin": [
+            283.26,
+            453.96
+          ],
+          "bbox": [
+            283.26,
+            443.539,
+            322.226,
+            457.216
+          ]
+        }
+      ]
+    },
+    {
+      "flattened": "7240,000",
+      "marker": "7",
+      "number": "240,000",
+      "spans": [
+        {
+          "text": "7",
+          "font_pt": 6.48,
+          "flags": 0,
+          "origin": [
+            345.24,
+            450.48
+          ],
+          "bbox": [
+            345.24,
+            443.741,
+            348.843,
+            452.586
+          ]
+        },
+        {
+          "text": "240,000",
+          "font_pt": 10.02,
+          "flags": 0,
+          "origin": [
+            348.84,
+            453.96
+          ],
+          "bbox": [
+            348.84,
+            443.539,
+            387.806,
+            457.216
+          ]
+        }
+      ]
+    }
+  ],
+  "footnote_5_and_7_matched": true,
+  "generic_pdf_parse_claimed": false,
+  "model_training": false,
+  "scientific_acceptance": false,
+  "model_calls": 0
+}
