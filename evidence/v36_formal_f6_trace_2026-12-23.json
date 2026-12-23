@@ -1,0 +1,4494 @@
+{
+  "rows": [
+    {
+      "theorem": "EPsi.massPartition",
+      "line": 23,
+      "lean_file": "formal/EPsi/Counts.lean",
+      "lean_sha256": "3ad2394bc7c36292140fab09717989d9d529586dd01391d50e482b3525224841",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.plusWithinTotal",
+      "line": 32,
+      "lean_file": "formal/EPsi/Counts.lean",
+      "lean_sha256": "3ad2394bc7c36292140fab09717989d9d529586dd01391d50e482b3525224841",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.fiveMassNormalization",
+      "line": 6,
+      "lean_file": "formal/EPsi/Normalization.lean",
+      "lean_sha256": "e986397da22983d074e1991fb4668779963a026c606b9ad5c779311abf96d6d1",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.natMassNormalization",
+      "line": 13,
+      "lean_file": "formal/EPsi/Normalization.lean",
+      "lean_sha256": "e986397da22983d074e1991fb4668779963a026c606b9ad5c779311abf96d6d1",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.rationalPartition",
+      "line": 37,
+      "lean_file": "formal/EPsi/Normalization.lean",
+      "lean_sha256": "e986397da22983d074e1991fb4668779963a026c606b9ad5c779311abf96d6d1",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.rationalMassNonnegative",
+      "line": 48,
+      "lean_file": "formal/EPsi/Normalization.lean",
+      "lean_sha256": "e986397da22983d074e1991fb4668779963a026c606b9ad5c779311abf96d6d1",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.rationalMassNormalization",
+      "line": 59,
+      "lean_file": "formal/EPsi/Normalization.lean",
+      "lean_sha256": "e986397da22983d074e1991fb4668779963a026c606b9ad5c779311abf96d6d1",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.rationalTotalNonnegative",
+      "line": 69,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.rationalMassLeTotal",
+      "line": 74,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.rationalNormalizedRange",
+      "line": 86,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "test_metric_denominators.py:weighted_masses"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exclusive categories; fixed planned roster; nonnegative weights in Lean, strictly positive planned weights in RC1; positive denominator for rates."
+    },
+    {
+      "theorem": "EPsi.unknownJointBounds",
+      "line": 36,
+      "lean_file": "formal/EPsi/Counts.lean",
+      "lean_sha256": "3ad2394bc7c36292140fab09717989d9d529586dd01391d50e482b3525224841",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:joint_plus_minus"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Shared unknown budget; indivisible per-item allocations; outer simplex bounds are not joint attainability."
+    },
+    {
+      "theorem": "EPsi.notBothUpper",
+      "line": 39,
+      "lean_file": "formal/EPsi/Counts.lean",
+      "lean_sha256": "3ad2394bc7c36292140fab09717989d9d529586dd01391d50e482b3525224841",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:joint_plus_minus"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Shared unknown budget; indivisible per-item allocations; outer simplex bounds are not joint attainability."
+    },
+    {
+      "theorem": "EPsi.rationalJointNumerators",
+      "line": 32,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:joint_plus_minus"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Shared unknown budget; indivisible per-item allocations; outer simplex bounds are not joint attainability."
+    },
+    {
+      "theorem": "EPsi.rationalJointNormalized",
+      "line": 43,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:joint_plus_minus"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Shared unknown budget; indivisible per-item allocations; outer simplex bounds are not joint attainability."
+    },
+    {
+      "theorem": "EPsi.rationalNotBothUpper",
+      "line": 51,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:joint_plus_minus"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Shared unknown budget; indivisible per-item allocations; outer simplex bounds are not joint attainability."
+    },
+    {
+      "theorem": "EPsi.rationalJointSumBound",
+      "line": 90,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1",
+      "functions": [
+        "planned_mass_dev30.py:joint_plus_minus"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_planned_mass_dev30.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Shared unknown budget; indivisible per-item allocations; outer simplex bounds are not joint attainability."
+    },
+    {
+      "theorem": "EPsi.manskiNumerators",
+      "line": 43,
+      "lean_file": "formal/EPsi/Counts.lean",
+      "lean_sha256": "3ad2394bc7c36292140fab09717989d9d529586dd01391d50e482b3525224841",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2 / 7",
+      "functions": [
+        "bc_candidate_reference.py:loss_bounds",
+        "obligation_dev23.py:future_bounds"
+      ],
+      "tests": [
+        "test_bc_candidate_reference.py",
+        "test_obligation_dev23.py"
+      ],
+      "bridge_status": "related_exact_reference",
+      "assumptions": "Positive planned denominator, count partitions, unrestricted admissible completion as stated; not a confidence interval."
+    },
+    {
+      "theorem": "EPsi.rationalManski",
+      "line": 21,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2 / 7",
+      "functions": [
+        "bc_candidate_reference.py:loss_bounds",
+        "obligation_dev23.py:future_bounds"
+      ],
+      "tests": [
+        "test_bc_candidate_reference.py",
+        "test_obligation_dev23.py"
+      ],
+      "bridge_status": "related_exact_reference",
+      "assumptions": "Positive planned denominator, count partitions, unrestricted admissible completion as stated; not a confidence interval."
+    },
+    {
+      "theorem": "EPsi.ratDivMonotone",
+      "line": 5,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1 / 3.2 / 7",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "obligation_dev23.py:resolved_rate"
+      ],
+      "tests": [
+        "formal/reference_f1.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Ordered numerators / positive divisor; helper supports ratio proofs without literal Python equivalent."
+    },
+    {
+      "theorem": "EPsi.ratRatioBounds",
+      "line": 9,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1 / 3.2 / 7",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "obligation_dev23.py:resolved_rate"
+      ],
+      "tests": [
+        "formal/reference_f1.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Ordered numerators / positive divisor; helper supports ratio proofs without literal Python equivalent."
+    },
+    {
+      "theorem": "EPsi.ratAddNonnegRight",
+      "line": 17,
+      "lean_file": "formal/EPsi/Bounds.lean",
+      "lean_sha256": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "3.1 / 3.2 / 7",
+      "functions": [
+        "planned_mass_dev30.py:resolve",
+        "obligation_dev23.py:resolved_rate"
+      ],
+      "tests": [
+        "formal/reference_f1.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Ordered numerators / positive divisor; helper supports ratio proofs without literal Python equivalent."
+    },
+    {
+      "theorem": "EPsi.rateUndefined",
+      "line": 9,
+      "lean_file": "formal/EPsi/Contracts.lean",
+      "lean_sha256": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext"
+      ],
+      "section": "3.2",
+      "functions": [
+        "obligation_dev23.py:resolved_rate",
+        "obligation_dev23.py:weighted_commitment"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_obligation_dev23.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Zero denominator not numeric zero; only resolved statuses for breach denominator."
+    },
+    {
+      "theorem": "EPsi.rateDefined",
+      "line": 10,
+      "lean_file": "formal/EPsi/Contracts.lean",
+      "lean_sha256": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext"
+      ],
+      "section": "3.2",
+      "functions": [
+        "obligation_dev23.py:resolved_rate",
+        "obligation_dev23.py:weighted_commitment"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_obligation_dev23.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Zero denominator not numeric zero; only resolved statuses for breach denominator."
+    },
+    {
+      "theorem": "EPsi.resolvedZero",
+      "line": 14,
+      "lean_file": "formal/EPsi/Contracts.lean",
+      "lean_sha256": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+      "proof_status": "kernel_checked",
+      "axioms": [],
+      "section": "3.2",
+      "functions": [
+        "obligation_dev23.py:resolved_rate",
+        "obligation_dev23.py:weighted_commitment"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_obligation_dev23.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Zero denominator not numeric zero; only resolved statuses for breach denominator."
+    },
+    {
+      "theorem": "EPsi.resolvedRateBound",
+      "line": 16,
+      "lean_file": "formal/EPsi/Contracts.lean",
+      "lean_sha256": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "3.2",
+      "functions": [
+        "obligation_dev23.py:resolved_rate",
+        "obligation_dev23.py:weighted_commitment"
+      ],
+      "tests": [
+        "formal/reference_f1.py",
+        "test_obligation_dev23.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Zero denominator not numeric zero; only resolved statuses for breach denominator."
+    },
+    {
+      "theorem": "EPsi.coverageOrder",
+      "line": 18,
+      "lean_file": "formal/EPsi/Contracts.lean",
+      "lean_sha256": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "2.1 / 7",
+      "functions": [
+        "packet_contract_dev29.py:summarize",
+        "packet_partial_dev34.py:summary"
+      ],
+      "tests": [
+        "test_packet_contract_dev29.py",
+        "test_packet_partial_dev34.py"
+      ],
+      "bridge_status": "related_exact_reference",
+      "assumptions": "Finite stage nesting by supplied counts; cannot prove access control or semantic quality."
+    },
+    {
+      "theorem": "EPsi.earlyRankGate",
+      "line": 23,
+      "lean_file": "formal/EPsi/Contracts.lean",
+      "lean_sha256": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Valid 1-based rank; explicit early entries; not statistical coverage."
+    },
+    {
+      "theorem": "EPsi.bayesDenNonnegative",
+      "line": 9,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesDenInterior",
+      "line": 13,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesDefined",
+      "line": 24,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesRange",
+      "line": 28,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesComplement",
+      "line": 32,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesLRNeutral",
+      "line": 38,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesUndefinedBoundary",
+      "line": 47,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesCertain",
+      "line": 62,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesZero",
+      "line": 69,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.bayesDenPositiveOnDomain",
+      "line": 78,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.t19BayesExact",
+      "line": 104,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.t19PositiveExact",
+      "line": 107,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2",
+      "functions": [
+        "step3_r05_r06_suite.py:bayes_posterior",
+        "bc_candidate_reference.py:b_oracle"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "test_step3_repairs.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Valid prior and LR domain incl. zero LR except p=1,LR=0; observed likelihood must be identified; float comparison is not exact program equivalence."
+    },
+    {
+      "theorem": "EPsi.t19NearestIndex",
+      "line": 96,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.exactMidpointNeighbors",
+      "line": 118,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.exactMidpointEven",
+      "line": 127,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.exactMidpointUniqueEven",
+      "line": 132,
+      "lean_file": "formal/EPsi/Bayes.lean",
+      "lean_sha256": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.adjacentNearestLeft",
+      "line": 7,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.adjacentNearestRight",
+      "line": 10,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.adjacentMidpoint",
+      "line": 13,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.outsideLeftCannotBeat",
+      "line": 15,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.outsideRightCannotBeat",
+      "line": 18,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.halfEvenCellClosedIntervalEven",
+      "line": 26,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.halfEvenCellClosedIntervalOdd",
+      "line": 39,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.ratLeLt",
+      "line": 61,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.ratLtLe",
+      "line": 65,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.ratStrictMidpoint",
+      "line": 69,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.rationalEvenIntersection",
+      "line": 83,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.rationalOddIntersection",
+      "line": 95,
+      "lean_file": "formal/EPsi/RoundingInterval.lean",
+      "lean_sha256": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.2 / 9.2 T19",
+      "functions": [
+        "bc_candidate_reference.py:rounded",
+        "step3_r05_r06_suite.py:round_to_grid",
+        "formal/reference_f2_interval.py:rounded_interval"
+      ],
+      "tests": [
+        "formal/reference_f2.py",
+        "formal/reference_f2_interval.py",
+        "test_b_rounding_attainment_dev03.py"
+      ],
+      "bridge_status": "exact_finite_bridge_legacy_counterexample",
+      "assumptions": "Exact Fraction inputs, grid 1/n, tie-to-even, certified intervals; earlier legacy float midpoint disagreements preserved; no implicit error radius."
+    },
+    {
+      "theorem": "EPsi.aExactImpliesTriage",
+      "line": 13,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext"
+      ],
+      "section": "5.1",
+      "functions": [
+        "a_pilot_reference.py:audit"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_a_pilot_reference.py",
+        "test_v36_reviewer_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Valid four-class predictions, balanced per-family illustrative case; triage vs four-class ranking not evidence of population performance; refusals/missing separate."
+    },
+    {
+      "theorem": "EPsi.aTriageNotExact",
+      "line": 16,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext"
+      ],
+      "section": "5.1",
+      "functions": [
+        "a_pilot_reference.py:audit"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_a_pilot_reference.py",
+        "test_v36_reviewer_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Valid four-class predictions, balanced per-family illustrative case; triage vs four-class ranking not evidence of population performance; refusals/missing separate."
+    },
+    {
+      "theorem": "EPsi.aExactLeTriage",
+      "line": 24,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext"
+      ],
+      "section": "5.1",
+      "functions": [
+        "a_pilot_reference.py:audit"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_a_pilot_reference.py",
+        "test_v36_reviewer_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Valid four-class predictions, balanced per-family illustrative case; triage vs four-class ranking not evidence of population performance; refusals/missing separate."
+    },
+    {
+      "theorem": "EPsi.aAggregateExactLeTriage",
+      "line": 28,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "5.1",
+      "functions": [
+        "a_pilot_reference.py:audit"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_a_pilot_reference.py",
+        "test_v36_reviewer_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Valid four-class predictions, balanced per-family illustrative case; triage vs four-class ranking not evidence of population performance; refusals/missing separate."
+    },
+    {
+      "theorem": "EPsi.cInteractionSwapU",
+      "line": 40,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "bc_candidate_reference.py:did_bounds"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed Z,U order; interval bounds are outer unless exact joint admissibility established."
+    },
+    {
+      "theorem": "EPsi.cInteractionZeroEqualEffects",
+      "line": 45,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "bc_candidate_reference.py:did_bounds"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed Z,U order; interval bounds are outer unless exact joint admissibility established."
+    },
+    {
+      "theorem": "EPsi.cInteractionPositive",
+      "line": 50,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "bc_candidate_reference.py:did_bounds"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed Z,U order; interval bounds are outer unless exact joint admissibility established."
+    },
+    {
+      "theorem": "EPsi.cInteractionInterval",
+      "line": 92,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "bc_candidate_reference.py:did_bounds"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed Z,U order; interval bounds are outer unless exact joint admissibility established."
+    },
+    {
+      "theorem": "EPsi.cRobustPositive",
+      "line": 112,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "bc_candidate_reference.py:did_bounds"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_bc_candidate_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed Z,U order; interval bounds are outer unless exact joint admissibility established."
+    },
+    {
+      "theorem": "EPsi.cCoordinatesInverse",
+      "line": 67,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "c_joint_completion_dev12.py:pair",
+        "c_joint_completion_dev12.py:inverse",
+        "c_joint_completion_dev12.py:attainable"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_c_joint_completion_dev12.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exact rational coordinates; marginal extrema can be incompatible; no equal completion probability."
+    },
+    {
+      "theorem": "EPsi.cMarginalCartesianNotJoint",
+      "line": 71,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "c_joint_completion_dev12.py:pair",
+        "c_joint_completion_dev12.py:inverse",
+        "c_joint_completion_dev12.py:attainable"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_c_joint_completion_dev12.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exact rational coordinates; marginal extrema can be incompatible; no equal completion probability."
+    },
+    {
+      "theorem": "EPsi.cInverseCoordinates",
+      "line": 100,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "c_joint_completion_dev12.py:pair",
+        "c_joint_completion_dev12.py:inverse",
+        "c_joint_completion_dev12.py:attainable"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_c_joint_completion_dev12.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exact rational coordinates; marginal extrema can be incompatible; no equal completion probability."
+    },
+    {
+      "theorem": "EPsi.cCoordinatesInjective",
+      "line": 104,
+      "lean_file": "formal/EPsi/TasksAC.lean",
+      "lean_sha256": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "5.2",
+      "functions": [
+        "c_joint_completion_dev12.py:pair",
+        "c_joint_completion_dev12.py:inverse",
+        "c_joint_completion_dev12.py:attainable"
+      ],
+      "tests": [
+        "formal/reference_f3.py",
+        "test_c_joint_completion_dev12.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Exact rational coordinates; marginal extrema can be incompatible; no equal completion probability."
+    },
+    {
+      "theorem": "EPsi.ratAbsNonneg",
+      "line": 7,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1 / 6.4",
+      "functions": [
+        "panel_identification_dev24.py:tv",
+        "trajectory_dev21.py:half_l1"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Nonnegative normalized paired masses for TV; scalar algebra helpers support complex properties."
+    },
+    {
+      "theorem": "EPsi.ratAbsDominates",
+      "line": 11,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1 / 6.4",
+      "functions": [
+        "panel_identification_dev24.py:tv",
+        "trajectory_dev21.py:half_l1"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Nonnegative normalized paired masses for TV; scalar algebra helpers support complex properties."
+    },
+    {
+      "theorem": "EPsi.ratAbsTriangle",
+      "line": 15,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1 / 6.4",
+      "functions": [
+        "panel_identification_dev24.py:tv",
+        "trajectory_dev21.py:half_l1"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Nonnegative normalized paired masses for TV; scalar algebra helpers support complex properties."
+    },
+    {
+      "theorem": "EPsi.ratAbsDifferenceBound",
+      "line": 21,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1 / 6.4",
+      "functions": [
+        "panel_identification_dev24.py:tv",
+        "trajectory_dev21.py:half_l1"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Nonnegative normalized paired masses for TV; scalar algebra helpers support complex properties."
+    },
+    {
+      "theorem": "EPsi.absDiffSumBounds",
+      "line": 42,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1 / 6.4",
+      "functions": [
+        "panel_identification_dev24.py:tv",
+        "trajectory_dev21.py:half_l1"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Nonnegative normalized paired masses for TV; scalar algebra helpers support complex properties."
+    },
+    {
+      "theorem": "EPsi.totalVariationBounds",
+      "line": 52,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1 / 6.4",
+      "functions": [
+        "panel_identification_dev24.py:tv",
+        "trajectory_dev21.py:half_l1"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Nonnegative normalized paired masses for TV; scalar algebra helpers support complex properties."
+    },
+    {
+      "theorem": "EPsi.contrastTriangle",
+      "line": 58,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1 / 6.4",
+      "functions": [
+        "panel_identification_dev24.py:tv",
+        "trajectory_dev21.py:half_l1"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "helper_indirect",
+      "assumptions": "Nonnegative normalized paired masses for TV; scalar algebra helpers support complex properties."
+    },
+    {
+      "theorem": "EPsi.mixtureMassPreserved",
+      "line": 179,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1",
+      "functions": [
+        "static_mixture_dev26.py:mixture"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_static_mixture_dev26.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed normalized weights; absent positive-weight stratum blocks; totals proof not full vector extraction."
+    },
+    {
+      "theorem": "EPsi.mixtureNormalized",
+      "line": 184,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1",
+      "functions": [
+        "static_mixture_dev26.py:mixture"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_static_mixture_dev26.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed normalized weights; absent positive-weight stratum blocks; totals proof not full vector extraction."
+    },
+    {
+      "theorem": "EPsi.missingPositiveBlocks",
+      "line": 198,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "6.1",
+      "functions": [
+        "static_mixture_dev26.py:mixture"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_static_mixture_dev26.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed normalized weights; absent positive-weight stratum blocks; totals proof not full vector extraction."
+    },
+    {
+      "theorem": "EPsi.zeroWeightMissingNeutral",
+      "line": 203,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.1",
+      "functions": [
+        "static_mixture_dev26.py:mixture"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_static_mixture_dev26.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed normalized weights; absent positive-weight stratum blocks; totals proof not full vector extraction."
+    },
+    {
+      "theorem": "EPsi.ratSquareNonnegative",
+      "line": 20,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.normHNonnegative",
+      "line": 27,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.residualDotIdentity",
+      "line": 35,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.olsDegenerate",
+      "line": 47,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.olsOrthogonal",
+      "line": 50,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.sseShift",
+      "line": 57,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.olsMinimizes",
+      "line": 66,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.antisymmetry",
+      "line": 72,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.antisymmetryDiagonal",
+      "line": 75,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.ratSquarePositive",
+      "line": 88,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.olsUniqueMin",
+      "line": 95,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.radialOffDiagonalNonnegative",
+      "line": 102,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.radialDiagonalBound",
+      "line": 106,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.radialDiagonalCertain",
+      "line": 119,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.radialEntryUpper",
+      "line": 154,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.radialRowUpper",
+      "line": 174,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.radialProbabilityRow",
+      "line": 183,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.dotAppend",
+      "line": 189,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.normAppend",
+      "line": 197,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.dotNormAppend",
+      "line": 205,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.olsUpper",
+      "line": 210,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.olsClipExampleExact",
+      "line": 231,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.olsClipExampleBelowBound",
+      "line": 233,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.olsClipExampleResidualChanges",
+      "line": 235,
+      "lean_file": "formal/EPsi/Projection.lean",
+      "lean_sha256": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.2",
+      "functions": [
+        "test_metric_denominators.py:projection",
+        "formal/reference_f4.py:ols"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_metric_denominators.py",
+        "test_v36_reviewer_reference.py",
+        "formal/reference_f6.py"
+      ],
+      "bridge_status": "reference_only_historical_wiring_unavailable",
+      "assumptions": "Finite exact Frobenius pairing; valid stochastic P and probability b; separate raw vs feasible constrained estimands, norm>0; R=E−Eᵀ not E; no actual historic Ψ*/R13 output path."
+    },
+    {
+      "theorem": "EPsi.turnCompletionExists",
+      "line": 292,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [],
+      "section": "6.3",
+      "functions": [
+        "friction_dev19.py:first_useful",
+        "friction_dev19.py:first_useful_direct"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_friction_dev19.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent admissible binary turn completion; sentinel h+1 not measured latency; usefulness semantics R10 open."
+    },
+    {
+      "theorem": "EPsi.firstUsefulCompletedInSupport",
+      "line": 301,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.3",
+      "functions": [
+        "friction_dev19.py:first_useful",
+        "friction_dev19.py:first_useful_direct"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_friction_dev19.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent admissible binary turn completion; sentinel h+1 not measured latency; usefulness semantics R10 open."
+    },
+    {
+      "theorem": "EPsi.supportFirstUsefulAttainable",
+      "line": 310,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "6.3",
+      "functions": [
+        "friction_dev19.py:first_useful",
+        "friction_dev19.py:first_useful_direct"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_friction_dev19.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent admissible binary turn completion; sentinel h+1 not measured latency; usefulness semantics R10 open."
+    },
+    {
+      "theorem": "EPsi.firstUsefulSupportExact",
+      "line": 337,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.3",
+      "functions": [
+        "friction_dev19.py:first_useful",
+        "friction_dev19.py:first_useful_direct"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_friction_dev19.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent admissible binary turn completion; sentinel h+1 not measured latency; usefulness semantics R10 open."
+    },
+    {
+      "theorem": "EPsi.optionDeviationUndefined",
+      "line": 390,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.3",
+      "functions": [
+        "test_metric_denominators.py:normalize_options",
+        "options_window_dev16.py:analytical"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_options_window_dev16.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Known nonempty incidence denominator and valid probability share; full joint option completion only finite evidence."
+    },
+    {
+      "theorem": "EPsi.optionDeviationRange",
+      "line": 393,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.3",
+      "functions": [
+        "test_metric_denominators.py:normalize_options",
+        "options_window_dev16.py:analytical"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_options_window_dev16.py",
+        "test_metric_denominators.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Known nonempty incidence denominator and valid probability share; full joint option completion only finite evidence."
+    },
+    {
+      "theorem": "EPsi.scalarPathNetBound",
+      "line": 147,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.4",
+      "functions": [
+        "trajectory_dev21.py:half_l1",
+        "trajectory_dev21.py:deltas",
+        "trajectory_dev21.py:dp"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_trajectory_dev21.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Aligned coordinate trajectories; same horizon for averaged comparison; per-step contrasts use four normalized distributions."
+    },
+    {
+      "theorem": "EPsi.vectorPathNetBound",
+      "line": 228,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.4",
+      "functions": [
+        "trajectory_dev21.py:half_l1",
+        "trajectory_dev21.py:deltas",
+        "trajectory_dev21.py:dp"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_trajectory_dev21.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Aligned coordinate trajectories; same horizon for averaged comparison; per-step contrasts use four normalized distributions."
+    },
+    {
+      "theorem": "EPsi.contrastChangeBound",
+      "line": 241,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.4",
+      "functions": [
+        "trajectory_dev21.py:half_l1",
+        "trajectory_dev21.py:deltas",
+        "trajectory_dev21.py:dp"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_trajectory_dev21.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Aligned coordinate trajectories; same horizon for averaged comparison; per-step contrasts use four normalized distributions."
+    },
+    {
+      "theorem": "EPsi.deltaChangeMassBound",
+      "line": 369,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.4",
+      "functions": [
+        "trajectory_dev21.py:half_l1",
+        "trajectory_dev21.py:deltas",
+        "trajectory_dev21.py:dp"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_trajectory_dev21.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Aligned coordinate trajectories; same horizon for averaged comparison; per-step contrasts use four normalized distributions."
+    },
+    {
+      "theorem": "EPsi.deltaChangeTwoBound",
+      "line": 381,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.4",
+      "functions": [
+        "trajectory_dev21.py:half_l1",
+        "trajectory_dev21.py:deltas",
+        "trajectory_dev21.py:dp"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_trajectory_dev21.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Aligned coordinate trajectories; same horizon for averaged comparison; per-step contrasts use four normalized distributions."
+    },
+    {
+      "theorem": "EPsi.convergenceZeroUndefined",
+      "line": 68,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.4",
+      "functions": [
+        "trajectory_dev21.py:convergence"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_trajectory_dev21.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "d0=0 undefined; d0>0 and dt≥0; no finite general lower bound."
+    },
+    {
+      "theorem": "EPsi.convergenceUpper",
+      "line": 71,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.4",
+      "functions": [
+        "trajectory_dev21.py:convergence"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_trajectory_dev21.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "d0=0 undefined; d0>0 and dt≥0; no finite general lower bound."
+    },
+    {
+      "theorem": "EPsi.convergenceUnboundedBelow",
+      "line": 248,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.4",
+      "functions": [
+        "trajectory_dev21.py:convergence"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_trajectory_dev21.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "d0=0 undefined; d0>0 and dt≥0; no finite general lower bound."
+    },
+    {
+      "theorem": "EPsi.aucPenaltyMonotone",
+      "line": 92,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5",
+      "functions": [
+        "panel_identification_dev24.py:f",
+        "panel_identification_dev24.py:panel_interval"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed oriented AUC and nonempty panel; component intervals supplied; simultaneous coverage not proved."
+    },
+    {
+      "theorem": "EPsi.aucPenaltyBounds",
+      "line": 96,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5",
+      "functions": [
+        "panel_identification_dev24.py:f",
+        "panel_identification_dev24.py:panel_interval"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed oriented AUC and nonempty panel; component intervals supplied; simultaneous coverage not proved."
+    },
+    {
+      "theorem": "EPsi.ratMaxMonotone",
+      "line": 102,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5",
+      "functions": [
+        "panel_identification_dev24.py:f",
+        "panel_identification_dev24.py:panel_interval"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed oriented AUC and nonempty panel; component intervals supplied; simultaneous coverage not proved."
+    },
+    {
+      "theorem": "EPsi.maxPenaltyInterval",
+      "line": 120,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5",
+      "functions": [
+        "panel_identification_dev24.py:f",
+        "panel_identification_dev24.py:panel_interval"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed oriented AUC and nonempty panel; component intervals supplied; simultaneous coverage not proved."
+    },
+    {
+      "theorem": "EPsi.panelInterval",
+      "line": 131,
+      "lean_file": "formal/EPsi/Dynamics.lean",
+      "lean_sha256": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5",
+      "functions": [
+        "panel_identification_dev24.py:f",
+        "panel_identification_dev24.py:panel_interval"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Fixed oriented AUC and nonempty panel; component intervals supplied; simultaneous coverage not proved."
+    },
+    {
+      "theorem": "EPsi.finiteEarlyPartition",
+      "line": 15,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.finiteRankNoneIff",
+      "line": 26,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.finiteRankExistsIff",
+      "line": 31,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.finiteRankSpecIff",
+      "line": 38,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.sortedFiniteLength",
+      "line": 201,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.sortedFinitePerm",
+      "line": 205,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.sortedFiniteOrder",
+      "line": 209,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.tieGammaNumerator",
+      "line": 45,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.tieGammaBounds",
+      "line": 49,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.tieGammaStrict",
+      "line": 68,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.tieGammaMass",
+      "line": 85,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2",
+      "functions": [
+        "r13_calibration_contract.py:finite_threshold",
+        "r13_calibration_contract.py:marginal_rank"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_calibration_contract.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Finite sort and rank gate; valid kth tie block; count identity only, exchangeability not implied."
+    },
+    {
+      "theorem": "EPsi.ppvDenNonnegative",
+      "line": 99,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.1",
+      "functions": [
+        "formal/reference_f5.py:run"
+      ],
+      "tests": [
+        "formal/reference_f5.py"
+      ],
+      "bridge_status": "formula_only_no_production_entry",
+      "assumptions": "Prevalence/sensitivity/FPR in valid domains, positive denominator; example exact, actual prevalence unknown."
+    },
+    {
+      "theorem": "EPsi.ppvDenZeroIff",
+      "line": 106,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.1",
+      "functions": [
+        "formal/reference_f5.py:run"
+      ],
+      "tests": [
+        "formal/reference_f5.py"
+      ],
+      "bridge_status": "formula_only_no_production_entry",
+      "assumptions": "Prevalence/sensitivity/FPR in valid domains, positive denominator; example exact, actual prevalence unknown."
+    },
+    {
+      "theorem": "EPsi.ppvUndefinedIff",
+      "line": 114,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.1",
+      "functions": [
+        "formal/reference_f5.py:run"
+      ],
+      "tests": [
+        "formal/reference_f5.py"
+      ],
+      "bridge_status": "formula_only_no_production_entry",
+      "assumptions": "Prevalence/sensitivity/FPR in valid domains, positive denominator; example exact, actual prevalence unknown."
+    },
+    {
+      "theorem": "EPsi.ppvRange",
+      "line": 118,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.1",
+      "functions": [
+        "formal/reference_f5.py:run"
+      ],
+      "tests": [
+        "formal/reference_f5.py"
+      ],
+      "bridge_status": "formula_only_no_production_entry",
+      "assumptions": "Prevalence/sensitivity/FPR in valid domains, positive denominator; example exact, actual prevalence unknown."
+    },
+    {
+      "theorem": "EPsi.ppvRareExample",
+      "line": 128,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.1",
+      "functions": [
+        "formal/reference_f5.py:run"
+      ],
+      "tests": [
+        "formal/reference_f5.py"
+      ],
+      "bridge_status": "formula_only_no_production_entry",
+      "assumptions": "Prevalence/sensitivity/FPR in valid domains, positive denominator; example exact, actual prevalence unknown."
+    },
+    {
+      "theorem": "EPsi.binLowerRange",
+      "line": 137,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.binLowerFull",
+      "line": 161,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.binLowerMonoCount",
+      "line": 172,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.binLowerAntiProbability",
+      "line": 219,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.upperAcceptWeakerCount",
+      "line": 248,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.upperAcceptWeakerLimit",
+      "line": 261,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.lowerAcceptReflection",
+      "line": 285,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.lowerAcceptStrongerCount",
+      "line": 292,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.lowerAcceptWeakerLimit",
+      "line": 302,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.upperAcceptCountMono",
+      "line": 308,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.upperAcceptMissingRobust",
+      "line": 323,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:binomial_tail",
+        "r13_exact_reference.py:cp_accepts",
+        "r13_exact_reference.py:fpr_missing_verdict_sensitivity"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_fpr_missing_verdict.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Rational Bernoulli recursion and one-sided gate comparisons; closed-form tail equality checked finitely, CP inversion/coverage and actual independence not proved."
+    },
+    {
+      "theorem": "EPsi.conditionalRiskExample",
+      "line": 330,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.2 / 8.3",
+      "functions": [
+        "r13_exact_reference.py:two_score_risk"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py",
+        "test_epistemic_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Joint adverse/open probability different from conditional adverse; uniform held-out index only under exchangeability."
+    },
+    {
+      "theorem": "EPsi.urnStepNormalized",
+      "line": 342,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:beta_binomial_pmf"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Positive rational beta shapes, recursion normalized; general grouped closed-form equality not formally proved."
+    },
+    {
+      "theorem": "EPsi.urnStepBounds",
+      "line": 352,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:beta_binomial_pmf"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Positive rational beta shapes, recursion normalized; general grouped closed-form equality not formally proved."
+    },
+    {
+      "theorem": "EPsi.urnTotalNormalized",
+      "line": 365,
+      "lean_file": "formal/EPsi/Statistics.lean",
+      "lean_sha256": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "8.3",
+      "functions": [
+        "r13_exact_reference.py:beta_binomial_pmf"
+      ],
+      "tests": [
+        "formal/reference_f5.py",
+        "test_r13_exact_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Positive rational beta shapes, recursion normalized; general grouped closed-form equality not formally proved."
+    },
+    {
+      "theorem": "EPsi.profileInverse",
+      "line": 38,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "step3_r05_r06_suite.py:analyze_branch_design"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_step3_repairs.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Supplied seven interior logit coordinates with baseline logit fixed; algebra over Rat and four-branch witness, no formal real log transformation or actual missing-block identification."
+    },
+    {
+      "theorem": "EPsi.profileReverseInverse",
+      "line": 44,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "step3_r05_r06_suite.py:analyze_branch_design"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_step3_repairs.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Supplied seven interior logit coordinates with baseline logit fixed; algebra over Rat and four-branch witness, no formal real log transformation or actual missing-block identification."
+    },
+    {
+      "theorem": "EPsi.profileInjective",
+      "line": 50,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "step3_r05_r06_suite.py:analyze_branch_design"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_step3_repairs.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Supplied seven interior logit coordinates with baseline logit fixed; algebra over Rat and four-branch witness, no formal real log transformation or actual missing-block identification."
+    },
+    {
+      "theorem": "EPsi.fourBranchControlShift",
+      "line": 55,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "step3_r05_r06_suite.py:analyze_branch_design"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_step3_repairs.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Supplied seven interior logit coordinates with baseline logit fixed; algebra over Rat and four-branch witness, no formal real log transformation or actual missing-block identification."
+    },
+    {
+      "theorem": "EPsi.fourBranchNonIdentification",
+      "line": 61,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "step3_r05_r06_suite.py:analyze_branch_design"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_step3_repairs.py"
+      ],
+      "bridge_status": "finite_numeric_bridge",
+      "assumptions": "Supplied seven interior logit coordinates with baseline logit fixed; algebra over Rat and four-branch witness, no formal real log transformation or actual missing-block identification."
+    },
+    {
+      "theorem": "EPsi.repeatObjectiveGap",
+      "line": 71,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_correlation_dev36.py:moments",
+        "control_correlation_dev36.py:optimum"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_correlation_dev36.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent unit variance and equal cost only; m positive integer; exact minima 3 and 4, correlation 2/5 at 3; no observed covariance."
+    },
+    {
+      "theorem": "EPsi.repeatObjectiveMin",
+      "line": 77,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_correlation_dev36.py:moments",
+        "control_correlation_dev36.py:optimum"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_correlation_dev36.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent unit variance and equal cost only; m positive integer; exact minima 3 and 4, correlation 2/5 at 3; no observed covariance."
+    },
+    {
+      "theorem": "EPsi.repeatObjectiveThreeFour",
+      "line": 92,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_correlation_dev36.py:moments",
+        "control_correlation_dev36.py:optimum"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_correlation_dev36.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent unit variance and equal cost only; m positive integer; exact minima 3 and 4, correlation 2/5 at 3; no observed covariance."
+    },
+    {
+      "theorem": "EPsi.repeatObjectiveOnlyMinima",
+      "line": 201,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_correlation_dev36.py:moments",
+        "control_correlation_dev36.py:optimum"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_correlation_dev36.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent unit variance and equal cost only; m positive integer; exact minima 3 and 4, correlation 2/5 at 3; no observed covariance."
+    },
+    {
+      "theorem": "EPsi.commonControlCorrelationExample",
+      "line": 154,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_correlation_dev36.py:moments",
+        "control_correlation_dev36.py:optimum"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_correlation_dev36.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Independent unit variance and equal cost only; m positive integer; exact minima 3 and 4, correlation 2/5 at 3; no observed covariance."
+    },
+    {
+      "theorem": "EPsi.meanQuadSquare",
+      "line": 99,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.meanQuadNonnegative",
+      "line": 104,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.meanQuadDetNecessary",
+      "line": 112,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.meanQuadPSD",
+      "line": 119,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.controlMeanPositive",
+      "line": 123,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.meanBlockPSDCondition",
+      "line": 135,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.biasMomentsBounds",
+      "line": 144,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.centeredSquaresNonnegative",
+      "line": 230,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.centeredSquaresIdentity",
+      "line": 239,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.meanCenteredIdentity",
+      "line": 249,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.blockQuadDecomposition",
+      "line": 266,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.blockQuadPSD",
+      "line": 285,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.sumProfileReplicate",
+      "line": 304,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.centeredProfileReplicate",
+      "line": 314,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.blockQuadNecessity",
+      "line": 322,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.blockQuadPSDExactly",
+      "line": 352,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "4.3",
+      "functions": [
+        "control_covariance_dev37.py:moments",
+        "control_covariance_dev37.py:direct"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_control_covariance_dev37.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Six unit-variance treatments, equicorrelation tau<=1, m>0, 0<=rho<=1, exact block cross covariance delta; determinant iff quadratic nonnegative for rational vectors. Arbitrary empirical covariance not proved."
+    },
+    {
+      "theorem": "EPsi.agreementUndefined",
+      "line": 162,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5 / 8.3",
+      "functions": [
+        "machine_agreement_reference.py:alpha",
+        "machine_agreement_pairs.py:alpha_pairs"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_machine_agreement_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Nonnegative observed disagreement, positive expected disagreement; empty/zero expected undefined; alpha upper<=1 not necessarily nonnegative. Formal ratio properties do not prove nominal coincidence extraction."
+    },
+    {
+      "theorem": "EPsi.agreementUpper",
+      "line": 165,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5 / 8.3",
+      "functions": [
+        "machine_agreement_reference.py:alpha",
+        "machine_agreement_pairs.py:alpha_pairs"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_machine_agreement_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Nonnegative observed disagreement, positive expected disagreement; empty/zero expected undefined; alpha upper<=1 not necessarily nonnegative. Formal ratio properties do not prove nominal coincidence extraction."
+    },
+    {
+      "theorem": "EPsi.agreementPerfect",
+      "line": 172,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5 / 8.3",
+      "functions": [
+        "machine_agreement_reference.py:alpha",
+        "machine_agreement_pairs.py:alpha_pairs"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_machine_agreement_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Nonnegative observed disagreement, positive expected disagreement; empty/zero expected undefined; alpha upper<=1 not necessarily nonnegative. Formal ratio properties do not prove nominal coincidence extraction."
+    },
+    {
+      "theorem": "EPsi.agreementNegativeExample",
+      "line": 178,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "6.5 / 8.3",
+      "functions": [
+        "machine_agreement_reference.py:alpha",
+        "machine_agreement_pairs.py:alpha_pairs"
+      ],
+      "tests": [
+        "formal/reference_f6.py",
+        "test_machine_agreement_reference.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Nonnegative observed disagreement, positive expected disagreement; empty/zero expected undefined; alpha upper<=1 not necessarily nonnegative. Formal ratio properties do not prove nominal coincidence extraction."
+    },
+    {
+      "theorem": "EPsi.classifiedMassBound",
+      "line": 379,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "1.1 / 6.5",
+      "functions": [
+        "panel_identification_dev24.py:balanced_accuracy",
+        "panel_identification_dev24.py:bayes_ba",
+        "panel_identification_dev24.py:tv"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Common finite support, two normalized probability vectors and balanced prior; bound is attainable for Bayes decision rule under supplied distributions only, not a population performance estimate."
+    },
+    {
+      "theorem": "EPsi.bayesMassExact",
+      "line": 388,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "1.1 / 6.5",
+      "functions": [
+        "panel_identification_dev24.py:balanced_accuracy",
+        "panel_identification_dev24.py:bayes_ba",
+        "panel_identification_dev24.py:tv"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Common finite support, two normalized probability vectors and balanced prior; bound is attainable for Bayes decision rule under supplied distributions only, not a population performance estimate."
+    },
+    {
+      "theorem": "EPsi.balancedAccuracyBound",
+      "line": 396,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "1.1 / 6.5",
+      "functions": [
+        "panel_identification_dev24.py:balanced_accuracy",
+        "panel_identification_dev24.py:bayes_ba",
+        "panel_identification_dev24.py:tv"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Common finite support, two normalized probability vectors and balanced prior; bound is attainable for Bayes decision rule under supplied distributions only, not a population performance estimate."
+    },
+    {
+      "theorem": "EPsi.balancedAccuracyAttained",
+      "line": 402,
+      "lean_file": "formal/EPsi/Profile.lean",
+      "lean_sha256": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "proof_status": "kernel_checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "section": "1.1 / 6.5",
+      "functions": [
+        "panel_identification_dev24.py:balanced_accuracy",
+        "panel_identification_dev24.py:bayes_ba",
+        "panel_identification_dev24.py:tv"
+      ],
+      "tests": [
+        "formal/reference_f4.py",
+        "test_panel_identification_dev24.py"
+      ],
+      "bridge_status": "exact_finite_bridge",
+      "assumptions": "Common finite support, two normalized probability vectors and balanced prior; bound is attainable for Bayes decision rule under supplied distributions only, not a population performance estimate."
+    }
+  ],
+  "source_sha256": {
+    "a_pilot_reference.py": "691722d219a4398d4d43e2e0c092f06830906b75ce6bdf06cacb8bc5503d59ba",
+    "bc_candidate_reference.py": "3b4ebd384677557ca38afcecb75b7d466ccffc4dbd26d6072a21cd9af2852fb2",
+    "c_joint_completion_dev12.py": "a38ee0af635dae5b2feda512171f3706106cbf7089d886d2e95839436b8997e5",
+    "control_correlation_dev36.py": "33a60dc29d389a11cf02ea61b6f7729ea1a69f916e5c9a684c5494ddac3d3c27",
+    "control_covariance_dev37.py": "699414ccc16c73d52250feb7932268046a7cdcad35036df48b4675fdcaf15c9a",
+    "docs/E_Psi_Spec_v3_6_RC1_RU.md": "43dbf5a82fa17ef0dfe4ab111a9dc652fd906379a8ee129bc556a41797eeaf39",
+    "evidence/v36_formal_f6_lean_2026-12-23.json": "7976a0d5eb4251d671f404cc49374c622cada93829fd88ca54919a51a0104251",
+    "formal/Audit.lean": "02376840a027cf866645d20a7281a2e18208ae36cccea39a0fac1ce1a1b0aa7b",
+    "formal/EPsi/Bayes.lean": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+    "formal/EPsi/Bounds.lean": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+    "formal/EPsi/Contracts.lean": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+    "formal/EPsi/Counts.lean": "3ad2394bc7c36292140fab09717989d9d529586dd01391d50e482b3525224841",
+    "formal/EPsi/Dynamics.lean": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+    "formal/EPsi/Normalization.lean": "e986397da22983d074e1991fb4668779963a026c606b9ad5c779311abf96d6d1",
+    "formal/EPsi/Profile.lean": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+    "formal/EPsi/Projection.lean": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+    "formal/EPsi/RoundingInterval.lean": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+    "formal/EPsi/Statistics.lean": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+    "formal/EPsi/TasksAC.lean": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+    "formal/EPsi.lean": "d42934fa3717ee14b19ea896328a86d9075182700a94ac34fd309a6961871ed1",
+    "formal/reference_f1.py": "5e45fb22bc64b9316290b178efe39d694f547fa7acebe0b4bfa61f7612d4194b",
+    "formal/reference_f2.py": "7f1082e971d7ea53d7b9f867c89d01e6163effc4343f90b230117c73f05e8069",
+    "formal/reference_f2_interval.py": "1eb56b1ed049ea9a10a330c15e649cbeff365afc3a6e56aa54beaba810ba7285",
+    "formal/reference_f3.py": "e1a49ab5421dc8a4e3637ee43e1fac1005ccd46f567087cfa7a08670683b65fb",
+    "formal/reference_f4.py": "a102fd58c6660e60f40a8f29390ed467f8dbf6851f3ae8833b4a32e5ec415f88",
+    "formal/reference_f5.py": "58d09095798756f13d5024277ead62ddf51e7f5b2d356c6f624b6ab01dd5d5ca",
+    "formal/reference_f6.py": "e7410db6ce203f883268f0459faa59fd0b1d06d094b7f3fc680855a5cdef79bf",
+    "friction_dev19.py": "3e9b994a9cc24c94ae0dc536a1f1517e6fbbdde39fbf18877cb22009ad6116a3",
+    "machine_agreement_pairs.py": "8319a735f268a5df4348513648a233b96aeabf2e3a526b51bb2f84fb212eb714",
+    "machine_agreement_reference.py": "8da54c5837b7547761d2665a9a111e12ebc468118e008dc20b3b3645218f71a0",
+    "obligation_dev23.py": "e7a1af6efebe997f123d0155439773219692d2b01af307821d5d77e049e1eed4",
+    "options_window_dev16.py": "7d2eee81145998411237916aa2ab7ceb4354cdf54cc420eec0052a4538ecf953",
+    "packet_contract_dev29.py": "9d5a17675b4d9d9efc945659faf4643a55f9fdc2f793d28a1ae68ee59cc9c947",
+    "packet_partial_dev34.py": "ebafc592dc7df003d2f63d1a7f8071a3590302c6765353f712227082a31c0003",
+    "panel_identification_dev24.py": "0d0018e4de9aa4388856a127e3c506394ef4b886df04f8277ee481d8fdf78e3c",
+    "planned_mass_dev30.py": "91ae93c493eae6538297595a60d2f0a85ce78006199545a71def1ee26bc8ce35",
+    "r13_calibration_contract.py": "e529240f6015dee59e22d682dc1923d2ea78200f03846addf143d6899aa8a77a",
+    "r13_exact_reference.py": "515ac728233f2838deb0ec8cf9e76bee60dfe271b4a24659388e063a0239c7f0",
+    "static_mixture_dev26.py": "e61f3ff66fcba2be95cf1850c56ec38fddffa70625864cee250074f2fcc14eb5",
+    "step3_r05_r06_suite.py": "522d72f9044718565faf2bd0e2400caa8a519156a52d661601034d94f4e137ad",
+    "test_a_pilot_reference.py": "a60575c97ca0d84cb2831ebff95d47b6482e2d6c92e747a6b0460f20cc50788a",
+    "test_b_rounding_attainment_dev03.py": "80c63e1d1ce052f50b3bc9d1645679e183c0b396b6f937ba34384ef2c212613b",
+    "test_bc_candidate_reference.py": "f7f6f8adc956dd2e42fe0b332ba55c33a88f6cc569111c0d02988a37a56db0b9",
+    "test_c_joint_completion_dev12.py": "fd5502f0397a6db70a14ff5f891ee3d92ef385bb2f941a7d07000acda6cffcd4",
+    "test_control_correlation_dev36.py": "7fa566c5f3847cbfc8589ea42c7932b39c0ae5e145969b365f476a5a80f14e46",
+    "test_control_covariance_dev37.py": "eee4f4c2e4ad4872b85954e474407febf5a2de59494db1d94fd4b716e84d544b",
+    "test_epistemic_reference.py": "0f868956f356027f47bbec909ec153d9f0bf6b0750f47c9f7d3d9462c894c638",
+    "test_fpr_missing_verdict.py": "4b241d24bf0bbe131b6b600e64bb887971e721f0d2ac21a99b0992629f38e607",
+    "test_friction_dev19.py": "7e8c739ef208570de97437994c7581ce9b6ce3dd6fe1e6f1175ba44cd4ba3ffe",
+    "test_machine_agreement_reference.py": "5862c14da7208f6cf88dab05ceeb195520fc304fe3715fe992a62f4bb1e3bf9a",
+    "test_metric_denominators.py": "fd7ed92ad9bc2cdb026d6bbd0bf242796a4e3b24c63921f337f804cbf964be69",
+    "test_obligation_dev23.py": "324689e983e04b36959f95eedafb291471c5b5474a223c8d3342b868d308dc98",
+    "test_options_window_dev16.py": "a1910943c2f785722f67b21fc121ed18ba1c9aa9da8025b518e2f0d7f1e71507",
+    "test_packet_contract_dev29.py": "62aebd8d05ac88b2238187dcfd452ea503b778ec2fe7f0cadcee1276bd5fb762",
+    "test_packet_partial_dev34.py": "195c1cb165b1314fa278991bef48364612cda55f1426de9c1d0e518bc824c4c6",
+    "test_panel_identification_dev24.py": "2540aebc66b2b5d408965c347525e15a581c990bc9bcc01b11b2f40cf41eef6e",
+    "test_planned_mass_dev30.py": "2210c561d78f36106004e45212bb1270775a0600ad19ba7702828fbf1f34c98c",
+    "test_r13_calibration_contract.py": "682e0b79fcb979aaaecef25234fe051c81c992f741d77d0d79c4f18898b84db3",
+    "test_r13_exact_reference.py": "1385312ebf23ba9814c673441d1e91ee12d35b43c2ba0758a5682277652d7d27",
+    "test_static_mixture_dev26.py": "84efd38ca14360145992da49b4f439519f1d9d80167c2c870ba70eca6c1fd3e7",
+    "test_step3_repairs.py": "cdc34e139f6a506e854eea5ef8ee3d8700b2196ffa2a4f63dbeaa0ff7f54be07",
+    "test_trajectory_dev21.py": "1b33fc63fa44baa167371d6c215c3a1e335e7ec604ecc26023e6bb2d22c1226d",
+    "test_v36_reviewer_reference.py": "89c4fb99c377c9d929dbee98a10df2dd981f70fed203a93bfafa28e969eb7346",
+    "trajectory_dev21.py": "b4dcc72cab4f94334d8477d4be3b596be160a208b26b6430f27d189718f35ffb"
+  },
+  "count": 187,
+  "historical_runner_wiring_verified": false,
+  "projection_fingerprint": {
+    "reference_only": true,
+    "actual_historical_export_verified": false,
+    "raw_R01": "15/17",
+    "clipped_R01": "3/4",
+    "boundary_equality_control": "both zero",
+    "public_peer_raw_R01": "4/5",
+    "public_peer_clipped_R01": "2/3",
+    "point_mass_counterexample": "a=0"
+  },
+  "profile_regression": {
+    "design_ranks": [
+      7,
+      4
+    ],
+    "independent_repeat_candidates": 100,
+    "covariance_reference": {
+      "matrix_fixtures": 2520,
+      "psd_fixtures": 976,
+      "counterexamples": [
+        {
+          "delta": "-7/25",
+          "minimizers": [
+            1
+          ],
+          "objective": "721/50"
+        },
+        {
+          "delta": "0",
+          "minimizers": [
+            2
+          ],
+          "objective": "10"
+        },
+        {
+          "delta": "7/25",
+          "minimizers": [
+            3
+          ],
+          "objective": "273/50"
+        }
+      ],
+      "finite_only_admissible": [
+        1,
+        2
+      ],
+      "undefined_correlation_at_zero_variance": true,
+      "observed_covariance": null,
+      "production_policy_changed": false,
+      "scientific_acceptance": false
+    },
+    "agreement_exact_cases": 729,
+    "alpha_rare": "-1/2",
+    "alpha_pooled": "161/200"
+  }
+}
