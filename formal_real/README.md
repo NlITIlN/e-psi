@@ -17,3 +17,15 @@ The first two must exit 0. The third is a **deliberately false negative control*
 Axiom checks for all five named theorems use only standard Lean logical axioms `propext`, `Classical.choice`, and `Quot.sound`. No admitted proof or additional axioms. See the [F8/Dev82 ledger](../docs/v36_dev82_real_log_lean.md) and [raw certificate](../evidence/v36_dev82_real_log_lean.json).
 
 The real bounds are a mathematical result for all inputs in the theorem domains (including all natural truncation orders). They are not code extraction, a proof of Python implementation equivalence, or a claim of model/empirical validity.
+
+
+## F9 / Dev83 implementation-model extension
+
+The new EPsiIntervalBridge proves the exact recurrence, rational-to-real embedding, full bit-length normalization and interval comparison algebra. It is included in the joined package build; the old EPsiRealCheck source and pinned dependencies are unchanged. Additionally run:
+
+`	ext
+ lake env lean EPsiIntervalBridge.lean
+ lake env lean F9Witness.lean
+ lake env lean RejectInterval.lean
+``n
+The first two should exit 0; the third should exit 1 with goal False, not a missing dependency. Four independent finite Python correspondence tests: python -m unittest -v test_formal_f9_bridge_dev83 from repository root. See docs/v36_dev83_formal_f9_bridge.md and evidence/v36_dev83_formal_f9_bridge.json. Exact mathematical model and finite source correspondence, not formal Python interpreter verification.

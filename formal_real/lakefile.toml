@@ -1,8 +1,10 @@
 name = "EPsiRealCheck"
 version = "0.1.0"
-defaultTargets = ["EPsiRealCheck"]
+defaultTargets = ["EPsiRealCheck", "EPsiIntervalBridge"]
 [[lean_lib]]
 name = "EPsiRealCheck"
+[[lean_lib]]
+name = "EPsiIntervalBridge"
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
