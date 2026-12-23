@@ -1,0 +1,370 @@
+{
+  "alpha": "1/20",
+  "calibration_access": false,
+  "cases": {
+    "classwise_all_correct": {
+      "all_classes_worst_lower_ge_target": true,
+      "calibration_access": false,
+      "descriptive_macro_BA_range": [
+        "1",
+        "1"
+      ],
+      "descriptive_micro_accuracy_range": [
+        "1",
+        "1"
+      ],
+      "favorable_ba_lower_bracket": [
+        "502/625",
+        "8033/10000"
+      ],
+      "holdout_access": false,
+      "model_training": false,
+      "nominal_population_model_verified": false,
+      "per_class": [
+        {
+          "alpha": "1/80",
+          "class_id": "c0",
+          "correct": 20,
+          "favorable": [
+            "502/625",
+            "8033/10000"
+          ],
+          "n": 20,
+          "unknown": 0,
+          "worst": [
+            "502/625",
+            "8033/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c1",
+          "correct": 20,
+          "favorable": [
+            "502/625",
+            "8033/10000"
+          ],
+          "n": 20,
+          "unknown": 0,
+          "worst": [
+            "502/625",
+            "8033/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c2",
+          "correct": 20,
+          "favorable": [
+            "502/625",
+            "8033/10000"
+          ],
+          "n": 20,
+          "unknown": 0,
+          "worst": [
+            "502/625",
+            "8033/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c3",
+          "correct": 20,
+          "favorable": [
+            "502/625",
+            "8033/10000"
+          ],
+          "n": 20,
+          "unknown": 0,
+          "worst": [
+            "502/625",
+            "8033/10000"
+          ]
+        }
+      ],
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "simultaneous_confidence_at_least": "19/20",
+      "status": "conditional_robust_pass",
+      "worst_ba_lower_bracket": [
+        "502/625",
+        "8033/10000"
+      ]
+    },
+    "imbalanced_micro_not_macro": {
+      "all_classes_worst_lower_ge_target": false,
+      "calibration_access": false,
+      "descriptive_macro_BA_range": [
+        "1/4",
+        "1/4"
+      ],
+      "descriptive_micro_accuracy_range": [
+        "9/10",
+        "9/10"
+      ],
+      "favorable_ba_lower_bracket": [
+        "2381/10000",
+        "381/1600"
+      ],
+      "holdout_access": false,
+      "model_training": false,
+      "nominal_population_model_verified": false,
+      "per_class": [
+        {
+          "alpha": "1/80",
+          "class_id": "c0",
+          "correct": 90,
+          "favorable": [
+            "2381/2500",
+            "381/400"
+          ],
+          "n": 90,
+          "unknown": 0,
+          "worst": [
+            "2381/2500",
+            "381/400"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c1",
+          "correct": 0,
+          "favorable": [
+            "0",
+            "0"
+          ],
+          "n": 3,
+          "unknown": 0,
+          "worst": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c2",
+          "correct": 0,
+          "favorable": [
+            "0",
+            "0"
+          ],
+          "n": 3,
+          "unknown": 0,
+          "worst": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c3",
+          "correct": 0,
+          "favorable": [
+            "0",
+            "0"
+          ],
+          "n": 4,
+          "unknown": 0,
+          "worst": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "simultaneous_confidence_at_least": "19/20",
+      "status": "selected_bound_not_met",
+      "worst_ba_lower_bracket": [
+        "2381/10000",
+        "381/1600"
+      ]
+    },
+    "one_class_below_floor_macro_can_pass": {
+      "all_classes_worst_lower_ge_target": false,
+      "calibration_access": false,
+      "descriptive_macro_BA_range": [
+        "15/16",
+        "15/16"
+      ],
+      "descriptive_micro_accuracy_range": [
+        "15/16",
+        "15/16"
+      ],
+      "favorable_ba_lower_bracket": [
+        "32541/40000",
+        "6509/8000"
+      ],
+      "holdout_access": false,
+      "model_training": false,
+      "nominal_population_model_verified": false,
+      "per_class": [
+        {
+          "alpha": "1/80",
+          "class_id": "c0",
+          "correct": 40,
+          "favorable": [
+            "4481/5000",
+            "8963/10000"
+          ],
+          "n": 40,
+          "unknown": 0,
+          "worst": [
+            "4481/5000",
+            "8963/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c1",
+          "correct": 40,
+          "favorable": [
+            "4481/5000",
+            "8963/10000"
+          ],
+          "n": 40,
+          "unknown": 0,
+          "worst": [
+            "4481/5000",
+            "8963/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c2",
+          "correct": 40,
+          "favorable": [
+            "4481/5000",
+            "8963/10000"
+          ],
+          "n": 40,
+          "unknown": 0,
+          "worst": [
+            "4481/5000",
+            "8963/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c3",
+          "correct": 30,
+          "favorable": [
+            "1131/2000",
+            "707/1250"
+          ],
+          "n": 40,
+          "unknown": 0,
+          "worst": [
+            "1131/2000",
+            "707/1250"
+          ]
+        }
+      ],
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "simultaneous_confidence_at_least": "19/20",
+      "status": "conditional_robust_pass",
+      "worst_ba_lower_bracket": [
+        "32541/40000",
+        "6509/8000"
+      ]
+    },
+    "unknown_completion": {
+      "all_classes_worst_lower_ge_target": false,
+      "calibration_access": false,
+      "descriptive_macro_BA_range": [
+        "143/160",
+        "15/16"
+      ],
+      "descriptive_micro_accuracy_range": [
+        "143/160",
+        "15/16"
+      ],
+      "favorable_ba_lower_bracket": [
+        "32541/40000",
+        "6509/8000"
+      ],
+      "holdout_access": false,
+      "model_training": false,
+      "nominal_population_model_verified": false,
+      "per_class": [
+        {
+          "alpha": "1/80",
+          "class_id": "c0",
+          "correct": 40,
+          "favorable": [
+            "4481/5000",
+            "8963/10000"
+          ],
+          "n": 40,
+          "unknown": 0,
+          "worst": [
+            "4481/5000",
+            "8963/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c1",
+          "correct": 40,
+          "favorable": [
+            "4481/5000",
+            "8963/10000"
+          ],
+          "n": 40,
+          "unknown": 0,
+          "worst": [
+            "4481/5000",
+            "8963/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c2",
+          "correct": 40,
+          "favorable": [
+            "4481/5000",
+            "8963/10000"
+          ],
+          "n": 40,
+          "unknown": 0,
+          "worst": [
+            "4481/5000",
+            "8963/10000"
+          ]
+        },
+        {
+          "alpha": "1/80",
+          "class_id": "c3",
+          "correct": 23,
+          "favorable": [
+            "1131/2000",
+            "707/1250"
+          ],
+          "n": 40,
+          "unknown": 7,
+          "worst": [
+            "31/80",
+            "969/2500"
+          ]
+        }
+      ],
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "simultaneous_confidence_at_least": "19/20",
+      "status": "unresolved_verdicts",
+      "worst_ba_lower_bracket": [
+        "30761/40000",
+        "6153/8000"
+      ]
+    }
+  },
+  "grid": 10000,
+  "holdout_access": false,
+  "model_training": false,
+  "schema": "v36_dev111_macro_ba_reference_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "scope": "synthetic known-class roster only; equal macro class weights; Bonferroni allocation frozen; not binary triage or a new approved criterion",
+  "target": "4/5"
+}
