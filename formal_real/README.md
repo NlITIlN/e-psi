@@ -53,3 +53,15 @@ lake env lean RejectScale.lean
 ```
 
 The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f11_scale_dev86. See docs/v36_dev86_formal_f11_scale.md and evidence/v36_dev86_formal_f11_scale.json.
+
+## F12 / Dev87 attainable range
+
+EPsiRangeBridge proves the exact continuous signed weighted logit image of finite valid independent-coordinate rounding cells, including zero weights, open and closed endpoints. Run:
+
+```text
+lake env lean EPsiRangeBridge.lean
+lake env lean F12Witness.lean
+lake env lean RejectRange.lean
+```
+
+The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f12_range_dev87. See docs/v36_dev87_formal_f12_range.md and evidence/v36_dev87_formal_f12_range.json.

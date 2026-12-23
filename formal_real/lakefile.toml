@@ -1,6 +1,6 @@
 name = "EPsiRealCheck"
 version = "0.1.0"
-defaultTargets = ["EPsiRealCheck", "EPsiIntervalBridge", "EPsiContrastBridge", "EPsiScaleBridge"]
+defaultTargets = ["EPsiRealCheck", "EPsiIntervalBridge", "EPsiContrastBridge", "EPsiScaleBridge", "EPsiRangeBridge"]
 [[lean_lib]]
 name = "EPsiRealCheck"
 [[lean_lib]]
@@ -9,6 +9,8 @@ name = "EPsiIntervalBridge"
 name = "EPsiContrastBridge"
 [[lean_lib]]
 name = "EPsiScaleBridge"
+[[lean_lib]]
+name = "EPsiRangeBridge"
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
