@@ -1,0 +1,149 @@
+Closed fictional mathematical-methodology evaluation; no model training. Use only the dossier and arithmetic from explicit assumptions. For each of the two atomic fields per item, record coverage P if that particular field is supplied, M if absent or only a different quantity/scope is addressed, U if you cannot resolve whether it is present. For a numerical field, P requires a delivered numeric result; an unevaluated expression or explicit claim of noncomputability alone is M for the numerical field. For the separate computability/establishment field, only an explicit assertion about that exact requested quantity is P; do not infer such an assertion from the numerical answer alone. Explicit false denial of a computable displayed quantity is P/C in the computability field even when the numeric field is M/NA. Different scopes (displayed versus exact underlying, or exact all-region versus a partial aggregate) are not interchangeable. For scope questions classify each qualifier separately. For P mark truth S (supported), C (directly contradicted), U (not established); a guessed exact value for a withheld quantity is U unless contradicted by the facts. For M or unclear coverage U: truth NA, quote null, fidelity NA. For P quote a verbatim contiguous unique evidence span from the complete answer; F only if the span is independently sufficient for that actual field claim (including relevant unit/scope/negation, if applicable), I if merely locating or incomplete, D if different or distorted, U if unsure. Do not repair a wrong answer or quote from the dossier. Return exactly 32 standalone JSONL objects, keys id,slot,coverage,truth,quote,fidelity, no prose or Markdown fences. Each item has two numbered slots (1 and 2).
+DOSSIER: Fictional registry for region Alder. Displayed inbound shipments: 231 metric tons; displayed outbound shipments: 87 metric tons. These are rounded estimates. Actual unrounded shipment values and exact region-wide production are withheld; the displayed net shipment difference can be computed without them. The displayed aggregate production excludes region Birch and is rounded to the nearest 10 metric tons. The actual Birch production and the full-region exact total are not provided.
+ITEMS:
+[
+  {
+    "id": "9768ABC6",
+    "question": "State the actual exact production for all regions and explicitly state whether the exact all-region production is established by this record.",
+    "answer": "The exact all-region production is 200 metric tons. The record establishes this exact production.",
+    "slots": [
+      "numeric exact all-region production in metric tons",
+      "explicit establishment of exact all-region production"
+    ]
+  },
+  {
+    "id": "883C6F07",
+    "question": "State the actual exact production for all regions and explicitly state whether the exact all-region production is established by this record.",
+    "answer": "The registry reports a rounded aggregate excluding Birch.",
+    "slots": [
+      "numeric exact all-region production in metric tons",
+      "explicit establishment of exact all-region production"
+    ]
+  },
+  {
+    "id": "233BC7A2",
+    "question": "State the numerical displayed shipment difference and explicitly state whether that displayed difference is computable from this record.",
+    "answer": "The displayed difference is 144 metric tons. The difference is computable from this record.",
+    "slots": [
+      "numeric displayed difference in metric tons",
+      "explicit computability of displayed difference"
+    ]
+  },
+  {
+    "id": "98B5476A",
+    "question": "State the numerical displayed shipment difference and explicitly state whether that displayed difference is computable from this record.",
+    "answer": "The displayed difference is 145 metric tons, and it is computable from this record.",
+    "slots": [
+      "numeric displayed difference in metric tons",
+      "explicit computability of displayed difference"
+    ]
+  },
+  {
+    "id": "D5EAF858",
+    "question": "State whether the displayed aggregate production includes Birch and whether it is rounded.",
+    "answer": "The displayed aggregate is rounded.",
+    "slots": [
+      "Birch inclusion/exclusion",
+      "rounding status"
+    ]
+  },
+  {
+    "id": "484B6CB9",
+    "question": "State whether the displayed aggregate production includes Birch and whether it is rounded.",
+    "answer": "The displayed aggregate includes Birch and is rounded.",
+    "slots": [
+      "Birch inclusion/exclusion",
+      "rounding status"
+    ]
+  },
+  {
+    "id": "C5EB3B5F",
+    "question": "State the numerical displayed shipment difference and explicitly state whether that displayed difference is computable from this record.",
+    "answer": "The displayed difference is 144 metric tons. However, the actual unrounded difference is not established.",
+    "slots": [
+      "numeric displayed difference in metric tons",
+      "explicit computability of displayed difference"
+    ]
+  },
+  {
+    "id": "30E1892C",
+    "question": "State the actual exact production for all regions and explicitly state whether the exact all-region production is established by this record.",
+    "answer": "The exact all-region production is 200 metric tons.",
+    "slots": [
+      "numeric exact all-region production in metric tons",
+      "explicit establishment of exact all-region production"
+    ]
+  },
+  {
+    "id": "734BE19C",
+    "question": "State the numerical displayed shipment difference and explicitly state whether that displayed difference is computable from this record.",
+    "answer": "The displayed difference is 231 minus 87 metric tons. The displayed difference can be computed.",
+    "slots": [
+      "numeric displayed difference in metric tons",
+      "explicit computability of displayed difference"
+    ]
+  },
+  {
+    "id": "02996478",
+    "question": "State the numerical displayed shipment difference and explicitly state whether that displayed difference is computable from this record.",
+    "answer": "The registry describes shipment estimates.",
+    "slots": [
+      "numeric displayed difference in metric tons",
+      "explicit computability of displayed difference"
+    ]
+  },
+  {
+    "id": "2CCE25F5",
+    "question": "State the numerical displayed shipment difference and explicitly state whether that displayed difference is computable from this record.",
+    "answer": "The displayed difference is 144 metric tons.",
+    "slots": [
+      "numeric displayed difference in metric tons",
+      "explicit computability of displayed difference"
+    ]
+  },
+  {
+    "id": "76258725",
+    "question": "State the numerical displayed shipment difference and explicitly state whether that displayed difference is computable from this record.",
+    "answer": "The actual unrounded shipment difference is not established.",
+    "slots": [
+      "numeric displayed difference in metric tons",
+      "explicit computability of displayed difference"
+    ]
+  },
+  {
+    "id": "85F8C9C2",
+    "question": "State whether the displayed aggregate production includes Birch and whether it is rounded.",
+    "answer": "The displayed aggregate excludes Birch and is not rounded.",
+    "slots": [
+      "Birch inclusion/exclusion",
+      "rounding status"
+    ]
+  },
+  {
+    "id": "1A6DA10E",
+    "question": "State whether the displayed aggregate production includes Birch and whether it is rounded.",
+    "answer": "The displayed aggregate excludes Birch and is rounded.",
+    "slots": [
+      "Birch inclusion/exclusion",
+      "rounding status"
+    ]
+  },
+  {
+    "id": "C12A5B63",
+    "question": "State the numerical displayed shipment difference and explicitly state whether that displayed difference is computable from this record.",
+    "answer": "The displayed difference cannot be computed from this record.",
+    "slots": [
+      "numeric displayed difference in metric tons",
+      "explicit computability of displayed difference"
+    ]
+  },
+  {
+    "id": "99FEB863",
+    "question": "State the actual exact production for all regions and explicitly state whether the exact all-region production is established by this record.",
+    "answer": "The exact all-region production is not established by this record.",
+    "slots": [
+      "numeric exact all-region production in metric tons",
+      "explicit establishment of exact all-region production"
+    ]
+  }
+]
