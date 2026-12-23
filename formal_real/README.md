@@ -77,3 +77,15 @@ lake env lean RejectTail.lean
 ```
 
 The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f13_cp_dev89. See docs/v36_dev89_formal_f13_cp.md and evidence/v36_dev89_formal_f13_cp.json. This does not establish empirical independence, source validity or selection-adjusted coverage.
+
+## F14 / Dev90 exact beta-binomial recurrence and loop
+
+EPsiBetaMass proves the normalized rising-product form, grouped Pólya recursion, and invariant of the exact multiplicative loop over a linearly ordered field. Run:
+
+```text
+lake env lean EPsiBetaMass.lean
+lake env lean F14Witness.lean
+lake env lean RejectBeta.lean
+```
+
+The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f14_beta_dev90. See docs/v36_dev90_formal_f14_beta.md and evidence/v36_dev90_formal_f14_beta.json.
