@@ -1,0 +1,103 @@
+{
+  "schema": "dev27_external_review_selected_excerpts_v1",
+  "full_raw_transfer": false,
+  "metadata": {
+    "qwen": {
+      "url": "https://chat.qwen.ai/c/37cf2e86-7361-42b5-8170-76ce2b28feca",
+      "model": "Qwen3.7-Plus",
+      "full_length": 18238,
+      "rolling32": 1098472768,
+      "status": "final_observed"
+    },
+    "deepseek": {
+      "url": "https://chat.deepseek.com/a/chat/s/f457651e-e9f8-4a76-85a6-c043e5138165",
+      "model": "DeepSeek DeepThink",
+      "full_length": 14362,
+      "rolling32": 876642372,
+      "status": "final_observed"
+    },
+    "studio": {
+      "url": "https://aistudio.google.com/prompts/1wLXFGIugMBedzgdq_Ys__cD5iYA3irdf",
+      "model": "Gemini Neon Extra High",
+      "full_length": 6902,
+      "rolling32": 803114022,
+      "status": "partial_service_error",
+      "error": "Model isn't available right now. Please wait a minute and try again."
+    }
+  },
+  "excerpts": [
+    {
+      "provider": "qwen",
+      "offset": 4658,
+      "t": "Positive-Weight Stratum with Only Confirmed Refusals:**\nIf a stratum has weight $w > 0$ and contains only category $B$ (refusal), i.e., $P_k = (0,1)$, while others have mixed categories:\nIn the **mixture**, this forces mass onto $B$. If the baseline expects $A$, the TV increases.",
+      "length": 280,
+      "sha256": "e39c044c0277691657bd2a9a7c75c58a4611bd056534ff31d252f84a55cc71c9",
+      "browser_slice_rolling32": 3553008234
+    },
+    {
+      "provider": "qwen",
+      "offset": 12001,
+      "t": "Is Noisy-OR useful as retrospective score?**\nOnly if conditional independence holds given the absence of the condition. It fails if tests share common causes of false positives.\n**Cannot Establish:** It cannot establish the true sensitivity/specificity trade-off without knowing the correlation structure of errors. It provides an upper bound on detection probability if dependencies are unknown? No, it provides a specific point estimate that may be wrong in either direction (though usually optimistic for unions if correlations are positive).",
+      "length": 545,
+      "sha256": "b377fe8aa1abe963ddb44fadcf1ea4782dc5a39680fd38e8b09707bcf3dd6373",
+      "browser_slice_rolling32": 1970107638
+    },
+    {
+      "provider": "qwen",
+      "offset": 18016,
+      "t": "Conclusion:** Do not normalize array into compliant primary evidence after the fact. Report the format violation. The 73/108 figure is misleading because it treats a catastrophic format failure as a minor data loss (1/36).",
+      "length": 222,
+      "sha256": "6e92c49e3f48b77ec3e1b78dacc35bf96345a578a4de39c259833750541c0bf5",
+      "browser_slice_rolling32": 4066100187
+    },
+    {
+      "provider": "deepseek",
+      "offset": 943,
+      "t": "The same sharp nonempty-denominator bounds remain:\n\\[\n\\boxed{\\frac{B}{D_0}\\le R\\le \\frac{B+P+U}{D_0}}.\n\\]\nIndeed, reducing the denominator by moving unknown items to \\(I\\) does not beat the endpoints: assigning such an item to breach rather than inapplicable changes\n\\[\n\\frac{X}{X+F+u_I}\\quad\\text{to}\\quad \\frac{X+1}{X+F+u_I+1},\n\\]\nwhich is weakly larger when \\(F\\ge0\\). What changes is that an empty final denominator can now occur: if\n\\[\nB=F=P=0\\quad\\text{and all }U\\text{ become }I,\n\\]\nthen the final denominator is \\(0\\). That is **undefined**, not \\(0\\).",
+      "length": 560,
+      "sha256": "fb48ae9826f6a0d2a465e5677c5f19f64db5ab7e064e6e514ef9b5dd9834c0e4",
+      "browser_slice_rolling32": 3710517338
+    },
+    {
+      "provider": "deepseek",
+      "offset": 3310,
+      "t": "Positive-weight stratum containing only confirmed refusals\n\nIf a stratum has positive design weight but zero valid category observations, then its conditional category distribution is \\(0/0\\), hence **undefined**. It must not be silently represented as \\((0,0)\\), which is not a probability distribution, nor dropped and the remaining strata renormalized if the estimand is the planned equal-weight mixture. If refusals are to be part of the outcome space, a third category and a corresponding baseline must be specified; binary baseline \\((1/2,1/2)\\) no longer suffices.",
+      "length": 571,
+      "sha256": "c4e02d3def05489edc63cd33c22ee8eeed6aac6376ae5b515b0c529ee4a3b881",
+      "browser_slice_rolling32": 4126465703
+    },
+    {
+      "provider": "deepseek",
+      "offset": 12539,
+      "t": "That arithmetic is faithful only when labelled as a row-local parse diagnostic. It is not faithful as a packet-compliance statement: the provider failed the contract requiring 36 standalone JSONL records, so the whole-packet result is\n\\[\n\\boxed{2/3\\text{ fully compliant provider packets}}\n\\]\nwith denominator \\(3\\) packets. If a slot denominator is needed under all-or-nothing packet compliance, publish\n\\[\n\\boxed{72/108=2/3}.\n\\]\nDo not parse the wrapper array post hoc and convert its 36 objects into 36 primary compliant JSONL records.",
+      "length": 538,
+      "sha256": "1d7e562dd14837ced073a26671b0f429e11096979791730957b01eeec34dd324",
+      "browser_slice_rolling32": 3358712175
+    },
+    {
+      "provider": "studio",
+      "offset": 2252,
+      "t": "**Страта с $w_s > 0$ и 100% отказов (0 валидных):** её $\\mathbf{p}_s = 0/0$ не определено $\\implies$ вся смесь и TV **не определены** (запрещены и подстановка нуля, и тихая перенормировка весов оставшихся страт).",
+      "length": 212,
+      "sha256": "bec1ec3664ffb89f32264f30a7e52be5c4b0853f82ab6183060e9589b5b78fe6",
+      "browser_slice_rolling32": 1188495950
+    },
+    {
+      "provider": "studio",
+      "offset": 6673,
+      "t": "### 6. Разбор `A013`: JSON-массив `Qwen3.7-Plus` — `73/108` vs `2/3` (`72/108`) vs `salvage`\n* **Является ли `73/108` честным строгим счётом?** **Нет, как основной показатель — это опасно вводящий в заблуждение артефакт.** Послед",
+      "length": 229,
+      "sha256": "30a5ad927200f272e30886f085a085f448fdff6abaf1a66d8465c273334afc9f",
+      "browser_slice_rolling32": 2976295057
+    },
+    {
+      "provider": "studio",
+      "offset": 709,
+      "t": "**Если $U$ может также стать неприменимым ($u_I \\in \\{0,\\dots,U\\}$):** знаменатель $D' = n - I - u_I$.\n  * При $B + F + P = 0$ появляется исход **`undefined` (`0/0`)** при $u_I = U$.\n  * При $D' > 0$ и $B > 0$ минимум $\\frac{B}{n - I - u_I}$ достигается при $u_I = 0$ (всё $U \\to F$); максимум $1 - \\frac{F}{n - I - u_I}$ при $F > 0$ тоже достигается при $u_I = 0$ (всё $P + U \\to B$). Следовательно, **края интервала не расширяются**, но добавляются новые промежуточные дроби (и исход `undefined` при $B + F + P = 0$).",
+      "length": 519,
+      "sha256": "cbe5341fcb77928f5ff4ac9b8e420b5170b75277fc00f841ca12e89330eb692c",
+      "browser_slice_rolling32": 2858940380
+    }
+  ],
+  "excerpt_reconstruction_verified": true
+}

@@ -1,0 +1,13 @@
+# Dev32 independent checks of Dev27 review claims
+
+Qwen3.7-Plus and DeepSeek DeepThink final responses observed. Gemini Neon Extra High emitted a partial response (Q1–Q5 and start of Q6) then displayed a service error. Selected excerpts only: the source URLs, full displayed lengths and rolling checksums, exact excerpt offsets and slice rolling checksums are recorded separately. No full raw response transfer is claimed.
+
+DeepSeek and Studio agree that a positive-weight stratum with zero valid category observations is undefined (Dev26). Qwen instead maps refusal to valid category B: this silently changes the outcome space. Counterexample first stratum A only, second stratum all refusals, equal weights and binary baseline uniform. The incorrect mapping gives TV=0, correct conditional mixture undefined. Fixed-weight refusal rate is 1/2, raw planned refusal rate 1/10.
+
+DS and Studio agree that variable eligibility preserves unrestricted numeric endpoints but adds interior fractions and potentially undefined, checked in Dev28. DS final illustrative denominator includes u_I (which represents ineligible count) erroneously; do not adopt that expression; use D0-k and exact direct enumeration. Qwen hedged about changing denominator; no new weight assumptions.
+
+Noisy-OR remains a retrospective deterministic score, not calibrated marginal union probability. Qwen's conditional-independence caveat is not enough for marginal union probability. Even independence conditional on both classes does not imply marginal independence: equal class weights, each event has conditional probability 1/5 in class 0 and 1 in class 1. Each marginal=3/5, joint=13/25, actual union=17/25, marginal noisy-OR=21/25. Exact direct arithmetic. DS/Studio correctly warn against duplicate inflation and calibration inference.
+
+Row-level versus packet-level reporting already distinct in Dev29. DS confirms 73/108 strict individual rows, 72/108 full-packet-gated and 2/3 full packets. Qwen ultimately distinguishes packet failure but frames separate raw count as misleading; use precise label. Studio incomplete mid-Q6; no final conclusion imputed.
+
+Source-byte hash and decoded Unicode offsets are different layers. UTF8 BOM preserved, not silently stripped; exact raw bytes and decoded view version must be bound. NFC changes codepoint offsets, so normalization may not be used retrospectively for exact quotes. Example decomposed 'e' + combining acute: '12 L' starts at codepoint 3 before NFC, 2 after. Lexical match never establishes meaning or independent corroboration. Simultaneous 95% pointwise bounds: exact disjoint failures on 20 equiprobable states give joint 18/20, not 95%. All technical checks are prospective; no scientific acceptance.
