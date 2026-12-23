@@ -1,0 +1,119 @@
+{
+  "alpha": "1/20",
+  "calibration_access": false,
+  "cap": "1/20",
+  "cases": [
+    {
+      "N": 100,
+      "allocations": 7,
+      "n": 39,
+      "pooled_pass": true,
+      "pooled_srs_tail": "104371/2240700",
+      "strata": [
+        [
+          50,
+          38
+        ],
+        [
+          50,
+          1
+        ]
+      ],
+      "stratified_pass": false,
+      "unsafe_K": 6,
+      "upper_total": 47,
+      "worst_K_allocation": [
+        0,
+        6
+      ],
+      "worst_tail": "22/25",
+      "x": 0
+    },
+    {
+      "N": 100,
+      "allocations": 7,
+      "n": 39,
+      "pooled_pass": true,
+      "pooled_srs_tail": "104371/2240700",
+      "strata": [
+        [
+          50,
+          39
+        ],
+        [
+          50,
+          0
+        ]
+      ],
+      "stratified_pass": false,
+      "unsafe_K": 6,
+      "upper_total": 51,
+      "worst_K_allocation": [
+        0,
+        6
+      ],
+      "worst_tail": "1",
+      "x": 0
+    },
+    {
+      "N": 100,
+      "allocations": 7,
+      "n": 39,
+      "pooled_pass": true,
+      "pooled_srs_tail": "104371/2240700",
+      "strata": [
+        [
+          50,
+          20
+        ],
+        [
+          50,
+          19
+        ]
+      ],
+      "stratified_pass": true,
+      "unsafe_K": 6,
+      "upper_total": 5,
+      "worst_K_allocation": [
+        2,
+        4
+      ],
+      "worst_tail": "78213/1612100",
+      "x": 0
+    },
+    {
+      "N": 100,
+      "allocations": 7,
+      "n": 58,
+      "pooled_pass": true,
+      "pooled_srs_tail": "533/11640",
+      "strata": [
+        [
+          50,
+          29
+        ],
+        [
+          50,
+          29
+        ]
+      ],
+      "stratified_pass": true,
+      "unsafe_K": 6,
+      "upper_total": 5,
+      "worst_K_allocation": [
+        3,
+        3
+      ],
+      "worst_tail": "3667/78400",
+      "x": 1
+    }
+  ],
+  "holdout_access": false,
+  "model_training": false,
+  "resource_cap": 10000,
+  "resource_cap_failure_no_inference": true,
+  "schema": "v36_dev107_stratified_frame_reference_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "scope": "hypothetical finite frame, independent uniform fixed quota sampling per stratum; unweighted count statistic; worst allocation exact inversion"
+}
