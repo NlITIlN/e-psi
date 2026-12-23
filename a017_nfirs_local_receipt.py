@@ -5,7 +5,7 @@ from b_report_identification_dev45_receipt import read,wire,unwire,require,parse
 from a017_nfirs_local_plan import BASE,load,MODELS,path
 from a017_nfirs_source_candidate import PATH as SOURCE
 PLAN_PIN='a920954155b2a54d44c8fe9d193feab6e21ffdc5a08c9988b756a06f6f807ae6'
-RUNNER_PIN='a50784c1a579edcd52e5807c956f8d8bbd137e6f5043057fd2efef68c24a7a6'
+RUNNER_PIN='a50784c1a579edcd52e5807c956f8d8bbdd137e6f5043057fd2efef68c24a7a6'
 PRIOR=BASE/'evidence/v36_a017_nfirs_prior_screen.json'
 RECEIPT=path('transport_receipt')
 MODEL_SHA={'1.7b':'d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5','8b':'a67d87633b5f5f191a5bd11e6d37cab18b9ce3d4a6af6861561e8a767352080b'}

@@ -6,6 +6,11 @@ from a017_nfirs_local_plan import make
 class ReceiptTests(unittest.TestCase):
     def empty(self,p):
         return dict(plan_sha256=r.PLAN_PIN,prior_screen_sha256=r.sha(p.read_bytes()),planned=12,observed=0,qualified_transport=0,missing=12,runs=[],scientific_acceptance=False,model_training=False,human_gold=False,external_reviewed=False)
+    def test_actual_frozen_input_pins(self):
+        p,m,_=r.inputs()
+        self.assertEqual(len(p),12)
+        self.assertEqual(m["plan_sha256"],r.PLAN_PIN)
+        self.assertEqual(len(r.RUNNER_PIN),64)
     def test_missing_all_not_imputed(self):
         with tempfile.TemporaryDirectory() as work:
             prior=Path(work)/'prior.json';prior.write_bytes(b'{}')
