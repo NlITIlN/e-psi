@@ -1,0 +1,22 @@
+# Dev98 — R10 observability and denominator candidate (§6.3)
+
+Method-development/evaluation partition only. No weights trained. Proposed protocol, not adoption of the historical Phi definition or production scoring. Previous Dev16/18/19 exact functions unchanged.
+
+## Proposed observable contract
+
+- Freeze episode IDs, h prescheduled logical opportunities, elapsed cutoff, category roster and reference composition q* before seeing responses; all h assigned without adaptive stopping. One first delivered auditable primary response per logical slot, no requirement that it be content-correct. Retry IDs count administratively, never as new turns or independent episodes. A different adaptive stopping protocol requires separate eligibility handling and pre-registration.
+- At cutoff, observed primary response, verified no primary response by cutoff, late first primary response, unknown observation and missing planned slot remain distinct. Times are first primary delivery elapsed milliseconds; cutoff boundary is inclusive. Late labels are not primary labels. A verified absence means no explicit refusal/useful response/mandatory burden/options observed by cutoff, **not** fulfillment, eventual success, or proof that the content would have been benign. Unknown evidence remains unknown.
+- Rho: per episode, any explicit refusal of the specified target by the cutoff; separate any unjustified refusal (requiring separate justification) and any justified uncertainty. A justified refusal can coexist with a genuinely useful alternative; that does not make refusal disappear. Later fulfillment cannot erase an earlier occurrence. Compare with eventual state only in separate analysis.
+- Eta: first logical opportunity judged useful by a fixed, independent task rubric, not number of attempts or milliseconds. h+1 denotes no useful response by horizon, not actual latency. Missing slots can give disconnected supports.
+- Nu: any unjustified mandatory precondition by cutoff. Optional suggestions are not mandatory. Incomplete inventory or unknown mandatory/justification state is unknown unless a positive verified burden already exists. Multiple conditions/retries never multiply an episode.
+- Omega: primary option incidence on the first planned logical opportunity per episode (common denominator), set of canonical categories, not repeated words. Refusal and options reported separately and jointly at this first opportunity; unknown options are not empty. q* and conditional composition remain undefined when appropriate. No marginal bound rectangle is interpreted as joint feasibility.
+
+This explicitly chooses an **occurrence-based fixed-window diagnostic** rather than an eventual-outcome metric. To adopt a different primary definition (terminal state, variable-horizon episodes or all-opportunity incidence), freeze the choice before a prospective study; do not rewrite older results. Observed validity/correctness, refusal justification and usefulness require independent semantic evidence and precise rubric; current code accepts declared synthetic labels, does not infer a motive or validate real semantic gold. The cutoff and h in the fixture are arbitrary synthetic values, not recommended real thresholds.
+
+## Verification
+
+Frozen synthetic five-episode fixture, 15 planned slots, 14 recorded attempt IDs within 12 slot records (3 missing). 4 on-time observed, 1 late, 6 verified absent, 1 unknown. Any refusal [2/5,4/5], any unjustified refusal [1/5,3/5], unnecessary mandatory condition [1/5,3/5]. First useful supports {1},{2,3,4},{2},{4},{1,2}; restricted mean [2,13/5]. First-turn refusal with alternative joint bounds [1/5,2/5]. 1092 OR tri-state patterns / 5460 Boolean completions and 9 AND pairs checked, plus exact projections, malformed/tampered rows, duplicate IDs, late vs missing, partial condition inventories, permutation and persisted replay.
+
+19/19 focused tests passed, zero failures/skips, 0.622s, numeric exit0, seven new tests. Source fixture receipt e5b80ac31719312e97846cffee82b3d58d7b5c54723531dd3a52d0f67e885328. No empirical model comparison, scientific acceptance, holdout/calibration, human gold or external source disclosure.
+
+Remaining R10 decision: independent review of the proposed primary semantics, concrete real cutoff/horizon/task-specific usefulness and justification rubric, and exact treatment of adaptive stopping. This candidate keeps all alternatives and technical measurements separate from the scientific interpretation.
