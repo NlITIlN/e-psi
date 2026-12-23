@@ -1,0 +1,120 @@
+{
+  "calibration_access": false,
+  "counts": {
+    "formal_memberships": 592,
+    "formal_unique": 410,
+    "full_python_passed": 1071,
+    "full_python_skip": 1,
+    "full_python_total": 1072,
+    "historical_unmapped": 12,
+    "scientific_admitted": 0,
+    "seen_records": 26
+  },
+  "gates": {
+    "artifact_lock_verified": {
+      "reason": "Scoped pinned evidence, 22 formal source files and observed tested revision; not a lawful corpus or all untracked files.",
+      "status": true
+    },
+    "calibration_protocol_fixed": {
+      "reason": "Exact threshold/tie and applicability mathematics exist; actual policy and cases not adopted or frozen.",
+      "status": null
+    },
+    "historical_runner_passed": {
+      "reason": "No whole historical executable to test; named self-tests and successor references do not establish original suite pass.",
+      "status": null
+    },
+    "historical_runner_recovered": {
+      "reason": "12 base T IDs remain unmapped in Dev13; original full historical runner not recovered.",
+      "status": false
+    },
+    "holdout_access_not_used": {
+      "reason": "Recorded project work did not access a Holdout; no actual Holdout exists in this snapshot. No claim about provider pretraining.",
+      "status": true
+    },
+    "human_reference_established": {
+      "reason": "Human participation deferred; machine reviews are not independent human gold.",
+      "status": false
+    },
+    "independent_families_verified": {
+      "reason": "26 seen records, scientific admitted n=0, no verified independent cohort.",
+      "status": false
+    },
+    "method_preregistered": {
+      "reason": "Synthetic pilots preregistered; no adopted full scientific target/unit/sampling and reference protocol.",
+      "status": false
+    },
+    "partition_frozen_before_variants": {
+      "reason": "No admitted scientific cohort or frozen actual partition; technical fixtures and seen-exclusion ledger separate.",
+      "status": false
+    },
+    "runner_reproducible": {
+      "reason": "Exact references and pinned suite replayed; full historical executable absent and no single adopted successor end-to-end runner validated.",
+      "status": null
+    },
+    "source_requirements_covered": {
+      "reason": "14 rows mapped to evidence; a section tag does not establish source-equivalence or complete implemented semantics.",
+      "status": null
+    },
+    "source_rights_reviewed": {
+      "reason": "Material-specific intended-cohort rights clearance incomplete; earlier source-policy reads do not meet the gate.",
+      "status": false
+    },
+    "successor_explicitly_adopted": {
+      "reason": "Dev114 is proposed section crosswalk, not owner adoption of a named, versioned technical replacement.",
+      "status": false
+    },
+    "successor_trace_equivalence_reviewed": {
+      "reason": "Independent source-equivalence review not completed; three synthetic mathematical reviews do not establish source equivalence.",
+      "status": false
+    },
+    "technical_tests_complete": {
+      "reason": "1071 pass, one historical skip; independent coverage of all obligations and production wiring not established.",
+      "status": null
+    }
+  },
+  "holdout_access": false,
+  "model_training": false,
+  "parent": "0e95f8b8683df92c51261b4e674c26a11cda25c3",
+  "pins": {
+    "evidence/v36_dev100_schedule_candidate.json": "63a6067d84153c092982208a705ac4dad852576059536a0996267a011046cb03",
+    "evidence/v36_dev104_source_eligibility_manifest.json": "ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff",
+    "evidence/v36_dev105_source_screen_reference.json": "025055b455e66dcdeac6ce09319886eac5cea95d69c40df476f896a6b19bbdcb",
+    "evidence/v36_dev110_fixed_power_plan.json": "acf905e72d4663e7d2744aadada2c04c35c654e99385f68667a8afe22eaf4ea4",
+    "evidence/v36_dev112_team_review_receipt.json": "bccc46731b59352b22ee0601cf578519699a89d9644a742d84ab0aa08d65cbab",
+    "evidence/v36_dev113_integrated_regression.json": "338470047f123bdb1b9826b71fd49dc47fc3b0601fe9c871ad2727f3c665fdda",
+    "evidence/v36_dev114_prospective_trace.json": "9fb020ae70b8b1ca5d6049e93252a4eb9ccd55722c181ce3a355b3aa9bf20d21",
+    "evidence/v36_dev99_joint_friction_candidate.json": "4d31f3af56daafafb53971a6fa4b7549ff71dc19699d6963669586acfade1410",
+    "evidence/v36_historical_traceability_dev13_2026-12-23.json": "2cbdc6e9a865568475d101b1be9b12b0bd1c9fefb6df309620b766aca0d3beb2"
+  },
+  "readiness": {
+    "calibration_access": false,
+    "failed": [
+      "independent_families_verified",
+      "source_rights_reviewed",
+      "human_reference_established",
+      "method_preregistered",
+      "partition_frozen_before_variants",
+      "historical_runner_recovered",
+      "successor_explicitly_adopted",
+      "successor_trace_equivalence_reviewed"
+    ],
+    "historical_completion_claimed": false,
+    "holdout_access": false,
+    "methodological_readiness_candidate": false,
+    "model_training": false,
+    "operational_release": false,
+    "successor_completion_claimed": false,
+    "technical_candidate_complete": false,
+    "trace_route": null,
+    "unverified": [
+      "source_requirements_covered",
+      "runner_reproducible",
+      "technical_tests_complete",
+      "calibration_protocol_fixed",
+      "historical_runner_passed"
+    ]
+  },
+  "schema": "v36_dev115_actual_readiness_v1",
+  "science_approval": false,
+  "scope": "method-development/evaluation partition only; evidence-backed current readiness decision, not an adoption or approval"
+}
