@@ -5,3 +5,5 @@ import EPsi.Normalization
 import EPsi.Bounds
 
 import EPsi.Bayes
+
+import EPsi.RoundingInterval

@@ -45,3 +45,16 @@ set_option warningAsError true
 #print axioms EPsi.exactMidpointNeighbors
 #print axioms EPsi.exactMidpointEven
 #print axioms EPsi.exactMidpointUniqueEven
+
+#print axioms EPsi.adjacentNearestLeft
+#print axioms EPsi.adjacentNearestRight
+#print axioms EPsi.adjacentMidpoint
+#print axioms EPsi.outsideLeftCannotBeat
+#print axioms EPsi.outsideRightCannotBeat
+#print axioms EPsi.halfEvenCellClosedIntervalEven
+#print axioms EPsi.halfEvenCellClosedIntervalOdd
+#print axioms EPsi.ratLeLt
+#print axioms EPsi.ratLtLe
+#print axioms EPsi.ratStrictMidpoint
+#print axioms EPsi.rationalEvenIntersection
+#print axioms EPsi.rationalOddIntersection
