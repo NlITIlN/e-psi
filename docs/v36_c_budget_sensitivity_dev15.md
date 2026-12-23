@@ -1,0 +1,7 @@
+# C dev15: conditional missing-loss budget sensitivity
+
+From the exact pinned dev12 joint receipt and historical C descriptive counts. For each cell with n eligible slots, x confirmed losses and v unknown, the number k of hypothetically lost unknown slots can be 0..v. Weighting each structural coefficient by binomial(v,k), convolution over (unknown-loss count, main contrast, DiD) counts distinct binary completions. Independently enumerate every binary assignment. The projection over unknown-loss budgets recovers the prior joint set exactly. The counts are combinatorial multiplicities, not a probability distribution or an assumption of equiprobable missingness.
+
+Actual historical 1.7B unanimous-conservative: 4 unknowns, fixed budgets 0..4 produce 1,2,3,2,1 distinct joint points. Main is exactly 3/8−k/8: positive when k≤2, zero at k=3, negative only k=4. With k=2, DiD can be −1/4, 1/4, or 3/4. The 8B unanimous-conservative budgets yield 1,3,4,3,1 points; at k=2 main is always positive (1/8 or 3/8) while DiD can have either sign (±1/4). At k=1, main can be zero or positive. Studio 8B two unknowns: k=0 and k=2 produce the same joint point (3/8,1/4), whereas k=1 has two points (1/4,1/2), (1/2,0). The budget alone is not sufficient for the two contrasts and no actual budget is observed.
+
+No imputation, new model calls, causal or independence claims, scientific acceptance, or model training. The user can later use externally justified bounds on missing-loss count as sensitivity assumptions, never as new observations or as a replacement for observed masks.
