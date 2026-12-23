@@ -1,0 +1,19 @@
+# E+Psi real-analysis proofs (separate Lean package)
+
+This package verifies the mathematical log enclosure used in the prospective F7 reference, independently of the dependency-free `../formal` package. It does not replace that package or the Python runner.
+
+Prerequisites: Lean 4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9), Git, matching Mathlib pinned in `lake-manifest.json`. The actual verification on Windows built the required public source modules without downloading precompiled caches; 4,425 dependency jobs, then 4,430 for the joined build. Transitive dependency revisions are pinned and recorded in the evidence. Keep `.lake/` local; don't commit dependency sources or caches.
+
+For a fresh workspace, use the matching Lean/Lake binaries on PATH, set environment variable `MATHLIB_NO_CACHE_ON_UPDATE=1`, materialize the pinned dependencies if missing, and check each checkout against the manifest before building. Run:
+
+```text
+lake --no-cache --fail-fast build
+lake env lean EPsiRealCheck.lean
+lake env lean Reject.lean
+```
+
+The first two must exit 0. The third is a **deliberately false negative control**, expected exit 1 with unsolved goal `False`, and is excluded from the build. Do not treat a missing dependency or unrelated error as a valid negative control. The actual joined build has legacy-module compatibility warnings only; direct proof check is diagnostic-free.
+
+Axiom checks for all five named theorems use only standard Lean logical axioms `propext`, `Classical.choice`, and `Quot.sound`. No admitted proof or additional axioms. See the [F8/Dev82 ledger](../docs/v36_dev82_real_log_lean.md) and [raw certificate](../evidence/v36_dev82_real_log_lean.json).
+
+The real bounds are a mathematical result for all inputs in the theorem domains (including all natural truncation orders). They are not code extraction, a proof of Python implementation equivalence, or a claim of model/empirical validity.
