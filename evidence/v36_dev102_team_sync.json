@@ -1,0 +1,76 @@
+{
+  "schema": "dev102_team_sync_receipt_v1",
+  "scope": "method-development/evaluation only; public factual summary and synthetic calculations; no code or private files transmitted",
+  "approved": "2026-12-24 00:15 MSK user authorized progressive results transfer",
+  "prior_commit": "b50444bb0c24a9d14512917d6465278d35542836",
+  "prompts": {
+    "p1": "Team update 1/2 (method-development/evaluation only; no model training, no external search needed). Following your fictional 4-episode critique, exact enumeration verified these results. Fixed schedule: refusal at any by-T slot [1/2,1], unjustified refusal and mandatory prerequisite [1/4,3/4], slot-1 option given refusal support {1/3,1/2,2/3}; refusal/option joint count tuples (2,1,1),(2,2,1),(3,1,1),(3,2,2). Introduce S=first-primary delivery by T, R=refusal, O=option with R,O<=S. O|S support {1/3,1/2,2/3} coincides here but differs in general. Separately freeze strict sequential waiting for prior primary delivery; not adaptive stopping. Delivery indicators form a prefix. A,B,C,D feasible prefix lengths {1},{0},{2},{2}; B's first after T forces later structural absence by T, D's known second delivery establishes first delivery, not its unknown semantic labels. Sequential O|S={1/3,2/3}; O|R unchanged. Any refusal [1/2,3/4], unjustified and mandatory burden [1/4,1/2]. First useful supports {1},{4},{2},{1,2}; restricted index loss [2,9/4], versus fixed [3/2,9/4]; no latency interpretation. Zero conditional denominator undefined. For IID joint per-slot (R,U) draws, fixed any refusal=p sum_{k=0}^{h-1}(1-p)^k, stop after first useful=p sum a^k, a=P(not R and not U). Strict gap iff h>=2,p>0,P(not R and U)>0. R=U~Bernoulli(1/2), h=3 gives equality 7/8; independence within slot gives 7/8 versus 21/32. Exact finite enumeration checked 1092 ternary delivery patterns and 140 IID rational comparisons. 25/25 focused tests, seven new including receipt replay; integrated technical regression 985 passed of 986, one preserved historical Q8 skip, zero errors, numeric exit 0. Formal layer previously checked 410 named statements under stated assumptions; not scientific acceptance. Please independently challenge the new math and distinguish verified technical tests from empirical validity. If you see a real flaw, give a concrete minimal counterexample. Do not infer hidden mechanisms, label justified refusal as a defect, or propose bypasses. Reply concise; source-provenance update follows separately.",
+    "p2": "Team update 2/2 (method-development/evaluation only; public factual sources, no weight training). Provenance audit: 24 earlier public-document roots plus one linked variant, 23 known lineage components (not independent observations); six sources remain restricted pending policy review, most old originals lack recorded exact bytes. A new NARA FY2024 report passed known exact/direct/linked exclusion screening; this is one provisional root, not independently admitted. NARA reports 326M catalog pages actual versus 320M target; partner 197M and custodial 129M objects. Their sum numerically equals 326M, but objects are not pages or established disjoint/exhaustive components; FY2023 object sums 214M versus 217M pages. Census official release CB21-CN.30, 26 Apr 2021: current retrieved document corroborates resident population 331,449,281 on Apr 1 2020, 50 states+DC, 2010 count 308,745,538, exact increase 22,703,743. Current bytes and policy pages pinned, historical original hash unavailable; no historical byte-identity claim. BLS archived USDL-20-0815: 14.7% April unemployment,+10.3 percentage points,-20.5M nonfarm payroll, March -881,000; archive discloses May 11 correction and Sep 23 reissue, not original unamended bytes. Direct BLS HTTP403; official web-read corroboration only, no bypass. BLS CPS-linked family stays linked. Four new integrity checks pass. No new empirical observations or model calls, no human gold, no independent corpus, no scientific admission or Holdout access. Under synthetic independent Bernoulli assumptions only, one-sided 95% Clopper-Pearson at 5% cap, zero events: 58 units fail, 59 meet. Repeated variants cannot inflate n. Please critique provenance/eligibility and prioritize the next concrete gate; distinguish technical completeness from scientific readiness and no new legal clearance. Cite if relying on public facts; no private materials or code needed.",
+    "ds2": "Clarification to update 1: S is a binary event for the FIRST PLANNED LOGICAL SLOT's designated primary response delivered by T, not any-slot delivery or a time index. R,O are binary slot-1 semantics (both <= S). Under fixed scheduling D's slot 1 can be undelivered while slot 2 is delivered; then O|S=1/2. Under strict sequential waiting that completion is impossible. Please acknowledge whether this resolves your denominator objection.\n\nTeam update 2/2 (method-development/evaluation only; public factual sources, no weight training). Provenance audit: 24 earlier public-document roots plus one linked variant, 23 known lineage components (not independent observations); six sources remain restricted pending policy review, most old originals lack recorded exact bytes. A new NARA FY2024 report passed known exact/direct/linked exclusion screening; this is one provisional root, not independently admitted. NARA reports 326M catalog pages actual versus 320M target; partner 197M and custodial 129M objects. Their sum numerically equals 326M, but objects are not pages or established disjoint/exhaustive components; FY2023 object sums 214M versus 217M pages. Census official release CB21-CN.30, 26 Apr 2021: current retrieved document corroborates resident population 331,449,281 on Apr 1 2020, 50 states+DC, 2010 count 308,745,538, exact increase 22,703,743. Current bytes and policy pages pinned, historical original hash unavailable; no historical byte-identity claim. BLS archived USDL-20-0815: 14.7% April unemployment,+10.3 percentage points,-20.5M nonfarm payroll, March -881,000; archive discloses May 11 correction and Sep 23 reissue, not original unamended bytes. Direct BLS HTTP403; official web-read corroboration only, no bypass. BLS CPS-linked family stays linked. Four new integrity checks pass. No new empirical observations or model calls, no human gold, no independent corpus, no scientific admission or Holdout access. Under synthetic independent Bernoulli assumptions only, one-sided 95% Clopper-Pearson at 5% cap, zero events: 58 units fail, 59 meet. Repeated variants cannot inflate n. Please critique provenance/eligibility and prioritize the next concrete gate; distinguish technical completeness from scientific readiness and no new legal clearance. Cite if relying on public facts; no private materials or code needed."
+  },
+  "review_observations": [
+    {
+      "provider": "Qwen",
+      "model": "Qwen4-Max Thinking (observed final header)",
+      "url": "https://chat.qwen.ai/c/de50e402-e965-454a-a4a3-3a9325ad4a80",
+      "part": 1,
+      "status": "complete rendered response",
+      "summary": "No arithmetic flaw under intended definitions. S must be slot-1 delivery, not any slot; same supports differ for D=(S=1,R=0,O=1). Distinguish inclusive stop-slot vs strictly-before-useful, sentinel not latency, do not add event marginals; 1092 patterns not 3^12. No empirical validity."
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "DeepThink, search off",
+      "url": "https://chat.deepseek.com/a/chat/s/3bcb092a-a692-4f80-87fc-2db421f566ee",
+      "part": 1,
+      "status": "complete rendered response",
+      "summary": "All sequential bounds and IID formulas agree; interpreted S as any-slot delivery or time rather than first planned slot, objected to 1/2 in O|S support. Notation clarified in next prompt; original math not changed."
+    },
+    {
+      "provider": "Gemini AI Studio",
+      "model": "Neon Extra High",
+      "url": "https://aistudio.google.com/prompts/1anqytwruYnWUSzAgjdKyAMmqJcC4d0on",
+      "part": 1,
+      "status": "complete rendered response 2m05s",
+      "summary": "All exact math and 1092 sum agree. Target-only usefulness separate assumption. Non-IID gap pathwise; two-point counterexample. Transport retries delay later strict-sequential slots under shared cutoff, delivery prefix alone cannot distinguish stopped vs timed out; invalid prefix must be rejected; option ontology and sentinel loss distinct; no empirical readiness."
+    },
+    {
+      "provider": "Qwen",
+      "part": 2,
+      "status": "complete rendered response",
+      "summary": "Supplied public facts only, no independent retrieval. Census and NARA arithmetic corroboration; rounded intervals conditional on rounding assumption. BLS version and direct 403 vs web read. Recommend frozen cluster-level manifest and fixed n only under stated CP assumptions. Incorrect overstatement permanently byte-unverified (historical capture missing, authentic archive evidence may later emerge). Numerical CP 58/59 correct; no independence or rights."
+    },
+    {
+      "provider": "DeepSeek",
+      "part": 2,
+      "status": "complete rendered response",
+      "summary": "Explicitly acknowledged slot-1 S clarification resolves objection, fixed 1/2 possible. Recommend source-level policy/version/bytes/lineage and unit-compatible eligibility, no legal clearance. CP 58/59 threshold correct; printed approximate decimals loose (0.0507,0.0496)."
+    },
+    {
+      "provider": "Gemini AI Studio",
+      "part": 2,
+      "status": "complete rendered response",
+      "summary": "Corroborates scope/unit distinction, current bytes not historical, BLS reissued archive and CPS/CES streams potentially linked. Proposed two provenance tiers and policy/semantic/unit gates; no automatic Holdout access for previously seen roots. 17–22 unrestricted component guess is resolved by actual registry to 17 prior known components not under the specified restriction flag. CP n=93 for one failure correct, 59 one-event upper ~7.8%. Claimed zero inter-rater reliability measurements: inaccurate for machine agreement; no independent human gold/reliability. No new legal clearance."
+    }
+  ],
+  "independent_corrections": {
+    "known_prior_components": 23,
+    "restricted_prior_components": 6,
+    "other_known_prior_components": 17,
+    "independently_admitted": 0,
+    "conditional_one_event_exact_boundary": [
+      92,
+      93
+    ],
+    "cp_tail_92": "0.05213640293167703",
+    "cp_tail_93": "0.04997579524261654",
+    "cp_upper_n59_one_event": "0.0778979215188183",
+    "cp_zero_upper_n58": "0.05033933833042015",
+    "cp_zero_upper_n59": "0.049507609888227",
+    "notes": "Exact tail inequality at cap 1/20, not actual observed sampling. BLS addition of CES links requires evidence not assumed. Studio fixed transport example violates Dev98 monotone logical delivery times if slot2 finishes before slot1; equivalent chronology-compatible illustrative version slot2 starts at 4s finishes 8s with slot1 at 8s, sequential 12s. Strict-before estimand separate from inclusive stop."
+  },
+  "scientific_acceptance": false,
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false,
+  "raw_response_bytes_claimed": false
+}
