@@ -1,3 +1,7 @@
 import EPsi.Counts
 import EPsi.Contracts
 import EPsi.Normalization
+
+import EPsi.Bounds
+
+import EPsi.Bayes
