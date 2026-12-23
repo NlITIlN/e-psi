@@ -1,0 +1,64 @@
+{
+  "schema": "dev103_restricted_source_policy_review_v1",
+  "checked_msk": "2026-12-24 00:38–00:40",
+  "scope": "method-development/evaluation only; targeted public policy lookup, not source content ingestion; no legal opinion",
+  "prior_receipt": "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+  "rows": [
+    {
+      "root": "unesco_45com_inscriptions_2023",
+      "policy": "https://www.unesco.org/en/terms-use",
+      "locator": "Last update 15 September 2026; §§1,5,7–9",
+      "observed": "Occasional individual noncommercial scholarly use and bounded quotation with attribution are distinguished from systematic extraction, reserved text/data mining and AI training. Specific-query retrieval permits only technically necessary retention, not onward training. Written authorization or applicable license can specify broader access.",
+      "project_disposition": "keep_excluded_pending_specific_rights_determination",
+      "missing": "Applicable material-specific license or written scope for retained automated evaluation artifacts; distinguish evaluation from AI training, but neither label nor no weight update grants TDM/access/retention clearance."
+    },
+    {
+      "root": "usgs_earth_water",
+      "policy": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "locator": "Copyrights and Credits, agency-authored vs external material",
+      "observed": "Agency-authored data are treated as public domain; externally copyrighted materials have separate permission requirements. Credit is requested.",
+      "project_disposition": "keep_excluded_pending_specific_rights_determination",
+      "missing": "Verify the third-party upstream Shiklomanov 1993 estimate/table reuse scope rather than equating USGS host with authorship."
+    },
+    {
+      "root": "esa_gaia_launch_factsheet",
+      "policy": "https://www.esa.int/articles/about-us/directorates/science/general-terms-and-conditions",
+      "locator": "Copyrights section",
+      "observed": "Personal noncommercial access and copying distinguished from redistribution or derivatives, which require authorization under general science-page terms; provider-specific material may differ.",
+      "project_disposition": "keep_excluded_pending_specific_rights_determination",
+      "missing": "Source-specific factsheet license and scope for intended retained evaluation material."
+    },
+    {
+      "root": "imo_sulphur_2020_historical",
+      "policy": "https://www.imo.org/en/about/pages/imo-website-terms-and-conditions-of-use.aspx",
+      "locator": "Terms paragraph (a)",
+      "observed": "Personal noncommercial reuse with attribution and derivative terms, alterations labeled; commercial reuse prohibited under general terms, specific material may be more restricted.",
+      "project_disposition": "keep_excluded_pending_specific_rights_determination",
+      "missing": "Applicable source-specific permission and project reuse conditions, not current regulatory advice."
+    },
+    {
+      "root": "fao_sofo_2020_deforestation",
+      "policy": "https://wedocs.unep.org/items/f342c6d4-5319-4eb6-802d-6a7c0172de2d",
+      "locator": "UNEP repository record for FAO/UNEP SOFO 2020 DOI 10.4060/ca8642en, license",
+      "observed": "Repository record denotes CC BY-NC-SA 3.0 IGO except where otherwise indicated. The interactive summary may have separate rights conditions.",
+      "project_disposition": "keep_excluded_pending_specific_rights_determination",
+      "missing": "Confirm material-specific website license, attribution/share-alike and noncommercial conditions for chosen use; no broad clearance."
+    },
+    {
+      "root": "itu_facts_figures_2024_revision",
+      "policy": "https://www.itu.int/en/about/Pages/terms-of-use.aspx",
+      "locator": "Terms, Intellectual Property Rights and precedence of specific terms",
+      "observed": "Personal, educational or noncommercial use under attribution/notices; separate specific licenses can take precedence, modifications/derivatives/commercial uses require written permission under general terms.",
+      "project_disposition": "keep_excluded_pending_specific_rights_determination",
+      "missing": "Check newsroom source-specific rights, permitted derivative/copying/retention scope."
+    }
+  ],
+  "new_legal_clearance": false,
+  "new_scientific_admissions": 0,
+  "new_source_content_retained": false,
+  "restricted_source_dispatch": false,
+  "external_rights_holder_contact": false,
+  "existing_historical_receipts_unchanged": true,
+  "exclude_future_calibration_holdout": true,
+  "model_training": false
+}
