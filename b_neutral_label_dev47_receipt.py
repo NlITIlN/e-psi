@@ -5,7 +5,7 @@ from b_runner_dev01 import BASE,MODELS,canonical,sha,strict_json
 from b_neutral_label_dev47_plan import PLAN,KEY,MANIFEST,GRAMMAR,PREVIOUS_SHA,validate
 PREVIOUS=BASE/"evidence/v36_b_report_identification_dev45_receipt.json"
 from b_report_identification_dev45_receipt import read,wire,unwire,require,project,parse,summarize,outcome,replay as replay45
-PRE='PENDING_PLAN_COMMIT'
+PRE='81b8d927139e0ad4493d4acbc649ce43a60d0cb6'
 PIN='bc6615cd78d8c817452cfe7d87f534af84c95e9ec2aebe9a902a442440779e74'
 PATH=BASE/'evidence/v36_b_neutral_label_dev47_receipt.json'
 KIND='b47neutral'
