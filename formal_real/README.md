@@ -23,7 +23,7 @@ The real bounds are a mathematical result for all inputs in the theorem domains 
 
 The new EPsiIntervalBridge proves the exact recurrence, rational-to-real embedding, full bit-length normalization and interval comparison algebra. It is included in the joined package build; the old EPsiRealCheck source and pinned dependencies are unchanged. Additionally run:
 
-`	ext
+```text
  lake env lean EPsiIntervalBridge.lean
  lake env lean F9Witness.lean
  lake env lean RejectInterval.lean
