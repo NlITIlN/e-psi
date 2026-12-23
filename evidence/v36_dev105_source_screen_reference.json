@@ -1,0 +1,106 @@
+{
+  "admitted_n": 0,
+  "calibration_access": false,
+  "current": {
+    "actual_registry_sha256": "ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff",
+    "dev35": {
+      "calibration_access": false,
+      "failed": [
+        "independent_families_verified",
+        "source_rights_reviewed",
+        "human_reference_established"
+      ],
+      "historical_completion_claimed": false,
+      "holdout_access": false,
+      "methodological_readiness_candidate": false,
+      "model_training": false,
+      "operational_release": false,
+      "successor_completion_claimed": false,
+      "technical_candidate_complete": false,
+      "trace_route": null,
+      "unverified": [
+        "source_requirements_covered",
+        "runner_reproducible",
+        "technical_tests_complete",
+        "artifact_lock_verified",
+        "method_preregistered",
+        "partition_frozen_before_variants",
+        "calibration_protocol_fixed",
+        "holdout_access_not_used",
+        "historical_runner_recovered",
+        "historical_runner_passed",
+        "successor_explicitly_adopted",
+        "successor_trace_equivalence_reviewed"
+      ]
+    },
+    "evidence": {
+      "artifact_lock_verified": null,
+      "calibration_protocol_fixed": null,
+      "historical_runner_passed": null,
+      "historical_runner_recovered": null,
+      "holdout_access_not_used": null,
+      "human_reference_established": false,
+      "independent_families_verified": false,
+      "method_preregistered": null,
+      "partition_frozen_before_variants": null,
+      "runner_reproducible": null,
+      "source_requirements_covered": null,
+      "source_rights_reviewed": false,
+      "successor_explicitly_adopted": null,
+      "successor_trace_equivalence_reviewed": null,
+      "technical_tests_complete": null
+    },
+    "nominal_n": null,
+    "scientific_admitted_n": 0,
+    "scope": "actual known-source inventory only; other readiness evidence not resolved here",
+    "seen_records": 26
+  },
+  "full_historical_screen_still_required": true,
+  "hash_to_root": {
+    "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a": [
+      "loc_fy2023_general_information_bilingual"
+    ],
+    "20ec857b66a874586bba022f91acbc1af1844db43aacd2bc7e81ae3326edc271": [
+      "usfa_nfirs_2025_participating_departments_snapshot"
+    ],
+    "6436b7e782d946feb6cff016a477bc0f12e6abf05319eb791ca101d1da977952": [
+      "census_2020_apportionment"
+    ],
+    "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b": [
+      "nara_fy2024_annual_performance_catalog_digitization"
+    ],
+    "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b": [
+      "usgs_mcs_lithium_series"
+    ],
+    "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3": [
+      "loc_fy2023_general_information_bilingual"
+    ],
+    "8afa822d673b994f710ba67ce0e6455d73d2f7b096df7932556b4dba8b4f1e7b": [
+      "bea_nipa_gdp_2024q4_estimate_vintages"
+    ],
+    "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f": [
+      "eia_us_electricity_profile_2024_release_2025_11_10"
+    ],
+    "95ced5d474df4bbfbb77239715ba76b74f8d170f1145003119e385f33336b436": [
+      "bts_us_airline_traffic_monthly_series"
+    ],
+    "b43d7b42470757c64aaa44fe0f92a7452caf826fbc4f888c689683bae3dac3ea": [
+      "nces_coe2024_acgr_edfacts_pss_measure_contrast"
+    ]
+  },
+  "holdout_access": false,
+  "index_counts": {
+    "canonical_url_keys": 33,
+    "known_policy_hash_keys": 3,
+    "known_policy_url_keys": 27,
+    "known_source_hash_keys": 10,
+    "root_keys": 26
+  },
+  "model_training": false,
+  "no_collision_is_not_independence": true,
+  "nominal_n": null,
+  "policy_snapshot_digests_not_source_aliases": true,
+  "prior_policy_exposure_blocks_separately": true,
+  "schema": "v36_dev105_source_screen_reference_v1",
+  "scientific_acceptance": false
+}
