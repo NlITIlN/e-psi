@@ -1,0 +1,106 @@
+{
+  "schema": "v36_dev108_team_review_receipt_v1",
+  "prompt": "Team update 3 (method-development/evaluation only; synthetic example, not model training). We now separate a frozen finite frame from a target distribution. Suppose N=100 eligible negative families with one fixed binary potential false-positive outcome each, K unknown total false positives. A uniform fixed-size n sample without replacement gives X~Hypergeom(N,K,n). Define H_K(x)=P_K(X<=x), inclusive, alpha=.05, upper integer endpoint U(x)=max{K: H_K(x)>alpha}. For cap c=.05, proposed finite-frame pass U/N<=c is equivalent to rejecting smallest strictly unsafe K=floor(N*c)+1, not K/N>=c. Independently derive coverage and monotonicity, calculate the minimum fixed n for x=0 and x=1 at N=100 (and report exact lower-tail inequalities at n-1/n). Compare with previous IID CP 59/93, explain why these answer different questions, not a way to shrink a general-population evaluation. For u unresolved selected verdicts, x..x+u completion sensitivity; never count missing roster as zero. Clarify what changes for strata with different sampling fractions or stochastic reruns. Separate technical eligibility: exact prior source hash/URL/root or known linkage blocks reuse even under renaming; policy-document exposure blocks separately but does not merge source families. No known collision or positive unverified declaration proves independence, rights or human reference. 9 new technical tests; exact small-frame enumeration and coverage checks passed. No actual source admitted, no actual frame or human gold, no calibration/holdout. Please independently challenge the mathematics and give a minimal counterexample if assumptions are violated. No private materials, source names, code or web research needed.",
+  "observed_msk": "2026-12-24 01:15–01:17",
+  "scope": "public synthetic methodology only; rendered response summaries, not raw response bytes",
+  "providers": [
+    {
+      "provider": "DeepSeek",
+      "url": "https://chat.deepseek.com/a/chat/s/3bcb092a-a692-4f80-87fc-2db421f566ee",
+      "mode": "DeepThink",
+      "status": "complete",
+      "summary": "Correct coverage, nonincreasing K/nondecreasing x; Kbad=6; 39/58 and exact comb inequalities, 59/93 IID separate. Warned that n39 x0 u1 requires x1 tolerance, unequal strata not pooled, stochastic per-run p=.06 gives .94^39≈.089>.05. Eligibility boundary preserved."
+    },
+    {
+      "provider": "Qwen",
+      "url": "https://chat.qwen.ai/c/de50e402-e965-454a-a4a3-3a9325ad4a80",
+      "response_id": "b6627e47-ea38-4ec3-a0bb-b570cb23408a",
+      "mode": "Thinking",
+      "status": "complete",
+      "summary": "Correct nested-sample coupling, coverage, Kbad=6; exact unreduced numerator 61474519/55525372 and 60964540/54584530 over 1192052400. K=5 strict cap gives 45/65, separates discrete boundary from finite frame. Correct missing sensitivity and unsampled stratum example. Claimed strict decrease while positive (overstates; plateau at 1), allocation always low-coverage concentration (not generally all positives in least-sampled stratum), and repeated any-event formula implicitly needs independent same-q repeats. Operational robust failure with one unresolved is not definitive criterion failure. Adaptive stopping requires different design. Technical admission not established."
+    },
+    {
+      "provider": "Gemini AI Studio",
+      "url": "https://aistudio.google.com/prompts/1anqytwruYnWUSzAgjdKyAMmqJcC4d0on",
+      "turn_id": "9F48268E-3212-4084-A7C9-106FFB9935DE",
+      "mode": "Gemini Neon Extra High, tools off",
+      "status": "complete",
+      "summary": "Correct exact successive H differences and four reduced fractions, K=5 strict 45/65, finite realized rate vs expected stochastic rate; full census N20 true p=.10 passes ~39.2%, N20 strata 9/1 true allocation 0/6 yields 40% zero counts and pooled coverage 60%. Recommended max-allocation inversion or simultaneous stratum bounds; unknown verdict completion covers adversarial missingness under original fixed eligible sample/frame, known omitted M adds worst-case M to numerator and denominator. Post-selection eligibility changes can invalidate target; do not treat truly ineligible as unknown known-negative. Near-duplicate version/series metadata needed; no legal or scientific clearance."
+    }
+  ],
+  "independent_checks": {
+    "K6_boundary_fractions": [
+      "3235501/62739600",
+      "104371/2240700",
+      "22919/448140",
+      "533/11640"
+    ],
+    "K5_strict_boundary_fractions": [
+      "689/13580",
+      "35139/760480",
+      "187/3395",
+      "1513/30555"
+    ],
+    "strict_K5_min": [
+      45,
+      65
+    ],
+    "inclusive_K6_min": [
+      39,
+      58
+    ],
+    "iid_CP_min": [
+      59,
+      93
+    ],
+    "plateau_H0_H1": [
+      "1",
+      "1"
+    ],
+    "unresolved_n39": {
+      "upper_count_range": [
+        5,
+        9
+      ],
+      "status": "unresolved"
+    },
+    "gemini_N20_stratified": {
+      "pooled_zero_tail": "7/1292",
+      "pooled_upper_x0": 3,
+      "pooled_upper_x1": 6,
+      "true_zero": "2/5",
+      "true_coverage": "3/5",
+      "stratified_upper_x0": 9
+    },
+    "qwen_N100_strata": {
+      "pooled_upper": 4,
+      "stratum_upper": 50
+    },
+    "worst_allocation_counterexample": {
+      "strata": [
+        [
+          50,
+          20
+        ],
+        [
+          50,
+          19
+        ]
+      ],
+      "K": 6,
+      "allocation": [
+        2,
+        4
+      ],
+      "worst_tail": "78213/1612100",
+      "all_low_tail": "35061/756700"
+    }
+  },
+  "all_3_received": true,
+  "external_review_is_not_human_gold": true,
+  "scientific_admission": false,
+  "scientific_acceptance": false,
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false
+}
