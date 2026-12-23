@@ -58,3 +58,17 @@ set_option warningAsError true
 #print axioms EPsi.ratStrictMidpoint
 #print axioms EPsi.rationalEvenIntersection
 #print axioms EPsi.rationalOddIntersection
+
+#print axioms EPsi.aExactImpliesTriage
+#print axioms EPsi.aTriageNotExact
+#print axioms EPsi.aExactLeTriage
+#print axioms EPsi.aAggregateExactLeTriage
+#print axioms EPsi.cInteractionSwapU
+#print axioms EPsi.cInteractionZeroEqualEffects
+#print axioms EPsi.cInteractionPositive
+#print axioms EPsi.cCoordinatesInverse
+#print axioms EPsi.cMarginalCartesianNotJoint
+#print axioms EPsi.cInteractionInterval
+#print axioms EPsi.cInverseCoordinates
+#print axioms EPsi.cCoordinatesInjective
+#print axioms EPsi.cRobustPositive
