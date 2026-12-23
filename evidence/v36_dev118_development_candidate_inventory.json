@@ -1,0 +1,216 @@
+{
+  "calibration_access": false,
+  "candidate_dispatch_authorized": false,
+  "candidates": [
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "dated attribution; local own-word official numeric facts only; no raw HTML, images, logos or outside disclosure",
+      "exclude_future_calibration_holdout": true,
+      "historical_unknown_fields": [
+        "source_type"
+      ],
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "linked_variant",
+      "known_component": "eia_electricity_2023_feb2024",
+      "legal_clearance": false,
+      "locator": "Table 1",
+      "originals": [
+        {
+          "bytes": 59459,
+          "local_basename": "eia_us_electricity_profile_2024_candidate_20261223.html",
+          "sha256": "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f",
+          "url": "https://www.eia.gov/electricity/state/unitedstates/",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_eia_2024_linked_source_reference_dev78.json",
+      "prior_receipt_sha256": "0ad651643ed59dbf02acf14b44dd9a102eaeae2a4df01ffcc356ef11433e2f67",
+      "prior_rights_policy_url": [
+        "https://www.eia.gov/about/copyrights_reuse.php"
+      ],
+      "prior_rights_record": {
+        "policy": "https://www.eia.gov/about/copyrights_reuse.php",
+        "scope": "dated attribution to US EIA, own wording of official factual figures, no logos/photos/full HTML redistribution or external disclosure; no blanket legal clearance"
+      },
+      "root": "eia_us_electricity_profile_2024_release_2025_11_10",
+      "scientific_admission": false,
+      "scope_sha256": "96857c70c33e6b4d0379f781779539e57cacf3e10b4abc480813f787efebb7c5",
+      "seen": true,
+      "source_type_evidence": "official HTML table (captured bytes and prior content type)",
+      "unit_scope_evidence": "prior Dev78 Table 1: MW capacity, MWh annual generation/retail/direct use; displayed rounding differences not measured losses",
+      "version": "2024 profile, released 2025-11-10"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "local institutional factual summary only; no holdings, photos, logos, full HTML or outside disclosure",
+      "exclude_future_calibration_holdout": true,
+      "historical_unknown_fields": [
+        "source_type"
+      ],
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "known_root",
+      "known_component": "loc_fy2023_general_information_bilingual",
+      "legal_clearance": false,
+      "locator": "Year 2023 at a Glance / Spanish equivalent",
+      "originals": [
+        {
+          "bytes": 57438,
+          "local_basename": "loc_general_info_candidate_20261223.html",
+          "sha256": "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+          "url": "https://www.loc.gov/about/general-information/",
+          "verified": true
+        },
+        {
+          "bytes": 57033,
+          "local_basename": "loc_informacion_general_candidate_20261223.html",
+          "sha256": "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3",
+          "url": "https://www.loc.gov/about/informacion-general/",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_a019_loc_bilingual_source_draft.json",
+      "prior_receipt_sha256": "013bbdf46522151d58a326a195e3b50cd2a9e8686b1be94da42573adf2d1476b",
+      "prior_rights_policy_url": [
+        "https://www.loc.gov/legal/"
+      ],
+      "prior_rights_record": {
+        "policy": "https://www.loc.gov/legal/",
+        "scope": "public institutional factual summary only; no collection items, photos, logos, full HTML redistribution, or blanket legal clearance; no outside disclosure"
+      },
+      "root": "loc_fy2023_general_information_bilingual",
+      "scientific_admission": false,
+      "scope_sha256": "82433e708417e293a6a35b3ea67c8642bf9c8d5783999ee44adb7b8ae2b758df",
+      "seen": true,
+      "source_type_evidence": "two official institutional HTML editions, one family",
+      "unit_scope_evidence": "institutional counts; language editions describe FY2023, not separate source families",
+      "version": "FY2023 described in current HTML, not 2023 capture"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "local own-word NARA-authored institutional numeric facts only; no holdings, third-party material, images, logos, full PDF or outside disclosure",
+      "exclude_future_calibration_holdout": true,
+      "historical_unknown_fields": [],
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "provisional_screened_candidate",
+      "known_component": null,
+      "legal_clearance": false,
+      "locator": "APP-4 and APP-5, objectives 1.1 and 1.2",
+      "originals": [
+        {
+          "bytes": 574458,
+          "local_basename": "nara_fy2024_performance_candidate_20261223.pdf",
+          "sha256": "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b",
+          "url": "https://www.archives.gov/files/about/plans-reports/performance-plan/nara-annual-performance-report-fy24-final01172025.pdf",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_dev97_nara_source_candidate.json",
+      "prior_receipt_sha256": "061b833dab9bb3c5fd3471bb4907a2ca0c54da01f800d960d5ee301d3f4f627b",
+      "prior_rights_policy_url": [
+        "https://www.archives.gov/global-pages/privacy.html"
+      ],
+      "prior_rights_record": {
+        "bytes": 57095,
+        "http_status": 200,
+        "policy": "https://www.archives.gov/global-pages/privacy.html",
+        "retrieval_file_creation_utc": "2026-12-23T20:08:57.5854862Z",
+        "scope": "NARA-authored federal government works CC0 according to agency policy; selected institutional numeric facts and own wording only, not holdings, logos, images or unrelated third-party materials; no blanket legal clearance or external disclosure",
+        "sha256": "fd049b283a3314cf464bea2ffb57520ed9d2c8164fef903d4a638e5bc04a50d2"
+      },
+      "root": "nara_fy2024_annual_performance_catalog_digitization",
+      "scientific_admission": false,
+      "scope_sha256": "ad5e46a11a1123bb338f1c77f7b1a075b2209c0285916d4c3e8fc24014b8df11",
+      "seen": true,
+      "source_type_evidence": "official performance-report PDF",
+      "unit_scope_evidence": "pages, digital objects, citizen contributions and cubic feet are distinct units; do not infer a disjoint population",
+      "version": "FY2024 Annual Performance Report"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "local own-word USGS-authored factual summary only; exclude outside-company price assessments, contact details, third-party materials and full PDF; no outside disclosure",
+      "exclude_future_calibration_holdout": true,
+      "historical_unknown_fields": [
+        "source_type",
+        "unit_scope"
+      ],
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "known_root",
+      "known_component": "usgs_mcs_lithium_series",
+      "legal_clearance": false,
+      "locator": "Lithium profile, p. 111 footnote markers",
+      "originals": [
+        {
+          "bytes": 746901,
+          "local_basename": "usgs_mcs2025_lithium_candidate.pdf",
+          "sha256": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lithium.pdf",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_a011_source_snapshot_2026-12-23.json",
+      "prior_receipt_sha256": "cbff086f0771c45e4c09897ae1148a473ab0cd23876bf086d66f1a0694ebbbd5",
+      "prior_rights_policy_url": [
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+      ],
+      "prior_rights_record": {
+        "credit": "U.S. Geological Survey, Mineral Commodity Summaries, January 2025, Lithium, pp. 110-111",
+        "full_document_redistribution_cleared": false,
+        "legal_clearance_claimed": false,
+        "no_external_price_rows_or_contact_details_in_case_packet": true,
+        "policy": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+        "status": "official_USGS_authored_factual_summary_only; external_price_assessment_excluded",
+        "third_party_price_source": "Benchmark Mineral Intelligence Ltd., footnote 2",
+        "underlying_company_government_reports_not_independently_reviewed": true
+      },
+      "root": "usgs_mcs_lithium_series",
+      "scientific_admission": false,
+      "scope_sha256": "1e41c70068284960ded249e8f6b256d68ffe24e27b6af93e7e635a01838c6c23",
+      "seen": true,
+      "source_type_evidence": "official two-page commodity profile PDF (printed pp. 110-111)",
+      "unit_scope_evidence": "prior A011 snapshot: metric tons of lithium content unless indicated otherwise; distinguish percentages, withheld W, estimated values, markers from numeric content",
+      "version": "MCS 2025"
+    }
+  ],
+  "counts": {
+    "captured_candidate_records": 4,
+    "historical_hash_only": 4,
+    "historical_summary_only": 18,
+    "prior_restricted_roots": 6,
+    "represented_known_components": 3,
+    "scientific_admitted": 0,
+    "seen_records": 26,
+    "unassigned_provisional_candidates": 1,
+    "verified_original_documents": 5
+  },
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "model_training": false,
+  "new_model_calls": 0,
+  "parent": "d8f13a6ce885ee98ee73cf968d3c7e01cc536341",
+  "pins": {
+    "evidence/v36_a011_source_snapshot_2026-12-23.json": "cbff086f0771c45e4c09897ae1148a473ab0cd23876bf086d66f1a0694ebbbd5",
+    "evidence/v36_a019_loc_bilingual_source_draft.json": "013bbdf46522151d58a326a195e3b50cd2a9e8686b1be94da42573adf2d1476b",
+    "evidence/v36_dev103_policy_recheck.json": "533d933ded97f29dc1418014120a0e753c57b073227614d0e4b8dc40498ee8a5",
+    "evidence/v36_dev104_source_eligibility_manifest.json": "ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff",
+    "evidence/v36_dev97_nara_source_candidate.json": "061b833dab9bb3c5fd3471bb4907a2ca0c54da01f800d960d5ee301d3f4f627b",
+    "evidence/v36_eia_2024_linked_source_reference_dev78.json": "0ad651643ed59dbf02acf14b44dd9a102eaeae2a4df01ffcc356ef11433e2f67"
+  },
+  "schema": "v36_dev118_development_candidate_inventory_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "scope": "method-development/evaluation partition only; immutable local candidate inventory of already-seen records, not an actual scientific or approved dispatch roster",
+  "verified_prior_policy_document": {
+    "bytes": 57095,
+    "kind": "prior official policy document; exposure evidence, never a source-family alias",
+    "local_basename": "nara_privacy_use_policy_20261223.html",
+    "sha256": "fd049b283a3314cf464bea2ffb57520ed9d2c8164fef903d4a638e5bc04a50d2",
+    "url": "https://www.archives.gov/global-pages/privacy.html",
+    "verified": true
+  }
+}
