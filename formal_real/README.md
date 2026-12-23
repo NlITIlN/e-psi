@@ -101,3 +101,15 @@ lake env lean RejectNominal.lean
 ```
 
 The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f15_nominal_dev91. See docs/v36_dev91_formal_f15_nominal.md and evidence/v36_dev91_formal_f15_nominal.json.
+
+## F16 / Dev92 marginal calibration under uniform held-out index
+
+EPsiCalibrationBound proves exact rank and tie budget for an admissible fixed full-multiset profile, joint/open finite sums, ceil bound, conservative unsmoothed policy, and a conditional-risk counterexample. Run:
+
+```text
+lake env lean EPsiCalibrationBound.lean
+lake env lean F16Witness.lean
+lake env lean RejectCalibration.lean
+```
+
+The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f16_calibration_dev92. See docs/v36_dev92_formal_f16_calibration.md and evidence/v36_dev92_formal_f16_calibration.json.
