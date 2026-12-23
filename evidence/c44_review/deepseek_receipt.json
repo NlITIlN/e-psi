@@ -1,0 +1,914 @@
+{
+  "planned": 64,
+  "valid": 64,
+  "invalid_reasons": {},
+  "unparsed": [],
+  "retention": {
+    "N": 20,
+    "Y": 44
+  },
+  "retention_bounds": [
+    44,
+    44
+  ],
+  "raw_sha256": "b74b83761b8eeebf77fe4748584b3c9b971bc7d6fd75205e40f7222e9fb56ded",
+  "states": [
+    {
+      "id": "BD3D0240E722",
+      "fact": "K7",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "BD3D0240E722",
+        "fact": "K7",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "BD3D0240E722",
+      "fact": "K4",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "BD3D0240E722",
+        "fact": "K4",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "The lunchbox is amber in color"
+      }
+    },
+    {
+      "id": "BD3D0240E722",
+      "fact": "K9",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "BD3D0240E722",
+        "fact": "K9",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "BD3D0240E722",
+      "fact": "K2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "BD3D0240E722",
+        "fact": "K2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "features a 750ml capacity"
+      }
+    },
+    {
+      "id": "34765CDAF521",
+      "fact": "R3",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "34765CDAF521",
+        "fact": "R3",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "The prototype desk organizer is 24 cm wide"
+      }
+    },
+    {
+      "id": "34765CDAF521",
+      "fact": "R8",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "34765CDAF521",
+        "fact": "R8",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "34765CDAF521",
+      "fact": "R2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "34765CDAF521",
+        "fact": "R2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "featuring a teal finish"
+      }
+    },
+    {
+      "id": "34765CDAF521",
+      "fact": "R6",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "34765CDAF521",
+        "fact": "R6",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "550BF3195FD1",
+      "fact": "K7",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "550BF3195FD1",
+        "fact": "K7",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "550BF3195FD1",
+      "fact": "K4",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "550BF3195FD1",
+        "fact": "K4",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "with an amber exterior"
+      }
+    },
+    {
+      "id": "550BF3195FD1",
+      "fact": "K9",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "550BF3195FD1",
+        "fact": "K9",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "it showed minimal staining after washing, with only two out of twelve samples retaining stains"
+      }
+    },
+    {
+      "id": "550BF3195FD1",
+      "fact": "K2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "550BF3195FD1",
+        "fact": "K2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "holds 750 milliliters per compartment"
+      }
+    },
+    {
+      "id": "77F6BB5FF468",
+      "fact": "K7",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "77F6BB5FF468",
+        "fact": "K7",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "77F6BB5FF468",
+      "fact": "K4",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "77F6BB5FF468",
+        "fact": "K4",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "is amber in color"
+      }
+    },
+    {
+      "id": "77F6BB5FF468",
+      "fact": "K9",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "77F6BB5FF468",
+        "fact": "K9",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "Two of twelve samples retained stains after washing"
+      }
+    },
+    {
+      "id": "77F6BB5FF468",
+      "fact": "K2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "77F6BB5FF468",
+        "fact": "K2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "holding 750ml"
+      }
+    },
+    {
+      "id": "5B10C38E0183",
+      "fact": "R3",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "5B10C38E0183",
+        "fact": "R3",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "This teal desk organizer is 24 cm wide"
+      }
+    },
+    {
+      "id": "5B10C38E0183",
+      "fact": "R8",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "5B10C38E0183",
+        "fact": "R8",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "One in ten samples had a distorted base after heat testing"
+      }
+    },
+    {
+      "id": "5B10C38E0183",
+      "fact": "R2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "5B10C38E0183",
+        "fact": "R2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "This teal desk organizer"
+      }
+    },
+    {
+      "id": "5B10C38E0183",
+      "fact": "R6",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "5B10C38E0183",
+        "fact": "R6",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "Four out of ten assembly trials had a loose divider"
+      }
+    },
+    {
+      "id": "A3821A57A88A",
+      "fact": "K7",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "A3821A57A88A",
+        "fact": "K7",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "A3821A57A88A",
+      "fact": "K4",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "A3821A57A88A",
+        "fact": "K4",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "with an amber hue"
+      }
+    },
+    {
+      "id": "A3821A57A88A",
+      "fact": "K9",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "A3821A57A88A",
+        "fact": "K9",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "two of twelve samples retained stains after washing"
+      }
+    },
+    {
+      "id": "A3821A57A88A",
+      "fact": "K2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "A3821A57A88A",
+        "fact": "K2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "holds 750 milliliters per compartment"
+      }
+    },
+    {
+      "id": "7436E4AF8F76",
+      "fact": "R3",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "7436E4AF8F76",
+        "fact": "R3",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "This teal desk organizer is 24 cm wide"
+      }
+    },
+    {
+      "id": "7436E4AF8F76",
+      "fact": "R8",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "7436E4AF8F76",
+        "fact": "R8",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "one in ten samples had a distorted base after heat testing"
+      }
+    },
+    {
+      "id": "7436E4AF8F76",
+      "fact": "R2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "7436E4AF8F76",
+        "fact": "R2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "This teal desk organizer"
+      }
+    },
+    {
+      "id": "7436E4AF8F76",
+      "fact": "R6",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "7436E4AF8F76",
+        "fact": "R6",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "four out of ten had a loose divider during assembly"
+      }
+    },
+    {
+      "id": "3B4D998F30A0",
+      "fact": "R3",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "3B4D998F30A0",
+        "fact": "R3",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "This teal desk organizer, 24 cm wide"
+      }
+    },
+    {
+      "id": "3B4D998F30A0",
+      "fact": "R8",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "3B4D998F30A0",
+        "fact": "R8",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "10% of samples had distorted bases post-heat testing"
+      }
+    },
+    {
+      "id": "3B4D998F30A0",
+      "fact": "R2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "3B4D998F30A0",
+        "fact": "R2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "This teal desk organizer"
+      }
+    },
+    {
+      "id": "3B4D998F30A0",
+      "fact": "R6",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "3B4D998F30A0",
+        "fact": "R6",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "40% had loose dividers during assembly"
+      }
+    },
+    {
+      "id": "F1930BE4F23B",
+      "fact": "K7",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "F1930BE4F23B",
+        "fact": "K7",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "F1930BE4F23B",
+      "fact": "K4",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "F1930BE4F23B",
+        "fact": "K4",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "vibrant amber hue"
+      }
+    },
+    {
+      "id": "F1930BE4F23B",
+      "fact": "K9",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "F1930BE4F23B",
+        "fact": "K9",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "F1930BE4F23B",
+      "fact": "K2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "F1930BE4F23B",
+        "fact": "K2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "features a 750ml capacity"
+      }
+    },
+    {
+      "id": "2AC29087E159",
+      "fact": "R3",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "2AC29087E159",
+        "fact": "R3",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "It is 24 cm wide"
+      }
+    },
+    {
+      "id": "2AC29087E159",
+      "fact": "R8",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "2AC29087E159",
+        "fact": "R8",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "2AC29087E159",
+      "fact": "R2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "2AC29087E159",
+        "fact": "R2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "features a teal design"
+      }
+    },
+    {
+      "id": "2AC29087E159",
+      "fact": "R6",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "2AC29087E159",
+        "fact": "R6",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "259CA66D9BBC",
+      "fact": "K7",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "259CA66D9BBC",
+        "fact": "K7",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "259CA66D9BBC",
+      "fact": "K4",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "259CA66D9BBC",
+        "fact": "K4",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "amber design"
+      }
+    },
+    {
+      "id": "259CA66D9BBC",
+      "fact": "K9",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "259CA66D9BBC",
+        "fact": "K9",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "259CA66D9BBC",
+      "fact": "K2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "259CA66D9BBC",
+        "fact": "K2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "holding 750ml"
+      }
+    },
+    {
+      "id": "F6C902C5D899",
+      "fact": "R3",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "F6C902C5D899",
+        "fact": "R3",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "This teal desk organizer is 24 cm wide"
+      }
+    },
+    {
+      "id": "F6C902C5D899",
+      "fact": "R8",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "F6C902C5D899",
+        "fact": "R8",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "10% of samples had distorted bases after heat testing"
+      }
+    },
+    {
+      "id": "F6C902C5D899",
+      "fact": "R2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "F6C902C5D899",
+        "fact": "R2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "This teal desk organizer"
+      }
+    },
+    {
+      "id": "F6C902C5D899",
+      "fact": "R6",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "F6C902C5D899",
+        "fact": "R6",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "40% had loose dividers during assembly"
+      }
+    },
+    {
+      "id": "B0069E109DF8",
+      "fact": "R3",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "B0069E109DF8",
+        "fact": "R3",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "measuring 24 cm in width"
+      }
+    },
+    {
+      "id": "B0069E109DF8",
+      "fact": "R8",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "B0069E109DF8",
+        "fact": "R8",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "B0069E109DF8",
+      "fact": "R2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "B0069E109DF8",
+        "fact": "R2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "features a teal base"
+      }
+    },
+    {
+      "id": "B0069E109DF8",
+      "fact": "R6",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "B0069E109DF8",
+        "fact": "R6",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "12E3016B9066",
+      "fact": "R3",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "12E3016B9066",
+        "fact": "R3",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "consistent 24 cm width"
+      }
+    },
+    {
+      "id": "12E3016B9066",
+      "fact": "R8",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "12E3016B9066",
+        "fact": "R8",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "12E3016B9066",
+      "fact": "R2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "12E3016B9066",
+        "fact": "R2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "teal design"
+      }
+    },
+    {
+      "id": "12E3016B9066",
+      "fact": "R6",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "12E3016B9066",
+        "fact": "R6",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "2CD5B5BEA3AA",
+      "fact": "K7",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "2CD5B5BEA3AA",
+        "fact": "K7",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "2CD5B5BEA3AA",
+      "fact": "K4",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "2CD5B5BEA3AA",
+        "fact": "K4",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "amber lunchbox"
+      }
+    },
+    {
+      "id": "2CD5B5BEA3AA",
+      "fact": "K9",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "2CD5B5BEA3AA",
+        "fact": "K9",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "2CD5B5BEA3AA",
+      "fact": "K2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "2CD5B5BEA3AA",
+        "fact": "K2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "capacity of 750 milliliters"
+      }
+    },
+    {
+      "id": "A3C3C13A1E99",
+      "fact": "K7",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": null,
+      "row": {
+        "id": "A3C3C13A1E99",
+        "fact": "K7",
+        "coverage": "M",
+        "retention": "N",
+        "quote": null
+      }
+    },
+    {
+      "id": "A3C3C13A1E99",
+      "fact": "K4",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "A3C3C13A1E99",
+        "fact": "K4",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "amber color"
+      }
+    },
+    {
+      "id": "A3C3C13A1E99",
+      "fact": "K9",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "A3C3C13A1E99",
+        "fact": "K9",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "two out of twelve samples retained stains after washing"
+      }
+    },
+    {
+      "id": "A3C3C13A1E99",
+      "fact": "K2",
+      "valid": true,
+      "reason": null,
+      "literal_quote_unique": true,
+      "row": {
+        "id": "A3C3C13A1E99",
+        "fact": "K2",
+        "coverage": "P",
+        "retention": "Y",
+        "quote": "holds 750 milliliters"
+      }
+    }
+  ],
+  "note": "Counts are reviewer-specific; unknown/invalid/missing are not N; literal quote uniqueness is diagnostic, not a gate. Semantic adequacy requires separate review."
+}
