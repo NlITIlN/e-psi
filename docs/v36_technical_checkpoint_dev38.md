@@ -1,0 +1,7 @@
+# Dev38 technical checkpoint and actual readiness snapshot
+
+Pinned Git tree a64d379b97b3c0c870fc11329247d504cf4692aa has 677 blobs; all 642 in the Dev33 snapshot remain byte/mode unchanged, 35 new. This is technical artifact preservation, not a scientific partition freeze. The isolated suite at this snapshot passed 578/578, including A014 full strict annotations and the Dev37 matrix calculations. Three latest evidence pins and all Git blobs are independently regenerated.
+
+Apply Dev35 tri-state logic to actual observed research-session evidence rather than a toy all-true fixture. Source completeness, original test runner completion, global partition freeze, independent human gold, and explicit successor adoption are not established. The known unsatisfied requirements are false; others without sufficient evidence remain unknown. The project session has not accessed Calibration/Holdout or done model training. The artifact lock passes, but neither scientific readiness nor even total technical completeness of all source requirements is claimed. A new complete, source-traced successor may be proposed; adoption and equivalence must be explicit, not inferred from this lock. The 49 known roots / 48 listed components are exclusion evidence only, not verified independent families. No release or model ranking.
+
+This implements a reportable exact checkpoint, without revising historical labels, thresholds, or runner definitions.
