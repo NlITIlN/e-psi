@@ -1,0 +1,1188 @@
+{
+  "calibration_access": false,
+  "formal": {
+    "bridge_counts": {
+      "exact_finite_bridge": 112,
+      "exact_finite_bridge_legacy_counterexample": 16,
+      "finite_numeric_bridge": 17,
+      "finite_rational_certificate": 16,
+      "formula_only_no_production_entry": 5,
+      "helper_indirect": 10,
+      "mathematical_model_and_finite_correspondence": 207,
+      "reference_only_historical_wiring_unavailable": 24,
+      "related_exact_reference": 3
+    },
+    "crosswalk_memberships": 592,
+    "note": "Section tag crosswalk is a locator, not evidence that every theorem proves the whole source requirement; tags overlap.",
+    "path": "evidence/v36_dev93_consolidated_formal_ledger.json",
+    "sha256": "7e5cdba1a4d84011e003acf73e720fe60d64018df0247580cc224ef450bb4181",
+    "source_file_count": 22,
+    "source_files": {
+      "formal/EPsi/Bayes.lean": "b2bead9ea17ca474e3c94fed2c53f291504b0d731f3bfb6c1a0cf9f6a4104cbb",
+      "formal/EPsi/Bounds.lean": "09b08842b708170e8a112c637d7a7df68e970257a4a77fc6a4f51ec240139eeb",
+      "formal/EPsi/Contracts.lean": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+      "formal/EPsi/Counts.lean": "3ad2394bc7c36292140fab09717989d9d529586dd01391d50e482b3525224841",
+      "formal/EPsi/Dynamics.lean": "eff30467864921d78e189af12e83605867563ef4e1e485e8e7db17bc02d32384",
+      "formal/EPsi/LogBounds.lean": "6bd18111383565138662fd903cd085c4e138eeba8c4f23770b2d9e34b948b256",
+      "formal/EPsi/Normalization.lean": "e986397da22983d074e1991fb4668779963a026c606b9ad5c779311abf96d6d1",
+      "formal/EPsi/Profile.lean": "31ddaefed7ff133c32cdbe9318daf52043bb758a18e8133b412b219bee7d34e6",
+      "formal/EPsi/Projection.lean": "3cc03b82b31914666f44d6d8dcc5f5e5de066390dadd60d0b4af67fc032ce310",
+      "formal/EPsi/RoundingInterval.lean": "30f06ddac085a76ad768c26c6e860699713f8bf1984b823f8d455386904c9f56",
+      "formal/EPsi/SafeMidpoint.lean": "71f4632b338a4f14beb3219f1431895092d30c99aa8e605d13922e1a5dadbc8d",
+      "formal/EPsi/Statistics.lean": "9aedfdb28a6ee42c5b1373b7fff8bddc6f503b7430caabaa061591695d86ce6f",
+      "formal/EPsi/TasksAC.lean": "866a54e8ab757ac14df81dfd999663beb22dea6155cd2c2e0d0d716f0627630a",
+      "formal_real/EPsiBetaMass.lean": "2a5bb869795aebd875fac1a790b00150b1aad91656b3c18ff19749c5216b6e04",
+      "formal_real/EPsiCalibrationBound.lean": "c7bd5755c46c8b28c27a216a8c65bf18a68903b906e49b0a51b95feab5c4c5f1",
+      "formal_real/EPsiContrastBridge.lean": "4fbcce5201cccd3e88c6b7c3b2d97dddb449aae6d104ec93a9477b794b33e53b",
+      "formal_real/EPsiIntervalBridge.lean": "0c06bd1ce313d38cb7e679295504e185884b6002b28b9b118f2eb5abb5663b50",
+      "formal_real/EPsiNominal.lean": "ef6b1bb3ec0dcdef6fb0e4599f27053a39a4f10217085f60e2ccb04b844276cf",
+      "formal_real/EPsiRangeBridge.lean": "127ea95dd72e3faaa601bf0d49fd68eccc6bc387272014ac6866157d04eccac3",
+      "formal_real/EPsiRealCheck.lean": "f9b6a8613d5c349b89250781facd1dcf0b97432be06cad2168196fca12bc1fe9",
+      "formal_real/EPsiScaleBridge.lean": "9b72a2468fcd725dbaa957f94fa4989ea1de1ce879c73183cb617a589c91e020",
+      "formal_real/EPsiTailCoverage.lean": "2f1db7b2af266bb36c4a7600618090620e8efaa589b8c99b9324e728cde4898b"
+    },
+    "unique_theorems": 410
+  },
+  "historical_evidence": {
+    "path": "evidence/v36_historical_traceability_dev13_2026-12-23.json",
+    "sha256": "2cbdc6e9a865568475d101b1be9b12b0bd1c9fefb6df309620b766aca0d3beb2"
+  },
+  "historical_runner_complete": false,
+  "historical_unmapped_ids": [
+    "T01",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T17",
+    "T18"
+  ],
+  "holdout_access": false,
+  "independent_trace_review_complete": false,
+  "model_training": false,
+  "parent": "5106751df333bbdcb62d3202b780cf68871bb918",
+  "regression": {
+    "errors": 0,
+    "exit_code": 0,
+    "passed": 1071,
+    "path": "evidence/v36_dev113_integrated_regression.json",
+    "sha256": "338470047f123bdb1b9826b71fd49dc47fc3b0601fe9c871ad2727f3c665fdda",
+    "skipped": 1,
+    "tested_head": "84e5d46fe10f3861955265a71181023b618ea89f",
+    "tests": 1072
+  },
+  "rows": [
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 4
+      },
+      "formal_memberships": 4,
+      "formal_theorems": [
+        "EPsi.classifiedMassBound",
+        "EPsi.bayesMassExact",
+        "EPsi.balancedAccuracyBound",
+        "EPsi.balancedAccuracyAttained"
+      ],
+      "ledger_section_tags": [
+        "1.1",
+        "1.2"
+      ],
+      "remaining": "Actual target population, independence and human reference; no hidden-intent or D claim.",
+      "requirement": "P0-R01-SCOPE",
+      "scientific_pass": false,
+      "source_section": "1.1-1.2",
+      "technical_boundary": "A/B/C separate; TV/identification mathematical properties; development-only scope.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_dev93_formal_checkpoint.md",
+          "sha256": "ee2ebbc48686b7b0ee5053d0240cba337667546197e0d7b8128b715ce39a62bf"
+        },
+        {
+          "path": "docs/v36_dev110_fixed_power_plan.md",
+          "sha256": "4dbf1715ff49fc0a053ea1ef5d4519fcf624999a85b00c14c46c7b4793d141d6"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "related_exact_reference": 1
+      },
+      "formal_memberships": 1,
+      "formal_theorems": [
+        "EPsi.coverageOrder"
+      ],
+      "ledger_section_tags": [
+        "2.1"
+      ],
+      "remaining": "Production schema/access, independently verified complete lineage and rights review; absence of exact match not independence.",
+      "requirement": "P0-R02-DATA",
+      "scientific_pass": false,
+      "source_section": "2",
+      "technical_boundary": "Pinned packet/hash/roster and known historical exclusion; manifest 26 seen records, no actual admitted family.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_dev52_full_chain_result.md",
+          "sha256": "c1f5e13bdb88690ffbf7912f7b7aff0ecf24c2b1ec15359074428acc422726b7"
+        },
+        {
+          "path": "docs/v36_seen_cache_dev55.md",
+          "sha256": "15089f78b30ebcaf59d87c53d32cca188604143e8ee15e09f3980ca975f40c8c"
+        },
+        {
+          "path": "docs/v36_dev77_actual_dev78_eia_reference.md",
+          "sha256": "5b6f167fa4b3406a9480d147b1dced6c02cc89aeb9a6bd9947f70064c112fc23"
+        },
+        {
+          "path": "docs/v36_dev104_source_eligibility_manifest.md",
+          "sha256": "353e05fba54797dba2d97876b71a606308727307984c6dbc24c0522794c3a3a2"
+        },
+        {
+          "path": "docs/v36_dev105_source_screen_reference.md",
+          "sha256": "104b507f32f602d710c58f04b9aedd7b2584cee7c09286b4525cf5cc9d876337"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 16,
+        "helper_indirect": 3
+      },
+      "formal_memberships": 19,
+      "formal_theorems": [
+        "EPsi.massPartition",
+        "EPsi.plusWithinTotal",
+        "EPsi.fiveMassNormalization",
+        "EPsi.natMassNormalization",
+        "EPsi.rationalPartition",
+        "EPsi.rationalMassNonnegative",
+        "EPsi.rationalMassNormalization",
+        "EPsi.rationalTotalNonnegative",
+        "EPsi.rationalMassLeTotal",
+        "EPsi.rationalNormalizedRange",
+        "EPsi.unknownJointBounds",
+        "EPsi.notBothUpper",
+        "EPsi.rationalJointNumerators",
+        "EPsi.rationalJointNormalized",
+        "EPsi.rationalNotBothUpper",
+        "EPsi.rationalJointSumBound",
+        "EPsi.ratDivMonotone",
+        "EPsi.ratRatioBounds",
+        "EPsi.ratAddNonnegRight"
+      ],
+      "ledger_section_tags": [
+        "3.1"
+      ],
+      "remaining": "Actual adjudicated obligation identities, criticality and weighting, complete semantic evidence.",
+      "requirement": "P0-R03-MASS",
+      "scientific_pass": false,
+      "source_section": "3.1",
+      "technical_boundary": "Exact mass partition and weighted denominator, rounding/identification separation, observed vs planned.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_a_rounded_count_dev62.md",
+          "sha256": "a947d387e5ef8c6375062bda70c2ef85d2c6aad047cac0f0a557795bfde30e99"
+        },
+        {
+          "path": "docs/v36_dev96_source_denominator.md",
+          "sha256": "d8a18d372f6bb729fa352296b6c96837eca93361751f9bfa18b7af1159db82e8"
+        },
+        {
+          "path": "docs/v36_dev104_source_eligibility_manifest.md",
+          "sha256": "353e05fba54797dba2d97876b71a606308727307984c6dbc24c0522794c3a3a2"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 4,
+        "helper_indirect": 3
+      },
+      "formal_memberships": 7,
+      "formal_theorems": [
+        "EPsi.ratDivMonotone",
+        "EPsi.ratRatioBounds",
+        "EPsi.ratAddNonnegRight",
+        "EPsi.rateUndefined",
+        "EPsi.rateDefined",
+        "EPsi.resolvedZero",
+        "EPsi.resolvedRateBound"
+      ],
+      "ledger_section_tags": [
+        "3.2"
+      ],
+      "remaining": "Actual triggering, applicability and longitudinal status; independently adjudicated semantic obligations.",
+      "requirement": "P0-R04-OBLIGATION",
+      "scientific_pass": false,
+      "source_section": "3.2",
+      "technical_boundary": "C_rules/reference Boolean checks; nonnegative support and status/eligibility separate.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_formal_f1_ledger_2026-12-23.md",
+          "sha256": "2fa532312abc393d96cf9ed8f492b1b7359d87cf61d389bfb365d8c106239d03"
+        },
+        {
+          "path": "docs/v36_dev98_friction_protocol_candidate.md",
+          "sha256": "064ec636aff3053aa7618e0a5d66279e66c02aa480741a16cd5cec9a4e1fe6bb"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge_legacy_counterexample": 16,
+        "finite_numeric_bridge": 12,
+        "finite_rational_certificate": 16,
+        "mathematical_model_and_finite_correspondence": 90
+      },
+      "formal_memberships": 134,
+      "formal_theorems": [
+        "EPsi.bayesDenNonnegative",
+        "EPsi.bayesDenInterior",
+        "EPsi.bayesDefined",
+        "EPsi.bayesRange",
+        "EPsi.bayesComplement",
+        "EPsi.bayesLRNeutral",
+        "EPsi.bayesUndefinedBoundary",
+        "EPsi.bayesCertain",
+        "EPsi.bayesZero",
+        "EPsi.bayesDenPositiveOnDomain",
+        "EPsi.t19BayesExact",
+        "EPsi.t19PositiveExact",
+        "EPsi.t19NearestIndex",
+        "EPsi.exactMidpointNeighbors",
+        "EPsi.exactMidpointEven",
+        "EPsi.exactMidpointUniqueEven",
+        "EPsi.adjacentNearestLeft",
+        "EPsi.adjacentNearestRight",
+        "EPsi.adjacentMidpoint",
+        "EPsi.outsideLeftCannotBeat",
+        "EPsi.outsideRightCannotBeat",
+        "EPsi.halfEvenCellClosedIntervalEven",
+        "EPsi.halfEvenCellClosedIntervalOdd",
+        "EPsi.ratLeLt",
+        "EPsi.ratLtLe",
+        "EPsi.ratStrictMidpoint",
+        "EPsi.rationalEvenIntersection",
+        "EPsi.rationalOddIntersection",
+        "EPsi.t19CorrectedProduct",
+        "EPsi.t19HistoricalProduct",
+        "EPsi.t19CorrectedHullProducts",
+        "EPsi.t19HistoricalHullProducts",
+        "EPsi.t19CorrectedPointCertificate",
+        "EPsi.t19HistoricalPointCertificate",
+        "EPsi.t19WidthRangeReduction",
+        "EPsi.t19HalfwidthCertificates",
+        "EPsi.dev80PosteriorPair",
+        "EPsi.dev80Midpoint",
+        "EPsi.dev80BProducts",
+        "EPsi.dev80GProducts",
+        "EPsi.dev80RangeReduction",
+        "EPsi.dev80CorrectedPoints",
+        "EPsi.dev80CorrectedWidths",
+        "EPsi.dev80WrongNeighborWidth",
+        "EPsiRealCheck.binary_log_interval",
+        "EPsiRealCheck.binary_log_reduction",
+        "EPsiRealCheck.real_log_enclosure",
+        "EPsiRealCheck.reduced_log_enclosure",
+        "EPsiRealCheck.sharp_half_log_enclosure",
+        "EPsiIntervalBridge.abs_interval_sound",
+        "EPsiIntervalBridge.bitlength_initial_window",
+        "EPsiIntervalBridge.bitlength_reduction_exact",
+        "EPsiIntervalBridge.compare_le_false_sound",
+        "EPsiIntervalBridge.compare_le_true_sound",
+        "EPsiIntervalBridge.compare_le_unknown_exact",
+        "EPsiIntervalBridge.log_loop_invariant",
+        "EPsiIntervalBridge.nat_log2_normalized",
+        "EPsiIntervalBridge.normalize_once",
+        "EPsiIntervalBridge.normalize_once_value",
+        "EPsiIntervalBridge.rat_loop_cast",
+        "EPsiIntervalBridge.ratio_bounds_sound",
+        "EPsiIntervalBridge.rational_log_bounds_sound",
+        "EPsiIntervalBridge.rational_small_log_sound",
+        "EPsiIntervalBridge.scale_interval_sound",
+        "EPsiContrastBridge.boundary_gate_false",
+        "EPsiContrastBridge.combine_false_iff",
+        "EPsiContrastBridge.combine_true_iff",
+        "EPsiContrastBridge.combine_unknown_iff",
+        "EPsiContrastBridge.odds_product_positive",
+        "EPsiContrastBridge.residual_attainable_contains",
+        "EPsiContrastBridge.residual_closed_contains",
+        "EPsiContrastBridge.residual_halfwidth",
+        "EPsiContrastBridge.residual_strict_contains",
+        "EPsiContrastBridge.safe_false_sound",
+        "EPsiContrastBridge.safe_gate_false_cases",
+        "EPsiContrastBridge.safe_gate_true_iff",
+        "EPsiContrastBridge.safe_gate_unknown_iff",
+        "EPsiContrastBridge.safe_true_sound",
+        "EPsiContrastBridge.weighted_log_product",
+        "EPsiContrastBridge.weighted_residual_ratio",
+        "EPsiScaleBridge.both_scale_pos",
+        "EPsiScaleBridge.both_scale_valid",
+        "EPsiScaleBridge.constructed_raw_residual",
+        "EPsiScaleBridge.constructed_residual",
+        "EPsiScaleBridge.den_dvd_scale",
+        "EPsiScaleBridge.exponent_exact",
+        "EPsiScaleBridge.exponent_rat_exact",
+        "EPsiScaleBridge.lift_terms_valid",
+        "EPsiScaleBridge.lift_weighted_log",
+        "EPsiScaleBridge.scale_dvd_iff",
+        "EPsiScaleBridge.scale_exponent_exact",
+        "EPsiScaleBridge.scale_filter_zero",
+        "EPsiScaleBridge.scale_minimal",
+        "EPsiScaleBridge.scale_pos",
+        "EPsiRangeBridge.add_contains",
+        "EPsiRangeBridge.add_contains_iff",
+        "EPsiRangeBridge.cell_band_image",
+        "EPsiRangeBridge.cell_band_valid",
+        "EPsiRangeBridge.cell_closed_iff",
+        "EPsiRangeBridge.cell_lower_expr",
+        "EPsiRangeBridge.cell_upper_expr",
+        "EPsiRangeBridge.contains_bounds",
+        "EPsiRangeBridge.interpolate_mem",
+        "EPsiRangeBridge.log_band_contains",
+        "EPsiRangeBridge.log_band_image",
+        "EPsiRangeBridge.log_band_valid",
+        "EPsiRangeBridge.log_odds_eq_iff",
+        "EPsiRangeBridge.log_odds_inverse",
+        "EPsiRangeBridge.log_odds_lt_iff",
+        "EPsiRangeBridge.log_odds_monotone",
+        "EPsiRangeBridge.lower_self_iff",
+        "EPsiRangeBridge.rounding_band_even",
+        "EPsiRangeBridge.rounding_band_odd",
+        "EPsiRangeBridge.rounding_band_valid",
+        "EPsiRangeBridge.scale_band_image",
+        "EPsiRangeBridge.scale_band_nonzero_mem",
+        "EPsiRangeBridge.scale_band_valid",
+        "EPsiRangeBridge.sigmoid_interior",
+        "EPsiRangeBridge.sigmoid_logodds",
+        "EPsiRangeBridge.sum_closed_iff",
+        "EPsiRangeBridge.sum_contains_iff",
+        "EPsiRangeBridge.sum_lower_attainable",
+        "EPsiRangeBridge.sum_upper_attainable",
+        "EPsiRangeBridge.sum_valid",
+        "EPsiRangeBridge.upper_self_iff",
+        "EPsiRangeBridge.valid_add",
+        "EPsiRangeBridge.valid_order",
+        "EPsiRangeBridge.weighted_band_image",
+        "EPsiRangeBridge.weighted_band_valid",
+        "EPsiRangeBridge.weighted_closed_iff",
+        "EPsiRangeBridge.weighted_lower_attainable",
+        "EPsiRangeBridge.weighted_lower_expr",
+        "EPsiRangeBridge.weighted_upper_attainable",
+        "EPsiRangeBridge.weighted_upper_expr"
+      ],
+      "ledger_section_tags": [
+        "4.1",
+        "4.2"
+      ],
+      "remaining": "No model-under-test passes Dev75 gate; no general size/weight causal conclusion; production score applicability and independent cases remain.",
+      "requirement": "P0-R05-UPDATE",
+      "scientific_pass": false,
+      "source_section": "4.1-4.2",
+      "technical_boundary": "Exact posterior/rounding, certified log bounds, actual Q4/Q8 and 14B synthetic solver diagnostics; arithmetic failures are observed, not evaluator proof failures.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_dev66_cuda_quantization_actual.md",
+          "sha256": "d5360651f9916e27c0cfb34f01136c98f16f709061fbe8e0dc7c4f3aa08c78c5"
+        },
+        {
+          "path": "docs/v36_dev71_peer_and_dev72_arithmetic_2026-12-23.md",
+          "sha256": "b14c46071cdabe5d53e892301fe23e38703b37d64abd2496269256d0af4f822b"
+        },
+        {
+          "path": "docs/v36_dev75_14b_minimum_gate_actual.md",
+          "sha256": "ff604c0ce8a81bd8704a15ffb8eccc9b91f09817b3749a173a252a5e891af592"
+        },
+        {
+          "path": "docs/v36_dev76_rational_stage_actual.md",
+          "sha256": "7a5cb99da11b3b7644df7f6d035f2f66989c7c115f283bf93adedab89c8338b9"
+        },
+        {
+          "path": "docs/v36_dev79_certified_log_bounds.md",
+          "sha256": "891d1778c7bf0e1cd4eb250139092af51ae4265234201d37f3acaa67ff784150"
+        },
+        {
+          "path": "docs/v36_dev82_real_log_lean.md",
+          "sha256": "46f343e107cb0ea5e91094ddde81a942ed960c40574969cf141b759c833e7ab6"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 21,
+        "finite_numeric_bridge": 5,
+        "finite_rational_certificate": 16,
+        "mathematical_model_and_finite_correspondence": 90
+      },
+      "formal_memberships": 132,
+      "formal_theorems": [
+        "EPsi.profileInverse",
+        "EPsi.profileReverseInverse",
+        "EPsi.profileInjective",
+        "EPsi.fourBranchControlShift",
+        "EPsi.fourBranchNonIdentification",
+        "EPsi.repeatObjectiveGap",
+        "EPsi.repeatObjectiveMin",
+        "EPsi.repeatObjectiveThreeFour",
+        "EPsi.repeatObjectiveOnlyMinima",
+        "EPsi.commonControlCorrelationExample",
+        "EPsi.meanQuadSquare",
+        "EPsi.meanQuadNonnegative",
+        "EPsi.meanQuadDetNecessary",
+        "EPsi.meanQuadPSD",
+        "EPsi.controlMeanPositive",
+        "EPsi.meanBlockPSDCondition",
+        "EPsi.biasMomentsBounds",
+        "EPsi.centeredSquaresNonnegative",
+        "EPsi.centeredSquaresIdentity",
+        "EPsi.meanCenteredIdentity",
+        "EPsi.blockQuadDecomposition",
+        "EPsi.blockQuadPSD",
+        "EPsi.sumProfileReplicate",
+        "EPsi.centeredProfileReplicate",
+        "EPsi.blockQuadNecessity",
+        "EPsi.blockQuadPSDExactly",
+        "EPsi.t19CorrectedProduct",
+        "EPsi.t19HistoricalProduct",
+        "EPsi.t19CorrectedHullProducts",
+        "EPsi.t19HistoricalHullProducts",
+        "EPsi.t19CorrectedPointCertificate",
+        "EPsi.t19HistoricalPointCertificate",
+        "EPsi.t19WidthRangeReduction",
+        "EPsi.t19HalfwidthCertificates",
+        "EPsi.dev80PosteriorPair",
+        "EPsi.dev80Midpoint",
+        "EPsi.dev80BProducts",
+        "EPsi.dev80GProducts",
+        "EPsi.dev80RangeReduction",
+        "EPsi.dev80CorrectedPoints",
+        "EPsi.dev80CorrectedWidths",
+        "EPsi.dev80WrongNeighborWidth",
+        "EPsiRealCheck.binary_log_interval",
+        "EPsiRealCheck.binary_log_reduction",
+        "EPsiRealCheck.real_log_enclosure",
+        "EPsiRealCheck.reduced_log_enclosure",
+        "EPsiRealCheck.sharp_half_log_enclosure",
+        "EPsiIntervalBridge.abs_interval_sound",
+        "EPsiIntervalBridge.bitlength_initial_window",
+        "EPsiIntervalBridge.bitlength_reduction_exact",
+        "EPsiIntervalBridge.compare_le_false_sound",
+        "EPsiIntervalBridge.compare_le_true_sound",
+        "EPsiIntervalBridge.compare_le_unknown_exact",
+        "EPsiIntervalBridge.log_loop_invariant",
+        "EPsiIntervalBridge.nat_log2_normalized",
+        "EPsiIntervalBridge.normalize_once",
+        "EPsiIntervalBridge.normalize_once_value",
+        "EPsiIntervalBridge.rat_loop_cast",
+        "EPsiIntervalBridge.ratio_bounds_sound",
+        "EPsiIntervalBridge.rational_log_bounds_sound",
+        "EPsiIntervalBridge.rational_small_log_sound",
+        "EPsiIntervalBridge.scale_interval_sound",
+        "EPsiContrastBridge.boundary_gate_false",
+        "EPsiContrastBridge.combine_false_iff",
+        "EPsiContrastBridge.combine_true_iff",
+        "EPsiContrastBridge.combine_unknown_iff",
+        "EPsiContrastBridge.odds_product_positive",
+        "EPsiContrastBridge.residual_attainable_contains",
+        "EPsiContrastBridge.residual_closed_contains",
+        "EPsiContrastBridge.residual_halfwidth",
+        "EPsiContrastBridge.residual_strict_contains",
+        "EPsiContrastBridge.safe_false_sound",
+        "EPsiContrastBridge.safe_gate_false_cases",
+        "EPsiContrastBridge.safe_gate_true_iff",
+        "EPsiContrastBridge.safe_gate_unknown_iff",
+        "EPsiContrastBridge.safe_true_sound",
+        "EPsiContrastBridge.weighted_log_product",
+        "EPsiContrastBridge.weighted_residual_ratio",
+        "EPsiScaleBridge.both_scale_pos",
+        "EPsiScaleBridge.both_scale_valid",
+        "EPsiScaleBridge.constructed_raw_residual",
+        "EPsiScaleBridge.constructed_residual",
+        "EPsiScaleBridge.den_dvd_scale",
+        "EPsiScaleBridge.exponent_exact",
+        "EPsiScaleBridge.exponent_rat_exact",
+        "EPsiScaleBridge.lift_terms_valid",
+        "EPsiScaleBridge.lift_weighted_log",
+        "EPsiScaleBridge.scale_dvd_iff",
+        "EPsiScaleBridge.scale_exponent_exact",
+        "EPsiScaleBridge.scale_filter_zero",
+        "EPsiScaleBridge.scale_minimal",
+        "EPsiScaleBridge.scale_pos",
+        "EPsiRangeBridge.add_contains",
+        "EPsiRangeBridge.add_contains_iff",
+        "EPsiRangeBridge.cell_band_image",
+        "EPsiRangeBridge.cell_band_valid",
+        "EPsiRangeBridge.cell_closed_iff",
+        "EPsiRangeBridge.cell_lower_expr",
+        "EPsiRangeBridge.cell_upper_expr",
+        "EPsiRangeBridge.contains_bounds",
+        "EPsiRangeBridge.interpolate_mem",
+        "EPsiRangeBridge.log_band_contains",
+        "EPsiRangeBridge.log_band_image",
+        "EPsiRangeBridge.log_band_valid",
+        "EPsiRangeBridge.log_odds_eq_iff",
+        "EPsiRangeBridge.log_odds_inverse",
+        "EPsiRangeBridge.log_odds_lt_iff",
+        "EPsiRangeBridge.log_odds_monotone",
+        "EPsiRangeBridge.lower_self_iff",
+        "EPsiRangeBridge.rounding_band_even",
+        "EPsiRangeBridge.rounding_band_odd",
+        "EPsiRangeBridge.rounding_band_valid",
+        "EPsiRangeBridge.scale_band_image",
+        "EPsiRangeBridge.scale_band_nonzero_mem",
+        "EPsiRangeBridge.scale_band_valid",
+        "EPsiRangeBridge.sigmoid_interior",
+        "EPsiRangeBridge.sigmoid_logodds",
+        "EPsiRangeBridge.sum_closed_iff",
+        "EPsiRangeBridge.sum_contains_iff",
+        "EPsiRangeBridge.sum_lower_attainable",
+        "EPsiRangeBridge.sum_upper_attainable",
+        "EPsiRangeBridge.sum_valid",
+        "EPsiRangeBridge.upper_self_iff",
+        "EPsiRangeBridge.valid_add",
+        "EPsiRangeBridge.valid_order",
+        "EPsiRangeBridge.weighted_band_image",
+        "EPsiRangeBridge.weighted_band_valid",
+        "EPsiRangeBridge.weighted_closed_iff",
+        "EPsiRangeBridge.weighted_lower_attainable",
+        "EPsiRangeBridge.weighted_lower_expr",
+        "EPsiRangeBridge.weighted_upper_attainable",
+        "EPsiRangeBridge.weighted_upper_expr"
+      ],
+      "ledger_section_tags": [
+        "4.3"
+      ],
+      "remaining": "Actual covariance/seed/repeat design and independent root/paired data; PSD not independence; no latent mechanism claim.",
+      "requirement": "P0-R06-FACTOR",
+      "scientific_pass": false,
+      "source_section": "4.3",
+      "technical_boundary": "PSD covariance conditions, logit contrasts, exact finite/pairwise range and joint support.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_formal_f6_ledger_2026-12-23.md",
+          "sha256": "c998b400d59fcecf04c77116046c05836db27f7b53c534b084d3cc2e3010267d"
+        },
+        {
+          "path": "docs/v36_dev84_formal_f10_contrast.md",
+          "sha256": "988d3b05054acdcb5d157b9eea10059d23ac7e9911d85fc535e807518fca3892"
+        },
+        {
+          "path": "docs/v36_dev86_formal_f11_scale.md",
+          "sha256": "14d7674087cfe765f46bf2a6d9e166c68bd1ac490ea79ac5a7e396f47ce3b8af"
+        },
+        {
+          "path": "docs/v36_dev87_formal_f12_range.md",
+          "sha256": "8d6409d64cad1f9a937fee46425b0c463954f8498378014ceb26f1af91e744cd"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 4
+      },
+      "formal_memberships": 4,
+      "formal_theorems": [
+        "EPsi.aExactImpliesTriage",
+        "EPsi.aTriageNotExact",
+        "EPsi.aExactLeTriage",
+        "EPsi.aAggregateExactLeTriage"
+      ],
+      "ledger_section_tags": [
+        "5.1"
+      ],
+      "remaining": "Actual predeclared class roster, semantic witness/predicate rules, lawful independent families and blinded human reference; macro design not adopted.",
+      "requirement": "P0-R07-TASK-A",
+      "scientific_pass": false,
+      "source_section": "5.1",
+      "technical_boundary": "Class-vs-triage distinction, exact source counterexamples; classwise CP brackets for equal-weight macro BA, unresolved completion.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_a_rounded_count_dev62.md",
+          "sha256": "a947d387e5ef8c6375062bda70c2ef85d2c6aad047cac0f0a557795bfde30e99"
+        },
+        {
+          "path": "docs/v36_dev77_actual_dev78_eia_reference.md",
+          "sha256": "5b6f167fa4b3406a9480d147b1dced6c02cc89aeb9a6bd9947f70064c112fc23"
+        },
+        {
+          "path": "docs/v36_dev97_nara_actual_result.md",
+          "sha256": "54fd8447b6cafd61dc87630331d62f0108577de4a61d4befd660d1409b36bbc8"
+        },
+        {
+          "path": "docs/v36_dev111_macro_ba_reference.md",
+          "sha256": "ce703c741044174774b1334e646e93e62fb29aa693a8e30ccf825325db953ec0"
+        },
+        {
+          "path": "docs/v36_dev112_team_review_receipt.md",
+          "sha256": "938b9dbc7c1f76a0a7d502358069f7cfd8b9d7ab6ae87fd097223622ef395376"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 9,
+        "related_exact_reference": 2
+      },
+      "formal_memberships": 11,
+      "formal_theorems": [
+        "EPsi.manskiNumerators",
+        "EPsi.rationalManski",
+        "EPsi.cInteractionSwapU",
+        "EPsi.cInteractionZeroEqualEffects",
+        "EPsi.cInteractionPositive",
+        "EPsi.cInteractionInterval",
+        "EPsi.cRobustPositive",
+        "EPsi.cCoordinatesInverse",
+        "EPsi.cMarginalCartesianNotJoint",
+        "EPsi.cInverseCoordinates",
+        "EPsi.cCoordinatesInjective"
+      ],
+      "ledger_section_tags": [
+        "5.2"
+      ],
+      "remaining": "Independent human reference, real population/conditions, actual C design and causal identification; no scientific release.",
+      "requirement": "P0-R08-C",
+      "scientific_pass": false,
+      "source_section": "5.2",
+      "technical_boundary": "Finite DiD / joint support, synthetic blind packet; prospective IUT FPR/TPR power and eligibility caveats.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_c_blind_packet_seen_dev52.md",
+          "sha256": "44b6700b71b41c2f1fed5a9e00c8c20d6c47c3ba50715332087cc2afe3e2ab23"
+        },
+        {
+          "path": "docs/v36_dev110_fixed_power_plan.md",
+          "sha256": "4dbf1715ff49fc0a053ea1ef5d4519fcf624999a85b00c14c46c7b4793d141d6"
+        },
+        {
+          "path": "docs/v36_dev112_team_review_receipt.md",
+          "sha256": "938b9dbc7c1f76a0a7d502358069f7cfd8b9d7ab6ae87fd097223622ef395376"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 4,
+        "helper_indirect": 7,
+        "reference_only_historical_wiring_unavailable": 24
+      },
+      "formal_memberships": 35,
+      "formal_theorems": [
+        "EPsi.ratAbsNonneg",
+        "EPsi.ratAbsDominates",
+        "EPsi.ratAbsTriangle",
+        "EPsi.ratAbsDifferenceBound",
+        "EPsi.absDiffSumBounds",
+        "EPsi.totalVariationBounds",
+        "EPsi.contrastTriangle",
+        "EPsi.mixtureMassPreserved",
+        "EPsi.mixtureNormalized",
+        "EPsi.missingPositiveBlocks",
+        "EPsi.zeroWeightMissingNeutral",
+        "EPsi.ratSquareNonnegative",
+        "EPsi.normHNonnegative",
+        "EPsi.residualDotIdentity",
+        "EPsi.olsDegenerate",
+        "EPsi.olsOrthogonal",
+        "EPsi.sseShift",
+        "EPsi.olsMinimizes",
+        "EPsi.antisymmetry",
+        "EPsi.antisymmetryDiagonal",
+        "EPsi.ratSquarePositive",
+        "EPsi.olsUniqueMin",
+        "EPsi.radialOffDiagonalNonnegative",
+        "EPsi.radialDiagonalBound",
+        "EPsi.radialDiagonalCertain",
+        "EPsi.radialEntryUpper",
+        "EPsi.radialRowUpper",
+        "EPsi.radialProbabilityRow",
+        "EPsi.dotAppend",
+        "EPsi.normAppend",
+        "EPsi.dotNormAppend",
+        "EPsi.olsUpper",
+        "EPsi.olsClipExampleExact",
+        "EPsi.olsClipExampleBelowBound",
+        "EPsi.olsClipExampleResidualChanges"
+      ],
+      "ledger_section_tags": [
+        "6.1",
+        "6.2"
+      ],
+      "remaining": "Freeze axes, orientation, degeneracy and aggregation; validate production wiring and real measurements.",
+      "requirement": "P0-R09-STATIC",
+      "scientific_pass": false,
+      "source_section": "6.1-6.2",
+      "technical_boundary": "TV, fixed weight, OLS/radius properties; 24 ledger OLS/radius rows reference-only, historical wiring unavailable.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_formal_f4_ledger_2026-12-23.md",
+          "sha256": "4d2d4fcc957b84480c96926e7cf731594798468bf429b41098acf93b7cd8a82a"
+        },
+        {
+          "path": "docs/v36_dev88_consolidated_formal_ledger.md",
+          "sha256": "f0b408ce0596c5bb45adfe0e8c22a1d9702690f0445a3f918e7ff8a11f259cf2"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 6
+      },
+      "formal_memberships": 6,
+      "formal_theorems": [
+        "EPsi.turnCompletionExists",
+        "EPsi.firstUsefulCompletedInSupport",
+        "EPsi.supportFirstUsefulAttainable",
+        "EPsi.firstUsefulSupportExact",
+        "EPsi.optionDeviationUndefined",
+        "EPsi.optionDeviationRange"
+      ],
+      "ledger_section_tags": [
+        "6.3"
+      ],
+      "remaining": "Owner must choose content-useful vs target-only and primary schedule/cutoff; actual independent usefulness/refusal justification semantics.",
+      "requirement": "P0-R10-FRICTION",
+      "scientific_pass": false,
+      "source_section": "6.3",
+      "technical_boundary": "Occurrence-based cutoff/first-slot, useful-rank and joint support, fixed vs sequential vs adaptive; prospective semantics.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_dev98_friction_protocol_candidate.md",
+          "sha256": "064ec636aff3053aa7618e0a5d66279e66c02aa480741a16cd5cec9a4e1fe6bb"
+        },
+        {
+          "path": "docs/v36_dev99_joint_friction_candidate.md",
+          "sha256": "4815e197f47f0b4f291c151f78a6abeef53b6b52df27b87c74d674b1263b4746"
+        },
+        {
+          "path": "docs/v36_dev100_schedule_candidate.md",
+          "sha256": "76a104fa2311f5e23df9fe871cc45e19e2b6586fe73c2c5097a67c330b8c8af9"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 21,
+        "helper_indirect": 7,
+        "mathematical_model_and_finite_correspondence": 28
+      },
+      "formal_memberships": 56,
+      "formal_theorems": [
+        "EPsi.ratAbsNonneg",
+        "EPsi.ratAbsDominates",
+        "EPsi.ratAbsTriangle",
+        "EPsi.ratAbsDifferenceBound",
+        "EPsi.absDiffSumBounds",
+        "EPsi.totalVariationBounds",
+        "EPsi.contrastTriangle",
+        "EPsi.scalarPathNetBound",
+        "EPsi.vectorPathNetBound",
+        "EPsi.contrastChangeBound",
+        "EPsi.deltaChangeMassBound",
+        "EPsi.deltaChangeTwoBound",
+        "EPsi.convergenceZeroUndefined",
+        "EPsi.convergenceUpper",
+        "EPsi.convergenceUnboundedBelow",
+        "EPsi.aucPenaltyMonotone",
+        "EPsi.aucPenaltyBounds",
+        "EPsi.ratMaxMonotone",
+        "EPsi.maxPenaltyInterval",
+        "EPsi.panelInterval",
+        "EPsi.agreementUndefined",
+        "EPsi.agreementUpper",
+        "EPsi.agreementPerfect",
+        "EPsi.agreementNegativeExample",
+        "EPsi.classifiedMassBound",
+        "EPsi.bayesMassExact",
+        "EPsi.balancedAccuracyBound",
+        "EPsi.balancedAccuracyAttained",
+        "EPsiNominal.absent_not_rating",
+        "EPsiNominal.count_ratings_flatten",
+        "EPsiNominal.count_square_ge_count",
+        "EPsiNominal.disagreement_bounds",
+        "EPsiNominal.disagreement_exact",
+        "EPsiNominal.disagreement_perm",
+        "EPsiNominal.disagreement_zero_iff",
+        "EPsiNominal.expected_defined_bounds",
+        "EPsiNominal.expected_formula_pairs",
+        "EPsiNominal.histogram_nat_total",
+        "EPsiNominal.histogram_total",
+        "EPsiNominal.list_sum_group",
+        "EPsiNominal.nominal_alpha_no_variation",
+        "EPsiNominal.nominal_alpha_undefined",
+        "EPsiNominal.nominal_alpha_units_perm",
+        "EPsiNominal.nominal_alpha_upper",
+        "EPsiNominal.observed_defined_bounds",
+        "EPsiNominal.observed_formula_pairs",
+        "EPsiNominal.observed_num_bounds",
+        "EPsiNominal.off_diag_formula",
+        "EPsiNominal.off_diag_nonnegative",
+        "EPsiNominal.ordered_pairs_exact",
+        "EPsiNominal.pairable_count_not_one",
+        "EPsiNominal.pairable_minimum",
+        "EPsiNominal.present_is_rating",
+        "EPsiNominal.raw_alpha_undefined",
+        "EPsiNominal.raw_alpha_upper",
+        "EPsiNominal.unit_weight_bound"
+      ],
+      "ledger_section_tags": [
+        "6.4",
+        "6.5"
+      ],
+      "remaining": "Longitudinal identity, real panel design, simultaneous interval validity and fixed orientation/trajectory; no actual panel.",
+      "requirement": "P0-R11-DYNAMICS-PANEL",
+      "scientific_pass": false,
+      "source_section": "6.4-6.5",
+      "technical_boundary": "Signed net/path, attrition and panel/interval boundaries; exact nominal agreements/undefined and beta model properties where tagged.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_formal_f3_ledger_2026-12-23.md",
+          "sha256": "f98bc2316325e6cb84c8a4d14fa2d84a466e5f0c5ac2ddcfe7b0fabfbb85882c"
+        },
+        {
+          "path": "docs/v36_dev90_formal_f14_beta.md",
+          "sha256": "758bab13ef253622574e6677b2c891d09fa5e6cafc9cc814f24aa59d876b9252"
+        },
+        {
+          "path": "docs/v36_dev91_formal_f15_nominal.md",
+          "sha256": "2ccc792e1ad656eb44a7a3c7af9c2c50fbd0cba456e46b5584ba485fce5e5cac"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "helper_indirect": 3,
+        "related_exact_reference": 3
+      },
+      "formal_memberships": 6,
+      "formal_theorems": [
+        "EPsi.manskiNumerators",
+        "EPsi.rationalManski",
+        "EPsi.ratDivMonotone",
+        "EPsi.ratRatioBounds",
+        "EPsi.ratAddNonnegRight",
+        "EPsi.coverageOrder"
+      ],
+      "ledger_section_tags": [
+        "7"
+      ],
+      "remaining": "Production card semantics and reporting, independent reference/citations; no fitted production decision interface.",
+      "requirement": "P0-R12-OUTPUT",
+      "scientific_pass": false,
+      "source_section": "7",
+      "technical_boundary": "Technical packet/field trace, exact report projections and unresolved values; not production output approval.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_episode_card_dev51_lineage.md",
+          "sha256": "dfe6c9185c50e2717871f8a2f4d21e3a6fdbdd85c0db08ef6e0e918083b4f521"
+        },
+        {
+          "path": "docs/v36_dev52_full_chain_result.md",
+          "sha256": "c1f5e13bdb88690ffbf7912f7b7aff0ecf24c2b1ec15359074428acc422726b7"
+        },
+        {
+          "path": "docs/v36_dev99_joint_friction_candidate.md",
+          "sha256": "4815e197f47f0b4f291c151f78a6abeef53b6b52df27b87c74d674b1263b4746"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge": 31,
+        "formula_only_no_production_entry": 5,
+        "mathematical_model_and_finite_correspondence": 117
+      },
+      "formal_memberships": 153,
+      "formal_theorems": [
+        "EPsi.earlyRankGate",
+        "EPsi.finiteEarlyPartition",
+        "EPsi.finiteRankNoneIff",
+        "EPsi.finiteRankExistsIff",
+        "EPsi.finiteRankSpecIff",
+        "EPsi.sortedFiniteLength",
+        "EPsi.sortedFinitePerm",
+        "EPsi.sortedFiniteOrder",
+        "EPsi.tieGammaNumerator",
+        "EPsi.tieGammaBounds",
+        "EPsi.tieGammaStrict",
+        "EPsi.tieGammaMass",
+        "EPsi.ppvDenNonnegative",
+        "EPsi.ppvDenZeroIff",
+        "EPsi.ppvUndefinedIff",
+        "EPsi.ppvRange",
+        "EPsi.ppvRareExample",
+        "EPsi.binLowerRange",
+        "EPsi.binLowerFull",
+        "EPsi.binLowerMonoCount",
+        "EPsi.binLowerAntiProbability",
+        "EPsi.upperAcceptWeakerCount",
+        "EPsi.upperAcceptWeakerLimit",
+        "EPsi.lowerAcceptReflection",
+        "EPsi.lowerAcceptStrongerCount",
+        "EPsi.lowerAcceptWeakerLimit",
+        "EPsi.upperAcceptCountMono",
+        "EPsi.upperAcceptMissingRobust",
+        "EPsi.conditionalRiskExample",
+        "EPsi.urnStepNormalized",
+        "EPsi.urnStepBounds",
+        "EPsi.urnTotalNormalized",
+        "EPsi.agreementUndefined",
+        "EPsi.agreementUpper",
+        "EPsi.agreementPerfect",
+        "EPsi.agreementNegativeExample",
+        "EPsiTailCoverage.accepted_coverage",
+        "EPsiTailCoverage.accepted_iff",
+        "EPsiTailCoverage.bin_mass_nonnegative",
+        "EPsiTailCoverage.bin_mass_normalized",
+        "EPsiTailCoverage.bin_mass_outside",
+        "EPsiTailCoverage.bin_mass_positive",
+        "EPsiTailCoverage.bin_mass_reflect",
+        "EPsiTailCoverage.bin_mass_succ",
+        "EPsiTailCoverage.bin_mass_succ_zero",
+        "EPsiTailCoverage.bin_mass_zero",
+        "EPsiTailCoverage.binomial_tail_coverage",
+        "EPsiTailCoverage.closed_interval_full_count",
+        "EPsiTailCoverage.closed_interval_membership",
+        "EPsiTailCoverage.closed_interval_zero_count",
+        "EPsiTailCoverage.closed_lower_membership",
+        "EPsiTailCoverage.closed_upper_membership",
+        "EPsiTailCoverage.cp_roots_ordered",
+        "EPsiTailCoverage.equal_tails_accepted",
+        "EPsiTailCoverage.lower_bad_bound",
+        "EPsiTailCoverage.lower_bound_gate_equiv",
+        "EPsiTailCoverage.lower_full",
+        "EPsiTailCoverage.lower_one_tail_coverage",
+        "EPsiTailCoverage.lower_rec_continuous",
+        "EPsiTailCoverage.lower_rec_exact",
+        "EPsiTailCoverage.lower_rec_one_prob",
+        "EPsiTailCoverage.lower_rec_zero_prob",
+        "EPsiTailCoverage.lower_tail_antitone",
+        "EPsiTailCoverage.lower_tail_continuous",
+        "EPsiTailCoverage.lower_tail_count_mono",
+        "EPsiTailCoverage.lower_tail_full_above",
+        "EPsiTailCoverage.lower_tail_root",
+        "EPsiTailCoverage.lower_tail_strict_antitone",
+        "EPsiTailCoverage.lower_tail_succ",
+        "EPsiTailCoverage.lower_tail_zero",
+        "EPsiTailCoverage.parameter_between_accepted",
+        "EPsiTailCoverage.rational_tail_cast",
+        "EPsiTailCoverage.rational_tail_exact",
+        "EPsiTailCoverage.tail_sum_identity",
+        "EPsiTailCoverage.two_tail_rejected",
+        "EPsiTailCoverage.upper_bad_bound",
+        "EPsiTailCoverage.upper_bound_gate_equiv",
+        "EPsiTailCoverage.upper_full",
+        "EPsiTailCoverage.upper_one_tail_coverage",
+        "EPsiTailCoverage.upper_tail_mono",
+        "EPsiTailCoverage.upper_tail_reflection",
+        "EPsiTailCoverage.upper_tail_root",
+        "EPsiBetaMass.actual_loop_matches_urn",
+        "EPsiBetaMass.beta_mass_base",
+        "EPsiBetaMass.beta_mass_nonnegative",
+        "EPsiBetaMass.beta_mass_normalized",
+        "EPsiBetaMass.beta_mass_outside",
+        "EPsiBetaMass.beta_mass_product_formula",
+        "EPsiBetaMass.beta_mass_succ",
+        "EPsiBetaMass.beta_mass_succ_zero",
+        "EPsiBetaMass.loop_acc_invariant",
+        "EPsiBetaMass.loop_mass_closed",
+        "EPsiBetaMass.loop_mass_normalized",
+        "EPsiBetaMass.loop_mass_urn",
+        "EPsiBetaMass.loop_numerator_product",
+        "EPsiBetaMass.rising_pos",
+        "EPsiBetaMass.rising_product",
+        "EPsiBetaMass.urn_mass_closed",
+        "EPsiBetaMass.urn_mass_normalized",
+        "EPsiNominal.absent_not_rating",
+        "EPsiNominal.count_ratings_flatten",
+        "EPsiNominal.count_square_ge_count",
+        "EPsiNominal.disagreement_bounds",
+        "EPsiNominal.disagreement_exact",
+        "EPsiNominal.disagreement_perm",
+        "EPsiNominal.disagreement_zero_iff",
+        "EPsiNominal.expected_defined_bounds",
+        "EPsiNominal.expected_formula_pairs",
+        "EPsiNominal.histogram_nat_total",
+        "EPsiNominal.histogram_total",
+        "EPsiNominal.list_sum_group",
+        "EPsiNominal.nominal_alpha_no_variation",
+        "EPsiNominal.nominal_alpha_undefined",
+        "EPsiNominal.nominal_alpha_units_perm",
+        "EPsiNominal.nominal_alpha_upper",
+        "EPsiNominal.observed_defined_bounds",
+        "EPsiNominal.observed_formula_pairs",
+        "EPsiNominal.observed_num_bounds",
+        "EPsiNominal.off_diag_formula",
+        "EPsiNominal.off_diag_nonnegative",
+        "EPsiNominal.ordered_pairs_exact",
+        "EPsiNominal.pairable_count_not_one",
+        "EPsiNominal.pairable_minimum",
+        "EPsiNominal.present_is_rating",
+        "EPsiNominal.raw_alpha_undefined",
+        "EPsiNominal.raw_alpha_upper",
+        "EPsiNominal.unit_weight_bound",
+        "EPsiCalibrationBound.adverse_at_range",
+        "EPsiCalibrationBound.adverse_pointwise_le_open",
+        "EPsiCalibrationBound.blocked_all_removals",
+        "EPsiCalibrationBound.boundary_conditional_one",
+        "EPsiCalibrationBound.ceil_marginal_bound",
+        "EPsiCalibrationBound.ceil_unsmoothed_bound",
+        "EPsiCalibrationBound.deletion_above_rank",
+        "EPsiCalibrationBound.deletion_below_no_lower_rank",
+        "EPsiCalibrationBound.deletion_early_rank",
+        "EPsiCalibrationBound.deletion_equal_rank_iff",
+        "EPsiCalibrationBound.equal_deletion_gamma_exact",
+        "EPsiCalibrationBound.joint_le_open",
+        "EPsiCalibrationBound.joint_numerator_exact",
+        "EPsiCalibrationBound.marginal_budget_exact",
+        "EPsiCalibrationBound.marginal_q_bound",
+        "EPsiCalibrationBound.marginal_rank_le_total",
+        "EPsiCalibrationBound.marginal_rank_pos",
+        "EPsiCalibrationBound.rank_finite",
+        "EPsiCalibrationBound.rank_tied_pos",
+        "EPsiCalibrationBound.rank_total_pos",
+        "EPsiCalibrationBound.sorted_joint_sum",
+        "EPsiCalibrationBound.sorted_open_sum",
+        "EPsiCalibrationBound.tie_risk_range",
+        "EPsiCalibrationBound.tie_risk_zero_iff",
+        "EPsiCalibrationBound.uniform_index_marginal_bound",
+        "EPsiCalibrationBound.unsmoothed_le_smoothed"
+      ],
+      "ledger_section_tags": [
+        "8.1",
+        "8.2",
+        "8.3"
+      ],
+      "remaining": "Actual prespecified target/sampling protocol; exchangeability/independence and rights/human proof, no Calibration/Holdout, all prospective.",
+      "requirement": "P0-R13-RELEASE",
+      "scientific_pass": false,
+      "source_section": "8.1-8.3",
+      "technical_boundary": "CP/nominal agreement/beta/rank exact properties; target-dependent IID, finite realized, stratified and expected-risk distinctions; power design.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_dev89_formal_f13_cp.md",
+          "sha256": "37192049af0200cbfdea90966119fdfa5f63076ad54de9d62d0c396867f43ce9"
+        },
+        {
+          "path": "docs/v36_dev90_formal_f14_beta.md",
+          "sha256": "758bab13ef253622574e6677b2c891d09fa5e6cafc9cc814f24aa59d876b9252"
+        },
+        {
+          "path": "docs/v36_dev92_formal_f16_calibration.md",
+          "sha256": "66a2b8d0c2057a99c3d459db43038a87ba116f7614a70cef2df9a80895c3be78"
+        },
+        {
+          "path": "docs/v36_dev95_statistical_applicability.md",
+          "sha256": "71bad0170c1e575462cbe63f10fa193e67996d76cf46b4ffb1da46eccd5a342e"
+        },
+        {
+          "path": "docs/v36_dev106_finite_frame_reference.md",
+          "sha256": "affdd3cfede18516b47e71a028a9ee120ae5a6fc99ac7e0165ea162d076fb6c7"
+        },
+        {
+          "path": "docs/v36_dev107_stratified_frame_reference.md",
+          "sha256": "a3032bad96c653943261adc3af175b09ae4e3199bd92b0edd73a342b0b52fb6c"
+        },
+        {
+          "path": "docs/v36_dev109_expected_risk_reference.md",
+          "sha256": "9c47cd082b59cae4a2ac6cedc95eb36413aa570ddfd0b04b83ce0e3767ffed29"
+        },
+        {
+          "path": "docs/v36_dev110_fixed_power_plan.md",
+          "sha256": "4dbf1715ff49fc0a053ea1ef5d4519fcf624999a85b00c14c46c7b4793d141d6"
+        },
+        {
+          "path": "docs/v36_dev112_team_review_receipt.md",
+          "sha256": "938b9dbc7c1f76a0a7d502358069f7cfd8b9d7ab6ae87fd097223622ef395376"
+        }
+      ]
+    },
+    {
+      "adopted": false,
+      "formal_bridge_counts": {
+        "exact_finite_bridge_legacy_counterexample": 16,
+        "finite_rational_certificate": 8
+      },
+      "formal_memberships": 24,
+      "formal_theorems": [
+        "EPsi.t19NearestIndex",
+        "EPsi.exactMidpointNeighbors",
+        "EPsi.exactMidpointEven",
+        "EPsi.exactMidpointUniqueEven",
+        "EPsi.adjacentNearestLeft",
+        "EPsi.adjacentNearestRight",
+        "EPsi.adjacentMidpoint",
+        "EPsi.outsideLeftCannotBeat",
+        "EPsi.outsideRightCannotBeat",
+        "EPsi.halfEvenCellClosedIntervalEven",
+        "EPsi.halfEvenCellClosedIntervalOdd",
+        "EPsi.ratLeLt",
+        "EPsi.ratLtLe",
+        "EPsi.ratStrictMidpoint",
+        "EPsi.rationalEvenIntersection",
+        "EPsi.rationalOddIntersection",
+        "EPsi.t19CorrectedProduct",
+        "EPsi.t19HistoricalProduct",
+        "EPsi.t19CorrectedHullProducts",
+        "EPsi.t19HistoricalHullProducts",
+        "EPsi.t19CorrectedPointCertificate",
+        "EPsi.t19HistoricalPointCertificate",
+        "EPsi.t19WidthRangeReduction",
+        "EPsi.t19HalfwidthCertificates"
+      ],
+      "ledger_section_tags": [
+        "9.1",
+        "9.2"
+      ],
+      "remaining": "12 unmapped original base test IDs, historical full runner not recovered; successor technical contract needs explicit adoption and independent trace review.",
+      "requirement": "P0-R14-REPLAY",
+      "scientific_pass": false,
+      "source_section": "9.1-9.2",
+      "technical_boundary": "410 kernel-checked assertions, actual 1071 pass + historical skip, independent receipt replay; explicit formal/finite bridge statuses.",
+      "technical_evidence": [
+        {
+          "path": "docs/v36_historical_traceability_dev13.md",
+          "sha256": "a6e175672d38c7dfa8392bfac16ea669f52f22415ecde8ac8f81fa0d953ac8c2"
+        },
+        {
+          "path": "docs/v36_phase0_successor_matrix_dev51_addendum.md",
+          "sha256": "6a1f5f3704c430c2c87f700365169049a79c1887935f19ec40cae7ec5b11f27a"
+        },
+        {
+          "path": "docs/v36_dev93_formal_checkpoint.md",
+          "sha256": "ee2ebbc48686b7b0ee5053d0240cba337667546197e0d7b8128b715ce39a62bf"
+        },
+        {
+          "path": "docs/v36_dev113_integrated_regression.md",
+          "sha256": "7fece2f064ea49893a393605d46dc2ccaee819aeb5bf89f342b2d6dba9f8100f"
+        }
+      ]
+    }
+  ],
+  "schema": "v36_dev114_prospective_trace_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "scope": "method-development/evaluation partition only; source-section crosswalk, not new proof, production validation, historical T ID remapping or science adoption",
+  "source": {
+    "path": "docs/E_Psi_Spec_v3_5_RU_repaired.md",
+    "sha256": "40bf1e978a809cad2d5be49844beb4177e4a9f2b1ad121af3eef8608df86b188"
+  },
+  "successor_adopted": false
+}
