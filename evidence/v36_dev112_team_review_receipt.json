@@ -1,0 +1,106 @@
+{
+  "schema": "v36_dev112_team_review_receipt_v1",
+  "method": "method-development/evaluation partition only; prospective synthetic mathematics",
+  "parent": "b2bffca4b463a42d571dc32740e167c61083e911",
+  "sent_prompt": "Team update 4 (public synthetic methodology only, no training or real decisions). Three independent math checks requested. (1) Finite expected stochastic risk: fixed p_i in [0,1], independent Bernoulli outcomes conditional on independent uniform n-subset of N distinct families, mean pbar. For z in [0,1], E[z^X]=e_n(a)/C(N,n), a_i=1-p_i+p_i*z; pair averaging a,b at fixed sum increases ab, hence e_n <= C(N,n)*(mean a)^n. Under pbar>=c, P(X<=x)<= (1-c+c*z)^n/z^x; z=x(1-c)/(c(n-x)) for 0<x<nc, bound1 otherwise, x=0 sharp (1-c)^n. At c=.05, alpha=.05 sufficient fixed n=59/113/151 for x=0/1/2, not optimal positive-error thresholds. Distinguish realized finite-frame K/N, expected stochastic mean, IID CP, shared shocks. (2) Two conjunctive fixed-look gates, FPR upper95<=.10 and TPR lower95>=.50. Intersection-union false-pass <=.05 even if cross-gate dependence unknown, not simultaneous confidence intervals. At assumed FPR=.02, TPR=.75, nneg=61/npos=35, max FP2/min TP23, independent power ~.810604, Frechet lower ~.801299; verify. Stratified fixed finite frame N=(50,50), n=(38,1), K=(0,6), observed zero: pooled SRS n39 gives .04658 vs actual .88, worst-allocation correction. (3) Four-class equal-weight macro BA with valid marginal classwise binomial models, simultaneous lower class CP bounds alpha_j=.0125 each. n=(40,40,40,40), x=(40,40,40,30) macro lower bracket [.813525,.813625] despite fourth class lower ~.5655; verify distinction from requiring every class >=.8. If last 23 known correct +7 unresolved, worst aggregate [.769025,.769125], favorable above .8: unresolved. Imbalance n=(90,3,3,4), x=(90,0,0,0) micro .90 vs macro .25. Check all calculations independently and critique assumptions and counterexamples; no external search needed. No confirmed actual independent cohort, rights, human reference, scientific approval, calibration or holdout. This is prospective math only.",
+  "all_3_received": true,
+  "external_data": "Generic synthetic summary only, no private artifacts.",
+  "providers": [
+    {
+      "provider": "DeepSeek",
+      "url": "https://chat.deepseek.com/a/chat/s/3bcb092a-a692-4f80-87fc-2db421f566ee",
+      "mode": "DeepThink",
+      "status": "complete",
+      "summary": "Confirms Maclaurin/Markov sufficient 59/113/151, not optimal positive counts; shared shock P0=.95 invalidates independence; exact gates max FP2/61 min TP23/35, power .810604/Frechet .801299; stratified .88 versus .04658; all macro brackets, micro vs macro and unresolved; no concrete defect identified."
+    },
+    {
+      "provider": "Qwen",
+      "url": "https://chat.qwen.ai/c/de50e402-e965-454a-a4a3-3a9325ad4a80",
+      "response_id": "bcde53a6-e3c1-4b3b-ab35-66e2de35bd0f",
+      "status": "complete",
+      "summary": "Confirms derivations and all thresholds. Necessary homogeneous IID thresholds 59/93/124 give brackets on unknown heterogeneous optimum. Useful imbalance perfect-outcome ceiling .43775154 and 4-cluster example. Incorrect decimal approximations for zero-error Chernoff at 58/59 and FPR at 2/3. No threshold changes."
+    },
+    {
+      "provider": "Gemini AI Studio",
+      "url": "https://aistudio.google.com/prompts/1anqytwruYnWUSzAgjdKyAMmqJcC4d0on",
+      "mode": "Gemini Neon Extra High, tools off",
+      "status": "complete",
+      "turn_id": "C2746877-FCD4-4A55-A60D-9E11B402B291",
+      "attempts": "First submitted 01:50 MSK; after cloud environment reset only P3 visible. Retried same prompt once 02:06 MSK. Retry result complete 6m37s; no merge with missing first output.",
+      "summary": "Confirms thresholds, IUT, power, stratified upper47 and macro brackets. Independently gives correct Chernoff 58/59 decimals and final macro roots. New valid example MGF dominance does not imply CDF dominance. Incorrect universally concentrated stratum K<=50 statement; confuses alpha_j^4 all-miss with at-least-one miss in discussion of independent coverage; Bonferroni a sufficient not necessary general construction. Rendered mathematical notation normalized by UI; summaries rather than verbatim responses."
+    }
+  ],
+  "independent_checks": {
+    "tests": "10/10 test_team_review_dev112, exit0, 0.032 s",
+    "chernoff_n_boundary": [
+      59,
+      113,
+      151
+    ],
+    "homogeneous_necessary": [
+      59,
+      93,
+      124
+    ],
+    "qwen_zero_error_quote": [
+      0.050339,
+      0.049507
+    ],
+    "correct_zero_error": [
+      0.051046868683603266,
+      0.048494525249423104
+    ],
+    "qwen_fp_quote": [
+      0.049117,
+      0.128966
+    ],
+    "correct_fp": [
+      0.049118281530994456,
+      0.12896322065929122
+    ],
+    "power_independent": 0.8106041363083428,
+    "power_frechet_lower": 0.8012990416966934,
+    "macro_exact_roots_approx": [
+      0.8962367545996843,
+      0.5655970836140582,
+      0.3875481164373522
+    ],
+    "macro_lower_approx": 0.8135768368532779,
+    "unknown_lower_approx": 0.7690645950591013,
+    "perfect_imbalanced_ceiling_approx": 0.437751540971493,
+    "mgf_counterexample": {
+      "N": 10,
+      "n": 5,
+      "x": 1,
+      "p": [
+        "1",
+        "1",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "actual_tail": "23/36",
+      "iid_tail": "81/128"
+    },
+    "stratified_K50": {
+      "concentrated_zero": "0",
+      "alternative": "3/625",
+      "K47_envelope": "3/50",
+      "K48_envelope": "1/25"
+    },
+    "nominal_independent_miss": {
+      "any": "1-(79/80)^4",
+      "all": "1/40960000"
+    }
+  },
+  "scientific_admission": false,
+  "scientific_acceptance": false,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
