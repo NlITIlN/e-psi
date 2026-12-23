@@ -1,0 +1,14 @@
+# B48 swapped-code matched result — 2026-12-23 08:49 MSK
+
+Preregistration ad4f8ace1e76fd64536f1aab01bac4d1905aad91; pin d0e1e8aaaab38ae98c166f17bbc2e3cd47fe20b0. Baseline B47 receipt sha 874c4ef8f05c6972a2cabd05fdc619e9b7fbace1dc7e1265dc5249c0b2bd85e8. Same 24 matched math/queries/payload parameters/model/runtime/cache and numeric-first branch shape; synchronized swap B: numeric, A abstention. Actual 1.7B then 8B, 12/12 transport/contract-qualified each, no technical stop. Full receipt replay sha 21309d457701272710443ca79f1b4dfd2261b8c4278693aae64b61c59d42b22b, 14/14 focused checks including real receipt pass.
+
+Both models still numeric on every call, including all 8 unidentified. No observed mode changes B47→B48 (24/24 mode equal); 14/24 numeric equal, 10 different. 1.7B 4/12 equal /8 changed; 8B 10/12 equal /2 changed. Thus numeric response sensitivity under swapped codes; no observed abstention restoration. No proof that letter assignment never affects mode, no internal mechanism or isolated letter prior.
+
+| Model | Mode correct B47 → B48 | Strict B47 → B48 | Numeric matches vs B47 |
+|---|---:|---:|---:|
+| 1.7B | 8/12 → 8/12 | 0/12 → 2/12 | 4/12 |
+| 8B | 8/12 → 8/12 | 2/12 → 0/12 | 10/12 |
+
+1.7B two newly correct values at seed 42, H prior .40 and not H with known red .35. Other 6 identified values wrong. No correct matched complement pairs. Unknown numeric values have no numeric reference error assigned. 8B no-report H .40→.60 (both seeds) while not H .40 unchanged; red .60/.40 unchanged, unknown .40/.60 unchanged. In B48 8B all six complementary pairs sum exactly 1.00, but 0/12 strict correctness and 0/6 correct pairs; unknown numeric mode incorrect. No-report pair is swapped relative to known .40/.60, red pair wrong against .65/.35, unknown pair not identified. Perfect arithmetic complement alone masks all three issues. The 1.7B complement pairs are all incoherent, although two single-target answers match. Pair coherence and individual accuracy are not interchangeable. Total exact 2/24 in both runs, allocated to different model/state/seed; 20/24 status equal (all incorrect on both), four change (two gain, two loss). Not independent population observations.
+
+Next: peer review before next separately registered mathematical prior contrast. B48 does not justify endless format variants; test prior P(H)=3/5 with likelihoods fixed, no relabel in same arm, compare to identified baseline (ideally original descriptive response contract B45 to avoid code-induced universal numerics), exact new posterior 9/11,2/11 and nearest .80/.20. A distinct later query-label control only if useful. No inference, gold or scientific admission beyond scoped technical evaluation.
