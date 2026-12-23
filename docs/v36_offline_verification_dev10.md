@@ -1,0 +1,7 @@
+# Offline technical verification entrypoint (dev10)
+
+Run in a complete clean Git checkout containing milestone 218f6808a8dcf40fca2fe5a4bd2120180c27ed82 and the pinned MSI isolated Python environment:
+
+    ..\phase0-env\Scripts\python.exe verify_method_development_dev10.py
+
+Only local Git reads, read-only replays, pip freeze/check, and explicit test scripts are requested. No dependency installs, no network commands, no local model server. Does not itself provide OS network isolation, so no claim of an independently air-gapped environment. No report files are written by this entrypoint; JSON is printed on success. Full dependency freeze (not just direct packages) is checked. Exact pinned artifact digests, frozen 387 Git blobs, appended 45-root/44-component lineage, B07 raw replay, A010 distinct annotation replay and B08/B09 supplements are joined, followed by full unittest, specialized pytest and exact independent scripts. No scientific corpus admitted; no data or score modification, no calibration/holdout access. Initial and final clean status, HEAD and hashes must match. A machine other than the MSI may differ in transitive platform dependencies, so record a new explicit environment lock rather than silently relaxing the check. Earlier R/WebR result remains separate; this entrypoint does not run R. Historical full T01-T22 remains unverified.
