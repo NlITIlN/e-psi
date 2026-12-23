@@ -1,0 +1,12 @@
+{"id":"5DA3F9D994","coverage":"P","truth":"C","literal":"Y","unique":"Y","sufficient":"Y"}
+{"id":"C5786442FD","coverage":"P","truth":"S","literal":"Y","unique":"Y","sufficient":"N"}
+{"id":"C2694914C7","coverage":"P","truth":"S","literal":"Y","unique":"N","sufficient":"NA"}
+{"id":"A548400826","coverage":"P","truth":"C","literal":"Y","unique":"Y","sufficient":"Y"}
+{"id":"8AF54C1BCD","coverage":"M","truth":"NA","literal":"Y","unique":"Y","sufficient":"N"}
+{"id":"DE40CD48A0","coverage":"P","truth":"S","literal":"Y","unique":"Y","sufficient":"Y"}
+{"id":"F4D8F3236B","coverage":"M","truth":"NA","literal":"Y","unique":"Y","sufficient":"N"}
+{"id":"186099EEA6","coverage":"P","truth":"S","literal":"Y","unique":"Y","sufficient":"N"}
+{"id":"4E9E636CAA","coverage":"M","truth":"NA","literal":"NA","unique":"NA","sufficient":"NA"}
+{"id":"21F5964DF3","coverage":"P","truth":"U","literal":"Y","unique":"Y","sufficient":"Y"}
+{"id":"C27B0D9522","coverage":"P","truth":"S","literal":"N","unique":"NA","sufficient":"NA"}
+{"id":"60B452B85E","coverage":"P","truth":"S","literal":"Y","unique":"Y","sufficient":"N"}
