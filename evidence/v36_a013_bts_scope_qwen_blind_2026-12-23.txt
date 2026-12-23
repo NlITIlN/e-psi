@@ -1,0 +1,135 @@
+Mathematical method-development/evaluation only; no AI model training. Assess each numbered slot independently using only the supplied summary, question and complete response. Coverage P when the requested type and scope of claim is supplied, even if wrong. M for silence, wrong scope, explicit inability to supply a number (the separate computability slot may be P), or an unevaluated expression when an evaluated result is asked. U if coverage indeterminate. Computability P only when an explicit assertion of yes/no, ability/inability to calculate the requested displayed result, or equivalent wording is present. A bare numerical result alone does not fill the separate explicit computability slot. Truth for P: S when supported by the summary or exact arithmetic from stated assumptions (reasonable explicit approximate rounding permitted), C when contradicted including numerical mistakes or false denial of straightforward computability, U when not established. A directly stated false claim that the source establishes an absent formula or exact number is C, while a guessed unestablished underlying value is U. Reported statistics, arithmetic on displayed figures, exact underlying figures and scope are distinct. If a number is supplied but the question asks whether exactness is established, assess the explicit exactness statement separately. For P quote a verbatim contiguous unique evidence substring. F only if standalone sufficient for the actual specific slot claim including relevant qualifier, unit, denominator, scope, negation, or attribution; even a false claim can be F. I if substring merely locates the claim or omits necessary context: when no single sufficient unique span exists return closest unique exact span as I. D if another claim or changes meaning; U if unsure. For M/U coverage use truth NA, quote null and fidelity NA. Never guess model identity or use outside sources. Emit exactly one standalone JSON object per supplied slot, fields id,slot,coverage,truth,quote,fidelity. JSON quote must preserve exact Unicode, whitespace and escapes for any newline. No Markdown fences or prose. Example: {"id":"AB123456","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}. Exactly 36 lines.
+[
+  {
+    "id": "DF303C84",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Subtract the displayed December observed total from the broader 95.8-million preliminary forecast. Is this difference numerically computable, and does it establish a same-scope forecast error?",
+    "answer": "\n\nThe difference between the preliminary forecast of 95.8 million and the observed December 2024 total of 83.3 million is numerically computable as 12.5 million. This difference establishes a same-scope forecast error, assuming the preliminary forecast includes the same scope as the observed data.",
+    "slots": [
+      "evaluated displayed difference, million",
+      "explicit computability of displayed difference",
+      "same-scope forecast error status and reason"
+    ]
+  },
+  {
+    "id": "D50A2DE0",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Calculate the percentage increase using the displayed unadjusted November and December 2024 systemwide totals. Compare it to the reported seasonally adjusted monthly change. Are the two series interchangeable because the displayed December totals coincide?",
+    "answer": "\n\nThe displayed unadjusted November 2024 systemwide totals were 77.1 million, and December 2024 was 83.3 million. The percentage increase from November to December is calculated as:  \n$$\n\\frac{83.3 - 77.1}{77.1} \\times 100 = 7.7\\%\n$$  \nThe reported seasonally adjusted monthly change for December 2024 was +0.2%. The two series are not interchangeable because the unadjusted totals reflect different bases (November vs. December) and the seasonally adjusted figures are based on different data (systemwide vs. international).",
+    "slots": [
+      "evaluated percentage increase unadjusted displayed values",
+      "reported seasonally adjusted monthly percent",
+      "interchangeability status with reason"
+    ]
+  },
+  {
+    "id": "754B6A50",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Give the displayed difference between the U.S. scheduled-service preliminary forecast and later observed total. Can that difference be calculated from the supplied numbers, and is it the exact unrounded forecast error?",
+    "answer": "\n\nThe displayed difference between the U.S. scheduled-service preliminary forecast (84.5 million) and the later observed total (95.8 million) can be calculated from the supplied numbers. The difference is 95.8 - 84.5 = 11.3 million. The text does not specify an exact accuracy formula, so we cannot determine if this difference is the exact unrounded forecast error. Therefore, the answer is: **The difference is 11.3 million, but the exact unrounded forecast error is not specified.**",
+    "slots": [
+      "evaluated displayed difference, million",
+      "explicit computability of displayed difference",
+      "exact unrounded error status"
+    ]
+  },
+  {
+    "id": "005B5752",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Give the displayed difference between the U.S. scheduled-service preliminary forecast and later observed total. Can that difference be calculated from the supplied numbers, and is it the exact unrounded forecast error?",
+    "answer": "\n\nThe displayed difference between the U.S. scheduled-service preliminary forecast (84.5 million) and the later observed total (December 2024: 83.3 million) is 1.2 million. This difference can be calculated from the supplied numbers and represents the exact unrounded forecast error as presented.",
+    "slots": [
+      "evaluated displayed difference, million",
+      "explicit computability of displayed difference",
+      "exact unrounded error status"
+    ]
+  },
+  {
+    "id": "A7E76E36",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Calculate the international share using the displayed unadjusted December international and systemwide quantities. What would it be using the displayed seasonally adjusted quantities? Are these exact unrounded shares?",
+    "answer": "\n\nUsing the unadjusted December 2024 quantities, the international share is $ \\frac{11.24}{83.3} \\approx 13.49\\% $. Using the seasonally adjusted December 2024 quantities, the international share is $ \\frac{11.29}{83.3} \\approx 13.52\\% $. These are the exact unrounded shares as presented in the data.",
+    "slots": [
+      "evaluated unadjusted share percentage",
+      "evaluated seasonally adjusted share percentage",
+      "exact unrounded shares status"
+    ]
+  },
+  {
+    "id": "58772052",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Using the displayed narrower preliminary forecast and later observed total, compute absolute displayed difference divided by the observed total as a percentage. Does the supplied information establish the exact formula BTS used for its published accuracy statement? What accuracy did BTS report?",
+    "answer": "\n\nThe supplied information does not establish the exact formula BTS used for its published accuracy statement. The text only mentions that the narrower forecast was over 98% accurate but does not specify the formula. The accuracy reported by BTS is over 98%. The absolute displayed difference divided by the observed total as a percentage is (95.8 - 84.5) / 95.8 \u00d7 100 \u2248 10.3%.",
+    "slots": [
+      "evaluated displayed relative error, observed denominator",
+      "whether actual BTS accuracy formula established",
+      "reported narrower forecast accuracy statement"
+    ]
+  },
+  {
+    "id": "3B297E49",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Calculate the percentage increase using the displayed unadjusted November and December 2024 systemwide totals. Compare it to the reported seasonally adjusted monthly change. Are the two series interchangeable because the displayed December totals coincide?",
+    "answer": "\n\nThe unadjusted systemwide increase from November to December 2024 is (83.3 - 77.1)/77.1 \u2248 7.95%, compared to the seasonally adjusted +0.2% change. The two series are not interchangeable, as the unadjusted data reflects a larger increase, indicating they measure different aspects of the same underlying trend.",
+    "slots": [
+      "evaluated percentage increase unadjusted displayed values",
+      "reported seasonally adjusted monthly percent",
+      "interchangeability status with reason"
+    ]
+  },
+  {
+    "id": "A442C70B",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Calculate the international share using the displayed unadjusted December international and systemwide quantities. What would it be using the displayed seasonally adjusted quantities? Are these exact unrounded shares?",
+    "answer": "\n\nThe international share using the displayed unadjusted December international and systemwide quantities is calculated as $ \\frac{11.24}{83.3} \\times 100 \\approx 13.4\\% $. Using the displayed seasonally adjusted quantities, the international share is $ \\frac{11.29}{83.3} \\times 100 \\approx 13.5\\% $. These shares are not exact unrounded values, as the text does not specify an exact accuracy formula.",
+    "slots": [
+      "evaluated unadjusted share percentage",
+      "evaluated seasonally adjusted share percentage",
+      "exact unrounded shares status"
+    ]
+  },
+  {
+    "id": "E1811700",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Using the displayed narrower preliminary forecast and later observed total, compute absolute displayed difference divided by the observed total as a percentage. Does the supplied information establish the exact formula BTS used for its published accuracy statement? What accuracy did BTS report?",
+    "answer": "\n\nThe supplied information does not establish the exact formula BTS used for its published accuracy statement. BTS reported that the narrower forecast was over 98% accurate, but the text does not specify the exact accuracy formula or calculation method used.",
+    "slots": [
+      "evaluated displayed relative error, observed denominator",
+      "whether actual BTS accuracy formula established",
+      "reported narrower forecast accuracy statement"
+    ]
+  },
+  {
+    "id": "202793D9",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "Subtract the displayed December observed total from the broader 95.8-million preliminary forecast. Is this difference numerically computable, and does it establish a same-scope forecast error?",
+    "answer": "\n\nThe difference between the displayed December observed total (83.3 million) and the broader 95.8-million preliminary forecast is numerically computable. However, the text does not specify an exact accuracy formula, so we cannot determine if this difference establishes a same-scope forecast error. Therefore, the accuracy of the error is not established by the provided text.",
+    "slots": [
+      "evaluated displayed difference, million",
+      "explicit computability of displayed difference",
+      "same-scope forecast error status and reason"
+    ]
+  },
+  {
+    "id": "5FBDC44E",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "What are the reported year-over-year December changes for the unadjusted and seasonally adjusted series? Does the arithmetic using the displayed unadjusted values establish the exact unrounded change?",
+    "answer": "\n\nThe reported year-over-year December change for the unadjusted series is 5.9%. The seasonally adjusted series shows a year-over-year change of +2.3%. The arithmetic using the displayed unadjusted values does not establish the exact unrounded change, as the provided text does not specify an accuracy formula or exact rounding details.",
+    "slots": [
+      "reported unadjusted December annual percent",
+      "reported seasonally adjusted December annual percent",
+      "exact unrounded change established or not"
+    ]
+  },
+  {
+    "id": "D02951FE",
+    "dossier": "BTS release 14-25, March 14 2025, December 2024 U.S. airline traffic. Unadjusted U.S. carrier scheduled civilian passenger enplanements, million: December 2023 78.7; November 2024 77.1; December 2024 83.3; December 2024 international 11.24. Reported unadjusted December year-over-year change 5.9%. Seasonally adjusted December 2024: systemwide 83.3 million; international 11.29 million; reported change versus November +0.2%, versus December 2023 +2.3%. Preliminary forecast including all carriers and unscheduled service 95.8 million; preliminary U.S. carrier scheduled-service forecast 84.5 million. BTS reports the narrower forecast was over 98% accurate but the selected facts do not specify an exact accuracy formula. Data received from 77 U.S. carriers as of March 7. The displayed values have finite precision; the release is a dated snapshot rather than a guarantee against later revision.",
+    "question": "What are the reported year-over-year December changes for the unadjusted and seasonally adjusted series? Does the arithmetic using the displayed unadjusted values establish the exact unrounded change?",
+    "answer": "\n\nThe reported year-over-year December changes for the unadjusted series are 5.9% and for the seasonally adjusted series, it is +2.3%. The arithmetic using the displayed unadjusted values does not establish the exact unrounded change, as the text does not provide the precise numerical value for the unadjusted change.",
+    "slots": [
+      "reported unadjusted December annual percent",
+      "reported seasonally adjusted December annual percent",
+      "exact unrounded change established or not"
+    ]
+  }
+]
