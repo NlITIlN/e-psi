@@ -1,0 +1,41 @@
+{
+  "schema": "v36_dev117_isolated_replay_receipt_v1",
+  "scope": "method-development/evaluation partition only; same host isolated Git snapshot replay, not an independent machine or original historical runner",
+  "tested_head": "b516e613f8d880e9a434c8e21702f13615552bcc",
+  "archive": {
+    "format": "git archive --format=zip",
+    "bytes": 4605358,
+    "sha256": "a39e140766a1106cbe19f25aca7f1a7dbf90ee9a10d03a3e78ad74e37929654a",
+    "tracked_files": 1378,
+    "uncompressed_bytes": 20668532,
+    "git_blob_digest_mismatches": 0,
+    "untracked_owner_drafts_excluded": true
+  },
+  "execution": {
+    "python": "C:/Python314/python.exe -B",
+    "cwd": "new isolated directory containing only pinned archive",
+    "stage_count": 7,
+    "logical_replay_equal": true,
+    "canonical_output_sha256": "850c1b6bf7ea30af476edf89f6e07aa2a38e0be4748ecfac0d2d07e17f81b962",
+    "exit": 0,
+    "stdout": [
+      "isolated logical equality: True",
+      "canonical replay SHA256 850c1b6bf7ea30af476edf89f6e07aa2a38e0be4748ecfac0d2d07e17f81b962",
+      "tracked files 1378 bytes 20668532 mismatches 0"
+    ]
+  },
+  "external_local_originals": {
+    "shared_same_host_parent": true,
+    "verified_through_existing_source_denominator_stage": 4,
+    "missing_original_negative_control": "FileNotFoundError blocked; first subcommand had a shell quoting SyntaxError before project import, corrected via here-string; actual negative control exit0",
+    "separate_host_or_python_environment_verified": false
+  },
+  "scientific_admission": false,
+  "scientific_acceptance": false,
+  "successor_adopted": false,
+  "historical_runner_complete": false,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false,
+  "new_model_calls": 0
+}
