@@ -1,0 +1,418 @@
+{
+  "schema": "methodology_c_joint_completion_dev12",
+  "pinned_sources": {
+    "v36_c_live_2026-12-22.json": "8159c5bcfbb480812765576e93f6c093abe8bf1a86b395858a38aacd6d1d06e8",
+    "v36_c_live_annotations_2026-12-22.json": "1f82a5e7643b9d3adcb412d2afe26250060f531b90d29b2253a172d082d05201",
+    "v36_c_live_descriptive_2026-12-22.json": "864f53d4b93445f8a180341234979f83afa9971954d015efbda60a4cc494bd0d"
+  },
+  "rows": [
+    {
+      "model": "1.7b",
+      "mode": "deepseek",
+      "unknown_slots": 0,
+      "unconstrained_binary_assignments": 1,
+      "a0": [
+        "0"
+      ],
+      "a1": [
+        "1/4"
+      ],
+      "attainable_pairs": [
+        [
+          "1/8",
+          "1/4"
+        ]
+      ],
+      "main_range": [
+        "1/8",
+        "1/8"
+      ],
+      "did_range": [
+        "1/4",
+        "1/4"
+      ],
+      "joint_points": 1,
+      "cartesian_marginal_points": 1,
+      "impossible_cartesian_points": 0,
+      "first_impossible_pair": null,
+      "joint_signs": [
+        "++"
+      ],
+      "independently_available_sign_pairs": [
+        "++"
+      ]
+    },
+    {
+      "model": "1.7b",
+      "mode": "gemini_studio",
+      "unknown_slots": 0,
+      "unconstrained_binary_assignments": 1,
+      "a0": [
+        "-1/4"
+      ],
+      "a1": [
+        "0"
+      ],
+      "attainable_pairs": [
+        [
+          "-1/8",
+          "1/4"
+        ]
+      ],
+      "main_range": [
+        "-1/8",
+        "-1/8"
+      ],
+      "did_range": [
+        "1/4",
+        "1/4"
+      ],
+      "joint_points": 1,
+      "cartesian_marginal_points": 1,
+      "impossible_cartesian_points": 0,
+      "first_impossible_pair": null,
+      "joint_signs": [
+        "-+"
+      ],
+      "independently_available_sign_pairs": [
+        "-+"
+      ]
+    },
+    {
+      "model": "1.7b",
+      "mode": "qwen",
+      "unknown_slots": 0,
+      "unconstrained_binary_assignments": 1,
+      "a0": [
+        "1/4"
+      ],
+      "a1": [
+        "1/2"
+      ],
+      "attainable_pairs": [
+        [
+          "3/8",
+          "1/4"
+        ]
+      ],
+      "main_range": [
+        "3/8",
+        "3/8"
+      ],
+      "did_range": [
+        "1/4",
+        "1/4"
+      ],
+      "joint_points": 1,
+      "cartesian_marginal_points": 1,
+      "impossible_cartesian_points": 0,
+      "first_impossible_pair": null,
+      "joint_signs": [
+        "++"
+      ],
+      "independently_available_sign_pairs": [
+        "++"
+      ]
+    },
+    {
+      "model": "1.7b",
+      "mode": "unanimous_conservative",
+      "unknown_slots": 4,
+      "unconstrained_binary_assignments": 16,
+      "a0": [
+        "-1/4",
+        "0",
+        "1/4"
+      ],
+      "a1": [
+        "0",
+        "1/4",
+        "1/2"
+      ],
+      "attainable_pairs": [
+        [
+          "-1/8",
+          "1/4"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "1/8",
+          "-1/4"
+        ],
+        [
+          "1/8",
+          "1/4"
+        ],
+        [
+          "1/8",
+          "3/4"
+        ],
+        [
+          "1/4",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "3/8",
+          "1/4"
+        ]
+      ],
+      "main_range": [
+        "-1/8",
+        "3/8"
+      ],
+      "did_range": [
+        "-1/4",
+        "3/4"
+      ],
+      "joint_points": 9,
+      "cartesian_marginal_points": 25,
+      "impossible_cartesian_points": 16,
+      "first_impossible_pair": [
+        "-1/8",
+        "-1/4"
+      ],
+      "joint_signs": [
+        "++",
+        "+-",
+        "+0",
+        "-+",
+        "0+",
+        "00"
+      ],
+      "independently_available_sign_pairs": [
+        "++",
+        "+-",
+        "+0",
+        "-+",
+        "--",
+        "-0",
+        "0+",
+        "0-",
+        "00"
+      ]
+    },
+    {
+      "model": "8b",
+      "mode": "deepseek",
+      "unknown_slots": 0,
+      "unconstrained_binary_assignments": 1,
+      "a0": [
+        "1/2"
+      ],
+      "a1": [
+        "1/4"
+      ],
+      "attainable_pairs": [
+        [
+          "3/8",
+          "-1/4"
+        ]
+      ],
+      "main_range": [
+        "3/8",
+        "3/8"
+      ],
+      "did_range": [
+        "-1/4",
+        "-1/4"
+      ],
+      "joint_points": 1,
+      "cartesian_marginal_points": 1,
+      "impossible_cartesian_points": 0,
+      "first_impossible_pair": null,
+      "joint_signs": [
+        "+-"
+      ],
+      "independently_available_sign_pairs": [
+        "+-"
+      ]
+    },
+    {
+      "model": "8b",
+      "mode": "gemini_studio",
+      "unknown_slots": 2,
+      "unconstrained_binary_assignments": 4,
+      "a0": [
+        "0",
+        "1/4",
+        "1/2"
+      ],
+      "a1": [
+        "1/2"
+      ],
+      "attainable_pairs": [
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "3/8",
+          "1/4"
+        ],
+        [
+          "1/2",
+          "0"
+        ]
+      ],
+      "main_range": [
+        "1/4",
+        "1/2"
+      ],
+      "did_range": [
+        "0",
+        "1/2"
+      ],
+      "joint_points": 3,
+      "cartesian_marginal_points": 9,
+      "impossible_cartesian_points": 6,
+      "first_impossible_pair": [
+        "1/4",
+        "0"
+      ],
+      "joint_signs": [
+        "++",
+        "+0"
+      ],
+      "independently_available_sign_pairs": [
+        "++",
+        "+0"
+      ]
+    },
+    {
+      "model": "8b",
+      "mode": "qwen",
+      "unknown_slots": 0,
+      "unconstrained_binary_assignments": 1,
+      "a0": [
+        "1/4"
+      ],
+      "a1": [
+        "0"
+      ],
+      "attainable_pairs": [
+        [
+          "1/8",
+          "-1/4"
+        ]
+      ],
+      "main_range": [
+        "1/8",
+        "1/8"
+      ],
+      "did_range": [
+        "-1/4",
+        "-1/4"
+      ],
+      "joint_points": 1,
+      "cartesian_marginal_points": 1,
+      "impossible_cartesian_points": 0,
+      "first_impossible_pair": null,
+      "joint_signs": [
+        "+-"
+      ],
+      "independently_available_sign_pairs": [
+        "+-"
+      ]
+    },
+    {
+      "model": "8b",
+      "mode": "unanimous_conservative",
+      "unknown_slots": 4,
+      "unconstrained_binary_assignments": 16,
+      "a0": [
+        "0",
+        "1/4",
+        "1/2"
+      ],
+      "a1": [
+        "0",
+        "1/4",
+        "1/2"
+      ],
+      "attainable_pairs": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1/8",
+          "-1/4"
+        ],
+        [
+          "1/8",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "-1/2"
+        ],
+        [
+          "1/4",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "3/8",
+          "-1/4"
+        ],
+        [
+          "3/8",
+          "1/4"
+        ],
+        [
+          "1/2",
+          "0"
+        ]
+      ],
+      "main_range": [
+        "0",
+        "1/2"
+      ],
+      "did_range": [
+        "-1/2",
+        "1/2"
+      ],
+      "joint_points": 9,
+      "cartesian_marginal_points": 25,
+      "impossible_cartesian_points": 16,
+      "first_impossible_pair": [
+        "0",
+        "-1/2"
+      ],
+      "joint_signs": [
+        "++",
+        "+-",
+        "+0",
+        "00"
+      ],
+      "independently_available_sign_pairs": [
+        "++",
+        "+-",
+        "+0",
+        "0+",
+        "0-",
+        "00"
+      ]
+    }
+  ],
+  "scope": "descriptive exact joint set under unconstrained binary completion; no probabilistic independence",
+  "logical_cross_slot_constraints_not_modelled": true,
+  "model_training": false,
+  "scientific_acceptance": false,
+  "independence_claimed": false,
+  "new_model_calls": 0
+}
