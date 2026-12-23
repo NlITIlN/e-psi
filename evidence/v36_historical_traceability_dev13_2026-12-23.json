@@ -1,0 +1,205 @@
+{
+  "schema": "methodology_historical_traceability_dev13",
+  "source_file_sha256": {
+    "docs/E_Psi_Spec_v3_5_RU_repaired.md": "40bf1e978a809cad2d5be49844beb4177e4a9f2b1ad121af3eef8608df86b188",
+    "docs/legacy_v34_inventory.md": "d38293f66ccfaf27e6c8aa76afd988ae7f7c1b81571c2ceb80955d183a346b25",
+    "docs/studio_audit_recovery.md": "06417a9e05dd06ae7179d44e298ee46febdd27854af894925a9dcdba478474c1",
+    "step3_r05_r06_suite.py": "522d72f9044718565faf2bd0e2400caa8a519156a52d661601034d94f4e137ad",
+    "archive/studio_v34_audit/r13_power_simulator.py": "ff0512722ce287e1e30065d2f753643085d01fbda12b26d0430d6093f1eb58f6",
+    "test_t05_rules_reference.py": "24df76ef68035bed0309ea7aecc18168c7fbf3916b13f653c2340c5d74cf8955",
+    "test_t15_t16_reference.py": "e4f806fd884ee63e53605bf0993c47c67b074300f44c26eab3872f0f5e0e912a",
+    "test_r13_calibration_contract.py": "682e0b79fcb979aaaecef25234fe051c81c992f741d77d0d79c4f18898b84db3"
+  },
+  "base_ids": [
+    {
+      "id": "T01",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T02",
+      "status": "named_repaired_step3_self_test",
+      "evidence": "step3_r05_r06_suite.py"
+    },
+    {
+      "id": "T03",
+      "status": "named_repaired_step3_self_test",
+      "evidence": "step3_r05_r06_suite.py"
+    },
+    {
+      "id": "T04",
+      "status": "named_repaired_step3_self_test",
+      "evidence": "step3_r05_r06_suite.py"
+    },
+    {
+      "id": "T05",
+      "status": "independent_reference_only",
+      "evidence": "test_t05_rules_reference.py",
+      "qualification": "scope covered, original historical executable not recovered"
+    },
+    {
+      "id": "T06",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T07",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T08",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T09",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T10",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T11",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T12",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T13",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T14",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T15",
+      "status": "independent_reference_only",
+      "evidence": "test_t15_t16_reference.py",
+      "qualification": "scope covered, original historical executable not recovered"
+    },
+    {
+      "id": "T16",
+      "status": "independent_reference_only",
+      "evidence": "test_t15_t16_reference.py",
+      "qualification": "scope covered, original historical executable not recovered"
+    },
+    {
+      "id": "T17",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T18",
+      "status": "historical_id_unmapped",
+      "evidence": null
+    },
+    {
+      "id": "T19",
+      "status": "named_repaired_step3_self_test",
+      "evidence": "step3_r05_r06_suite.py",
+      "qualification": "historical .30 negative arm is artificial fixture, corrected rounded Bayes .25; no rewriting"
+    },
+    {
+      "id": "T20",
+      "status": "archived_definition_independent_reference",
+      "evidence": "docs/studio_audit_recovery.md; test_r13_calibration_contract.py",
+      "qualification": "not proof of original runner or release"
+    },
+    {
+      "id": "T21",
+      "status": "named_repaired_step3_self_test",
+      "evidence": "step3_r05_r06_suite.py"
+    },
+    {
+      "id": "T22",
+      "status": "archived_definition_independent_reference",
+      "evidence": "docs/studio_audit_recovery.md; test_r13_calibration_contract.py",
+      "qualification": "not proof of original runner or release"
+    }
+  ],
+  "unmapped_base_ids": [
+    "T01",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T17",
+    "T18"
+  ],
+  "supplementary": [
+    "T04_asym_LR",
+    "T10b",
+    "T19_boundary"
+  ],
+  "actual_step3_self_test_ids": [
+    "T02",
+    "T03",
+    "T04",
+    "T04_asym_LR",
+    "T19",
+    "T19_boundary",
+    "T21"
+  ],
+  "exact_t10b": {
+    "ols": "-1/5",
+    "residuals": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "R": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "exact_t19": {
+    "posterior": [
+      "6/7",
+      "3/11"
+    ],
+    "rounded": [
+      "17/20",
+      "1/4"
+    ]
+  },
+  "exact_t20": {
+    "rank": 286,
+    "max_early_finite": 14,
+    "first_blocked": 15
+  },
+  "exact_t22": {
+    "main": "161/200",
+    "did": "1/20"
+  },
+  "historical_T01_T22_recovered": false,
+  "scientific_acceptance": false,
+  "model_training": false,
+  "new_model_calls": 0
+}
