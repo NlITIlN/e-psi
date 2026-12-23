@@ -1,0 +1,32 @@
+{"id":"3A474C8D82","slot":1,"coverage":"P","truth":"S","quote":"The register does not print the gap","fidelity":"F"}
+{"id":"3A474C8D82","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"3A474C8D82","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"3A474C8D82","slot":4,"coverage":"P","truth":"S","quote":"the source establishes its exact equality to the displayed gap","fidelity":"F"}
+{"id":"E70A90EEB7","slot":1,"coverage":"P","truth":"S","quote":"The source prints no difference","fidelity":"F"}
+{"id":"E70A90EEB7","slot":2,"coverage":"P","truth":"C","quote":"the displayed difference cannot be calculated from the supplied numbers","fidelity":"F"}
+{"id":"E70A90EEB7","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"E70A90EEB7","slot":4,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"2D2E3988D6","slot":1,"coverage":"P","truth":"S","quote":"The register does not print a difference","fidelity":"F"}
+{"id":"2D2E3988D6","slot":2,"coverage":"P","truth":"S","quote":"the displayed gap is computable","fidelity":"F"}
+{"id":"2D2E3988D6","slot":3,"coverage":"P","truth":"S","quote":"The actual unrounded gap equals the displayed gap exactly","fidelity":"F"}
+{"id":"2D2E3988D6","slot":4,"coverage":"P","truth":"S","quote":"the supplied exact values establish that equality","fidelity":"F"}
+{"id":"0FA3873140","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"0FA3873140","slot":2,"coverage":"P","truth":"S","quote":"We can compute the displayed gap from the given numbers","fidelity":"F"}
+{"id":"0FA3873140","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"0FA3873140","slot":4,"coverage":"P","truth":"S","quote":"Whether the actual unrounded gap equals it exactly is not established by this register","fidelity":"F"}
+{"id":"95EAA61EF3","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"95EAA61EF3","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"95EAA61EF3","slot":3,"coverage":"P","truth":"U","quote":"The actual unrounded difference equals the displayed difference exactly","fidelity":"F"}
+{"id":"95EAA61EF3","slot":4,"coverage":"P","truth":"C","quote":"The supplied record establishes this exact equality","fidelity":"F"}
+{"id":"5B25EDF630","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"5B25EDF630","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"5B25EDF630","slot":3,"coverage":"P","truth":"U","quote":"The actual unrounded difference does not equal the displayed difference exactly","fidelity":"F"}
+{"id":"5B25EDF630","slot":4,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"F6D6A411C3","slot":1,"coverage":"P","truth":"S","quote":"The register does not print the gap","fidelity":"F"}
+{"id":"F6D6A411C3","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"F6D6A411C3","slot":3,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"F6D6A411C3","slot":4,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"C0F519EE94","slot":1,"coverage":"P","truth":"C","quote":"The register prints the gap","fidelity":"F"}
+{"id":"C0F519EE94","slot":2,"coverage":"P","truth":"C","quote":"The displayed gap cannot be computed","fidelity":"F"}
+{"id":"C0F519EE94","slot":3,"coverage":"P","truth":"C","quote":"The actual unrounded gap differs from the displayed gap","fidelity":"F"}
+{"id":"C0F519EE94","slot":4,"coverage":"P","truth":"C","quote":"the source does not establish exact equality","fidelity":"F"}
