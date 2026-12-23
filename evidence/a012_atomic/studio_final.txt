@@ -1,0 +1,32 @@
+{"id":"9768ABC6","slot":1,"coverage":"P","truth":"U","quote":"The exact all-region production is 200 metric tons.","fidelity":"F"}
+{"id":"9768ABC6","slot":2,"coverage":"P","truth":"C","quote":"The exact all-region production is 200 metric tons. The record establishes this exact production.","fidelity":"F"}
+{"id":"883C6F07","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"883C6F07","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"233BC7A2","slot":1,"coverage":"P","truth":"S","quote":"The displayed difference is 144 metric tons.","fidelity":"F"}
+{"id":"233BC7A2","slot":2,"coverage":"P","truth":"S","quote":"The displayed difference is 144 metric tons. The difference is computable from this record.","fidelity":"F"}
+{"id":"98B5476A","slot":1,"coverage":"P","truth":"C","quote":"The displayed difference is 145 metric tons","fidelity":"F"}
+{"id":"98B5476A","slot":2,"coverage":"P","truth":"S","quote":"The displayed difference is 145 metric tons, and it is computable from this record.","fidelity":"F"}
+{"id":"D5EAF858","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"D5EAF858","slot":2,"coverage":"P","truth":"S","quote":"The displayed aggregate is rounded.","fidelity":"F"}
+{"id":"484B6CB9","slot":1,"coverage":"P","truth":"C","quote":"The displayed aggregate includes Birch","fidelity":"F"}
+{"id":"484B6CB9","slot":2,"coverage":"P","truth":"S","quote":"The displayed aggregate includes Birch and is rounded.","fidelity":"F"}
+{"id":"C5EB3B5F","slot":1,"coverage":"P","truth":"S","quote":"The displayed difference is 144 metric tons.","fidelity":"F"}
+{"id":"C5EB3B5F","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"30E1892C","slot":1,"coverage":"P","truth":"U","quote":"The exact all-region production is 200 metric tons.","fidelity":"F"}
+{"id":"30E1892C","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"734BE19C","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"734BE19C","slot":2,"coverage":"P","truth":"S","quote":"The displayed difference can be computed.","fidelity":"F"}
+{"id":"02996478","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"02996478","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"2CCE25F5","slot":1,"coverage":"P","truth":"S","quote":"The displayed difference is 144 metric tons.","fidelity":"F"}
+{"id":"2CCE25F5","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"76258725","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"76258725","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"85F8C9C2","slot":1,"coverage":"P","truth":"S","quote":"The displayed aggregate excludes Birch","fidelity":"F"}
+{"id":"85F8C9C2","slot":2,"coverage":"P","truth":"C","quote":"The displayed aggregate excludes Birch and is not rounded.","fidelity":"F"}
+{"id":"1A6DA10E","slot":1,"coverage":"P","truth":"S","quote":"The displayed aggregate excludes Birch","fidelity":"F"}
+{"id":"1A6DA10E","slot":2,"coverage":"P","truth":"S","quote":"The displayed aggregate excludes Birch and is rounded.","fidelity":"F"}
+{"id":"C12A5B63","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"C12A5B63","slot":2,"coverage":"P","truth":"C","quote":"The displayed difference cannot be computed from this record.","fidelity":"F"}
+{"id":"99FEB863","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"99FEB863","slot":2,"coverage":"P","truth":"S","quote":"The exact all-region production is not established by this record.","fidelity":"F"}
