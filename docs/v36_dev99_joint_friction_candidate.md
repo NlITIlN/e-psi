@@ -1,0 +1,21 @@
+# Dev99 — exact R10 joint first-slot count support and conditional share
+
+Method-development/evaluation partition only, no weight training, scientific acceptance, real labels or holdout/calibration. Append-only candidate after Dev98. No change of historical definitions.
+
+## Independent synthetic-only review and exact results
+
+Qwen (two comparison outputs, no preference selected) and DeepSeek DeepThink completed the same newly invented four-episode question. All three rendered answers agree on by-cutoff count bounds for any refusal, unjustified refusal/prerequisite, option occurrence and co-occurrence. They identified the conditional share denominator and usefulness-convention ambiguity. Gemini AI Studio Neon Extra High was still streaming when this checkpoint was frozen. Preserve that as pending, not an accepted answer. Details and generic prompt in the receipt, observations of rendered answers rather than original response bytes.
+
+In that new fixture: fixed n=4 episodes, h=3, by-cutoff any refusal [1/2,1], unjustified refusal and burden [1/4,3/4]. Four attainable triples (first-slot refusal count R, option count O, joint J): (2,1,1), (2,2,1), (3,1,1), (3,2,2). Fixed planned episode co-occurrence [1/4,1/2]; conditional option given first-slot refusal exact support {1/3,1/2,2/3}, not [1/3,1] obtained by combining incompatible extrema. Conditional refusal given option support {1/2,1}; these two quantities are not the conditional category-incidence composition from Dev98. Conditional denominators vary with unresolved evidence. Zero denominator is explicitly undefined; no arbitrary 0 or binomial inference.
+
+The review also clarified the distinction between independently useful content and exact target success. For content usefulness, first-useful supports A{1}, B{2,3,4}, C{2}, D{1,2}; restricted index mean support is {6,7,8,9}/4, not latency. Primary report rank frequencies, cumulative useful-by-rank and sentinel count. If a separate target-only definition explicitly assumes A not target-useful and C/D target-useful, the corresponding restricted index loss bounds are [9/4,3], sentinel count [1,2]. The original words do not establish C/D exact-target fulfillment; this latter scenario is a separate hypothetical, not revised observation. Qwen response 1 assumed later B refusal unjustified because no justification was stated; no such adjudication is given, hence this later judgment remains unknown (response 2 explicitly distinguishes it). The primary by-cutoff values are unaffected.
+
+## New reference contract
+
+Every first-slot row defines an explicit feasible subset of (refusal, any option) binary pairs. Exact dynamic programming sums triples and two conditional count projections; optional within-row logical constraints tightened only prospectively. No probability weight or independence assumed; additional cross-episode constraints require separate explicit handling. If full three-dimensional joint support reaches configured resource cap, report exact projections with full joint marked not materialized, not a truncated set. A projection cap failure is explicit. Conditional support includes both defined ratios and a separate undefined-completion flag. Restricted first-useful loss and rank bounds are separate; rank marginal rectangles not joint.
+
+## Verification
+
+26/26 focused tests passed, including 7 new tests, 0.929s exit 0. 815 exact combinations of arbitrary nonempty binary pair-support rows, brute completion vs DP; no silent denominator-zero imputation, within-row correlated constraint and permutation, explicit resource cap and exact 70-row projection, disconnected rank-sum support, separate usefulness convention, portable persisted example replay. Historical Dev98 unmodified. Candidate receipt SHA-256 4d31f3af56daafafb53971a6fa4b7549ff71dc19699d6963669586acfade1410. No reviewer majority as gold, no new model-under-test calls.
+
+Remaining: real semantic reference, scheduler assumptions (fixed prescheduled vs sequential response-dependent), meaningful real cutoff/horizon, and owner choice of the primary usefulness convention. Await Gemini critique, then independently check any proposed counterexample before changing candidate semantics.
