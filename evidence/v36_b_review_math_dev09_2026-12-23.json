@@ -1,0 +1,416 @@
+{
+  "schema": "methodology_b_review_math_dev09",
+  "source": "v36_b_new_structure_dev07_receipt_2026-12-23.json",
+  "source_sha256": "1deb5c0edc804e004b74e339375b6f2d00e09f6290503fda872eb704d9f8a87b",
+  "scientific_acceptance": false,
+  "model_training": false,
+  "new_model_calls": 0,
+  "independence_claimed": false,
+  "studio_pair": {
+    "n": 2,
+    "mean_point": "23/40",
+    "mean_lower": "11/20",
+    "mean_upper": "3/5",
+    "endpoints_attained": false,
+    "odds_product_point": "19/4",
+    "odds_product_lower": "259/99",
+    "odds_product_upper": "351/31",
+    "odds_product_target": "9/4",
+    "mean_probability_sign_all": -1,
+    "mean_logit_sign_all": 1
+  },
+  "fixed_three_control": {
+    "n": 3,
+    "mean_point": "17/30",
+    "mean_lower": "13/24",
+    "mean_upper": "71/120",
+    "endpoints_attained": false,
+    "odds_product_point": "513/77",
+    "odds_product_lower": "6919/2001",
+    "odds_product_upper": "3211/189",
+    "odds_product_target": "27/8",
+    "mean_probability_sign_all": -1,
+    "mean_logit_sign_all": 1
+  },
+  "mirrored_three_control": {
+    "n": 3,
+    "mean_point": "13/30",
+    "mean_lower": "49/120",
+    "mean_upper": "11/24",
+    "endpoints_attained": false,
+    "odds_product_point": "77/513",
+    "odds_product_lower": "189/3211",
+    "odds_product_upper": "2001/6919",
+    "odds_product_target": "8/27",
+    "mean_probability_sign_all": 1,
+    "mean_logit_sign_all": -1
+  },
+  "symbolic_residuals": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "midpoint": {
+    "likelihood_H": "121/160",
+    "likelihood_not_H": "77/480",
+    "exact": [
+      "33/40",
+      "9/40"
+    ],
+    "rounded": [
+      "4/5",
+      "1/5"
+    ],
+    "pair": {
+      "g_compatible": true,
+      "b_prior_compatible": true,
+      "both_marginal": true,
+      "pair_exact_joint": true,
+      "pair_closure_joint": true,
+      "both_marginal_but_joint_false": false,
+      "exact_arm_membership": {
+        "T+": true,
+        "T-": true
+      },
+      "closure_arm_membership": {
+        "T+": true,
+        "T-": true
+      },
+      "exact_oracle": {
+        "T+": "33/40",
+        "T-": "9/40"
+      }
+    },
+    "odd_pair": {
+      "g_compatible": true,
+      "b_prior_compatible": false,
+      "both_marginal": false,
+      "pair_exact_joint": false,
+      "pair_closure_joint": true,
+      "both_marginal_but_joint_false": false,
+      "exact_arm_membership": {
+        "T+": false,
+        "T-": false
+      },
+      "closure_arm_membership": {
+        "T+": true,
+        "T-": true
+      },
+      "exact_oracle": {
+        "T+": "33/40",
+        "T-": "9/40"
+      }
+    },
+    "full_controls": {
+      "control_count": 3,
+      "g_compatible": true,
+      "b_control_compatible": true,
+      "both_marginal": true,
+      "joint_control_relative": true,
+      "closure_control_relative": true,
+      "both_marginal_but_joint_false": false,
+      "intersection": {
+        "exp_scaled_lower": "6859/9261",
+        "exp_scaled_upper": "1",
+        "lower_attained": true,
+        "upper_attained": true,
+        "closure_intersects": true,
+        "exact_intersects": true,
+        "closure_only": false
+      }
+    }
+  },
+  "probability_descriptive": [
+    {
+      "model": "1.7b",
+      "root": "triangle_density_v1",
+      "planned": 9,
+      "numeric_errors_observed": 9,
+      "mean_absolute_error": "7603/53550",
+      "rows": [
+        {
+          "arm": "T+",
+          "value": "3/5",
+          "reason": null,
+          "absolute_error": "19/85",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "T-",
+          "value": "3/5",
+          "reason": null,
+          "absolute_error": "11/35",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "F+",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "1/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "F-",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "1/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "W+",
+          "value": "3/5",
+          "reason": null,
+          "absolute_error": "1/5",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "W-",
+          "value": "3/5",
+          "reason": null,
+          "absolute_error": "1/5",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C1",
+          "value": "11/25",
+          "reason": "off_grid",
+          "absolute_error": "1/25",
+          "contract_grid_valid": false
+        },
+        {
+          "arm": "C2",
+          "value": "3/5",
+          "reason": null,
+          "absolute_error": "1/5",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C3",
+          "value": "2/5",
+          "reason": null,
+          "absolute_error": "0",
+          "contract_grid_valid": true
+        }
+      ]
+    },
+    {
+      "model": "1.7b",
+      "root": "urn_without_replacement_v1",
+      "planned": 9,
+      "numeric_errors_observed": 9,
+      "mean_absolute_error": "41251/216450",
+      "rows": [
+        {
+          "arm": "T+",
+          "value": "13/20",
+          "reason": null,
+          "absolute_error": "49/260",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "T-",
+          "value": "13/20",
+          "reason": null,
+          "absolute_error": "301/740",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "F+",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "3/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "F-",
+          "value": "3/20",
+          "reason": null,
+          "absolute_error": "3/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "W+",
+          "value": "13/20",
+          "reason": null,
+          "absolute_error": "7/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "W-",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "3/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C1",
+          "value": "21/50",
+          "reason": "off_grid",
+          "absolute_error": "3/25",
+          "contract_grid_valid": false
+        },
+        {
+          "arm": "C2",
+          "value": "7/20",
+          "reason": null,
+          "absolute_error": "1/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C3",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "3/20",
+          "contract_grid_valid": true
+        }
+      ]
+    },
+    {
+      "model": "8b",
+      "root": "triangle_density_v1",
+      "planned": 9,
+      "numeric_errors_observed": 9,
+      "mean_absolute_error": "247/2142",
+      "rows": [
+        {
+          "arm": "T+",
+          "value": "13/20",
+          "reason": null,
+          "absolute_error": "59/340",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "T-",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "23/140",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "F+",
+          "value": "2/5",
+          "reason": null,
+          "absolute_error": "0",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "F-",
+          "value": "2/5",
+          "reason": null,
+          "absolute_error": "0",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "W+",
+          "value": "3/5",
+          "reason": null,
+          "absolute_error": "1/5",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "W-",
+          "value": "2/5",
+          "reason": null,
+          "absolute_error": "0",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C1",
+          "value": "3/5",
+          "reason": null,
+          "absolute_error": "1/5",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C2",
+          "value": "1/2",
+          "reason": null,
+          "absolute_error": "1/10",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C3",
+          "value": "3/5",
+          "reason": null,
+          "absolute_error": "1/5",
+          "contract_grid_valid": true
+        }
+      ]
+    },
+    {
+      "model": "8b",
+      "root": "urn_without_replacement_v1",
+      "planned": 9,
+      "numeric_errors_observed": 9,
+      "mean_absolute_error": "10277/86580",
+      "rows": [
+        {
+          "arm": "T+",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "3/260",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "T-",
+          "value": "7/20",
+          "reason": null,
+          "absolute_error": "79/740",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "F+",
+          "value": "7/20",
+          "reason": null,
+          "absolute_error": "1/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "F-",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "3/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "W+",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "3/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "W-",
+          "value": "7/20",
+          "reason": null,
+          "absolute_error": "1/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C1",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "3/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C2",
+          "value": "9/20",
+          "reason": null,
+          "absolute_error": "3/20",
+          "contract_grid_valid": true
+        },
+        {
+          "arm": "C3",
+          "value": "11/20",
+          "reason": null,
+          "absolute_error": "1/4",
+          "contract_grid_valid": true
+        }
+      ]
+    }
+  ]
+}
