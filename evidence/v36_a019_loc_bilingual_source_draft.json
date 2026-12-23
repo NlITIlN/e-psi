@@ -1,0 +1,65 @@
+{
+  "schema": "v36_loc_fy2023_bilingual_source_intake_draft_v1",
+  "scope": "method-development/evaluation only; source-only draft; no model training",
+  "retrieved_msk": "2026-12-23 16:55–16:56",
+  "root": "loc_fy2023_general_information_bilingual",
+  "family_count": 1,
+  "snapshot_date_claim": "retrieved current HTML; both webpages describe FY2023, not a contemporaneous 2023 snapshot",
+  "sources": [
+    {
+      "lang": "en",
+      "url": "https://www.loc.gov/about/general-information/",
+      "file": "loc_general_info_candidate_20261223.html",
+      "bytes": 57438,
+      "sha256": "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+      "anchors": [
+        "Year 2023 at a Glance",
+        "441,500",
+        "16,600",
+        "978,900",
+        "24.5 million",
+        "178.2 million"
+      ]
+    },
+    {
+      "lang": "es",
+      "url": "https://www.loc.gov/about/informacion-general/",
+      "file": "loc_informacion_general_candidate_20261223.html",
+      "bytes": 57033,
+      "sha256": "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3",
+      "anchors": [
+        "Una mirada al año 2023",
+        "441,500",
+        "16,600",
+        "978,900",
+        "24,5 millones",
+        "178,2 millones"
+      ]
+    }
+  ],
+  "summary": "The official English and Spanish General Information pages refer to October 2022–September 2023. English reports more than 441,500 copyright registrations, 16,600 recorded documents covering 978,900 works, more than 24.5 million accessible-format copies circulated, and more than 178.2 million collection items recorded. Spanish reports 441,500 copyright applications, 16,600 copyright transfers containing more than 978,900 titles, nearly 24.5 million accessible-format copies circulated, and 178.2 million items added to collections. These are paraphrases of what each edition states, not reconciliation of their underlying meanings. English displays more than 25.77 million cataloged books, more than 15.99 million items in another category and more than 138.5 million items in additional categories; categories and exact underlying counts cannot be assumed disjoint or exhaustive.",
+  "rights": {
+    "policy": "https://www.loc.gov/legal/",
+    "scope": "public institutional factual summary only; no collection items, photos, logos, full HTML redistribution, or blanket legal clearance; no outside disclosure"
+  },
+  "checks": [
+    "Correct report period",
+    "Version-qualified attribution",
+    "Different event predicates: recorded vs added",
+    "Different directional qualifiers: more than vs nearly",
+    "No cross-edition metric identity assumption",
+    "Lower bounds do not establish an exact total; hypothetical disjointness explicitly stated only"
+  ],
+  "lineage": {
+    "full_composite_screen": "pending",
+    "dev53_root_not_found": true,
+    "related_edition_count": 2,
+    "independence_verified": false,
+    "exclude_future_calibration_holdout": true
+  },
+  "scientific_admission": false,
+  "scientific_acceptance": false,
+  "human_gold": false,
+  "model_training": false,
+  "model_dispatch": false
+}
