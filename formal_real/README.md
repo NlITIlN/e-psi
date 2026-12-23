@@ -27,5 +27,17 @@ The new EPsiIntervalBridge proves the exact recurrence, rational-to-real embeddi
  lake env lean EPsiIntervalBridge.lean
  lake env lean F9Witness.lean
  lake env lean RejectInterval.lean
-``n
+```
 The first two should exit 0; the third should exit 1 with goal False, not a missing dependency. Four independent finite Python correspondence tests: python -m unittest -v test_formal_f9_bridge_dev83 from repository root. See docs/v36_dev83_formal_f9_bridge.md and evidence/v36_dev83_formal_f9_bridge.json. Exact mathematical model and finite source correspondence, not formal Python interpreter verification.
+
+## F10 / Dev84 weighted contrast and SAFE
+
+The joined build also verifies EPsiContrastBridge (16 general theorems). Additional direct checks:
+
+```text
+lake env lean EPsiContrastBridge.lean
+lake env lean F10Witness.lean
+lake env lean RejectContrast.lean
+```
+
+The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f10_contrast_dev84. See docs/v36_dev84_formal_f10_contrast.md and evidence/v36_dev84_formal_f10_contrast.json. Endpoint attainability is conditional on valid flags; LCM construction and full Python semantics are not proved here.
