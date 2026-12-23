@@ -1,0 +1,28 @@
+from pathlib import Path
+import sys,time
+root=Path(__file__).parent
+repo=root/'e-psi'
+sys.path.insert(0,str(repo))
+from b_runner_dev01 import canonical,sha
+from seen_cache_dev55 import fingerprint
+import source_screen_dev77 as s
+import b_minimum_gate_14b_dev75_plan as parent
+from a018_nces_source_candidate import candidate as nces
+from a019_loc_bilingual_source_intake import verify_receipts
+a17=s.a17.load()[0][0]['payload']['messages'][0]['content']
+b76=s.b76.load()[0][0]['payload']['messages'][0]['content']
+loc,_=verify_receipts()
+c=dict(root='dev77_artificial_multi_collision_probe',aliases=[],source_urls=[nces()['source_urls'][0]],
+       source_text='wrapper '+b76+' footer',template_ids=['dev77_artificial_probe_v1'],
+       template_skeleton='wrapper '+a17+' footer',lineage_reviewed=True,
+       source_snapshot_sha256=loc['sources'][1]['sha256'])
+before=fingerprint()
+start=time.monotonic();prior=parent.screen(c);elapsed=time.monotonic()-start
+new=s.add_reservations(c,prior)
+after=fingerprint()
+want={s.a17.ROOT,s.a18.ROOT,s.a19.ROOT,s.b76.ROOT}
+if before!=after:raise ValueError('artifact drift')
+if not want<=set(new['direct_collisions']) or not new['excluded'] or new['admitted'] or new['independence_verified']:raise ValueError('missing direct reserved collision')
+out=dict(schema='v36_dev77_actual_full_prior_probe_v1',candidate=c,prior=prior,combined=new,before=before,after=after,prior_seconds=elapsed,expected=sorted(want),synthetic_multi_collision_only=True,scientific_acceptance=False,independence_verified=False,model_training=False)
+p=root/'dev77_full_prior_probe_actual.json'
+p.open('xb').write(canonical(out));print(sha(p.read_bytes()),prior,new,elapsed,flush=True)
