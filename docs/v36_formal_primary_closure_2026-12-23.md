@@ -1,0 +1,7 @@
+# F1–F6 primary formal audit: integrated regression closure (2026-12-23)
+
+The primary formal work is recorded in `docs/v36_formal_f6_ledger_2026-12-23.md` at commit `4acfa021fea5852c7538c38ad50103c6ab0f4a7f`: 187 named, audited formal assertions, 26 successful Lean build jobs. The negative control was rejected. The F6 bridge separately exercised 2,520 covariance matrices and 729 agreement cases. This is not a proof of equivalence to the entire Python implementation.
+
+The integrated prospective Python regression on that exact checkpoint completed at 16:39:48 MSK: 884 discovered, 883 passed, one skipped, zero failures or errors, 990.321 seconds. The raw receipt is `evidence/v36_integrated_unittest_1623_2026-12-23.json` (SHA-256 `aab43e7f90dc6e6f39b3c0f7c9ec8bf5d05fe281e04ed9435df8637350a2b7fc`). The earlier technical failure at 16:03 remains preserved in `evidence/v36_integrated_unittest_1603_technical_failure_2026-12-23.json`; no results were retroactively altered. The only invocation correction was a process-local Git safe-directory setting for this checkout, not a global Git configuration change.
+
+Primary formal checkpoint complete; proceed to the separately frozen Dev75 experiment only if its original resource preflight passes. Unrecovered historical runner, general statistical assumptions, empirical covariance, lineage, human gold labels, and scientific acceptance remain open. No model weight updates or holdout exposure occurred.
