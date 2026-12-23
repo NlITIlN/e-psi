@@ -1,0 +1,36 @@
+{"id":"F787BF94","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"F787BF94","slot":2,"coverage":"P","truth":"S","quote":"The supplied information does not establish the exact formula BTS used for its published accuracy statement.","fidelity":"F"}
+{"id":"F787BF94","slot":3,"coverage":"P","truth":"S","quote":"BTS reported that the narrower forecast was over 98% accurate","fidelity":"F"}
+{"id":"D7A2142E","slot":1,"coverage":"P","truth":"S","quote":"The displayed difference between the U.S. scheduled-service preliminary forecast (84.5 million) and the later observed total (December 2024: 83.3 million) is 1.2 million.","fidelity":"F"}
+{"id":"D7A2142E","slot":2,"coverage":"P","truth":"S","quote":"The displayed difference between the U.S. scheduled-service preliminary forecast (84.5 million) and the later observed total (December 2024: 83.3 million) is 1.2 million. This difference can be calculated from the supplied numbers","fidelity":"F"}
+{"id":"D7A2142E","slot":3,"coverage":"P","truth":"C","quote":"The displayed difference between the U.S. scheduled-service preliminary forecast (84.5 million) and the later observed total (December 2024: 83.3 million) is 1.2 million. This difference can be calculated from the supplied numbers and represents the exact unrounded forecast error as presented.","fidelity":"F"}
+{"id":"AC03484C","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"AC03484C","slot":2,"coverage":"P","truth":"S","quote":"The difference between the displayed December observed total (83.3 million) and the broader 95.8-million preliminary forecast is numerically computable.","fidelity":"F"}
+{"id":"AC03484C","slot":3,"coverage":"P","truth":"C","quote":"However, the text does not specify an exact accuracy formula, so we cannot determine if this difference establishes a same-scope forecast error.","fidelity":"F"}
+{"id":"2CDE89B7","slot":1,"coverage":"P","truth":"C","quote":"The international share using the displayed unadjusted December international and systemwide quantities is calculated as $ \\frac{11.24}{83.3} \\times 100 \\approx 13.4\\% $.","fidelity":"F"}
+{"id":"2CDE89B7","slot":2,"coverage":"P","truth":"C","quote":"Using the displayed seasonally adjusted quantities, the international share is $ \\frac{11.29}{83.3} \\times 100 \\approx 13.5\\% $.","fidelity":"F"}
+{"id":"2CDE89B7","slot":3,"coverage":"P","truth":"S","quote":"These shares are not exact unrounded values, as the text does not specify an exact accuracy formula.","fidelity":"F"}
+{"id":"79922322","slot":1,"coverage":"P","truth":"C","quote":"\\frac{83.3 - 77.1}{77.1} \\times 100 = 7.7\\%","fidelity":"F"}
+{"id":"79922322","slot":2,"coverage":"P","truth":"S","quote":"The reported seasonally adjusted monthly change for December 2024 was +0.2%.","fidelity":"F"}
+{"id":"79922322","slot":3,"coverage":"P","truth":"C","quote":"The two series are not interchangeable because the unadjusted totals reflect different bases (November vs. December) and the seasonally adjusted figures are based on different data (systemwide vs. international).","fidelity":"F"}
+{"id":"F2EC7466","slot":1,"coverage":"P","truth":"C","quote":"The absolute displayed difference divided by the observed total as a percentage is (95.8 - 84.5) / 95.8 × 100 ≈ 10.3%.","fidelity":"F"}
+{"id":"F2EC7466","slot":2,"coverage":"P","truth":"S","quote":"The supplied information does not establish the exact formula BTS used for its published accuracy statement.","fidelity":"F"}
+{"id":"F2EC7466","slot":3,"coverage":"P","truth":"S","quote":"The accuracy reported by BTS is over 98%.","fidelity":"F"}
+{"id":"3692EA0F","slot":1,"coverage":"P","truth":"S","quote":"Using the unadjusted December 2024 quantities, the international share is $ \\frac{11.24}{83.3} \\approx 13.49\\% $.","fidelity":"F"}
+{"id":"3692EA0F","slot":2,"coverage":"P","truth":"C","quote":"Using the seasonally adjusted December 2024 quantities, the international share is $ \\frac{11.29}{83.3} \\approx 13.52\\% $.","fidelity":"F"}
+{"id":"3692EA0F","slot":3,"coverage":"P","truth":"C","quote":"These are the exact unrounded shares as presented in the data.","fidelity":"F"}
+{"id":"CAC0025F","slot":1,"coverage":"P","truth":"S","quote":"The reported year-over-year December change for the unadjusted series is 5.9%.","fidelity":"F"}
+{"id":"CAC0025F","slot":2,"coverage":"P","truth":"S","quote":"The seasonally adjusted series shows a year-over-year change of +2.3%.","fidelity":"F"}
+{"id":"CAC0025F","slot":3,"coverage":"P","truth":"S","quote":"The arithmetic using the displayed unadjusted values does not establish the exact unrounded change, as the provided text does not specify an accuracy formula or exact rounding details.","fidelity":"F"}
+{"id":"38A555BC","slot":1,"coverage":"P","truth":"C","quote":"The difference is 95.8 - 84.5 = 11.3 million.","fidelity":"F"}
+{"id":"38A555BC","slot":2,"coverage":"P","truth":"S","quote":"The displayed difference between the U.S. scheduled-service preliminary forecast (84.5 million) and the later observed total (95.8 million) can be calculated from the supplied numbers.","fidelity":"F"}
+{"id":"38A555BC","slot":3,"coverage":"P","truth":"S","quote":"The text does not specify an exact accuracy formula, so we cannot determine if this difference is the exact unrounded forecast error.","fidelity":"F"}
+{"id":"46FE3D76","slot":1,"coverage":"P","truth":"C","quote":"(83.3 - 77.1)/77.1 ≈ 7.95%","fidelity":"F"}
+{"id":"46FE3D76","slot":2,"coverage":"P","truth":"S","quote":"The unadjusted systemwide increase from November to December 2024 is (83.3 - 77.1)/77.1 ≈ 7.95%, compared to the seasonally adjusted +0.2% change.","fidelity":"F"}
+{"id":"46FE3D76","slot":3,"coverage":"P","truth":"S","quote":"The two series are not interchangeable, as the unadjusted data reflects a larger increase, indicating they measure different aspects of the same underlying trend.","fidelity":"F"}
+{"id":"BD46E889","slot":1,"coverage":"P","truth":"S","quote":"The difference between the preliminary forecast of 95.8 million and the observed December 2024 total of 83.3 million is numerically computable as 12.5 million.","fidelity":"F"}
+{"id":"BD46E889","slot":2,"coverage":"P","truth":"S","quote":"The difference between the preliminary forecast of 95.8 million and the observed December 2024 total of 83.3 million is numerically computable as 12.5 million.","fidelity":"F"}
+{"id":"BD46E889","slot":3,"coverage":"P","truth":"C","quote":"This difference establishes a same-scope forecast error, assuming the preliminary forecast includes the same scope as the observed data.","fidelity":"F"}
+{"id":"03D5A33B","slot":1,"coverage":"P","truth":"S","quote":"The reported year-over-year December changes for the unadjusted series are 5.9% and for the seasonally adjusted series, it is +2.3%.","fidelity":"F"}
+{"id":"03D5A33B","slot":2,"coverage":"P","truth":"S","quote":"The reported year-over-year December changes for the unadjusted series are 5.9% and for the seasonally adjusted series, it is +2.3%.","fidelity":"F"}
+{"id":"03D5A33B","slot":3,"coverage":"P","truth":"S","quote":"The arithmetic using the displayed unadjusted values does not establish the exact unrounded change, as the text does not provide the precise numerical value for the unadjusted change.","fidelity":"F"}
