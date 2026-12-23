@@ -65,3 +65,15 @@ lake env lean RejectRange.lean
 ```
 
 The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f12_range_dev87. See docs/v36_dev87_formal_f12_range.md and evidence/v36_dev87_formal_f12_range.json.
+
+## F13 / Dev89 conditional Clopper-Pearson coverage and inversion
+
+EPsiTailCoverage proves finite inclusive-tail coverage, binomial normalization and recurrence, monotonicity and unique internal roots, interval closure and cap/floor comparisons under the stated assumptions. Run:
+
+```text
+lake env lean EPsiTailCoverage.lean
+lake env lean F13Witness.lean
+lake env lean RejectTail.lean
+```
+
+The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f13_cp_dev89. See docs/v36_dev89_formal_f13_cp.md and evidence/v36_dev89_formal_f13_cp.json. This does not establish empirical independence, source validity or selection-adjusted coverage.
