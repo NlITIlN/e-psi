@@ -1,0 +1,14 @@
+# B47 matched neutral-code result — 2026-12-23 08:29 MSK
+
+Preregistration 81b8d927139e0ad4493d4acbc649ce43a60d0cb6; pin commit 4b8be9f492db2e47966b8c2eaa29dc00195fab44. Local 1.7B then 8B, both 12/12 transport-qualified, no technical stop. Receipt replay passed; SHA-256 874c4ef8f05c6972a2cabd05fdc619e9b7fbace1dc7e1265dc5249c0b2bd85e8. 14 focused tests pass including actual receipt. Baseline B45, numeric-first; same root, query, seeds and model/runtime command other than grammar, suffix synchronized. Fresh servers, no cache telemetry.
+
+| Model | Baseline numeric/abstain | B47 numeric/abstain | Correct mode B45 → B47 | Strict keyed B45 → B47 |
+|---|---:|---:|---:|---:|
+| 1.7B | 0/12 | 12/0 | 4/12 → 8/12 | 4/12 → 0/12 |
+| 8B | 8/4 | 12/0 | 12/12 → 8/12 | 4/12 → 2/12 |
+
+All 24 B47 output bodies decode as numeric, including every one of the eight unidentified cases. No abstention. For 1.7B, every semantic mode changed, and all 8 identifiable numbers are incorrect. For 8B, four unknown modes changed; four of eight previously numeric pairs were unchanged and four changed. Only two new exact outputs, both known-no-report H=.40; no-report not H remains .40, sum .80 at both seeds. Known-red H=.60, not H=.40 (sum 1.00 but both wrong vs .65/.35). For unidentified, H=.40/not H=.60 at both seeds, sum 1.00 but probability not identified: no numeric error assigned, no epistemic credit for coherence. 1.7B known-red sums .70 in both seeds, different individual probabilities (.45/.25 and .55/.15); unknown sums .80/.65. All required pairs false. 24/24 valid syntax is not mathematical validity.
+
+Across models 24/24 paired qualified, mode unchanged 8/24, changed 16/24; 4/8 paired numeric values unchanged. Strict match status unchanged 14/24; exact keyed status can match while both fail: calculate directly in receipt, not infer from raw equality. More precisely 1.7B exact status equality 8/12 (all known cases incorrect in both), 8B 6/12 (4 known-red and 2 known-none wrong in both); total 14/24. Historic 8/24 exact correct fell to 2/24. No pooled population accuracy claim; one correlated synthetic root.
+
+The result warrants the already prospective counterbalanced code assignment diagnostic: same numeric-first grammar order, same math/query/seeds/runtime, B numeric and A abstain with synchronized prompt. No claim isolated letter prior/semantic content, because code, tokenization and decoder prefix changed together. Obtain peer critique before next dispatch; separate from prior-value or query-label changes. Source and labels unchanged; no repeated B47 dispatch. No model training, no human gold, scientific admission, calibration or holdout.
