@@ -41,3 +41,15 @@ lake env lean RejectContrast.lean
 ```
 
 The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f10_contrast_dev84. See docs/v36_dev84_formal_f10_contrast.md and evidence/v36_dev84_formal_f10_contrast.json. Endpoint attainability is conditional on valid flags; LCM construction and full Python semantics are not proved here.
+
+## F11 / Dev86 scale construction
+
+EPsiScaleBridge constructs the common positive LCM and exact integral exponents for rational weights, and proves the bridge to F10. Run:
+
+```text
+lake env lean EPsiScaleBridge.lean
+lake env lean F11Witness.lean
+lake env lean RejectScale.lean
+```
+
+The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f11_scale_dev86. See docs/v36_dev86_formal_f11_scale.md and evidence/v36_dev86_formal_f11_scale.json.
