@@ -1,0 +1,22 @@
+# F7 / Dev79: certified numerical logit intervals, §4.2–4.3, 23 December 2026
+
+This is a prospective **rational enclosure** reference, not a Lean theorem about the real logarithm. It complements (does not replace) Dev03 exact odds-product zero containment and F1–F6 primary formal closure. Historical float runner and receipts unchanged. No model dispatch, inference or scientific acceptance.
+
+## Analytic justification
+
+For an exact x>0 choose integer k such that y=x/2^k is in [1,2). With t=(y-1)/(y+1), 0<=t<1/3, the substitution u=(1+s)/(1-s) in the defining integral of ln gives ln(y)=2 integral from 0 to t of 1/(1-s^2) ds. For any N>=1 the finite geometric identity separates the first N terms from the remainder. Thus
+
+ln(y) = 2 sum_{i=0}^{N-1} t^(2i+1)/(2i+1) + R_N,
+0 <= R_N <= 2*t^(2N+1)/((2N+1)*(1-t^2)).
+
+Indeed 1/(1-s^2) = sum_{i=0}^{N-1} s^(2i) + s^(2N)/(1-s^2), and on 0<=s<=t its final denominator has reciprocal at most 1/(1-t^2). Integrating gives the bound, including t=0. The same proof at y=2 gives a rational enclosure of ln(2). Add k*ln(2) with endpoint swap for k<0. All endpoint arithmetic is exact rational. Range reduction avoids slow convergence for extreme odds. This derivation is analytic reasoning, **not** kernel-checked real analysis.
+
+For rational weights the existing Dev03 image scales by the LCM of denominators, obtaining positive rational exp(s*point), exp(s*lower), exp(s*upper) and exp(s*target), where s>0. Bound each residual as ln(product/target)/s. Bound halfwidth directly as ln(upper_product/lower_product)/(2s), avoiding cancellation. Absolute value uses the interval hull and comparisons with exact threshold: <= true only if upper<=threshold, false only if lower>threshold, otherwise unresolved. Never force a floating decision at an uncertified threshold. Boundary logit observations remain excluded only from the dependent contrast; SAFE boundary fails, probability metrics elsewhere unchanged. Closed zero containment and attainable zero at ties remain separate Dev03 outputs; an open endpoint is not made attainable by this enclosure.
+
+## Actual finite numerical reference
+
+The 24-term exact rational implementation compared 259 positive rational log arguments against independent Decimal ln at precision 90 (sanity check, not formal proof). SAFE grid 266 synthetic parameter/step combinations: 18 original default pairs, 69 certified boundary cases, 27 SAFE yes. 26 vectors differ between ideal exact rational grid and legacy float rounding on the expanded grid; **no SAFE verdict flips in this finite grid at epsilon=0.25**, zero matched-grid decision differences, zero unresolved thresholds. All 18 original default pairs matched exact grid and SAFE decisions. This is not a general equivalence of Step3, especially for computed floats without exact provenance. 19/170 midpoint failures in earlier F2 are distinct; the 26 are test-vector differences, not a new count of independent bugs.
+
+T19 corrected 0.85/0.25/0.60: b_T approximately -0.087470724748, hull [-0.353908231135,0.185973924061], halfwidth 0.269941077598. Historical 0.85/0.30/0.60: b_T approximately +0.038186489392, hull [-0.220227196154,0.305230448383], halfwidth 0.262728822269. Both exact zero attainable and absolute point >0.03 certified; both halfwidths >0.25. Distinguish the T19 near-zero protection test from SAFE, which also checks halfwidth. Existing raw T19 acceptance remains valid under that fixture, not evidence that the historical 0.30 Bayes rounding is correct.
+
+Actual raw certificate SHA7b7e9d6de4d1041276183d023b47a447dbe4d053e46788df8a3c470337fde658. Exact output values stored as rational endpoints, not decimal strings. Real log/exp analytic theorem in a proof assistant with a pinned real-analysis library, statistical generalization and historical runner wiring remain open; eight finite rational Lean certificates checked T19 products and rational inequalities; joined `lake build` succeeded (28 jobs), all eight depend only on standard Lean logical axioms propext, Classical.choice and Quot.sound, not sorryAx. The first two deliberate false-rational challenges failed due tactic reduction stuck (retained as technical failures, not evidence of falsity). The third cross-multiplied natural-number negative control 68*63=68*81 was explicitly rejected as false. This checks rational inequalities and a negative control, not the analytic identity. Five focused Python replay/contract tests passed.

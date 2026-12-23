@@ -14,3 +14,4 @@ import EPsi.Dynamics
 import EPsi.Projection
 import EPsi.Statistics
 import EPsi.Profile
+import EPsi.LogBounds
