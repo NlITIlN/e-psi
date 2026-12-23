@@ -6,7 +6,7 @@ from b_swapped_label_dev48_plan import PLAN,KEY,MANIFEST,GRAMMAR,PREVIOUS_SHA,va
 PREVIOUS=BASE/"evidence/v36_b_neutral_label_dev47_receipt.json"
 from b_neutral_label_dev47_receipt import replay as replay47,decode as decode47
 from b_report_identification_dev45_receipt import read,wire,unwire,require,project,parse,summarize,outcome,replay as replay45
-PRE='PENDING_PLAN_COMMIT'
+PRE='ad4f8ace1e76fd64536f1aab01bac4d1905aad91'
 PIN='a26ede9d6890bb15c2f2baa3e4d1230d28062f32dbf41d7563595a70feee4108'
 PATH=BASE/'evidence/v36_b_swapped_label_dev48_receipt.json'
 KIND='b48swap'
