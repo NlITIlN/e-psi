@@ -1,0 +1,3 @@
+# Integrated 765-test checkpoint — 23 December 2026 10:21 MSK
+
+Full `python -B -m unittest discover -v` on MSI at af455ca18e7aae4d6c51e0185e40f4d1abd960ef completed 765/765, 0 skips/failures/errors, 562.943s. Verified 765 individual ok lines and final OK, stderr raw 89,818 bytes SHA9febfb1f3d63cb69bf9b9f9530c0a84a15a84fde897aa29113840f80ff5c20a6, stdout empty. Exact raw receipt SHA499c49d48d8f7e13779151be3ac6f33cfa29cfd3c1dd6e00388d3f8ac5266eb0. Includes actual Dev56 six and Dev57 three checks, unlike earlier 756. This is a new integrated result AFTER the RC1 draft at 715c05d; attach as separate evidence in nonblind review. No original full runner or 12 missing T IDs established, no scientific admission, human gold, model training, calibration or Holdout.
