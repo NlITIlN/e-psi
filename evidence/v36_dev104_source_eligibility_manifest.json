@@ -1,0 +1,1219 @@
+{
+  "calibration_access": false,
+  "counts": {
+    "known_components": 23,
+    "known_registered_roots": 24,
+    "linked_variants": 1,
+    "original_evidence": {
+      "captured_original_verified_in_prior_check": 4,
+      "historical_hash_record_only": 4,
+      "historical_summary_only": 18
+    },
+    "provisional_candidates": 1,
+    "restricted_roots": 6,
+    "rows": 26,
+    "scientifically_admitted": 0
+  },
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "known_edges": [
+    [
+      "bls_april_2020_employment_snapshot",
+      "bls_atus_2025_cps_linked"
+    ],
+    [
+      "eia_electricity_2023_feb2024",
+      "eia_us_electricity_profile_2024_release_2025_11_10"
+    ]
+  ],
+  "known_graph_not_exhaustive": true,
+  "legal_clearance": false,
+  "missing_field_reason": "not explicitly resolved in pinned metadata; do not infer from root name",
+  "model_training": false,
+  "new_model_calls": 0,
+  "nominal_cp_bound": null,
+  "nominal_n": null,
+  "pins": {
+    "docs/v36_a006_real_source_ambiguity_candidate.md": "263d06a9f58ff01cca369dae4f32b82eac8dbfc2004ac79bb5947e31e410dedf",
+    "docs/v36_a009_denominator_source_candidate.md": "3d6bc00e7fbc1a9c6970ef8cac3ebf7b81ad54039ca8dabcaee1857cf638604c",
+    "evidence/v36_a011_source_snapshot_2026-12-23.json": "cbff086f0771c45e4c09897ae1148a473ab0cd23876bf086d66f1a0694ebbbd5",
+    "evidence/v36_a013_bts_source_intake_2026-12-23.json": "f87014efc2a72715d337028a47de339cde46217ec54e18260090d87dab2a3d50",
+    "evidence/v36_a014_bea_source_intake_2026-12-23.json": "57c979c09db0387e06ecdd25f47f5b3dbe019378c6904d01c39f903a9a2c1556",
+    "evidence/v36_a017_nfirs_source_candidate.json": "297a2d0cfc0aa4640947ca121292fd014501961c2eecdfec580f5fb838cf769f",
+    "evidence/v36_a018_nces_source_candidate.json": "4e3ed98cce0de1a2d5014918880fb555756cf95ed266e28a5b3dc899e00015c3",
+    "evidence/v36_a019_loc_bilingual_source_draft.json": "013bbdf46522151d58a326a195e3b50cd2a9e8686b1be94da42573adf2d1476b",
+    "evidence/v36_a_provenance_rights_review_2026-12-23.json": "4c7689e4476f95ece5896c22c949a0eafe2bb7b5b38290f899cd82720e3c59d0",
+    "evidence/v36_dev101_source_corroboration.json": "9498793e27c16958d1dd3879f8965257f3387e46ae4f8a5d4b51806ae216af8a",
+    "evidence/v36_dev103_policy_recheck.json": "533d933ded97f29dc1418014120a0e753c57b073227614d0e4b8dc40498ee8a5",
+    "evidence/v36_dev96_source_denominator.json": "0100e33e4b02e6a8c2c462611e15a8ca1e69cd353db3765608042454dd742343",
+    "evidence/v36_dev97_nara_actual_screen.json": "9ff2411e07ab43a2c03f2f4a64b64c845cb40c7a12305d0b45ebc924d4aa2665",
+    "evidence/v36_dev97_nara_source_candidate.json": "061b833dab9bb3c5fd3471bb4907a2ca0c54da01f800d960d5ee301d3f4f627b",
+    "evidence/v36_eia_2024_linked_source_reference_dev78.json": "0ad651643ed59dbf02acf14b44dd9a102eaeae2a4df01ffcc356ef11433e2f67",
+    "evidence/v36_public_source_registry_dev77.json": "1001cf8efd11c2ae11cf3e869d17df9c97367fd39c98c4ed70f4a5ec19f975b6"
+  },
+  "rows": [
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a014_bea_source_intake_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "bea_nipa_gdp_2024q4_estimate_vintages",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "4th quarter and year 2024 third estimate",
+      "original_evidence": "historical_hash_record_only",
+      "original_records": [
+        {
+          "bytes": 51139,
+          "checked": "2026-12-23 09:27 MSK",
+          "location": "cloud project original",
+          "sha256": "8afa822d673b994f710ba67ce0e6455d73d2f7b096df7932556b4dba8b4f1e7b"
+        }
+      ],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.bea.gov/help/faq/145"
+      ],
+      "root": "bea_nipa_gdp_2024q4_estimate_vintages",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": null,
+      "unit_scope": null,
+      "unknown_fields": [
+        "source_type",
+        "unit_scope"
+      ],
+      "upstream": "BEA NIPA estimate vintages",
+      "urls": [
+        "https://www.bea.gov/news/2025/gross-domestic-product-4th-quarter-and-year-2024-third-estimate-gdp-industry-and"
+      ],
+      "version": "BEA 25-10, 2025-03-27; superseded archive"
+    },
+    {
+      "current_corroboration": {
+        "correction_dates": [
+          "2020-05-11",
+          "2020-09-23"
+        ],
+        "direct_http_status": 403,
+        "historical_original_hash_available": false,
+        "original_sha256": null,
+        "status": "official_web_read_corroborates_summary_bytes_unavailable"
+      },
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev101_source_corroboration.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "bls_april_2020_employment_snapshot",
+      "known_related_series": [
+        "bls_atus_2025_cps_linked"
+      ],
+      "legal_clearance": false,
+      "locator": "Household and establishment paragraphs; archived correction",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.bls.gov/opub/copyright-information.htm"
+      ],
+      "root": "bls_april_2020_employment_snapshot",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "original_official_statistical_release",
+      "unit_scope": "Unemployment percent / percentage points; payroll jobs change, not population",
+      "unknown_fields": [],
+      "upstream": "BLS CPS / CES: distinct streams, further linkage not established",
+      "urls": [
+        "https://bls.gov/news.release/archives/empsit_05082020.htm"
+      ],
+      "version": "USDL-20-0815, 2020-05-08; corrections May 11 / Sep 23"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "docs/v36_a009_denominator_source_candidate.md",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "bls_april_2020_employment_snapshot",
+      "known_related_series": [
+        "bls_april_2020_employment_snapshot"
+      ],
+      "legal_clearance": false,
+      "locator": "Definitions; Tables 1 and 2; technical note",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.bls.gov/opub/copyright-information.htm"
+      ],
+      "root": "bls_atus_2025_cps_linked",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "published statistical survey summary",
+      "unit_scope": "Daily hours all civilian population 15+ vs participants, participation percent",
+      "unknown_fields": [],
+      "upstream": "BLS ATUS sample from final CPS interview",
+      "urls": [
+        "https://bls.gov/news.release/archives/atus_06252026.htm"
+      ],
+      "version": "2025 ATUS released 2026-06-25"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a013_bts_source_intake_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "bts_us_airline_traffic_monthly_series",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "December 2024 US airline traffic release",
+      "original_evidence": "historical_hash_record_only",
+      "original_records": [
+        {
+          "bytes": 116768,
+          "checked": "2026-12-23 09:27 MSK",
+          "location": "cloud project original",
+          "sha256": "95ced5d474df4bbfbb77239715ba76b74f8d170f1145003119e385f33336b436"
+        }
+      ],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.transportation.gov/web-policies/dot-website-linking-policy"
+      ],
+      "root": "bts_us_airline_traffic_monthly_series",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": null,
+      "unit_scope": null,
+      "unknown_fields": [
+        "source_type",
+        "unit_scope"
+      ],
+      "upstream": "BTS monthly airline traffic series",
+      "urls": [
+        "https://www.bts.gov/newsroom/december-2024-us-airline-traffic-data-59-december-2023"
+      ],
+      "version": "BTS 14-25, 2025-03-14"
+    },
+    {
+      "current_corroboration": {
+        "historical_original_hash_available": false,
+        "snapshots": {
+          "citation": {
+            "bytes": 369368,
+            "file": "census_citation_policy_retrieved_20261224.html",
+            "http_status": 200,
+            "local_creation_msk": "2026-12-24T00:06:12.4061206+03:00",
+            "normalized_text_sha256": "d07a7c0c69319d7c9f5d31193942355786db5296256c01aabb3dceb9070d567a",
+            "requested_url": "https://www.census.gov/about/policies/citation.html",
+            "sha256": "ead208dffc4853b9e9f1e14b6fde815084e6f0f7bab3456d0cd3d7a237fe1c77"
+          },
+          "open_data": {
+            "bytes": 335448,
+            "file": "census_open_data_policy_retrieved_20261224.html",
+            "http_status": 200,
+            "local_creation_msk": "2026-12-24T00:06:13.5402928+03:00",
+            "normalized_text_sha256": "ee5a6e841d4f321a831dfb3e1e9499176badb496d1d6d077f2c11cd6624660a0",
+            "requested_url": "https://www.census.gov/topics/research/research-transparency-public-access/open-data.html",
+            "sha256": "a479fba6394f0f182bde63946d11f91b6e6b26923b778ef2dcbc04bc670d5c0e"
+          },
+          "release": {
+            "bytes": 342696,
+            "file": "census_2020_apportionment_release_retrieved_20261224.html",
+            "http_status": 200,
+            "local_creation_msk": "2026-12-24T00:06:10.4967995+03:00",
+            "normalized_text_sha256": "5d7172842dcd7fde348db183904a8799e4e63bfab566f13ca96ce232fdda91bb",
+            "requested_url": "https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html",
+            "sha256": "6436b7e782d946feb6cff016a477bc0f12e6abf05319eb791ca101d1da977952"
+          }
+        },
+        "status": "current_authoritative_snapshot_corroborates_old_summary"
+      },
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev101_source_corroboration.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "census_2020_apportionment",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Resident count and 2010 comparison",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.census.gov/topics/research/research-transparency-public-access/open-data.html"
+      ],
+      "root": "census_2020_apportionment",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "original_official_statistical_release",
+      "unit_scope": "Persons resident in 50 states and DC, April 1 2020",
+      "unknown_fields": [],
+      "upstream": "US Census 2020 apportionment",
+      "urls": [
+        "https://census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html"
+      ],
+      "version": "CB21-CN.30, 2021-04-26"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "eia_electricity_2023_feb2024",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "FAQ table and source note, definitions footnotes",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.eia.gov/about/copyrights_reuse.php"
+      ],
+      "root": "eia_electricity_2023_feb2024",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "original_official_statistical_release",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "EIA Electric Power Monthly February 2024 preliminary figures",
+      "urls": [
+        "https://eia.gov/tools/faqs/faq.php?id=427&t=3"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "linked_variant_excluded",
+      "evidence_paths": [
+        "evidence/v36_dev96_source_denominator.json",
+        "evidence/v36_eia_2024_linked_source_reference_dev78.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "linked_variant",
+      "known_component": "eia_electricity_2023_feb2024",
+      "known_related_series": [
+        "eia_electricity_2023_feb2024"
+      ],
+      "legal_clearance": false,
+      "locator": "Table 1",
+      "original_evidence": "captured_original_verified_in_prior_check",
+      "original_records": [
+        {
+          "bytes": 59459,
+          "root": "eia_us_electricity_profile_2024_release_2025_11_10",
+          "sha256": "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f",
+          "url": "https://www.eia.gov/electricity/state/unitedstates/"
+        }
+      ],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only_no_external_disclosure",
+      "rights_policy_urls": [
+        "https://www.eia.gov/about/copyrights_reuse.php"
+      ],
+      "root": "eia_us_electricity_profile_2024_release_2025_11_10",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": null,
+      "unit_scope": "MW capacity, MWh generation/retail/direct use",
+      "unknown_fields": [
+        "source_type"
+      ],
+      "upstream": "EIA-860 / EIA-861 / EIA-923; linked earlier EIA FAQ",
+      "urls": [
+        "https://www.eia.gov/electricity/state/unitedstates/"
+      ],
+      "version": "2024 profile, released 2025-11-10"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "docs/v36_a006_real_source_ambiguity_candidate.md",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "epa_landfill_2018",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Landfilling / Trends - 1960 to Today",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://edg.epa.gov/epa_data_license.html"
+      ],
+      "root": "epa_landfill_2018",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "publisher factual summary",
+      "unit_scope": "US short tons of municipal solid waste, distinct reported values",
+      "unknown_fields": [],
+      "upstream": "EPA National Overview of Materials, Wastes and Recycling",
+      "urls": [
+        "https://epa.gov/facts-and-figures-about-materials-waste-and-recycling/national-overview-facts-and-figures-materials"
+      ],
+      "version": "Observed 2026-12-22, reference 2018"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "restricted_pending_specific_rights_determination",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev103_policy_recheck.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "esa_gaia_launch_factsheet",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Launch date and launch mass sections",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": {
+        "locator": "Copyrights section",
+        "missing": "Source-specific factsheet license and scope for intended retained evaluation material.",
+        "observed": "Personal noncommercial access and copying distinguished from redistribution or derivatives, which require authorization under general science-page terms; provider-specific material may differ.",
+        "policy": "https://www.esa.int/articles/about-us/directorates/science/general-terms-and-conditions",
+        "project_disposition": "keep_excluded_pending_specific_rights_determination",
+        "root": "esa_gaia_launch_factsheet"
+      },
+      "prior_rights_disposition": "permission_review_before_additional_use",
+      "rights_policy_urls": [
+        "https://www.esa.int/articles/about-us/directorates/science/general-terms-and-conditions"
+      ],
+      "root": "esa_gaia_launch_factsheet",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "original_mission_factsheet",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "ESA Gaia factsheet (2025-08-15)",
+      "urls": [
+        "https://esa.int/fi/articles/about-us/directorates/science/gaia/gaia-factsheet"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "restricted_pending_specific_rights_determination",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev103_policy_recheck.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "fao_sofo_2020_deforestation",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Status and trends in forest area",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": {
+        "locator": "UNEP repository record for FAO/UNEP SOFO 2020 DOI 10.4060/ca8642en, license",
+        "missing": "Confirm material-specific website license, attribution/share-alike and noncommercial conditions for chosen use; no broad clearance.",
+        "observed": "Repository record denotes CC BY-NC-SA 3.0 IGO except where otherwise indicated. The interactive summary may have separate rights conditions.",
+        "policy": "https://wedocs.unep.org/items/f342c6d4-5319-4eb6-802d-6a7c0172de2d",
+        "project_disposition": "keep_excluded_pending_specific_rights_determination",
+        "root": "fao_sofo_2020_deforestation"
+      },
+      "prior_rights_disposition": "permission_review_before_additional_use",
+      "rights_policy_urls": [
+        "https://wedocs.unep.org/items/f342c6d4-5319-4eb6-802d-6a7c0172de2d"
+      ],
+      "root": "fao_sofo_2020_deforestation",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "publisher_report_summary",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "FAO and UNEP State of World's Forests 2020, DOI 10.4060/ca8642en",
+      "urls": [
+        "https://fao.org/interactive/state-of-forests/2020/en"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "restricted_pending_specific_rights_determination",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev103_policy_recheck.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "imo_sulphur_2020_historical",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "announcement of 2020 historic limits",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": {
+        "locator": "Terms paragraph (a)",
+        "missing": "Applicable source-specific permission and project reuse conditions, not current regulatory advice.",
+        "observed": "Personal noncommercial reuse with attribution and derivative terms, alterations labeled; commercial reuse prohibited under general terms, specific material may be more restricted.",
+        "policy": "https://www.imo.org/en/about/pages/imo-website-terms-and-conditions-of-use.aspx",
+        "project_disposition": "keep_excluded_pending_specific_rights_determination",
+        "root": "imo_sulphur_2020_historical"
+      },
+      "prior_rights_disposition": "permission_review_before_additional_use",
+      "rights_policy_urls": [
+        "https://www.imo.org/en/about/pages/imo-website-terms-and-conditions-of-use.aspx"
+      ],
+      "root": "imo_sulphur_2020_historical",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "original_policy_issuer_press_release",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "IMO historical press briefing dated 2019-12-20",
+      "urls": [
+        "https://imo.org/en/mediacentre/pressbriefings/pages/34-imo-2020-sulphur-limit-.aspx"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "restricted_pending_specific_rights_determination",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev103_policy_recheck.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "itu_facts_figures_2024_revision",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "2024-11-27 release and editor notes on 2023 revisions",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": {
+        "locator": "Terms, Intellectual Property Rights and precedence of specific terms",
+        "missing": "Check newsroom source-specific rights, permitted derivative/copying/retention scope.",
+        "observed": "Personal, educational or noncommercial use under attribution/notices; separate specific licenses can take precedence, modifications/derivatives/commercial uses require written permission under general terms.",
+        "policy": "https://www.itu.int/en/about/Pages/terms-of-use.aspx",
+        "project_disposition": "keep_excluded_pending_specific_rights_determination",
+        "root": "itu_facts_figures_2024_revision"
+      },
+      "prior_rights_disposition": "permission_review_before_additional_use",
+      "rights_policy_urls": [
+        "https://www.itu.int/en/about/Pages/terms-of-use.aspx"
+      ],
+      "root": "itu_facts_figures_2024_revision",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "original_official_statistical_release",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "ITU Facts and Figures 2024 release",
+      "urls": [
+        "https://itu.int/en/mediacentre/Pages/PR-2024-11-27-facts-and-figures.aspx"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a019_loc_bilingual_source_draft.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "loc_fy2023_general_information_bilingual",
+      "known_related_series": [
+        "LOC FY2023 English and Spanish editions counted together"
+      ],
+      "legal_clearance": false,
+      "locator": "Year 2023 at a Glance / Spanish equivalent",
+      "original_evidence": "captured_original_verified_in_prior_check",
+      "original_records": [
+        {
+          "bytes": 57438,
+          "root": "loc_fy2023_general_information_bilingual",
+          "sha256": "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+          "url": "https://www.loc.gov/about/general-information/"
+        },
+        {
+          "bytes": 57033,
+          "root": "loc_fy2023_general_information_bilingual",
+          "sha256": "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3",
+          "url": "https://www.loc.gov/about/informacion-general/"
+        }
+      ],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_source_factual_summary_candidate_only_no_external_disclosure",
+      "rights_policy_urls": [
+        "https://www.loc.gov/legal/"
+      ],
+      "root": "loc_fy2023_general_information_bilingual",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": null,
+      "unit_scope": "Institutional counts, two editions of one family",
+      "unknown_fields": [
+        "source_type"
+      ],
+      "upstream": "LOC English and Spanish editions",
+      "urls": [
+        "https://www.loc.gov/about/general-information/",
+        "https://www.loc.gov/about/informacion-general/"
+      ],
+      "version": "FY2023 described in current HTML, not 2023 capture"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "provisional_screened_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_dev97_nara_source_candidate.json",
+        "evidence/v36_dev97_nara_actual_screen.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "provisional_screened_candidate",
+      "known_component": null,
+      "known_related_series": [
+        "NARA annual performance plans/reports",
+        "NARA Catalog cumulative digitization measures",
+        "NARA Catalog partner/custodial provenance"
+      ],
+      "legal_clearance": false,
+      "locator": "APP-4 and APP-5, objectives 1.1 and 1.2",
+      "original_evidence": "captured_original_verified_in_prior_check",
+      "original_records": [
+        {
+          "bytes": 574458,
+          "content_type": "application/pdf",
+          "http_status": 200,
+          "page5_visual_checked": true,
+          "page_extraction_version": "PyMuPDF 2.3",
+          "pages_normalized_sha256": {
+            "4": "d48438b0dc0a8ed329d4d772b8884ab42b2ac2e14ce1b0e3184da4f3405c89b1",
+            "5": "3d14e8835f7205827f88b67d7e6e869e27aeded952dee3b873c5f4f5a7a86d33"
+          },
+          "retrieval_file_creation_utc": "2026-12-23T20:08:20.4256823Z",
+          "sha256": "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b",
+          "url": "https://www.archives.gov/files/about/plans-reports/performance-plan/nara-annual-performance-report-fy24-final01172025.pdf"
+        }
+      ],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only_no_external_disclosure",
+      "provisional_component_candidate": "nara_fy2024_annual_performance_catalog_digitization",
+      "rights_policy_urls": [
+        "https://www.archives.gov/global-pages/privacy.html"
+      ],
+      "root": "nara_fy2024_annual_performance_catalog_digitization",
+      "scientific_admission": false,
+      "screen_status": {
+        "admitted": false,
+        "known_artifact_collision": false,
+        "known_coverage_only": true
+      },
+      "seen": true,
+      "source_type": "published agency performance report",
+      "unit_scope": "Pages, digital objects, citizen contributions and cubic feet are distinct measures; no established disjoint partition.",
+      "unknown_fields": [],
+      "upstream": "NARA annual performance / Catalog digitization",
+      "urls": [
+        "https://www.archives.gov/files/about/plans-reports/performance-plan/nara-annual-performance-report-fy24-final01172025.pdf"
+      ],
+      "version": "FY2024 Annual Performance Report"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "nasa_moon_facts",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "NASA Science, Size and Distance; Rings",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+      ],
+      "root": "nasa_moon_facts",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "publisher_factual_summary",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "NASA Science Moon Facts",
+      "urls": [
+        "https://science.nasa.gov/moon/facts"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "docs/v36_a006_real_source_ambiguity_candidate.md",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "nass_corn_2024_vintages",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Crop Production 2024/2025 Summary, national corn production tables",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.nass.usda.gov/data-and-statistics/citation-request"
+      ],
+      "root": "nass_corn_2024_vintages",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "published statistical tables",
+      "unit_scope": "Thousand bushels of US corn for grain, 2024 vintage estimates",
+      "unknown_fields": [],
+      "upstream": "USDA NASS crop production annual series",
+      "urls": [
+        "https://nass.usda.gov/Publications/Todays_Reports/reports/cropan25.pdf",
+        "https://release.nass.usda.gov/reports/cropan25.pdf",
+        "https://release.nass.usda.gov/reports/cropan26.pdf"
+      ],
+      "version": "2025-01-10 and 2026-01-12 editions"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a018_nces_source_candidate.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "nces_coe2024_acgr_edfacts_pss_measure_contrast",
+      "known_related_series": [
+        "EDFacts_ACGR_public_series",
+        "PSS_private_school_universe_survey"
+      ],
+      "legal_clearance": false,
+      "locator": "High School Graduation Rates, pp. 1-2, 7-8",
+      "original_evidence": "historical_hash_record_only",
+      "original_records": [
+        {
+          "bytes": 425315,
+          "sha256": "b43d7b42470757c64aaa44fe0f92a7452caf826fbc4f888c689683bae3dac3ea",
+          "status": "historical_source_verification_record",
+          "url": "https://nces.ed.gov/programs/coe/pdf/2024/coi_508c.pdf"
+        }
+      ],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_source_factual_summary_candidate_only_no_external_disclosure",
+      "rights_policy_urls": [
+        "https://www.ed.gov/about/contact-us/faqs/Publications",
+        "https://www.ed.gov/about/ed-overview/required-notices/website-policies/copyright-status-notice",
+        "https://nces.ed.gov/statprog/styleguide/pdf/styleguide_body.pdf"
+      ],
+      "root": "nces_coe2024_acgr_edfacts_pss_measure_contrast",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": null,
+      "unit_scope": "Different cohorts and denominators; public four-year ACGR vs private enrolled 12th graders",
+      "unknown_fields": [
+        "source_type"
+      ],
+      "upstream": "EDFacts ACGR public series / PSS private school survey",
+      "urls": [
+        "https://nces.ed.gov/programs/coe/pdf/2024/coi_508c.pdf",
+        "https://nces.ed.gov/programs/coe/indicator/coi",
+        "https://nces.ed.gov/pubs2024/2024144.pdf"
+      ],
+      "version": "Condition of Education 2024"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "docs/v36_a009_denominator_source_candidate.md",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "ncses_sed_2024",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Data source section",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.ncses.nsf.gov/about/contact"
+      ],
+      "root": "ncses_sed_2024",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "published statistical survey summary",
+      "unit_scope": "Eligible research doctorates, institutions, survey response rate; include administrative records for nonrespondents",
+      "unknown_fields": [],
+      "upstream": "NCSES Survey of Earned Doctorates",
+      "urls": [
+        "https://ncses.nsf.gov/pubs/nsf26315/report/data-source"
+      ],
+      "version": "2024 SED, academic year 2023-07-01 to 2024-06-30"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "nist_si_base_units",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Second and Kilogram sections",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.nist.gov/copyrights-disclaimers"
+      ],
+      "root": "nist_si_base_units",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "publisher_standard_summary",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "NIST SI definitions / international SI standard",
+      "urls": [
+        "https://nist.gov/si-redefinition/definitions-si-base-units"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "noaa_ocean_depth",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "average/deepest point and 2010 NOAA-WHOI estimate",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://oceanexplorer.noaa.gov/faqs/"
+      ],
+      "root": "noaa_ocean_depth",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "publisher_factual_summary",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "NOAA Ocean Exploration (2010 estimate)",
+      "urls": [
+        "https://oceanexplorer.noaa.gov/ocean-fact/ocean-depth"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "nps_statue_liberty",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Built and Height sections",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://home.nps.gov/aboutus/disclaimer.htm"
+      ],
+      "root": "nps_statue_liberty",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "publisher_factual_summary",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "NPS Statue of Liberty Facts",
+      "urls": [
+        "https://nps.gov/stli/learn/statue-of-liberty-facts.htm"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "restricted_pending_specific_rights_determination",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev103_policy_recheck.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "unesco_45com_inscriptions_2023",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "source and historical facts verified; no further content retained in this audit",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": {
+        "locator": "Last update 15 September 2026; \u00a7\u00a71,5,7\u20139",
+        "missing": "Applicable material-specific license or written scope for retained automated evaluation artifacts; distinguish evaluation from AI training, but neither label nor no weight update grants TDM/access/retention clearance.",
+        "observed": "Occasional individual noncommercial scholarly use and bounded quotation with attribution are distinguished from systematic extraction, reserved text/data mining and AI training. Specific-query retrieval permits only technically necessary retention, not onward training. Written authorization or applicable license can specify broader access.",
+        "policy": "https://www.unesco.org/en/terms-use",
+        "project_disposition": "keep_excluded_pending_specific_rights_determination",
+        "root": "unesco_45com_inscriptions_2023"
+      },
+      "prior_rights_disposition": "permission_review_before_additional_use",
+      "rights_policy_urls": [
+        "https://www.unesco.org/en/terms-use"
+      ],
+      "root": "unesco_45com_inscriptions_2023",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "original_agency_press_release",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "UNESCO 45th World Heritage Committee press release",
+      "urls": [
+        "https://unesco.org/en/articles/unesco-world-heritage-42-new-sites-inscribed"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a017_nfirs_source_candidate.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "usfa_nfirs_2025_participating_departments_snapshot",
+      "known_related_series": [
+        "NFIRS PDR series",
+        "NERIS migration variants to review"
+      ],
+      "legal_clearance": false,
+      "locator": "Published aggregate selected facts",
+      "original_evidence": "historical_hash_record_only",
+      "original_records": [
+        {
+          "bytes": 56049,
+          "sha256": "20ec857b66a874586bba022f91acbc1af1844db43aacd2bc7e81ae3326edc271",
+          "status": "historical_source_verification_record_cloud",
+          "url": "https://www.usfa.fema.gov/data-insights/nfirs/"
+        }
+      ],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_source_factual_summary_candidate_only_no_external_disclosure",
+      "rights_policy_urls": [
+        "https://www.usfa.fema.gov/nfirs/guidelines/index.html",
+        "https://apps.usfa.fema.gov/publications/help"
+      ],
+      "root": "usfa_nfirs_2025_participating_departments_snapshot",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": null,
+      "unit_scope": "Voluntary participating departments; recorded responses versus approximate national fire incident coverage",
+      "unknown_fields": [
+        "source_type"
+      ],
+      "upstream": "NFIRS PDR series / NERIS migration variants",
+      "urls": [
+        "https://www.usfa.fema.gov/data-insights/nfirs/"
+      ],
+      "version": "2025 PDR, February 10 2026"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "restricted_pending_specific_rights_determination",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev103_policy_recheck.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "usgs_earth_water",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "global water distribution table, cited 1993 Shiklomanov chapter in Water in Crisis",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": {
+        "locator": "Copyrights and Credits, agency-authored vs external material",
+        "missing": "Verify the third-party upstream Shiklomanov 1993 estimate/table reuse scope rather than equating USGS host with authorship.",
+        "observed": "Agency-authored data are treated as public domain; externally copyrighted materials have separate permission requirements. Credit is requested.",
+        "policy": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+        "project_disposition": "keep_excluded_pending_specific_rights_determination",
+        "root": "usgs_earth_water"
+      },
+      "prior_rights_disposition": "permission_review_before_additional_use",
+      "rights_policy_urls": [
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+      ],
+      "root": "usgs_earth_water",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "third_party_upstream",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "USGS Water Science School / Shiklomanov 1993",
+      "urls": [
+        "https://usgs.gov/water-science-school/science/how-much-water-there-earth"
+      ],
+      "version": null
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a011_source_snapshot_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "usgs_mcs_lithium_series",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "Lithium profile, p. 111 footnote markers",
+      "original_evidence": "captured_original_verified_in_prior_check",
+      "original_records": [
+        {
+          "bytes": 746901,
+          "root": "usgs_mcs_lithium_series",
+          "sha256": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lithium.pdf"
+        }
+      ],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+      ],
+      "root": "usgs_mcs_lithium_series",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": null,
+      "unit_scope": null,
+      "unknown_fields": [
+        "source_type",
+        "unit_scope"
+      ],
+      "upstream": "USGS MCS annual Lithium commodity profile",
+      "urls": [
+        "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lithium.pdf",
+        "https://pubs.usgs.gov/publication/mcs2025",
+        "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025.pdf"
+      ],
+      "version": "MCS 2025"
+    },
+    {
+      "current_corroboration": null,
+      "eligibility_status": "known_seen_not_admitted",
+      "evidence_paths": [
+        "evidence/v36_a_provenance_rights_review_2026-12-23.json",
+        "evidence/v36_dev96_source_denominator.json"
+      ],
+      "exclude_future_calibration_holdout": true,
+      "human_reference": false,
+      "independence_verified": false,
+      "independent_unit_id": null,
+      "kind": "known_root",
+      "known_component": "wipo_pct_2023_march2024",
+      "known_related_series": [],
+      "legal_clearance": false,
+      "locator": "PDF pages 27-28 highlights and estimates note, license page 3",
+      "original_evidence": "historical_summary_only",
+      "original_records": [],
+      "policy_review": null,
+      "prior_rights_disposition": "conditional_factual_summary_candidate_only",
+      "rights_policy_urls": [
+        "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-901-2024-en-patent-cooperation-treaty-yearly-review-2024.pdf#page=3"
+      ],
+      "root": "wipo_pct_2023_march2024",
+      "scientific_admission": false,
+      "seen": true,
+      "source_type": "original_official_statistical_report",
+      "unit_scope": null,
+      "unknown_fields": [
+        "version",
+        "unit_scope"
+      ],
+      "upstream": "WIPO PCT Yearly Review 2024 DOI 10.34667/tind.49533",
+      "urls": [
+        "https://wipo.int/edocs/pubdocs/en/wipo-pub-901-2024-en-patent-cooperation-treaty-yearly-review-2024.pdf"
+      ],
+      "version": null
+    }
+  ],
+  "schema": "v36_dev104_source_eligibility_manifest_v1",
+  "scientific_acceptance": false,
+  "scientific_admitted_n": 0,
+  "scope": "method-development/evaluation partition only; metadata ledger, not proof of legal or scientific eligibility"
+}

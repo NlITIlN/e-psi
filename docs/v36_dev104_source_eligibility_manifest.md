@@ -1,0 +1,12 @@
+# Dev104 — source eligibility and provenance ledger
+
+**Method-development/evaluation partition only. No AI training, weight updates, calibration or holdout.** The new manifest is an append-only index of evidence already examined, not a lawful-use decision, an independent sample, a reference label set or a replacement for the historical runner.
+
+- 26 rows: 24 registered roots, one linked EIA variant, one provisionally screened NARA candidate. Existing 23 known lineage components remain fixed; NARA has no assigned component or independently verified unit. The graph is non-exhaustive.
+- 4 records (5 documents) with original bytes/hash verified in prior checks; 4 historical hash-only records; 18 historical summary-only records. These are provenance tiers, not confidence grades or fresh raw-byte verification. Census current corroboration is stored separately without resurrecting historical bytes; BLS archived correction is web-read only, raw retrieval HTTP 403, no original SHA.
+- Six restricted roots remain pending applicable material-specific rights determination. The other rows are conditional factual-summary candidates only, not blanket permission. Source-specific policy and record links are present. Unresolved version (12), unit/scope (15), and source type (7) metadata are explicit nulls, not filled from root names.
+- All rows were seen in development and are excluded from future calibration/holdout. Linkage, byte integrity, and rights are separate from human reference and scientific admission. Admitted n=0; nominal n and Clopper–Pearson bound undefined. No new dispatch or source content ingestion.
+
+The 16 prior evidence/doc files are SHA-256 pinned; change to a pinned file fails closed. Source-review metadata and linked scopes reproduce the previous registry, with NARA's prior screening receipt validated against candidate data. The manifest is reproducible with `python -B source_eligibility_manifest_dev104.py` (write UTF-8 LF), verified by `python -B -m unittest -v test_source_eligibility_manifest_dev104`: 10/10 passed in 0.048s, exit 0. Manifest SHA-256: ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff.
+
+Next: define a prospective source-intake/readiness protocol that distinguishes observed provenance fields from admissibility evidence and does not authorize or simulate actual human reference or independent sampling. Reconcile with the existing readiness gate before considering any additional source expansion. No historical artifacts rewritten.
