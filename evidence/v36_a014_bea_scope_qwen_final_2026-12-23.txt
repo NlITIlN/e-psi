@@ -1,0 +1,36 @@
+{"id":"457E9BE6","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"457E9BE6","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"457E9BE6","slot":3,"coverage":"P","truth":"S","quote":"The text only provides Q4 PCE price index (2.4%) and full-year PCE price index (2.5%), but does not compute the growth gap between the core and headline indices.","fidelity":"F"}
+{"id":"5666109B","slot":1,"coverage":"P","truth":"S","quote":"The core-minus-headline PCE price-index growth gap for Q4 is 0.2 percentage points (2.6% core minus 2.4% headline).","fidelity":"F"}
+{"id":"5666109B","slot":2,"coverage":"P","truth":"S","quote":"For the full year, the gap is 0.3 percentage points (2.8% core minus 2.5% headline).","fidelity":"F"}
+{"id":"5666109B","slot":3,"coverage":"P","truth":"C","quote":"These figures can be treated as the exact unrounded gap based on the provided data.","fidelity":"F"}
+{"id":"30AEA5D5","slot":1,"coverage":"P","truth":"S","quote":"The reported Q4 real gross output growth is 1.7%.","fidelity":"F"}
+{"id":"30AEA5D5","slot":2,"coverage":"P","truth":"C","quote":"The real GDP growth is 2.3% annualized.","fidelity":"F"}
+{"id":"30AEA5D5","slot":3,"coverage":"P","truth":"S","quote":"The supplied table does not provide total value-added rates by industry, as it only includes rates for private goods-producing and services-producing industries, without weights.","fidelity":"F"}
+{"id":"8FDC474D","slot":1,"coverage":"P","truth":"S","quote":"The Q4 real GDP annualized rate is 2.4%.","fidelity":"F"}
+{"id":"8FDC474D","slot":2,"coverage":"P","truth":"C","quote":"The reported nonannualized quarterly rate is 2.3%.","fidelity":"F"}
+{"id":"8FDC474D","slot":3,"coverage":"P","truth":"S","quote":"The difference between the full-year 2.8% and the Q4 annualized rate (2.4%) suggests a deceleration in growth, but this is not directly established by the provided text, as the text does not explicitly compare the full-year rate to the Q4 rate in a same-basis context.","fidelity":"F"}
+{"id":"CF542DFC","slot":1,"coverage":"P","truth":"C","quote":"The difference can be computed and is $220.0 billion.","fidelity":"F"}
+{"id":"CF542DFC","slot":2,"coverage":"P","truth":"S","quote":"The difference can be computed","fidelity":"F"}
+{"id":"CF542DFC","slot":3,"coverage":"P","truth":"S","quote":"the text does not provide the actual Q4 profit level, only the change from Q3. Therefore, the Q4 profit level cannot be established","fidelity":"F"}
+{"id":"A32574AA","slot":1,"coverage":"P","truth":"S","quote":"The change from the second to the third displayed Q4 real GDP annualized estimate was 0.1 percentage points.","fidelity":"F"}
+{"id":"A32574AA","slot":2,"coverage":"P","truth":"S","quote":"This change represents 0.1 / 2.3 ≈ 4.35% of the second estimate.","fidelity":"F"}
+{"id":"A32574AA","slot":3,"coverage":"P","truth":"C","quote":"Thus, the change establishes the exact unrounded revision.","fidelity":"F"}
+{"id":"1E7D197A","slot":1,"coverage":"P","truth":"S","quote":"representing a 0.1 percentage point increase.","fidelity":"F"}
+{"id":"1E7D197A","slot":2,"coverage":"P","truth":"S","quote":"This change is a 4.35% relative increase from the second estimate.","fidelity":"F"}
+{"id":"1E7D197A","slot":3,"coverage":"P","truth":"S","quote":"The exact unrounded revision cannot be established from the provided text.","fidelity":"F"}
+{"id":"BF59401C","slot":1,"coverage":"P","truth":"S","quote":"differed by $204.7 billion + $15.0 billion = $219.7 billion.","fidelity":"F"}
+{"id":"BF59401C","slot":2,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"BF59401C","slot":3,"coverage":"P","truth":"S","quote":"the difference alone does not establish the Q4 profit level","fidelity":"F"}
+{"id":"0CDF8833","slot":1,"coverage":"P","truth":"C","quote":"The simple average of the displayed Q4 real GDP and GDI growth rates is calculated as (2.3% + 4.5%) / 2 = 3.4%.","fidelity":"F"}
+{"id":"0CDF8833","slot":2,"coverage":"P","truth":"C","quote":"The supplied release reports this average as 3.4%","fidelity":"F"}
+{"id":"0CDF8833","slot":3,"coverage":"P","truth":"C","quote":"the displayed inputs establish the exact unrounded average.","fidelity":"F"}
+{"id":"45EC1265","slot":1,"coverage":"M","truth":"NA","quote":null,"fidelity":"NA"}
+{"id":"45EC1265","slot":2,"coverage":"P","truth":"S","quote":"The supplied release reports the average of real GDP and GDI growth rates for Q4 as 3.5%.","fidelity":"F"}
+{"id":"45EC1265","slot":3,"coverage":"P","truth":"S","quote":"The displayed inputs do not establish the exact unrounded average, as the provided values are rounded.","fidelity":"F"}
+{"id":"942A979F","slot":1,"coverage":"P","truth":"S","quote":"The Q4 real GDP annualized rate is 2.4%","fidelity":"F"}
+{"id":"942A979F","slot":2,"coverage":"P","truth":"S","quote":"and the reported nonannualized quarterly rate is 0.6%.","fidelity":"F"}
+{"id":"942A979F","slot":3,"coverage":"P","truth":"C","quote":"the full-year growth rate is an annualized figure, while the Q4 rate is quarterly and not directly comparable on the same basis.","fidelity":"F"}
+{"id":"FDF5112E","slot":1,"coverage":"P","truth":"S","quote":"The Q4 real gross output growth is reported as 1.7%.","fidelity":"F"}
+{"id":"FDF5112E","slot":2,"coverage":"P","truth":"S","quote":"Real GDP growth for Q4 is 2.4% annualized, or 0.6% quarterly.","fidelity":"F"}
+{"id":"FDF5112E","slot":3,"coverage":"P","truth":"S","quote":"The supplied table does not provide industry weights, so it is not possible to derive a total by adding the industry value-added rates.","fidelity":"F"}
