@@ -15,3 +15,4 @@ import EPsi.Projection
 import EPsi.Statistics
 import EPsi.Profile
 import EPsi.LogBounds
+import EPsi.SafeMidpoint
