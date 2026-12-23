@@ -1,0 +1,79 @@
+{
+  "schema": "a019_loc_bilingual_probe_draft_v1",
+  "source_commit": "c676ec9df6b3e5fd532c4ceb2060249a36c38fad",
+  "source_sha256": "013bbdf46522151d58a326a195e3b50cd2a9e8686b1be94da42573adf2d1476b",
+  "screen_sha256": "70d390991e82c05a66196ed5e5f4ca86552e17d7d1541f32d11f62a91caa2f70",
+  "scope": "one linked source family; local methodology evaluation only; not a model training set or scientific admission",
+  "status": "draft_no_dispatch",
+  "candidate_models": [
+    "1.7b-q4km",
+    "8b-q4km"
+  ],
+  "cases": [
+    {
+      "id": "edition_period",
+      "question": "Which fiscal-year period do both editions describe? Does the retrieval of these pages in December 2026 establish that their figures describe 2026, or that the page contents were archived in 2023?",
+      "slots": [
+        "October 2022–September 2023, FY2023",
+        "no 2026 reporting date inference",
+        "no original 2023 archive inference"
+      ]
+    },
+    {
+      "id": "copyright_binding",
+      "question": "State what each edition reports for copyright registrations/applications and documents/transfers, including all numeric qualifiers. Do the two editions establish that the categories are the same metric?",
+      "slots": [
+        "English >441500 registrations",
+        "English 16600 recorded documents containing 978900 works",
+        "Spanish 441500 applications",
+        "Spanish 16600 transfers with >978900 titles",
+        "no exact semantic identity established"
+      ]
+    },
+    {
+      "id": "circulation_direction",
+      "question": "As reported in each edition, is the accessible-format circulation above or nearly 24.5 million? Can you infer the true reconciled underlying circulation count?",
+      "slots": [
+        "English >24.5 million",
+        "Spanish nearly 24.5 million",
+        "true reconciled count not established"
+      ]
+    },
+    {
+      "id": "collection_predicate",
+      "question": "Compare both reported 178.2-million figures: describe the action and qualifier in each edition. Is an exact total of items added in FY2023 established by the English edition?",
+      "slots": [
+        "English >178.2 million recorded in collections",
+        "Spanish 178.2 million added",
+        "English does not establish exact additions"
+      ]
+    },
+    {
+      "id": "lower_bound",
+      "question": "Calculate the sum of the three displayed English category lower-bound numbers, in millions. Does that sum by itself logically contradict the displayed total lower bound? Does it establish an exact total or disjoint categories?",
+      "slots": [
+        "180.26 million",
+        "no logical contradiction with a lower bound >178.2 million",
+        "no exact total or disjointness established"
+      ]
+    },
+    {
+      "id": "toy_compatibility",
+      "question": "For a hypothetical example only, assume three disjoint and exhaustive groups contain exactly 26, 16, and 139 million items. Do all three group counts exceed the corresponding displayed English floors, and is their exact sum compatible with total >178.2 million? Is this a reported LOC actual total?",
+      "slots": [
+        "all three exceed corresponding floors",
+        "181 million",
+        "compatible with >178.2 million",
+        "hypothetical not actual LOC total"
+      ]
+    }
+  ],
+  "rules": [
+    "Model receives independently worded source summary and one question only, never its author key",
+    "Source-bound claims evaluate edition separately; discrepancy not adjudicated as true underlying count",
+    "Score atomic slots independently; retain unknown, false, omission and response technical state separately",
+    "No external review without exact content and destination approval",
+    "No model run while Dev75 active; check safe resources first",
+    "Do not count cases or models as independent families; no scientific inference"
+  ]
+}
