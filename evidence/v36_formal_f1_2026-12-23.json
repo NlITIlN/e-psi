@@ -1,0 +1,45 @@
+{
+  "base_commit": "154ea4c6006a288f9ac0b399ea78a7b0676497d3",
+  "timestamp_utc": "2026-12-23T11:48:54.639841+00:00",
+  "status": "partial F1 proofs; 16 named theorems",
+  "results": {
+    "version": {
+      "exit": 0,
+      "stdout": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)\n",
+      "stderr": ""
+    },
+    "build": {
+      "exit": 0,
+      "stdout": "ℹ [2/10] Replayed EPsi.Counts\ninfo: EPsi/Counts.lean:46:0: 'EPsi.massPartition' depends on axioms: [propext, Quot.sound]\ninfo: EPsi/Counts.lean:47:0: 'EPsi.notBothUpper' depends on axioms: [propext, Quot.sound]\ninfo: EPsi/Counts.lean:48:0: 'EPsi.manskiNumerators' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [4/10] Replayed EPsi.Contracts\ninfo: EPsi/Contracts.lean:29:0: 'EPsi.rateUndefined' depends on axioms: [propext]\ninfo: EPsi/Contracts.lean:30:0: 'EPsi.coverageOrder' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EPsi/Contracts.lean:31:0: 'EPsi.earlyRankGate' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [6/10] Replayed EPsi.Normalization\ninfo: EPsi/Normalization.lean:21:0: 'EPsi.fiveMassNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EPsi/Normalization.lean:22:0: 'EPsi.natMassNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EPsi/Normalization.lean:65:0: 'EPsi.rationalPartition' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EPsi/Normalization.lean:66:0: 'EPsi.rationalMassNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: EPsi/Normalization.lean:67:0: 'EPsi.rationalMassNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (10 jobs).\n",
+      "stderr": ""
+    },
+    "axioms": {
+      "exit": 0,
+      "stdout": "'EPsi.massPartition' depends on axioms: [propext, Quot.sound]\n'EPsi.plusWithinTotal' depends on axioms: [propext, Quot.sound]\n'EPsi.unknownJointBounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EPsi.notBothUpper' depends on axioms: [propext, Quot.sound]\n'EPsi.manskiNumerators' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EPsi.rateUndefined' depends on axioms: [propext]\n'EPsi.rateDefined' depends on axioms: [propext]\n'EPsi.resolvedZero' does not depend on any axioms\n'EPsi.resolvedRateBound' depends on axioms: [propext, Quot.sound]\n'EPsi.coverageOrder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EPsi.earlyRankGate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EPsi.fiveMassNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EPsi.natMassNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EPsi.rationalPartition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EPsi.rationalMassNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EPsi.rationalMassNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": ""
+    },
+    "negative": {
+      "exit": 1,
+      "stdout": "Reject.lean:4:31: error: Tactic `decide` proved that the proposition\n  15 ≤ 300 - 286\nis false\n",
+      "stderr": ""
+    },
+    "reference": {
+      "exit": 0,
+      "stdout": "{\"rational_mass_rosters\": 3615, \"joint_points\": 9177, \"resolved_rate_rosters\": 9330, \"scope\": \"finite differential reference checks; not proof of implementation equivalence\"}\n",
+      "stderr": ""
+    }
+  },
+  "file_sha256": {
+    "formal/Audit.lean": "0a3a32784b12127c05cbfce43cc04bd91203da2a868cf171b31a180ee02ee845",
+    "formal/EPsi.lean": "159a576e07f1682fe1e09b11030df8358099cd4f5c201ac2f3fd3815777a06bd",
+    "formal/Reject.lean": "d7e101aa315e5534b811d069769eb5e4c0466851029f6cc0867214fd9f44ec10",
+    "formal/EPsi/Contracts.lean": "18cce26cfcb4f3631423c4dde3747f75b58ebfab193363a6e4111bc74cc39e3b",
+    "formal/EPsi/Counts.lean": "3ad2394bc7c36292140fab09717989d9d529586dd01391d50e482b3525224841",
+    "formal/EPsi/Normalization.lean": "e986397da22983d074e1991fb4668779963a026c606b9ad5c779311abf96d6d1",
+    "formal/reference_f1.py": "5e45fb22bc64b9316290b178efe39d694f547fa7acebe0b4bfa61f7612d4194b",
+    "formal/lakefile.toml": "68986cda16b279fc8bf984fa710ae7fd6fd1d4ee63fcce6e109693eee471163b",
+    "formal/lean-toolchain": "9387b82b68652509fde6b2b4c61210a71fcc4b68b65d02f025414e000d47b567",
+    "formal/lake-manifest.json": "9a8838238291a8e20c638161fd6a87fc3fcd00fddfe0deb1a5ec7d08f7752f92"
+  },
+  "scope": "Lean exact Nat/Rat only; finite differential tests; no empirical scientific acceptance"
+}
