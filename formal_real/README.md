@@ -89,3 +89,15 @@ lake env lean RejectBeta.lean
 ```
 
 The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f14_beta_dev90. See docs/v36_dev90_formal_f14_beta.md and evidence/v36_dev90_formal_f14_beta.json.
+
+## F15 / Dev91 nominal Krippendorff agreement
+
+EPsiNominal proves the histogram/ordered-pair count identity, observed and expected disagreement bounds, handling of genuinely missing ratings, and alpha undefined/range semantics. Run:
+
+```text
+lake env lean EPsiNominal.lean
+lake env lean F15Witness.lean
+lake env lean RejectNominal.lean
+```
+
+The first two must exit 0; the deliberately false third must exit 1 with goal False. From repository root: python -m unittest -v test_formal_f15_nominal_dev91. See docs/v36_dev91_formal_f15_nominal.md and evidence/v36_dev91_formal_f15_nominal.json.
