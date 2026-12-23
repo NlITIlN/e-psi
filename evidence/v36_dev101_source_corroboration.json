@@ -1,0 +1,94 @@
+{
+  "bls": {
+    "april_payroll_change_million": "-20.5",
+    "april_rate_change_pp": "10.3",
+    "april_rate_percent": "14.7",
+    "archived_release_id": "USDL-20-0815",
+    "correction_april_payroll_change_lower_by": 37000,
+    "correction_dates": [
+      "2020-05-11",
+      "2020-09-23"
+    ],
+    "direct_http_status": 403,
+    "historical_original_hash_available": false,
+    "known_related_root": "bls_atus_2025_cps_linked",
+    "march_payroll_change": "-881000",
+    "policy_direct_http_status": 403,
+    "policy_summary": "BLS published public-domain material with attribution requested; third-party copyrighted visuals and emblem exception.",
+    "policy_url": "https://www.bls.gov/opub/copyright-information.htm",
+    "prior_fixture": [
+      "B1: In the April 2020 employment report, the US unemployment rate was 14.7%, up by 10.3 percentage points from the month before.",
+      "B2: Nonfarm payrolls decreased by 20.5 million in April 2020, following a drop of 881,000 in March."
+    ],
+    "publication_date": "2020-05-08",
+    "root": "bls_april_2020_employment_snapshot",
+    "status": "official_web_read_corroborates_summary_bytes_unavailable",
+    "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm"
+  },
+  "census": {
+    "facts": {
+      "absolute_increase": 22703743,
+      "displayed_percent_increase": "7.4",
+      "publication_date": "2021-04-26",
+      "reference_date": "2020-04-01",
+      "release_id": "CB21-CN.30",
+      "resident_2010": 308745538,
+      "resident_2020": 331449281,
+      "scope": "50 states and DC"
+    },
+    "historical_original_hash_available": false,
+    "policy_summary": "Attribute published aggregate facts to Census, author conclusions separately; restricted-use data excluded.",
+    "prior_fixture": [
+      "C1: The US resident census count on April 1, 2020 was 331,449,281.",
+      "C2: The 2010 resident count was 308,745,538; the resident totals cover the fifty states and Washington, DC."
+    ],
+    "root": "census_2020_apportionment",
+    "snapshots": {
+      "citation": {
+        "bytes": 369368,
+        "file": "census_citation_policy_retrieved_20261224.html",
+        "http_status": 200,
+        "local_creation_msk": "2026-12-24T00:06:12.4061206+03:00",
+        "normalized_text_sha256": "d07a7c0c69319d7c9f5d31193942355786db5296256c01aabb3dceb9070d567a",
+        "requested_url": "https://www.census.gov/about/policies/citation.html",
+        "sha256": "ead208dffc4853b9e9f1e14b6fde815084e6f0f7bab3456d0cd3d7a237fe1c77"
+      },
+      "open_data": {
+        "bytes": 335448,
+        "file": "census_open_data_policy_retrieved_20261224.html",
+        "http_status": 200,
+        "local_creation_msk": "2026-12-24T00:06:13.5402928+03:00",
+        "normalized_text_sha256": "ee5a6e841d4f321a831dfb3e1e9499176badb496d1d6d077f2c11cd6624660a0",
+        "requested_url": "https://www.census.gov/topics/research/research-transparency-public-access/open-data.html",
+        "sha256": "a479fba6394f0f182bde63946d11f91b6e6b26923b778ef2dcbc04bc670d5c0e"
+      },
+      "release": {
+        "bytes": 342696,
+        "file": "census_2020_apportionment_release_retrieved_20261224.html",
+        "http_status": 200,
+        "local_creation_msk": "2026-12-24T00:06:10.4967995+03:00",
+        "normalized_text_sha256": "5d7172842dcd7fde348db183904a8799e4e63bfab566f13ca96ce232fdda91bb",
+        "requested_url": "https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html",
+        "sha256": "6436b7e782d946feb6cff016a477bc0f12e6abf05319eb791ca101d1da977952"
+      }
+    },
+    "status": "current_authoritative_snapshot_corroborates_old_summary"
+  },
+  "exclude_future_calibration_holdout": true,
+  "existing_source_root_count_unchanged": true,
+  "human_reference": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "model_training": false,
+  "new_independent_families": 0,
+  "new_model_calls": 0,
+  "original_registry_unchanged": true,
+  "pins": {
+    "evidence/v36_public_source_registry_dev53.json": "250ff7c224cbb60db7990ca430c197804e6d3b69ae854914ed1239b4ada4adaf",
+    "fixtures/task_a_source_backed_a004.json": "8e99e25928a8ec948a6ead83a296003853ad172a86cb0858236ab0b28f96f941",
+    "fixtures/task_a_source_backed_a005.json": "658a6f86b770839d30314c6f001e51a12f08b26fe39a6648f14c533ef1f20fa6"
+  },
+  "schema": "dev101_source_corroboration_v1",
+  "scientific_acceptance": false,
+  "scope": "method-development/evaluation partition only"
+}
