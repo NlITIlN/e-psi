@@ -1,0 +1,221 @@
+{
+  "calibration_access": false,
+  "candidate_name": "E+Psi* v3.6-RC1-S0 offline replay candidate (not adopted)",
+  "controls": {
+    "ac_invalid_enum_preserved": true,
+    "ac_missing_preserved": true,
+    "ac_unplanned_rejected": true,
+    "b_duplicate_and_unplanned_rejected": true,
+    "b_ideal_fixture_correct": 126,
+    "b_invalid_format_preserved": true,
+    "b_missing_preserved": true,
+    "b_offgrid_preserved": true,
+    "ideal_fixture_scientific_acceptance": false
+  },
+  "historical_runner_complete": false,
+  "holdout_access": false,
+  "model_training": false,
+  "new_model_calls": 0,
+  "observed": {
+    "ac_fields": {
+      "a004": {
+        "contract_valid": 198,
+        "eligible": 330,
+        "null:not_observed": 132,
+        "parsed": 198,
+        "valid_enum": 198
+      },
+      "a005": {
+        "contract_valid": 383,
+        "eligible": 384,
+        "null:unverifiable_quote": 1,
+        "parsed": 384,
+        "quote_exact_unique": 107,
+        "quote_required": 108,
+        "valid_enum": 384
+      },
+      "c_live": {
+        "contract_valid": 572,
+        "eligible": 576,
+        "null:unverifiable_label": 1,
+        "null:unverifiable_quote": 3,
+        "parsed": 576,
+        "quote_exact_unique": 555,
+        "quote_required": 558,
+        "valid_enum": 576
+      },
+      "c_rubric": {
+        "contract_valid": 108,
+        "eligible": 108,
+        "parsed": 108,
+        "quote_exact_unique": 99,
+        "quote_required": 99,
+        "valid_enum": 108
+      }
+    },
+    "b_calls": {
+      "correct": 22,
+      "eligible": 126,
+      "logit_usable": 115,
+      "parsed": 126,
+      "valid": 115
+    },
+    "c_events": {
+      "c_live": {
+        "all_fields_qualified_events": 190,
+        "contract_valid_fields": 572,
+        "planned_fields": 576,
+        "planned_slot_events": 192,
+        "quote_required_events": 186,
+        "unclear_label_events": 1,
+        "unique_bad_quote_events": 1,
+        "unique_unqualified_events": 2
+      },
+      "c_rubric": {
+        "all_fields_qualified_events": 36,
+        "contract_valid_fields": 108,
+        "planned_fields": 108,
+        "planned_slot_events": 36,
+        "quote_required_events": 33,
+        "unclear_label_events": 0,
+        "unique_bad_quote_events": 0,
+        "unique_unqualified_events": 0
+      }
+    },
+    "scientific_admitted_n": 0,
+    "source_denominator": {
+      "admitted": 0,
+      "ambiguous_url_keys": 0,
+      "known_components": 23,
+      "known_roots": 24,
+      "linked_variants": 1,
+      "local_original_documents": 4,
+      "restricted_roots": 6,
+      "roots_or_variants_by_original_evidence": {
+        "current_local_bytes_verified": 3,
+        "historical_hash": 4,
+        "summary_only": 18
+      }
+    }
+  },
+  "parent": "c2f55a284b92447bbece6313a7656fed33130af5",
+  "physical_checks": {
+    "physical_files_verified": 4,
+    "public_projection_no_oracle": true
+  },
+  "pins": {
+    "ac_runner_field_dev01.py": "347eae01f4b435be4ef7511d446f5b9000dfb591095fd499c7801fad3f1fc20d",
+    "b_runner_dev01.py": "61f5b24e433af8f33b99bc5867329f4b886bc15dfa06a36a7b4a18173c9b7282",
+    "evidence/v36_ac_runner_field_plan_dev01.jsonl": "66ef1c10daace10bfaa74c8f4ab0723fc4e60ffe97d01e20128e7080d164d6c9",
+    "evidence/v36_b_runner_dev01_oracle.jsonl": "a5cb2bc594e61e527b39450be5609ee543241375ee5231891fa6e126709cad09",
+    "evidence/v36_b_runner_dev01_plan.jsonl": "fc95925739177ac31884d779e4bdd48a2a0654566ab6fdf5c5a52d2d5122150b",
+    "evidence/v36_b_runner_dev01_requests.jsonl": "85df409c1f5291d6bd1e72ce1bfbb3b5f49ec4650ae8a4508bf26b9a211052cb",
+    "readiness_snapshot_dev115.py": "389ff5558d4f70203832f91a4ac53a94611700c464d326d263ebc07f093dc366",
+    "runner_dev02_supplement.py": "c0386ffdc037f889be16c7e2640b538c98ec5a54ff40e66d1e45a68cea9d5838",
+    "source_denominator_dev96.py": "28829e546838d7c4dbcd112206b680b68b7e8f90e123138f1f7e311ac29c0b64",
+    "source_eligibility_manifest_dev104.py": "2482781faf5caa2889cd62e71b66099ade2051963572a0608106f94409d614ab",
+    "source_intake_dev105.py": "7f7042d03ec272deb8c91f55faaf7c8052fe3e258d27eec048f3584043ded322"
+  },
+  "readiness": {
+    "calibration_access": false,
+    "failed": [
+      "independent_families_verified",
+      "source_rights_reviewed",
+      "human_reference_established",
+      "method_preregistered",
+      "partition_frozen_before_variants",
+      "historical_runner_recovered",
+      "successor_explicitly_adopted",
+      "successor_trace_equivalence_reviewed"
+    ],
+    "historical_completion_claimed": false,
+    "holdout_access": false,
+    "methodological_readiness_candidate": false,
+    "model_training": false,
+    "operational_release": false,
+    "successor_completion_claimed": false,
+    "technical_candidate_complete": false,
+    "trace_route": null,
+    "unverified": [
+      "source_requirements_covered",
+      "runner_reproducible",
+      "technical_tests_complete",
+      "calibration_protocol_fixed",
+      "historical_runner_passed"
+    ]
+  },
+  "schema": "v36_dev116_offline_successor_replay_v1",
+  "scientific_acceptance": false,
+  "scope": "method-development/evaluation partition only; replay of prior technical evidence, not fresh experiment or complete original/production runner",
+  "stages": [
+    {
+      "checked_physical_fields_separately": [
+        "physical_plan_sha256"
+      ],
+      "expected_receipt": "evidence/v36_ac_runner_field_ledger_dev01_2026-12-23.json",
+      "expected_sha256": "72cc91cde7547757949a906f18485cff428f295deb2a9df6262e8bf5748804be",
+      "generated_canonical_sha256": "4dd01db37256f4ea1ebaf455f05b2b9052d0203fdc882693d286118c2754eedc",
+      "handler": "ac_runner_field_dev01:build",
+      "replay_equal": true,
+      "stage": "ac"
+    },
+    {
+      "checked_physical_fields_separately": [
+        "physical_artifacts"
+      ],
+      "expected_receipt": "evidence/v36_b_runner_replay_dev01_2026-12-23.json",
+      "expected_sha256": "db5764f21b09abe0a82c513d29f4e59e48cf1945c12e7c97f4e0000f13807d49",
+      "generated_canonical_sha256": "d6bf18f37f03d70a2997e24a3b2282ca472fb02a0b8755df27a5127a817c2b18",
+      "handler": "b_runner_dev01:build",
+      "replay_equal": true,
+      "stage": "b"
+    },
+    {
+      "checked_physical_fields_separately": [],
+      "expected_receipt": "evidence/v36_runner_dev02_supplement_2026-12-23.json",
+      "expected_sha256": "44f3389b8a93a29249613c7bb553b6c6f4bd76fbb385bde669132e1d79f5cd1d",
+      "generated_canonical_sha256": "a1f846969825ed327a7497eac9cfa683ae5da39da3f36a7a4d4a541c6bf26d93",
+      "handler": "runner_dev02_supplement:build",
+      "replay_equal": true,
+      "stage": "supplement"
+    },
+    {
+      "checked_physical_fields_separately": [],
+      "expected_receipt": "evidence/v36_dev96_source_denominator.json",
+      "expected_sha256": "0100e33e4b02e6a8c2c462611e15a8ca1e69cd353db3765608042454dd742343",
+      "generated_canonical_sha256": "0100e33e4b02e6a8c2c462611e15a8ca1e69cd353db3765608042454dd742343",
+      "handler": "source_denominator_dev96:build",
+      "replay_equal": true,
+      "stage": "source_denominator"
+    },
+    {
+      "checked_physical_fields_separately": [],
+      "expected_receipt": "evidence/v36_dev104_source_eligibility_manifest.json",
+      "expected_sha256": "ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff",
+      "generated_canonical_sha256": "5062231da2f0e409399653d34b45a05aceb609da9103685efe0664512ac431dc",
+      "handler": "source_eligibility_manifest_dev104:build",
+      "replay_equal": true,
+      "stage": "eligibility"
+    },
+    {
+      "checked_physical_fields_separately": [],
+      "expected_receipt": "evidence/v36_dev105_source_screen_reference.json",
+      "expected_sha256": "025055b455e66dcdeac6ce09319886eac5cea95d69c40df476f896a6b19bbdcb",
+      "generated_canonical_sha256": "906e80f86943bc6cd66bb48949a52815e07e8dc8b645d951615380b11ff2aa8f",
+      "handler": "source_intake_dev105:report",
+      "replay_equal": true,
+      "stage": "intake"
+    },
+    {
+      "checked_physical_fields_separately": [],
+      "expected_receipt": "evidence/v36_dev115_actual_readiness.json",
+      "expected_sha256": "96cf9e16e1ad4af1102a978183b15924c739955b535d5c813ca2b3877dcca664",
+      "generated_canonical_sha256": "cc2ebd93ae47ad40f0698043eba313f493d6a73007df2617efe9f7c66ba32eeb",
+      "handler": "readiness_snapshot_dev115:report",
+      "replay_equal": true,
+      "stage": "readiness"
+    }
+  ],
+  "successor_adopted": false,
+  "technical_replay_complete": true
+}
