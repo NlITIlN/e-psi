@@ -1,0 +1,6 @@
+# Dev169 — formal aggregate rounding checks
+
+Method-development/evaluation only. Ten new standalone Lean 4.36.0 named assertions checked: generated bounds, strict lower rate, incompatibility of the reported interval, combined assumptions, two DfT motor witnesses, two Eurostat 2024 witnesses, a 2023 witness and exact displayed quotient not equal to the reported percentage. First run failed solely due to missing Rat.Order olean; using the available Rat.Lemmas import left statements unchanged. Second actual run exited 0, ten theorems use only standard axioms (propext, Classical.choice, Quot.sound). A false lower-bound statement was rejected, exit 1.
+
+The 2014 result is conditional on the specified common scope and nearest rounding of amounts and change, not a finding of actual source error. Witnesses are hypothetical, not reconstructed underlying agency data. No integrated Lake build claimed. Receipt preserves exact final source, negative source, and raw output of both attempts and negative control; SHA-256 34a59d8eab22a2b9bd78d61baa5733e757b68cf1714d627490e864c69eabd5bb.
+Initial receipt test used a dotted file path instead of the emitted Windows path; corrected to match the actual module name. No proof or receipt change.
