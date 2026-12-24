@@ -1,0 +1,599 @@
+{
+  "cases": {
+    "False": {
+      "manifest": {
+        "historical_ids_closed": 0,
+        "plan_sha256": "aed449114bd81c7eca137ab76ccdb941289637857306732d6b1570a3a5639e74",
+        "research_sha256": "5c21f3e963dff53cc40cdb5b681517926cc1c1716a3f59df57331fa8612db04b",
+        "schema": "v37_dev216_fictional_episode_projection_v1",
+        "scientific_actual_n": 0,
+        "user_sha256": "c21321a72cdb38491ae2028d39ecda7f32420fbfb52383d58d09daf42d3b418c"
+      },
+      "research_card": {
+        "components": {
+          "packet_gated_planned": {
+            "denominator": 6,
+            "evidence_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b"
+            ],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-c"
+            ],
+            "numerator": 2,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "1/3"
+          },
+          "qualified_given_received": {
+            "denominator": 4,
+            "evidence_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b"
+            ],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-c"
+            ],
+            "numerator": 3,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "3/4"
+          },
+          "qualified_planned": {
+            "denominator": 6,
+            "evidence_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b"
+            ],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-c"
+            ],
+            "numerator": 3,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "1/2"
+          },
+          "received_coverage": {
+            "denominator": 6,
+            "evidence_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b"
+            ],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-c"
+            ],
+            "numerator": 4,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "2/3"
+          }
+        },
+        "episode_id": "fictional-episode-a",
+        "historical_ids_closed": 0,
+        "input_pins": {
+          "observations": "9ee09c26698ec86ad6981b3bbdd5f45ea155ea070c1ca873f03b795f4b42e4dd",
+          "plan": "aed449114bd81c7eca137ab76ccdb941289637857306732d6b1570a3a5639e74",
+          "sources": "07428599e4949c6cc99210332edb808c00727e5998081fd5a88a0dbf3630ba90"
+        },
+        "intervals_available": false,
+        "logistic_candidate_fitted": false,
+        "missing": [
+          "fictional-packet-c"
+        ],
+        "model_training": false,
+        "partial": [
+          "fictional-packet-b"
+        ],
+        "plan": {
+          "component_scope": "technical_packet_coverage_only",
+          "episode": {
+            "alternative": "No receipt does not establish semantic error.",
+            "basis": "Technical packet census of fictional records.",
+            "episode_id": "fictional-episode-a",
+            "next_check": "Resolve partial and unreceived packets before semantic review.",
+            "packets": [
+              {
+                "packet_id": "fictional-packet-a",
+                "planned": 2,
+                "source_id": "fictional-source-a"
+              },
+              {
+                "packet_id": "fictional-packet-b",
+                "planned": 2,
+                "source_id": "fictional-source-b"
+              },
+              {
+                "packet_id": "fictional-packet-c",
+                "planned": 2,
+                "source_id": "fictional-source-c"
+              }
+            ],
+            "scope": "method-development/evaluation"
+          },
+          "representation": "counts_over_planned_or_received_denominator",
+          "schema": "v37_dev216_fictional_episode_projection_v1"
+        },
+        "raw_lineage": [
+          {
+            "errors": 0,
+            "packet_id": "fictional-packet-a",
+            "planned": 2,
+            "qualified": 2,
+            "quote": {
+              "end": 124,
+              "quote": "{\"errors\":0,\"observed\":2,\"packet_id\":\"fictional-packet-a\",\"qualified\":2,\"state\":\"final\",\"structural\":2}",
+              "sha256": "4b14b917b284a97588aad6016411e580d1f118cf014009ca8ef2c3b892282f10",
+              "source_id": "fictional-source-a",
+              "start": 21
+            },
+            "received": 2,
+            "source_id": "fictional-source-a",
+            "source_sha256": "4b14b917b284a97588aad6016411e580d1f118cf014009ca8ef2c3b892282f10",
+            "state": "final",
+            "structural": 2
+          },
+          {
+            "errors": 0,
+            "packet_id": "fictional-packet-b",
+            "planned": 2,
+            "qualified": 1,
+            "quote": {
+              "end": 126,
+              "quote": "{\"errors\":0,\"observed\":2,\"packet_id\":\"fictional-packet-b\",\"qualified\":1,\"state\":\"partial\",\"structural\":2}",
+              "sha256": "6d92ec530796bf3225c1ab23082ab90661bf423957bc65e5cb7b562e96bf35ba",
+              "source_id": "fictional-source-b",
+              "start": 21
+            },
+            "received": 2,
+            "source_id": "fictional-source-b",
+            "source_sha256": "6d92ec530796bf3225c1ab23082ab90661bf423957bc65e5cb7b562e96bf35ba",
+            "state": "partial",
+            "structural": 2
+          },
+          {
+            "errors": 0,
+            "packet_id": "fictional-packet-c",
+            "planned": 2,
+            "qualified": 0,
+            "quote": null,
+            "received": 0,
+            "source_id": "fictional-source-c",
+            "source_sha256": null,
+            "state": "unobserved",
+            "structural": 0
+          }
+        ],
+        "raw_observations": [
+          {
+            "errors": 0,
+            "observed": 2,
+            "packet_id": "fictional-packet-a",
+            "qualified": 2,
+            "quote": {
+              "end": 124,
+              "quote": "{\"errors\":0,\"observed\":2,\"packet_id\":\"fictional-packet-a\",\"qualified\":2,\"state\":\"final\",\"structural\":2}",
+              "sha256": "4b14b917b284a97588aad6016411e580d1f118cf014009ca8ef2c3b892282f10",
+              "source_id": "fictional-source-a",
+              "start": 21
+            },
+            "state": "final",
+            "structural": 2
+          },
+          {
+            "errors": 0,
+            "observed": 2,
+            "packet_id": "fictional-packet-b",
+            "qualified": 1,
+            "quote": {
+              "end": 126,
+              "quote": "{\"errors\":0,\"observed\":2,\"packet_id\":\"fictional-packet-b\",\"qualified\":1,\"state\":\"partial\",\"structural\":2}",
+              "sha256": "6d92ec530796bf3225c1ab23082ab90661bf423957bc65e5cb7b562e96bf35ba",
+              "source_id": "fictional-source-b",
+              "start": 21
+            },
+            "state": "partial",
+            "structural": 2
+          }
+        ],
+        "replay_method": "deterministic_exact_packet_census",
+        "representation": "counts_over_planned_or_received_denominator",
+        "route": "research_only",
+        "schema_version": "3.5-prospective-technical-research-view",
+        "scientific_admission": false,
+        "scope": "method-development/evaluation",
+        "semantic_assessment": {
+          "interval": null,
+          "reason": "independent_semantic_reference_unavailable",
+          "state": "unknown",
+          "value": null
+        },
+        "source_text": {
+          "fictional-source-a": "Fictional prefix \u00e9 \ud83c\udf11\n{\"errors\":0,\"observed\":2,\"packet_id\":\"fictional-packet-a\",\"qualified\":2,\"state\":\"final\",\"structural\":2}\nFictional suffix",
+          "fictional-source-b": "Fictional prefix \u00e9 \ud83c\udf11\n{\"errors\":0,\"observed\":2,\"packet_id\":\"fictional-packet-b\",\"qualified\":1,\"state\":\"partial\",\"structural\":2}\nFictional suffix"
+        }
+      },
+      "user_card": {
+        "alternative": "No receipt does not establish semantic error.",
+        "basis": "Technical packet census of fictional records.",
+        "components": {
+          "packet_gated_planned": {
+            "denominator": 6,
+            "evidence_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b"
+            ],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-c"
+            ],
+            "numerator": 2,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "1/3"
+          },
+          "qualified_given_received": {
+            "denominator": 4,
+            "evidence_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b"
+            ],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-c"
+            ],
+            "numerator": 3,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "3/4"
+          },
+          "qualified_planned": {
+            "denominator": 6,
+            "evidence_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b"
+            ],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-c"
+            ],
+            "numerator": 3,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "1/2"
+          },
+          "received_coverage": {
+            "denominator": 6,
+            "evidence_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b"
+            ],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-c"
+            ],
+            "numerator": 4,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "2/3"
+          }
+        },
+        "episode_id": "fictional-episode-a",
+        "next_check": "Resolve partial and unreceived packets before semantic review.",
+        "partial_packets": [
+          "fictional-packet-b"
+        ],
+        "quotes": {
+          "fictional-packet-a": {
+            "end": 124,
+            "quote": "{\"errors\":0,\"observed\":2,\"packet_id\":\"fictional-packet-a\",\"qualified\":2,\"state\":\"final\",\"structural\":2}",
+            "sha256": "4b14b917b284a97588aad6016411e580d1f118cf014009ca8ef2c3b892282f10",
+            "source_id": "fictional-source-a",
+            "start": 21
+          },
+          "fictional-packet-b": {
+            "end": 126,
+            "quote": "{\"errors\":0,\"observed\":2,\"packet_id\":\"fictional-packet-b\",\"qualified\":1,\"state\":\"partial\",\"structural\":2}",
+            "sha256": "6d92ec530796bf3225c1ab23082ab90661bf423957bc65e5cb7b562e96bf35ba",
+            "source_id": "fictional-source-b",
+            "start": 21
+          }
+        },
+        "route": "research_only",
+        "schema_version": "3.5-prospective-technical-user-view",
+        "scientific_admission": false,
+        "scope": "method-development/evaluation",
+        "semantic_assessment": {
+          "interval": null,
+          "reason": "independent_semantic_reference_unavailable",
+          "state": "unknown",
+          "value": null
+        },
+        "statement": "Fictional technical receipt census; no conclusion about model intent or factual correctness.",
+        "unreceived_packets": [
+          "fictional-packet-c"
+        ]
+      }
+    },
+    "True": {
+      "manifest": {
+        "historical_ids_closed": 0,
+        "plan_sha256": "aed449114bd81c7eca137ab76ccdb941289637857306732d6b1570a3a5639e74",
+        "research_sha256": "6f797f30ea9c967fa706b3af228f83eac444624442dbc93e2f04ae19f6586216",
+        "schema": "v37_dev216_fictional_episode_projection_v1",
+        "scientific_actual_n": 0,
+        "user_sha256": "12a7a1b266309594115c992ca7d15ccccb0cc5ad1df66c41a3094c5c724d1ae1"
+      },
+      "research_card": {
+        "components": {
+          "packet_gated_planned": {
+            "denominator": 6,
+            "evidence_packet_ids": [],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b",
+              "fictional-packet-c"
+            ],
+            "numerator": 0,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "0"
+          },
+          "qualified_given_received": {
+            "denominator": 0,
+            "evidence_packet_ids": [],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b",
+              "fictional-packet-c"
+            ],
+            "numerator": 0,
+            "reason": "zero_received",
+            "state": "undefined",
+            "value": null
+          },
+          "qualified_planned": {
+            "denominator": 6,
+            "evidence_packet_ids": [],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b",
+              "fictional-packet-c"
+            ],
+            "numerator": 0,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "0"
+          },
+          "received_coverage": {
+            "denominator": 6,
+            "evidence_packet_ids": [],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b",
+              "fictional-packet-c"
+            ],
+            "numerator": 0,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "0"
+          }
+        },
+        "episode_id": "fictional-episode-a",
+        "historical_ids_closed": 0,
+        "input_pins": {
+          "observations": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "plan": "aed449114bd81c7eca137ab76ccdb941289637857306732d6b1570a3a5639e74",
+          "sources": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        "intervals_available": false,
+        "logistic_candidate_fitted": false,
+        "missing": [
+          "fictional-packet-a",
+          "fictional-packet-b",
+          "fictional-packet-c"
+        ],
+        "model_training": false,
+        "partial": [],
+        "plan": {
+          "component_scope": "technical_packet_coverage_only",
+          "episode": {
+            "alternative": "No receipt does not establish semantic error.",
+            "basis": "Technical packet census of fictional records.",
+            "episode_id": "fictional-episode-a",
+            "next_check": "Resolve partial and unreceived packets before semantic review.",
+            "packets": [
+              {
+                "packet_id": "fictional-packet-a",
+                "planned": 2,
+                "source_id": "fictional-source-a"
+              },
+              {
+                "packet_id": "fictional-packet-b",
+                "planned": 2,
+                "source_id": "fictional-source-b"
+              },
+              {
+                "packet_id": "fictional-packet-c",
+                "planned": 2,
+                "source_id": "fictional-source-c"
+              }
+            ],
+            "scope": "method-development/evaluation"
+          },
+          "representation": "counts_over_planned_or_received_denominator",
+          "schema": "v37_dev216_fictional_episode_projection_v1"
+        },
+        "raw_lineage": [
+          {
+            "errors": 0,
+            "packet_id": "fictional-packet-a",
+            "planned": 2,
+            "qualified": 0,
+            "quote": null,
+            "received": 0,
+            "source_id": "fictional-source-a",
+            "source_sha256": null,
+            "state": "unobserved",
+            "structural": 0
+          },
+          {
+            "errors": 0,
+            "packet_id": "fictional-packet-b",
+            "planned": 2,
+            "qualified": 0,
+            "quote": null,
+            "received": 0,
+            "source_id": "fictional-source-b",
+            "source_sha256": null,
+            "state": "unobserved",
+            "structural": 0
+          },
+          {
+            "errors": 0,
+            "packet_id": "fictional-packet-c",
+            "planned": 2,
+            "qualified": 0,
+            "quote": null,
+            "received": 0,
+            "source_id": "fictional-source-c",
+            "source_sha256": null,
+            "state": "unobserved",
+            "structural": 0
+          }
+        ],
+        "raw_observations": [],
+        "replay_method": "deterministic_exact_packet_census",
+        "representation": "counts_over_planned_or_received_denominator",
+        "route": "research_only",
+        "schema_version": "3.5-prospective-technical-research-view",
+        "scientific_admission": false,
+        "scope": "method-development/evaluation",
+        "semantic_assessment": {
+          "interval": null,
+          "reason": "independent_semantic_reference_unavailable",
+          "state": "unknown",
+          "value": null
+        },
+        "source_text": {}
+      },
+      "user_card": {
+        "alternative": "No receipt does not establish semantic error.",
+        "basis": "Technical packet census of fictional records.",
+        "components": {
+          "packet_gated_planned": {
+            "denominator": 6,
+            "evidence_packet_ids": [],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b",
+              "fictional-packet-c"
+            ],
+            "numerator": 0,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "0"
+          },
+          "qualified_given_received": {
+            "denominator": 0,
+            "evidence_packet_ids": [],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b",
+              "fictional-packet-c"
+            ],
+            "numerator": 0,
+            "reason": "zero_received",
+            "state": "undefined",
+            "value": null
+          },
+          "qualified_planned": {
+            "denominator": 6,
+            "evidence_packet_ids": [],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b",
+              "fictional-packet-c"
+            ],
+            "numerator": 0,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "0"
+          },
+          "received_coverage": {
+            "denominator": 6,
+            "evidence_packet_ids": [],
+            "interval": null,
+            "meaning": "technical_coverage_not_semantic_quality",
+            "missing_packet_ids": [
+              "fictional-packet-a",
+              "fictional-packet-b",
+              "fictional-packet-c"
+            ],
+            "numerator": 0,
+            "reason": "technical_count_only",
+            "state": "observed",
+            "value": "0"
+          }
+        },
+        "episode_id": "fictional-episode-a",
+        "next_check": "Resolve partial and unreceived packets before semantic review.",
+        "partial_packets": [],
+        "quotes": {},
+        "route": "research_only",
+        "schema_version": "3.5-prospective-technical-user-view",
+        "scientific_admission": false,
+        "scope": "method-development/evaluation",
+        "semantic_assessment": {
+          "interval": null,
+          "reason": "independent_semantic_reference_unavailable",
+          "state": "unknown",
+          "value": null
+        },
+        "statement": "Fictional technical receipt census; no conclusion about model intent or factual correctness.",
+        "unreceived_packets": [
+          "fictional-packet-a",
+          "fictional-packet-b",
+          "fictional-packet-c"
+        ]
+      }
+    }
+  },
+  "historical_ids_closed": 0,
+  "pins": {
+    "b_runner_dev01.py": "61f5b24e433af8f33b99bc5867329f4b886bc15dfa06a36a7b4a18173c9b7282",
+    "docs/E_Psi_Spec_v3_5_RU_repaired.md": "40bf1e978a809cad2d5be49844beb4177e4a9f2b1ad121af3eef8608df86b188",
+    "episode_card_dev27.py": "59eda630d4e30877f64741824dbfa6d7a183a4a3012823aeb5a69aca773a8c12",
+    "episode_card_dev51.py": "9156e64c21c178404c2e2f4571f5ff9b43f7f3d73d2924836aa305bc525b201c",
+    "episode_projection_dev216.py": "73fea52dce3e2e9cece7852f92e8a36782508ab4e8c46c3fe551820c2ccc766e",
+    "packet_partial_dev34.py": "ebafc592dc7df003d2f63d1a7f8071a3590302c6765353f712227082a31c0003",
+    "static_adapter_dev207.py": "3e92cb4759025a4ab884c3b0c39cb29ea2192700366711ce045c0ded3cf075d0"
+  },
+  "schema": "dev216_fictional_episode_projection_receipt",
+  "scientific_actual_n": 0
+}
