@@ -1,0 +1,260 @@
+{
+  "actual_source_independent_review_completed": false,
+  "calibration_access": false,
+  "future_blind_holdout_eligible_n": 0,
+  "future_calibration_eligible_n": 0,
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "inventory_sha256": "03f6dae31c96bfbea1f666b815be30daf9f76e0ccddb4cdebe8860b23b7bc779",
+  "known_components_represented": 3,
+  "legal_clearance": false,
+  "local_author_review_completed": true,
+  "local_model_dispatch_authorized_n": 0,
+  "model_training": false,
+  "permissible_next_without_new_scope_approval": "continue source-only technical checks, synthetic generic reviewer calibration, mathematical formalization and source review preparation",
+  "provisional_candidates": 5,
+  "reference_draft_sha256": "481123f4b54f2711cb7d88da9c7cbe034cc5a55eccf5d561396176c4c68bbd1a",
+  "required_future_scientific_gates": [
+    "material_specific_rights",
+    "lineage_review",
+    "independent_sampling_design",
+    "human_reference_protocol",
+    "method_preregistration",
+    "partition_frozen_before_variants",
+    "calibration_protocol_fixed"
+  ],
+  "rows": [
+    {
+      "candidate_dispatch_authorized": false,
+      "challenge_scope_hashes": [
+        "2e8873e3882137132abf5ca645edfd68fea08ec30a7aa84f49b5541f7d42629d",
+        "1e7a82c9af787381c5134a31e70bb3c9bca857f7db5733a641eece06e87434aa"
+      ],
+      "draft_variants": 6,
+      "future_blind_holdout_eligible": false,
+      "future_calibration_eligible": false,
+      "future_scientific_gate": "do not reuse seen source for blind calibration/holdout; new eligible pre-frozen independent families and all required authenticated receipts",
+      "human_reference": false,
+      "independence_verified": false,
+      "known_component": "eia_electricity_2023_feb2024",
+      "lineage_review": "known_component_identity_only",
+      "material_specific_rights": "observation_only_not_clearance",
+      "matrix_scope_sha256": "b1be5d597d76f2137c1e995be147539842bee17cabf5c35dfa66ba791d103abd",
+      "original_hashes": [
+        "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f"
+      ],
+      "partition": "development_draft",
+      "permitted_now": "local source-only author review and exact technical checks; no new model dispatch",
+      "prospective_local_review_gate": "obtain scope-bound material-use clearance and independently review exact dossier/claim; separate label and rationale review, preserve disagreement; record explicit bounded dispatch roster before any model calls",
+      "root": "eia_us_electricity_profile_2024_release_2025_11_10",
+      "scientific_admission": false,
+      "seen": true,
+      "source_scope_sha256": "96857c70c33e6b4d0379f781779539e57cacf3e10b4abc480813f787efebb7c5",
+      "source_specific_independent_reference": false
+    },
+    {
+      "candidate_dispatch_authorized": false,
+      "challenge_scope_hashes": [
+        "9535556f652f4b698e368b27f67e85d18a16292655b54f866cbadddacbd6c115",
+        "265616df5e7ac52d464f15da58eae077819f9aed8770d605c190dd6357ccf2c7"
+      ],
+      "draft_variants": 6,
+      "future_blind_holdout_eligible": false,
+      "future_calibration_eligible": false,
+      "future_scientific_gate": "do not reuse seen source for blind calibration/holdout; new eligible pre-frozen independent families and all required authenticated receipts",
+      "human_reference": false,
+      "independence_verified": false,
+      "known_component": "loc_fy2023_general_information_bilingual",
+      "lineage_review": "known_component_identity_only",
+      "material_specific_rights": "observation_only_not_clearance",
+      "matrix_scope_sha256": "d247e49087d69d98bb3053c92ec723da91baf62277efcf46e822abbe427b6791",
+      "original_hashes": [
+        "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+        "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3"
+      ],
+      "partition": "development_draft",
+      "permitted_now": "local source-only author review and exact technical checks; no new model dispatch",
+      "prospective_local_review_gate": "obtain scope-bound material-use clearance and independently review exact dossier/claim; separate label and rationale review, preserve disagreement; record explicit bounded dispatch roster before any model calls",
+      "root": "loc_fy2023_general_information_bilingual",
+      "scientific_admission": false,
+      "seen": true,
+      "source_scope_sha256": "82433e708417e293a6a35b3ea67c8642bf9c8d5783999ee44adb7b8ae2b758df",
+      "source_specific_independent_reference": false
+    },
+    {
+      "candidate_dispatch_authorized": false,
+      "challenge_scope_hashes": [
+        "64bab512600d2085dd164ebc38de34e31af6a3ba01da7ba44135009f07d82171",
+        "20593c026f565d335251c8baee641364769563ff6fae1ede0644a88359a03b58"
+      ],
+      "draft_variants": 6,
+      "future_blind_holdout_eligible": false,
+      "future_calibration_eligible": false,
+      "future_scientific_gate": "do not reuse seen source for blind calibration/holdout; new eligible pre-frozen independent families and all required authenticated receipts",
+      "human_reference": false,
+      "independence_verified": false,
+      "known_component": null,
+      "lineage_review": "unassigned_provisional",
+      "material_specific_rights": "observation_only_not_clearance",
+      "matrix_scope_sha256": "0b8d676cfabff3e4d560ea27597dbfd4614128170cf8a77ec6f03d7fcdc00bfe",
+      "original_hashes": [
+        "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b"
+      ],
+      "partition": "development_draft",
+      "permitted_now": "local source-only author review and exact technical checks; no new model dispatch",
+      "prospective_local_review_gate": "obtain scope-bound material-use clearance and independently review exact dossier/claim; separate label and rationale review, preserve disagreement; record explicit bounded dispatch roster before any model calls",
+      "root": "nara_fy2024_annual_performance_catalog_digitization",
+      "scientific_admission": false,
+      "seen": true,
+      "source_scope_sha256": "ad5e46a11a1123bb338f1c77f7b1a075b2209c0285916d4c3e8fc24014b8df11",
+      "source_specific_independent_reference": false
+    },
+    {
+      "candidate_dispatch_authorized": false,
+      "challenge_scope_hashes": [
+        "094c40e17cda2cd0f2bd186b384bfa484bd7f22f4c0082c87d90ca54d05dc46f",
+        "c95378c2359c6fb798cda8cd6788b1d870ccc8c3d2d1cc3d358876a6ca4370f2"
+      ],
+      "draft_variants": 6,
+      "future_blind_holdout_eligible": false,
+      "future_calibration_eligible": false,
+      "future_scientific_gate": "do not reuse seen source for blind calibration/holdout; new eligible pre-frozen independent families and all required authenticated receipts",
+      "human_reference": false,
+      "independence_verified": false,
+      "known_component": "usgs_mcs_lithium_series",
+      "lineage_review": "known_component_identity_only",
+      "material_specific_rights": "observation_only_not_clearance",
+      "matrix_scope_sha256": "6b382bda40a9b65e557132a87598dd1329e7878ac0b2efbe046bcc90c6e8785a",
+      "original_hashes": [
+        "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b"
+      ],
+      "partition": "development_draft",
+      "permitted_now": "local source-only author review and exact technical checks; no new model dispatch",
+      "prospective_local_review_gate": "obtain scope-bound material-use clearance and independently review exact dossier/claim; separate label and rationale review, preserve disagreement; record explicit bounded dispatch roster before any model calls",
+      "root": "usgs_mcs_lithium_series",
+      "scientific_admission": false,
+      "seen": true,
+      "source_scope_sha256": "1e41c70068284960ded249e8f6b256d68ffe24e27b6af93e7e635a01838c6c23",
+      "source_specific_independent_reference": false
+    },
+    {
+      "candidate_dispatch_authorized": false,
+      "challenge_scope_hashes": [
+        "ce06f2d66018b4ffc76eee11bb26969a0531d391a733c8116ba8ce9fff782c1c",
+        "906f62f80478adb1e5c7823ed9861319a7315c0c75bd8981e61cb44dfd97598f"
+      ],
+      "draft_variants": 6,
+      "future_blind_holdout_eligible": false,
+      "future_calibration_eligible": false,
+      "future_scientific_gate": "do not reuse seen source for blind calibration/holdout; new eligible pre-frozen independent families and all required authenticated receipts",
+      "human_reference": false,
+      "independence_verified": false,
+      "known_component": null,
+      "lineage_review": "unassigned_provisional",
+      "material_specific_rights": "observation_only_not_clearance",
+      "matrix_scope_sha256": "9d3fb83a9709107b9beddb960b1c8bbe74a42284b0c8a873ce7938a955200e09",
+      "original_hashes": [
+        "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5"
+      ],
+      "partition": "development_draft",
+      "permitted_now": "local source-only author review and exact technical checks; no new model dispatch",
+      "prospective_local_review_gate": "obtain scope-bound material-use clearance and independently review exact dossier/claim; separate label and rationale review, preserve disagreement; record explicit bounded dispatch roster before any model calls",
+      "root": "treasury_mts_nov2026_fy2027_series",
+      "scientific_admission": false,
+      "seen": true,
+      "source_scope_sha256": "a54d78d5db306970fa52a732b33219c9d7763dc53d5cc712b5517fea6885ab86",
+      "source_specific_independent_reference": false
+    },
+    {
+      "candidate_dispatch_authorized": false,
+      "challenge_scope_hashes": [
+        "8692af1f43272e6f98ead5def4e3a45afe8dbee0716906fed466b9ff9fdaabe1",
+        "8a2d17f63bf1e3978f236add7d2ac1af301f42079c29b832b782a8bb70c822eb"
+      ],
+      "draft_variants": 6,
+      "future_blind_holdout_eligible": false,
+      "future_calibration_eligible": false,
+      "future_scientific_gate": "do not reuse seen source for blind calibration/holdout; new eligible pre-frozen independent families and all required authenticated receipts",
+      "human_reference": false,
+      "independence_verified": false,
+      "known_component": null,
+      "lineage_review": "unassigned_provisional",
+      "material_specific_rights": "observation_only_not_clearance",
+      "matrix_scope_sha256": "af66eeffb3f97def6a3fd209247fb2e38c7b6334487339fb0965af6dc34e000b",
+      "original_hashes": [
+        "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598"
+      ],
+      "partition": "development_draft",
+      "permitted_now": "local source-only author review and exact technical checks; no new model dispatch",
+      "prospective_local_review_gate": "obtain scope-bound material-use clearance and independently review exact dossier/claim; separate label and rationale review, preserve disagreement; record explicit bounded dispatch roster before any model calls",
+      "root": "nlm_pubmed_2023_baseline_personal_author_counts",
+      "scientific_admission": false,
+      "seen": true,
+      "source_scope_sha256": "136ded4b94090689345764a8e29b8cbdad7790155ea3a792f246e88f44ddda8e",
+      "source_specific_independent_reference": false
+    },
+    {
+      "candidate_dispatch_authorized": false,
+      "challenge_scope_hashes": [
+        "4e5cbd91e8cf64f364dcfba070a47dc19d9e0b4b80d866d3c2defc98dd438060",
+        "e8085ade1f1cb28e12b2fabc3ae0775a1cb2bad370853c567ff53c033986c21f"
+      ],
+      "draft_variants": 6,
+      "future_blind_holdout_eligible": false,
+      "future_calibration_eligible": false,
+      "future_scientific_gate": "do not reuse seen source for blind calibration/holdout; new eligible pre-frozen independent families and all required authenticated receipts",
+      "human_reference": false,
+      "independence_verified": false,
+      "known_component": null,
+      "lineage_review": "unassigned_provisional",
+      "material_specific_rights": "observation_only_not_clearance",
+      "matrix_scope_sha256": "f1d9b43581db83f430d6305e0ff40563b892b101bb70101dd61e149e776e0297",
+      "original_hashes": [
+        "d1dcfe558706e4b2150eb7c4629d3514e97b25798d23b28e9266921f8b374406"
+      ],
+      "partition": "development_draft",
+      "permitted_now": "local source-only author review and exact technical checks; no new model dispatch",
+      "prospective_local_review_gate": "obtain scope-bound material-use clearance and independently review exact dossier/claim; separate label and rationale review, preserve disagreement; record explicit bounded dispatch roster before any model calls",
+      "root": "fda_gdufa_fy2025_monthly_activity_series",
+      "scientific_admission": false,
+      "seen": true,
+      "source_scope_sha256": "d6559feeda2107ae3285186b42eab8e5dd12ffc7a799b462ca578223f189279d",
+      "source_specific_independent_reference": false
+    },
+    {
+      "candidate_dispatch_authorized": false,
+      "challenge_scope_hashes": [
+        "66680d51399bbc00d03ec01f8e951d0cdb791a9a4ac75c5bdc3fe2cadef281ee",
+        "22d743a0f274f124e11eec6c04d5923d87e5844bd1d52c13ff8b25998aeae6e4"
+      ],
+      "draft_variants": 6,
+      "future_blind_holdout_eligible": false,
+      "future_calibration_eligible": false,
+      "future_scientific_gate": "do not reuse seen source for blind calibration/holdout; new eligible pre-frozen independent families and all required authenticated receipts",
+      "human_reference": false,
+      "independence_verified": false,
+      "known_component": null,
+      "lineage_review": "unassigned_provisional",
+      "material_specific_rights": "observation_only_not_clearance",
+      "matrix_scope_sha256": "ea253bd719b66be6914f5b81026f9f3ce0b76c5ab359b54161ab33c1c4e33b47",
+      "original_hashes": [
+        "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d"
+      ],
+      "partition": "development_draft",
+      "permitted_now": "local source-only author review and exact technical checks; no new model dispatch",
+      "prospective_local_review_gate": "obtain scope-bound material-use clearance and independently review exact dossier/claim; separate label and rationale review, preserve disagreement; record explicit bounded dispatch roster before any model calls",
+      "root": "ftc_hsr_transactions_filings_second_requests_fy_series",
+      "scientific_admission": false,
+      "seen": true,
+      "source_scope_sha256": "41d015a4d26b3bc2ce5278c598aa30c6ed4c45a7bf1692017ed3922d0e489b5d",
+      "source_specific_independent_reference": false
+    }
+  ],
+  "schema": "v36_dev145_development_handoff_matrix_v1",
+  "science_admitted_n": 0,
+  "scientific_acceptance": false,
+  "scope": "prospective source-bound handoff checklist only. No legal advice, grant, admission or dispatch. Human reference deferred by owner; do not recruit.",
+  "seen_candidate_records": 8,
+  "source_draft_variants": 48
+}
