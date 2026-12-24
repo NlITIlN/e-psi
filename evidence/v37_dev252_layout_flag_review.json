@@ -1,0 +1,115 @@
+{
+  "schema": "e-psi-v37-dev252_layout_flag_review",
+  "partition": "method-development/evaluation",
+  "triage_sha256": "a038d1978aa3f038bd3886d37e953c6372a05a7a18082e11c9f8603940a12cf2",
+  "reviewed_flags": [
+    {
+      "slot": "G01",
+      "page_index": 32,
+      "result": "previously verified incoming requests and rates",
+      "ref": "turn927805035view0"
+    },
+    {
+      "slot": "G01",
+      "page_index": 36,
+      "result": "prose, not table or annual service count",
+      "ref": "turn436458048view0"
+    },
+    {
+      "slot": "G01",
+      "page_index": 41,
+      "result": "prose service delivery, not table",
+      "ref": "turn436458048view1"
+    },
+    {
+      "slot": "G01",
+      "page_index": 46,
+      "result": "previously verified input and rates",
+      "ref": "turn927805035view1"
+    },
+    {
+      "slot": "G01",
+      "page_index": 47,
+      "result": "previously corroborated selected actual voice calls",
+      "ref": "turn522160604view0"
+    },
+    {
+      "slot": "G06",
+      "page_index": 31,
+      "result": "graph/infographics/narrative; minister-authorized applications and stock not agency-owned exact count table",
+      "ref": "turn436458048view2"
+    },
+    {
+      "slot": "G06",
+      "page_index": 51,
+      "result": "prose on collaboration, pilot outside locked period",
+      "ref": "turn436458048view3"
+    },
+    {
+      "slot": "G08",
+      "page_index": 9,
+      "result": "actual 246 completed prosecutions presented as infographic, not qualifying table; do not broaden locked rule or add count",
+      "ref": "turn436458048view4"
+    },
+    {
+      "slot": "G09",
+      "page_index": 7,
+      "result": "daily rates, approximate stock and infographic, not annual output table",
+      "ref": "turn958727505view0"
+    },
+    {
+      "slot": "G09",
+      "page_index": 15,
+      "result": "narrative, ratios and turnaround",
+      "ref": "turn958727505view1"
+    },
+    {
+      "slot": "G09",
+      "page_index": 19,
+      "result": "narrative and infographic input/projected values",
+      "ref": "turn958727505view2"
+    },
+    {
+      "slot": "G09",
+      "page_index": 38,
+      "result": "narrative approximate counts/daily rate",
+      "ref": "turn958727505view3"
+    },
+    {
+      "slot": "G11",
+      "page_index": 17,
+      "result": "selected prosecution row already visually corroborated",
+      "ref": "turn522160604view1"
+    },
+    {
+      "slot": "G12",
+      "page_index": 35,
+      "result": "sustainability risk chart and narrative",
+      "ref": "turn958727505view4"
+    },
+    {
+      "slot": "G13",
+      "page_index": 14,
+      "result": "selected 106 assessment actual already visually corroborated",
+      "ref": "turn522160604view2"
+    },
+    {
+      "slot": "G18",
+      "page_index": 44,
+      "result": "locally rendered from exact SHA original, target/actual percentages and durations or qualitative, no qualifying count",
+      "ref": "local exact PDF zero-based page 44 printed 45; temporary image deleted after inspection"
+    }
+  ],
+  "positive_control_result": {
+    "tested": 4,
+    "flagged": 3,
+    "missed": [
+      "G14"
+    ],
+    "interpretation": "coordinate heuristic missed known actual Ofsted table: no claim of completeness or sensitivity beyond this small diagnostic; negative flags do not rule out a table"
+  },
+  "new_qualifying_tables_detected": 0,
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}

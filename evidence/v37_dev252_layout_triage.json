@@ -1,0 +1,203 @@
+{
+  "schema": "e-psi-v37-dev252_layout_triage",
+  "partition": "method-development/evaluation",
+  "edition_sha256": "9b949d69c5bd0ffef531c78e9af542b76cb6f2f60248e14e7e2f94eb3ca5be46",
+  "matrix_sha256": "db4ae728067bcd2073efc2462eaf7856c86b25a3a275eb57b8703b7096c6f04d",
+  "limitations": "Heuristic coordinate rows with action words and integer column-like gaps. Misses wrapped/irregular/graphic tables; flags narrative. Cannot prove absence, first table order, field eligibility or scientific n. Known positive pages explicitly tested.",
+  "start_utc": "2026-12-24T14:10:30.473882+00:00",
+  "end_utc": "2026-12-24T14:10:43.034039+00:00",
+  "rows": [
+    {
+      "slot": "G01",
+      "source_url": "https://assets.publishing.service.gov.uk/media/687807c60263c35f52e4dcc7/acas_annual_report_2024_to_2025_accessible.pdf",
+      "expected_sha256": "c3412801fcf14f97df0abc174c50480a5fbd728828991fd02e8cbed6f139dcfd",
+      "range_start_zero_based": 9,
+      "range_stop_exclusive": 48,
+      "positive_control_page": 47,
+      "scientific_admission": false,
+      "flags": [
+        {
+          "page_index": 32,
+          "flagged_rows": 1
+        },
+        {
+          "page_index": 36,
+          "flagged_rows": 1
+        },
+        {
+          "page_index": 41,
+          "flagged_rows": 1
+        },
+        {
+          "page_index": 46,
+          "flagged_rows": 1
+        },
+        {
+          "page_index": 47,
+          "flagged_rows": 4
+        }
+      ],
+      "observed_sha256": "c3412801fcf14f97df0abc174c50480a5fbd728828991fd02e8cbed6f139dcfd",
+      "status": "triaged_exact_edition",
+      "control_flagged": true
+    },
+    {
+      "slot": "G06",
+      "source_url": "https://assets.publishing.service.gov.uk/media/69383df033c7ace9c4a41e7a/Consolidated_Annual_Report_and_Accounts_2024-25.pdf",
+      "expected_sha256": "c64a7607a0d9af17f257b9d390cbe17da55df795f94440997c4eef5825e91f57",
+      "range_start_zero_based": 6,
+      "range_stop_exclusive": 61,
+      "positive_control_page": null,
+      "scientific_admission": false,
+      "flags": [
+        {
+          "page_index": 31,
+          "flagged_rows": 2
+        },
+        {
+          "page_index": 51,
+          "flagged_rows": 1
+        }
+      ],
+      "observed_sha256": "c64a7607a0d9af17f257b9d390cbe17da55df795f94440997c4eef5825e91f57",
+      "status": "triaged_exact_edition",
+      "control_flagged": null
+    },
+    {
+      "slot": "G08",
+      "source_url": "https://assets.publishing.service.gov.uk/media/691ee91cd3a80970b766f08e/Health_and_Safety_Executive_Annual_Report_and_Accounts_2024_to_2025.pdf",
+      "expected_sha256": "5451336b33549b31f7af0d4a042abfd9b35a17ab7edea1c94233a065098c8c29",
+      "range_start_zero_based": 6,
+      "range_stop_exclusive": 41,
+      "positive_control_page": null,
+      "scientific_admission": false,
+      "flags": [
+        {
+          "page_index": 9,
+          "flagged_rows": 1
+        }
+      ],
+      "observed_sha256": "5451336b33549b31f7af0d4a042abfd9b35a17ab7edea1c94233a065098c8c29",
+      "status": "triaged_exact_edition",
+      "control_flagged": null
+    },
+    {
+      "slot": "G09",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6878a831a52cca025ef5bd73/HMLR_ARAC_2025_WEB.pdf",
+      "expected_sha256": "e4ab748bac822431454c313e7fd3f2da170f23e584b340dd73c17dd5b66b7d00",
+      "range_start_zero_based": 5,
+      "range_stop_exclusive": 44,
+      "positive_control_page": null,
+      "scientific_admission": false,
+      "flags": [
+        {
+          "page_index": 7,
+          "flagged_rows": 1
+        },
+        {
+          "page_index": 15,
+          "flagged_rows": 1
+        },
+        {
+          "page_index": 19,
+          "flagged_rows": 1
+        },
+        {
+          "page_index": 38,
+          "flagged_rows": 1
+        }
+      ],
+      "observed_sha256": "e4ab748bac822431454c313e7fd3f2da170f23e584b340dd73c17dd5b66b7d00",
+      "status": "triaged_exact_edition",
+      "control_flagged": null
+    },
+    {
+      "slot": "G11",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6878c0c90263c35f52e4dd1b/2024-25_INSS_Annual_Report_and_Accounts_21July.pdf",
+      "expected_sha256": "df7597bb350c717b3007bdee31dc9e3372435101549d0da9f9555278b7627f89",
+      "range_start_zero_based": 6,
+      "range_stop_exclusive": 18,
+      "positive_control_page": 17,
+      "scientific_admission": false,
+      "flags": [
+        {
+          "page_index": 17,
+          "flagged_rows": 2
+        }
+      ],
+      "observed_sha256": "df7597bb350c717b3007bdee31dc9e3372435101549d0da9f9555278b7627f89",
+      "status": "triaged_exact_edition",
+      "control_flagged": true
+    },
+    {
+      "slot": "G12",
+      "source_url": "https://assets.publishing.service.gov.uk/media/68778df27ea20916863637ea/Met_Office_annual_report_and_accounts_2024_2025_WEB.pdf",
+      "expected_sha256": "3a2f9c5ae1289ae5871c87a6fbfb3ed0ff426cb1e824a1e201a1772d054607bc",
+      "range_start_zero_based": 5,
+      "range_stop_exclusive": 38,
+      "positive_control_page": null,
+      "scientific_admission": false,
+      "flags": [
+        {
+          "page_index": 35,
+          "flagged_rows": 1
+        }
+      ],
+      "observed_sha256": "3a2f9c5ae1289ae5871c87a6fbfb3ed0ff426cb1e824a1e201a1772d054607bc",
+      "status": "triaged_exact_edition",
+      "control_flagged": null
+    },
+    {
+      "slot": "G13",
+      "source_url": "https://assets.publishing.service.gov.uk/media/69e259c2033af734c4e8443b/natural-england-annual-report-and-accounts-2024-2025.pdf",
+      "expected_sha256": "fa37d50f39b1851cb567370689ccc0d10d0b39b857a954534f851e6d3ff91667",
+      "range_start_zero_based": 9,
+      "range_stop_exclusive": 15,
+      "positive_control_page": 14,
+      "scientific_admission": false,
+      "flags": [
+        {
+          "page_index": 14,
+          "flagged_rows": 1
+        }
+      ],
+      "observed_sha256": "fa37d50f39b1851cb567370689ccc0d10d0b39b857a954534f851e6d3ff91667",
+      "status": "triaged_exact_edition",
+      "control_flagged": true
+    },
+    {
+      "slot": "G14",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6877b94c760bf6cedaf5bd4a/32007_Ofsted_Annual_Report_and_Accounts_2024-25_Accessible.pdf",
+      "expected_sha256": "b4c17bb7e6b531e621349ff4e15a2e95daba2d136701e6410edd4c56de336995",
+      "range_start_zero_based": 9,
+      "range_stop_exclusive": 28,
+      "positive_control_page": 27,
+      "scientific_admission": false,
+      "flags": [],
+      "observed_sha256": "b4c17bb7e6b531e621349ff4e15a2e95daba2d136701e6410edd4c56de336995",
+      "status": "triaged_exact_edition",
+      "control_flagged": false
+    },
+    {
+      "slot": "G18",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6878f3f42bad77c3dae4dd91/Annual_Report___Accounts_2024-25.pdf",
+      "expected_sha256": "39cae579b67d09d6f8187e0325a129390c488d2e128bdeb9573ee60d5f4bf7e0",
+      "range_start_zero_based": 5,
+      "range_stop_exclusive": 51,
+      "positive_control_page": null,
+      "scientific_admission": false,
+      "flags": [
+        {
+          "page_index": 44,
+          "flagged_rows": 2
+        }
+      ],
+      "observed_sha256": "39cae579b67d09d6f8187e0325a129390c488d2e128bdeb9573ee60d5f4bf7e0",
+      "status": "triaged_exact_edition",
+      "control_flagged": null
+    }
+  ],
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}

@@ -1,0 +1,9 @@
+# Dev252 — Alternative PDF layout triage and flag review
+
+**Method-development/evaluation partition.** All nine permitted selected PDFs re-read with exact original SHA match (G05 conflicting rights excluded). Coordinate-based heuristic did not depend on the ruled-table detector: grouped PDF words into y-aligned rows and flagged action words with isolated integer and a column-like gap. No raw text/image retained. This is deliberately weak triage, not a proof of absence.
+
+- 284 pages scoped to performance ranges and preceding/selected candidate pages; 16 distinct pages flagged. Six offline controls passed. Exact capture/scan exit 0.
+- Three of four known candidate page controls flagged; **missed G14 (Ofsted)** despite its visibly confirmed actual table. Thus no claim that unflagged pages are table-free. Both methods have independent failure modes.
+- All 16 flags independently examined. Ten newly flagged pages hosted visual review plus one exact local VOA page (hosted renderer previously failed), with prior visual candidate pages reused; no new qualifying table detected. G08 infographic offers a reported exact count but the locked rule requires a table; not admitted by relaxing format after observing it. G06 minister-authorised applications not automatically agency-owned output. Temporary local VOA render removed after visual read.
+
+Triage receipt `evidence/v37_dev252_layout_triage.json` SHA-256 `a038d1978aa3f038bd3886d37e953c6372a05a7a18082e11c9f8603940a12cf2`. Flag-review receipt checked against all 16 exact flags. All eight provisional remain unadmitted, no scientific n, no external dispatch/training. Next record the remaining table-completeness limitation, reconcile all exposure links and provenance families, then test the append-only exclusion screen. Do not equate heuristic agreement to source completeness.
