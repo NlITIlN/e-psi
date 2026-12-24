@@ -1,0 +1,99 @@
+{
+  "actual_independence_proven": false,
+  "axioms_by_new_theorem": {
+    "power_constraint_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "robust_equal_13_not_enough": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "robust_equal_14_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "robust_equal_four_insufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "root_budget_necessary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "root_budget_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "calibration_access": false,
+  "final_exit": 0,
+  "holdout_access": false,
+  "lean_revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_version": "4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "negative": {
+    "end": "2026-12-24T03:20:42.7602561Z",
+    "exit": 1,
+    "start": "2026-12-24T03:20:37.2814541Z"
+  },
+  "negative_exit": 1,
+  "new_theorem_count": 6,
+  "new_theorems": [
+    "power_constraint_iff",
+    "root_budget_necessary",
+    "root_budget_sufficient",
+    "robust_equal_13_not_enough",
+    "robust_equal_14_sufficient",
+    "robust_equal_four_insufficient"
+  ],
+  "parent": "024170928749942dc574a0b4cd99fd5398988209",
+  "positive": {
+    "end": "2026-12-24T03:20:31.5615089Z",
+    "exit": 0,
+    "start": "2026-12-24T03:20:26.0392961Z"
+  },
+  "raw_files": {
+    "EPsiDependenceEnvelope.lean": {
+      "base64": "aW1wb3J0IE1hdGhsaWIuQW5hbHlzaXMuU3BlY2lhbEZ1bmN0aW9ucy5Mb2cuRGVyaXYKaW1wb3J0IE1hdGhsaWIuVGFjdGljLk5vcm1OdW0KaW1wb3J0IE1hdGhsaWIuVGFjdGljLlBvc2l0aXZpdHkKCm5hbWVzcGFjZSBFUHNpRGVwZW5kZW5jZUVudmVsb3BlCm9wZW4gRmluc2V0Cm9wZW4gc2NvcGVkIEJpZ09wZXJhdG9ycwoKdGhlb3JlbSBwb3dlcl9jb25zdHJhaW50X2lmZiAoeiBwIDog4oSdKSAobiBlIEwgOiBOYXQpCiAgICAoaHogOiAwIOKJpCB6KSAoaHAgOiAwIOKJpCBwKSAoaG4gOiAwIDwgbikgKGhlIDogZSpuID0gTCkgOgogICAgel5MIOKJpCBwXm4g4oaUIHpeZSDiiaQgcCA6PSBieQogIHJ3IFvihpAgaGUsIHBvd19tdWxdCiAgZXhhY3QgcG93X2xlX3Bvd19pZmZfbGVmdOKCgCAocG93X25vbm5lZyBoeiBlKSBocCBobi5uZScKCnRoZW9yZW0gcm9vdF9idWRnZXRfbmVjZXNzYXJ5IHvOsSA6IFR5cGUqfSAocyA6IEZpbnNldCDOsSkKICAgIChwIDogzrEg4oaSIOKEnSkgKG4gZSA6IM6xIOKGkiBOYXQpIChMIDogTmF0KSAoeiBCIDog4oSdKQogICAgKGh6IDogMCDiiaQgeikgKGhwIDog4oiAIGkg4oiIIHMsIDAg4omkIHAgaSkKICAgIChobiA6IOKIgCBpIOKIiCBzLCAwIDwgbiBpKSAoaGUgOiDiiIAgaSDiiIggcywgZSBpKm4gaSA9IEwpCiAgICAoaHByb2IgOiDiiIAgaSDiiIggcywgel5MIOKJpCBwIGlebiBpKQogICAgKGhidWRnZXQgOiAo4oiRIGkg4oiIIHMsIHAgaSkg4omkIEIpIDoKICAgICjiiJEgaSDiiIggcywgel5lIGkpIOKJpCBCIDo9IGJ5CiAgZXhhY3QgKHN1bV9sZV9zdW0gKGZ1biBpIGhpID0+CiAgICAocG93ZXJfY29uc3RyYWludF9pZmYgeiAocCBpKSAobiBpKSAoZSBpKSBMIGh6IChocCBpIGhpKSAoaG4gaSBoaSkgKGhlIGkgaGkpKS5tcAogICAgICAoaHByb2IgaSBoaSkpKS50cmFucyBoYnVkZ2V0Cgp0aGVvcmVtIHJvb3RfYnVkZ2V0X3N1ZmZpY2llbnQge86xIDogVHlwZSp9IChzIDogRmluc2V0IM6xKQogICAgKG4gZSA6IM6xIOKGkiBOYXQpIChMIDogTmF0KSAoeiBCIDog4oSdKQogICAgKGh6IDogMCDiiaQgeikgKGh6MSA6IHog4omkIDEpIChoZSA6IOKIgCBpIOKIiCBzLCBlIGkqbiBpID0gTCkKICAgIChoYnVkZ2V0IDogKOKIkSBpIOKIiCBzLCB6XmUgaSkg4omkIEIpIDoKICAgIOKIgyBwIDogzrEg4oaSIOKEnSwgKOKIgCBpIOKIiCBzLCAwIOKJpCBwIGkg4oinIHAgaSDiiaQgMSDiiKcgcCBpXm4gaSA9IHpeTCkg4oinCiAgICAgICjiiJEgaSDiiIggcywgcCBpKSDiiaQgQiA6PSBieQogIHJlZmluZSDin6hmdW4gaSA9PiB6XmUgaSwgP18sIGhidWRnZXTin6kKICBpbnRybyBpIGhpCiAgcmVmaW5lIOKfqHBvd19ub25uZWcgaHogXywgP18sID9f4p+pCiAgwrcgc2ltcGEgb25seSBbb25lX3Bvd10gdXNpbmcgcG93X2xlX3Bvd19sZWZ04oKAIGh6IGh6MSAoZSBpKQogIMK3IHJ3IFvihpAgcG93X211bCwgaGUgaSBoaV0KCnRoZW9yZW0gcm9idXN0X2VxdWFsXzEzX25vdF9lbm91Z2ggOiAoMS8yMCA6IOKEnSkgPCAoNC81KV4xMyA6PSBieSBub3JtX251bQp0aGVvcmVtIHJvYnVzdF9lcXVhbF8xNF9zdWZmaWNpZW50IDogKDQvNSA6IOKEnSleMTQg4omkIDEvMjAgOj0gYnkgbm9ybV9udW0KdGhlb3JlbSByb2J1c3RfZXF1YWxfZm91cl9pbnN1ZmZpY2llbnQgOiAoMS8yMCA6IOKEnSkgPCAoNC81KV40IDo9IGJ5IG5vcm1fbnVtCgplbmQgRVBzaURlcGVuZGVuY2VFbnZlbG9wZQojcHJpbnQgYXhpb21zIEVQc2lEZXBlbmRlbmNlRW52ZWxvcGUucG93ZXJfY29uc3RyYWludF9pZmYKI3ByaW50IGF4aW9tcyBFUHNpRGVwZW5kZW5jZUVudmVsb3BlLnJvb3RfYnVkZ2V0X25lY2Vzc2FyeQojcHJpbnQgYXhpb21zIEVQc2lEZXBlbmRlbmNlRW52ZWxvcGUucm9vdF9idWRnZXRfc3VmZmljaWVudAojcHJpbnQgYXhpb21zIEVQc2lEZXBlbmRlbmNlRW52ZWxvcGUucm9idXN0X2VxdWFsXzEzX25vdF9lbm91Z2gKI3ByaW50IGF4aW9tcyBFUHNpRGVwZW5kZW5jZUVudmVsb3BlLnJvYnVzdF9lcXVhbF8xNF9zdWZmaWNpZW50CiNwcmludCBheGlvbXMgRVBzaURlcGVuZGVuY2VFbnZlbG9wZS5yb2J1c3RfZXF1YWxfZm91cl9pbnN1ZmZpY2llbnQK",
+      "bytes": 2097,
+      "sha256": "a5ee27932195fba06a04e2d0c7f77293d677aa0ba4af712ebd88ecf433922c44"
+    },
+    "RejectDependenceEnvelope.lean": {
+      "base64": "aW1wb3J0IE1hdGhsaWIuQW5hbHlzaXMuU3BlY2lhbEZ1bmN0aW9ucy5Mb2cuRGVyaXYKaW1wb3J0IE1hdGhsaWIuVGFjdGljLk5vcm1OdW0KdGhlb3JlbSBmYWxzZV9yb2J1c3RfZm91cl9zdWZmaWNlcyA6ICg0LzUgOiDihJ0pXjQg4omkIDEvMjAgOj0gYnkgbm9ybV9udW0K",
+      "bytes": 156,
+      "sha256": "baba0c4ec3479fc39f511da8f14e9d8b2c45bbbbfc3ec75e14b5f12b5b34776a"
+    },
+    "negative.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "negative.stdout": {
+      "base64": "UmVqZWN0RGVwZW5kZW5jZUVudmVsb3BlLmxlYW46Mzo1OTogZXJyb3I6IHVuc29sdmVkIGdvYWxzCuKKoiBGYWxzZQo=",
+      "bytes": 68,
+      "sha256": "2a19b208336949df91bcd2baf4495dd7ec91e846989e6ac76c4ffb22c0d135d0"
+    },
+    "positive.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "positive.stdout": {
+      "base64": "J0VQc2lEZXBlbmRlbmNlRW52ZWxvcGUucG93ZXJfY29uc3RyYWludF9pZmYnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0KJ0VQc2lEZXBlbmRlbmNlRW52ZWxvcGUucm9vdF9idWRnZXRfbmVjZXNzYXJ5JyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIENsYXNzaWNhbC5jaG9pY2UsIFF1b3Quc291bmRdCidFUHNpRGVwZW5kZW5jZUVudmVsb3BlLnJvb3RfYnVkZ2V0X3N1ZmZpY2llbnQnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0KJ0VQc2lEZXBlbmRlbmNlRW52ZWxvcGUucm9idXN0X2VxdWFsXzEzX25vdF9lbm91Z2gnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0KJ0VQc2lEZXBlbmRlbmNlRW52ZWxvcGUucm9idXN0X2VxdWFsXzE0X3N1ZmZpY2llbnQnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0KJ0VQc2lEZXBlbmRlbmNlRW52ZWxvcGUucm9idXN0X2VxdWFsX2ZvdXJfaW5zdWZmaWNpZW50JyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIENsYXNzaWNhbC5jaG9pY2UsIFF1b3Quc291bmRdCg==",
+      "bytes": 655,
+      "sha256": "3dc9d2de1985e018260fd2903b4954f7b58011be9f42c5b8c721d4e7396db084"
+    }
+  },
+  "schema": "v36_dev188_formal_dependence_envelope_v1",
+  "scientific_admission": false,
+  "scope": "standalone kernel proof algebraic root feasibility and exact balanced threshold, not formal probability coupling or independent sampling",
+  "source_dispatch": false,
+  "weight_training": false
+}
