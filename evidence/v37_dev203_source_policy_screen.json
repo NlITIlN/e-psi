@@ -1,0 +1,103 @@
+{
+  "schema": "v37_dev203_source_policy_screen_v1",
+  "observed_date": "2026-12-24",
+  "scope_sha256": "90694f87df49cc226d7e5e0bb9b349adeb3874571a93f078f929d9b5ea20f19e",
+  "rows": [
+    {
+      "slot": "S01",
+      "publisher": "GSA",
+      "policy_urls": [
+        "https://www.gsa.gov/website-information/website-policies"
+      ],
+      "policy_section": "Reuse and copyright; last updated May 6 2024",
+      "status": "conditional_attributed_agency_facts_only",
+      "evidence": "Publisher says most site material is copyright-free, official employee work generally public domain in US; requests attribution and original permission for restricted photos/graphics. Item-specific verification remains necessary.",
+      "material_observation": "APR publisher and actual FY2024 confirmed by web-render; no text match for copyright in one rendered PDF; this is not a complete rights scan; redirect within GSA host seen.",
+      "next_step": "One ordinary direct retrieval per already known alias for in-memory SHA and restricted credit scan only, no persistent raw retention until material review; stop on denial.",
+      "legal_clearance": false,
+      "persistent_raw_retention_authorized": false,
+      "external_dispatch_authorized": false,
+      "independence_verified": false,
+      "source_use_adopted": false
+    },
+    {
+      "slot": "S02",
+      "publisher": "SBA",
+      "policy_urls": [
+        "https://www.sba.gov/about-sba/open-government/about-the-sba-gov-website/"
+      ],
+      "policy_section": "Reproduction of SBA content",
+      "status": "conditional_attributed_agency_facts_only",
+      "evidence": "Publisher designates government information public domain, requests acknowledgement, and distinguishes private licensed material including documents and images; no permission inferred for third-party content.",
+      "material_observation": "Official portal links exact 101-page public APR; separate find operation returned internal error/inaccessible, not documented HTTP denial; provenance and exact edition unresolved.",
+      "next_step": "Only ordinary exact official PDF link retrieval once, transient hash and credit inspection; no alternate route, no persistent raw retention until material review; stop on denial or failure.",
+      "legal_clearance": false,
+      "persistent_raw_retention_authorized": false,
+      "external_dispatch_authorized": false,
+      "independence_verified": false,
+      "source_use_adopted": false
+    },
+    {
+      "slot": "O02",
+      "publisher": "MSPB",
+      "policy_urls": [
+        "https://www.mspb.gov/privacy/website_privacy_policy.htm"
+      ],
+      "policy_section": "Website Privacy Policy revised Jan 7 2026",
+      "status": "reuse_unverified_blocked",
+      "evidence": "Explains logging of ordinary downloads and website use; does not grant material reuse. No explicit applicable reuse policy located in targeted search.",
+      "material_observation": "Agency-authored APR title and Jan17 date visible, individual cases and names are out of scope.",
+      "next_step": "Do not retrieve raw or construct source-specific case until material-use basis verified; no contacting agency or substitute.",
+      "legal_clearance": false,
+      "persistent_raw_retention_authorized": false,
+      "external_dispatch_authorized": false,
+      "independence_verified": false,
+      "source_use_adopted": false
+    },
+    {
+      "slot": "O03",
+      "publisher": "OSC",
+      "policy_urls": [
+        "https://www.osc.gov/about/policies/",
+        "https://www.osc.gov/about/foia/handbook/"
+      ],
+      "policy_section": "Policies index and FOIA handbook",
+      "status": "reuse_unverified_blocked",
+      "evidence": "Policies index does not establish reuse rights; FOIA access/exemption guidance is not copyright or material reuse authorization.",
+      "material_observation": "Official PAR index links report; contains individual case narratives alongside aggregates. MSPB and OSC potential linked pipeline.",
+      "next_step": "Do not retrieve raw or construct source-specific case until material-use basis verified; no contacting agency or substitute.",
+      "legal_clearance": false,
+      "persistent_raw_retention_authorized": false,
+      "external_dispatch_authorized": false,
+      "independence_verified": false,
+      "source_use_adopted": false
+    },
+    {
+      "slot": "I05",
+      "publisher": "FMC",
+      "policy_urls": [
+        "https://www.fmc.gov/site-policies/",
+        "https://www.fmc.gov/open-government-at-the-fmc/",
+        "https://www.fmc.gov/site-policies/privacy-security-notice/"
+      ],
+      "policy_section": "Site policies, public access and privacy",
+      "status": "reuse_unverified_blocked",
+      "evidence": "Public transparency and ordinary access are documented; no explicit material-specific reuse grant located. Public access is distinct from licensed content and redistribution.",
+      "material_observation": "Agency PAR and index match; mixed aggregate, audit and case material.",
+      "next_step": "Do not retrieve raw or construct source-specific case until material-use basis verified; no contacting agency or substitute.",
+      "legal_clearance": false,
+      "persistent_raw_retention_authorized": false,
+      "external_dispatch_authorized": false,
+      "independence_verified": false,
+      "source_use_adopted": false
+    }
+  ],
+  "policy_scope": "observed publisher policies, not legal opinion or blanket permission; attributed own-word local facts only after material verification; no third-party, names, photos, logos, full text or outside disclosure",
+  "conditional_count": 2,
+  "blocked_count": 3,
+  "raw_retrieval_performed": false,
+  "scientific_actual_n": 0,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
