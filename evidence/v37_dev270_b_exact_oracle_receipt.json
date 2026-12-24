@@ -1,0 +1,204 @@
+{
+  "actual_scientific_n": 0,
+  "admitted": false,
+  "all_equal": true,
+  "cases": [
+    {
+      "author_expected": [
+        "9/23"
+      ],
+      "enumeration": [
+        "9/23"
+      ],
+      "id": "B270-01",
+      "prompt_sha256": "142100517e175e65373a0c3e0701d8096927bb5e05528d01299a52c20467160c",
+      "rational": [
+        "9/23"
+      ],
+      "response_kind": "scalar"
+    },
+    {
+      "author_expected": [
+        "1/6"
+      ],
+      "enumeration": [
+        "1/6"
+      ],
+      "id": "B270-02",
+      "prompt_sha256": "7a41a20ed8f0cfe7dde1e9c9ed3aa44f79b4d18a4149255e26bd8d08d748c698",
+      "rational": [
+        "1/6"
+      ],
+      "response_kind": "scalar"
+    },
+    {
+      "author_expected": [
+        "7/17"
+      ],
+      "enumeration": [
+        "7/17"
+      ],
+      "id": "B270-03",
+      "prompt_sha256": "33baa0b4ab7ab051ca648ac820f0ee868deb1e5cbd7d0953ce9bcc01613f3cd8",
+      "rational": [
+        "7/17"
+      ],
+      "response_kind": "scalar"
+    },
+    {
+      "author_expected": [
+        "49/121"
+      ],
+      "enumeration": [
+        "49/121"
+      ],
+      "id": "B270-04",
+      "prompt_sha256": "7c9f35b500a794328e07af3d1c46e145c464a9650011ffe563b7bb67e46193f7",
+      "rational": [
+        "49/121"
+      ],
+      "response_kind": "scalar"
+    },
+    {
+      "author_expected": [
+        "21/55"
+      ],
+      "enumeration": [
+        "21/55"
+      ],
+      "id": "B270-05",
+      "prompt_sha256": "fcebde16c4ee11e13c16aed89ffd030662d44ad949ad8c154b9a55e242cac405",
+      "rational": [
+        "21/55"
+      ],
+      "response_kind": "scalar"
+    },
+    {
+      "author_expected": [
+        "31/56"
+      ],
+      "enumeration": [
+        "31/56"
+      ],
+      "id": "B270-06",
+      "prompt_sha256": "3a326546dbd1e49a8614ab9f493af319f3bb893020a434a56a2101ba9ceeab09",
+      "rational": [
+        "31/56"
+      ],
+      "response_kind": "scalar"
+    },
+    {
+      "author_expected": [
+        "6/29",
+        "14/29"
+      ],
+      "enumeration": [
+        "6/29",
+        "14/29"
+      ],
+      "id": "B270-07",
+      "prompt_sha256": "2a623fe28d3a7daa6bf2abfdc45a4bd110dc1d025ae094187afdaa080788d94c",
+      "rational": [
+        "6/29",
+        "14/29"
+      ],
+      "response_kind": "range"
+    },
+    {
+      "author_expected": [
+        "0",
+        "4/17"
+      ],
+      "enumeration": [
+        "0",
+        "4/17"
+      ],
+      "id": "B270-08",
+      "prompt_sha256": "4eaaa080dba1de336a1ac54525de7c6a1ca67647fc77df69e6fc9f8bb5fce3b9",
+      "rational": [
+        "0",
+        "4/17"
+      ],
+      "response_kind": "range"
+    },
+    {
+      "author_expected": [
+        "5/12",
+        "5/8"
+      ],
+      "enumeration": [
+        "5/12",
+        "5/8"
+      ],
+      "id": "B270-09",
+      "prompt_sha256": "2feec13996caf98f346bb7953bd15bff4f1024e8587671b96ec31d8b9421292a",
+      "rational": [
+        "5/12",
+        "5/8"
+      ],
+      "response_kind": "range"
+    },
+    {
+      "author_expected": [
+        "735",
+        "744"
+      ],
+      "enumeration": [
+        "735",
+        "744"
+      ],
+      "id": "B270-10",
+      "prompt_sha256": "769765901e6c7f174c63cb111d32880a7673a6dcdf0bdcd630fbb1b2a964fd47",
+      "rational": [
+        "735",
+        "744"
+      ],
+      "response_kind": "range"
+    },
+    {
+      "author_expected": [
+        "0",
+        "4"
+      ],
+      "enumeration": [
+        "0",
+        "4"
+      ],
+      "id": "B270-11",
+      "prompt_sha256": "f89da5ee02720bb118547109edae51e5574e14f5d63b4dc82e95e7f13daa25de",
+      "rational": [
+        "0",
+        "4"
+      ],
+      "response_kind": "range"
+    },
+    {
+      "author_expected": [
+        "2450",
+        "2549"
+      ],
+      "enumeration": [
+        "2450",
+        "2549"
+      ],
+      "id": "B270-12",
+      "prompt_sha256": "df943181212f2e559bd6289d82274161c1f2e657eacad6e4aab5188965682468",
+      "rational": [
+        "2450",
+        "2549"
+      ],
+      "response_kind": "range"
+    }
+  ],
+  "count": 12,
+  "model_calls": 0,
+  "model_training": false,
+  "oracle_source_sha256": "5dac60e2e422a242caeeb2d818e18f06fecf4b9e22a22422ca0ac8304e9535c9",
+  "partition": "method-development/evaluation",
+  "pins": {
+    "evidence/v37_dev269_split_a_b_development_plan.json": "53863cdb31ae064060ea97236c1bd59102f350179614827162a1b6d3fe3fbb63",
+    "evidence/v37_dev270_b_reference_spec.json": "a18e5c54a4667aec584b7457b1f47a7fd5b30005c1fea47be9d6a2af3854e5ee",
+    "evidence/v37_dev270_b_synthetic_input_cases.json": "3b39de7d15cc54a3aec6ac24092fa3510a3707fdaca6d03167d1b6944b32de6d"
+  },
+  "schema": "v37_dev270_b_exact_oracle_receipt"
+}
