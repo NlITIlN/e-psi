@@ -1,0 +1,5 @@
+# Dev193 — full pinned regression for the v3.7 development checkpoint
+
+Method-development/evaluation only. Actual MSI run on immutable Dev192 `83e17a55fc1a39d05a9e4c994e05472e548ea807`: 1,329 collected, 1,328 passed, one historical Dev58 skip, zero errors and failures, exit 0. unittest 1053.112 s, wrapper 1055.267 s; 1658 tracked files and both existing untracked owner draft byte hashes exactly unchanged. This integrates the Dev191 formal-receipt and Dev192 draft-document tests; no new generation, source dispatch, weight training, scientific admission, Calibration or Holdout. The later actual Q8 evidence is separate from the retained historical skip.
+
+Exact raw stdout/stderr/metadata and wrapper bytes preserved in `evidence/v37_dev193_integrated_regression.json`, SHA-256 `fe3482ae5d9932093220ef39a0830aaea45298bf9c0d8b10ca466fd0fdd59427`. Five focused archive checks passed. This run covers the pinned code revision, not the later checkpoint documentation or archive tests. Technical consolidation is not scientific acceptance or historical runner equivalence.
