@@ -1,0 +1,181 @@
+{
+  "elapsed_seconds": 2.885,
+  "entrypoint_sha256": "19f116b4ef7a5c9d70de37e39b48dc147ba8060e67d916f55d35be56fe44408c",
+  "exit": 0,
+  "historical_ids_closed": 0,
+  "result": {
+    "calibration_access": false,
+    "historical_ids_closed": 0,
+    "historical_runner_complete": false,
+    "historical_unmapped_ids": [
+      "T01",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T17",
+      "T18"
+    ],
+    "holdout_access": false,
+    "legacy_canonical_sha256": "850c1b6bf7ea30af476edf89f6e07aa2a38e0be4748ecfac0d2d07e17f81b962",
+    "model_training": false,
+    "name": "Prospective nine-stage technical replay candidate (not adopted)",
+    "new_model_calls": 0,
+    "pins": {
+      "evidence/v37_dev209_actual_cli_receipt.json": "5067280bbd296d11eadc1c264948f0d35b4e52d9eda7376142c621dfbba40879",
+      "evidence/v37_dev210_longitudinal_adapter.json": "b1e476945c0b7f9ab6ce8ec88d3fcc9af6ec5bf73725b48bacbcad7a4042ada5",
+      "evidence/v37_dev211_independent_longitudinal_reference.json": "32ed51a19255d2bd617eb24c6229ed01b2e6b2ecde7665f1c31669522b8de766",
+      "evidence/v37_dev212_panel_guard.json": "c81d40e6e35b1c16660addeffad12483e1435f010ea7ee96c5d624b3f46441dc",
+      "longitudinal_adapter_dev210.py": "7a051d78de291981e0e5f3c09720ebfdfcf116db735fab8b4d8e1c9277899bf6",
+      "longitudinal_reference_dev211.py": "b0ed6b514de9abb0d0574b87c1fb2056ef7f661b25dea27709df247938aeb06e",
+      "panel_guard_dev212.py": "c48d22e05ff272f63c17bfd5613c5814118888a91cab0462f29970b797805403",
+      "successor_supplement_replay_dev209.py": "f850c61dc60a4e4078e262e4d75b8c7cf7ad24a96f61f86ab5c2e5eafb7c0d38"
+    },
+    "predecessor_canonical_sha256": "2db5927fa0989a06d4f9635985bf6e1b4a45cba4b4a57aef5774e71b361fd686",
+    "r11_panel_joint_coverage": {
+      "correlated": "19/20",
+      "independent": "361/400",
+      "without_evidence": null
+    },
+    "r11_reference": {
+      "cap_controls": 3,
+      "complete_fixtures": 238,
+      "complete_negative_convergence": 8,
+      "distinct_delta_paths_total": 8286,
+      "explicit_status_controls": 4,
+      "fixtures": 1820,
+      "historical_ids_closed": 0,
+      "labeled_completions": 9796,
+      "scientific_actual_n": 0,
+      "suites": [
+        {
+          "arms": [
+            "treatment",
+            "control"
+          ],
+          "axes": 2,
+          "distinct_delta_paths": 15,
+          "fixtures": 9,
+          "horizon": 1,
+          "labeled_completions": 16
+        },
+        {
+          "arms": [
+            "treatment",
+            "control"
+          ],
+          "axes": 2,
+          "distinct_delta_paths": 225,
+          "fixtures": 81,
+          "horizon": 2,
+          "labeled_completions": 256
+        },
+        {
+          "arms": [
+            "treatment",
+            "control"
+          ],
+          "axes": 2,
+          "distinct_delta_paths": 3375,
+          "fixtures": 729,
+          "horizon": 3,
+          "labeled_completions": 4096
+        },
+        {
+          "arms": [
+            "treatment",
+            "control"
+          ],
+          "axes": 3,
+          "distinct_delta_paths": 34,
+          "fixtures": 16,
+          "horizon": 1,
+          "labeled_completions": 36
+        },
+        {
+          "arms": [
+            "treatment",
+            "control"
+          ],
+          "axes": 3,
+          "distinct_delta_paths": 1156,
+          "fixtures": 256,
+          "horizon": 2,
+          "labeled_completions": 1296
+        },
+        {
+          "arms": [
+            "treatment",
+            "treatment",
+            "control"
+          ],
+          "axes": 2,
+          "distinct_delta_paths": 3481,
+          "fixtures": 729,
+          "horizon": 2,
+          "labeled_completions": 4096
+        }
+      ]
+    },
+    "schema": "v37_dev213_offline_replay_supplement_v1",
+    "scientific_acceptance": false,
+    "scientific_actual_n": 0,
+    "stages": [
+      {
+        "canonical_sha256": "4dd01db37256f4ea1ebaf455f05b2b9052d0203fdc882693d286118c2754eedc",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "ac"
+      },
+      {
+        "canonical_sha256": "d6bf18f37f03d70a2997e24a3b2282ca472fb02a0b8755df27a5127a817c2b18",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "b"
+      },
+      {
+        "canonical_sha256": "a1f846969825ed327a7497eac9cfa683ae5da39da3f36a7a4d4a541c6bf26d93",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "supplement"
+      },
+      {
+        "canonical_sha256": "0100e33e4b02e6a8c2c462611e15a8ca1e69cd353db3765608042454dd742343",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "source_denominator"
+      },
+      {
+        "canonical_sha256": "5062231da2f0e409399653d34b45a05aceb609da9103685efe0664512ac431dc",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "eligibility"
+      },
+      {
+        "canonical_sha256": "906e80f86943bc6cd66bb48949a52815e07e8dc8b645d951615380b11ff2aa8f",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "intake"
+      },
+      {
+        "canonical_sha256": "cc2ebd93ae47ad40f0698043eba313f493d6a73007df2617efe9f7c66ba32eeb",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "readiness"
+      },
+      {
+        "canonical_sha256": "49aa0940a6f77adedf01452e2b87c165787aab98c4eb145455baa605860da136",
+        "kind": "synthetic_plan_adapter",
+        "stage": "static_R09"
+      },
+      {
+        "canonical_sha256": "28e188ff4ac4bd3c6f727783793a347b4776b68d10f78f9d7523fcf9e20a8544",
+        "kind": "synthetic_plan_adapter_and_finite_reference",
+        "stage": "dynamics_panel_R11"
+      }
+    ],
+    "successor_adopted": false,
+    "technical_replay_complete": true
+  },
+  "scientific_actual_n": 0,
+  "stderr_empty": true,
+  "stdout_sha256": "3edae0f0c05b84d3457d38c76f3dd7f44788c6dc9daabab7221df9c69fcefed5"
+}
