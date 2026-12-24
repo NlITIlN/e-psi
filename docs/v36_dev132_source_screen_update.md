@@ -1,0 +1,7 @@
+# Dev132: current-chain FDA screen and discovery exposure reservation
+
+**Method-development/evaluation partition only.** Dev131 actual isolated worker executed five historical cases on commit c5253e6ff7e8c839d67654eabbbfaf1afb5120a6. The 1423 tracked-file fingerprint and 18 external files matched before and after; 21 immutable original validators computed once each, 373 hits, worker 15.701 seconds, caller exit 0. FDA no match, NLM and Treasury plus C46 historical complete packet positive controls excluded, unknown control no match; none admitted. No universal equality claim or scientific independence. Receipt evidence/v36_dev131_fda_actual_screen.json, SHA-256 a780993e43bbb3bf16187ef0a5b8d7c21975f8b9f7e8b1fd82d4c6f63d9af92d.
+
+Dev132 reserves FDA root, original source hash, URL, aliases, normalized own summary and template. FTC HSR CSV and dictionary were exposed in catalog but retrieval failed, and USPS publication vintage URLs were seen but were not downloaded due to site terms. Reserve these exact roots/URLs/aliases separately as discovery-only unverified; they contribute no verified original files or scientific independent units. Metadata dictionary is no additional family. FDA, FTC, USPS and NARA policy URLs are tracked as separate policy exposure, never a source merge. Existing Dev127/122/97 chain unchanged.
+
+Tests validate receipt scope, FDA collision paths, discovery-only exact exposures, policy separation and pin mismatch. No model calls, no human gold, no calibration or holdout access, no scientific readiness or model training.
