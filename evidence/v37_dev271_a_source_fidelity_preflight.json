@@ -1,0 +1,270 @@
+{
+  "schema": "v37_dev271_a_source_fidelity_preflight",
+  "partition": "method-development/evaluation",
+  "plan_sha256": "53863cdb31ae064060ea97236c1bd59102f350179614827162a1b6d3fe3fbb63",
+  "scope": "Four previously exposed families only, local non-blind source-fidelity development. Use only own brief paraphrases of documented facts, source attribution, no graphics, raw body storage, personal data or external dispatch. General conditional rights not guarantee provenance or independence. Reported values not population truth.",
+  "sources": [
+    {
+      "family": "A_DEV_NE",
+      "url": "https://assets.publishing.service.gov.uk/media/69e259c2033af734c4e8443b/natural-england-annual-report-and-accounts-2024-2025.pdf",
+      "expected_sha256": "fa37d50f39b1851cb567370689ccc0d10d0b39b857a954534f851e6d3ff91667",
+      "http": 200,
+      "bytes": 1758348,
+      "raw_sha256": "fa37d50f39b1851cb567370689ccc0d10d0b39b857a954534f851e6d3ff91667",
+      "type": "application/pdf",
+      "raw_match": true,
+      "pages": 102,
+      "notice": {
+        "ogl_v3": true,
+        "crown": true,
+        "exceptions": true,
+        "third_party": true
+      },
+      "locators": [
+        {
+          "page": 14,
+          "unit_and_completion": true,
+          "target_80": true,
+          "reported_106": true,
+          "published": true,
+          "copyright_or_source_marker": false
+        }
+      ]
+    },
+    {
+      "family": "A_DEV_RPA",
+      "url": "https://www.gov.uk/government/publications/rural-payments-agency-annual-report-and-accounts-2024-to-2025/rural-payments-agency-annual-report-and-accounts-2024-25",
+      "expected_main_sha256": "6caac17e47fc1d12f36887d827f9ac27b7c1e84113897008e7e43475be38e3e8",
+      "http": 200,
+      "bytes": 1207761,
+      "raw_sha256": "e668e0c9d85a781035caa39668ec185a7b92be711b60adfe7147484e3d935240",
+      "type": "text/html; charset=utf-8",
+      "main_sha256": "6caac17e47fc1d12f36887d827f9ac27b7c1e84113897008e7e43475be38e3e8",
+      "main_match": true,
+      "notice": {
+        "ogl_v3": true,
+        "crown": true,
+        "exceptions": true,
+        "third_party": true
+      },
+      "locators": [
+        {
+          "matching_row": true,
+          "unit_composite": true,
+          "reported_388": true,
+          "header_period": true,
+          "copyright_or_source_marker": false
+        }
+      ]
+    },
+    {
+      "family": "A_DEV_ACAS",
+      "url": "https://assets.publishing.service.gov.uk/media/687807c60263c35f52e4dcc7/acas_annual_report_2024_to_2025_accessible.pdf",
+      "expected_sha256": "c3412801fcf14f97df0abc174c50480a5fbd728828991fd02e8cbed6f139dcfd",
+      "http": 200,
+      "bytes": 3480196,
+      "raw_sha256": "c3412801fcf14f97df0abc174c50480a5fbd728828991fd02e8cbed6f139dcfd",
+      "type": "application/pdf",
+      "raw_match": true,
+      "pages": 129,
+      "notice": {
+        "ogl_v3": true,
+        "crown": true,
+        "exceptions": true,
+        "third_party": true
+      },
+      "locators": [
+        {
+          "page": 47,
+          "answered": true,
+          "calls": true,
+          "reported_594110": true,
+          "copyright_or_source_marker": false
+        },
+        {
+          "page": 57,
+          "answered": true,
+          "calls": true,
+          "reported_594110": true,
+          "copyright_or_source_marker": false
+        }
+      ]
+    },
+    {
+      "family": "A_DEV_ACAS",
+      "role": "q4_bulletin",
+      "url": "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025/january-to-march-2025",
+      "expected_main_sha256": "154b8e4cc74ae7fb730a252270ed5ed698bc1a58a765ab9c8050925261b4f065",
+      "http": 200,
+      "bytes": 64390,
+      "raw_sha256": "193cd2ecdfb4a5b018b46a63eef7819a8cb30245e45324f7fa6c83e6e11ca1c7",
+      "type": "text/html; charset=utf-8",
+      "main_sha256": "154b8e4cc74ae7fb730a252270ed5ed698bc1a58a765ab9c8050925261b4f065",
+      "main_match": true,
+      "locators": {
+        "quarter_values_all": true,
+        "rounding": true,
+        "event_definition": true,
+        "multiple_records_per_topic": true
+      },
+      "locator_tables": [
+        {
+          "all_quarters": true,
+          "third_party_marker": false
+        }
+      ]
+    },
+    {
+      "family": "A_DEV_ACAS",
+      "role": "rights",
+      "url": "https://www.acas.org.uk/copyright",
+      "expected_main_sha256": "600987cb5a1bc2fd3d6b62e0971832d1d5342bcb9585e9cd0ad588cfeb89e545",
+      "http": 200,
+      "bytes": 32156,
+      "raw_sha256": "6b716f49cc765363156e2faa18ce262db0fab52e05cfd6cf00521037fdd5b160",
+      "type": "text/html; charset=utf-8",
+      "main_sha256": "600987cb5a1bc2fd3d6b62e0971832d1d5342bcb9585e9cd0ad588cfeb89e545",
+      "main_match": true,
+      "rights_flags": {
+        "cc_or_ogl": true,
+        "third_party": true,
+        "attribution": true,
+        "research": true,
+        "nz_by3": false
+      }
+    },
+    {
+      "family": "A_DEV_INZ",
+      "role": "series_index",
+      "url": "https://www.immigration.govt.nz/about-us/research-and-statistics/immigration-statistics/statistics/",
+      "expected_main_sha256": "50d317f6ca56b85d6a991112bfd0b4909f03282438663ebd77a075bc22b621f6",
+      "http": 200,
+      "bytes": 700029,
+      "raw_sha256": "feecc50824cf30f3ec2dfbf65a4c8807b0b731710c8ad9348e38ffef759f194f",
+      "type": "text/html; charset=utf-8",
+      "main_sha256": "50d317f6ca56b85d6a991112bfd0b4909f03282438663ebd77a075bc22b621f6",
+      "main_match": true,
+      "locators": {
+        "random_rounding": true,
+        "privacy_reason": true,
+        "difference_possible": true,
+        "mbie_link": true
+      },
+      "explicit_source_markers_near_claim": [
+        false
+      ]
+    },
+    {
+      "family": "A_DEV_INZ",
+      "role": "rights",
+      "url": "https://www.immigration.govt.nz/about-us/about-this-site/copyright/",
+      "expected_main_sha256": null,
+      "http": 200,
+      "bytes": 668205,
+      "raw_sha256": "5a5debb202a47594df4fd12d3acc7c33d6f0ac83e35d09add2dcf52bf046d2bb",
+      "type": "text/html; charset=utf-8",
+      "main_sha256": "2e24f13c60efab01bd3f9c45167b37c4651c168184738b5bff4d7d3a8a681f15",
+      "main_match": null,
+      "rights_flags": {
+        "cc_or_ogl": true,
+        "third_party": true,
+        "attribution": true,
+        "research": false,
+        "nz_by3": true
+      }
+    }
+  ],
+  "families": [
+    {
+      "id": "A_DEV_NE",
+      "eligible_local_descriptive": true,
+      "source_ids": [
+        "G13"
+      ],
+      "attribution": "Natural England, Annual report and accounts 2024 to 2025, Crown copyright 2026, Open Government Licence v3.0, PDF page index 14; link exact source.",
+      "locator": "KPI A item 03; rights page index 2",
+      "paraphrased_claims": [
+        "FY2024–25 target: complete 80 marine protected area condition assessments.",
+        "Report says 106 condition assessments were completed and published during the year."
+      ],
+      "unknown": [
+        "Does not establish unique assessed sites or full operational count methodology."
+      ],
+      "right_scope": "Exact raw PDF matched, report OGL3 conditional notice and no third-party/source marker observed on relevant page; limited factual paraphrase with attribution only.",
+      "source_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "id": "A_DEV_RPA",
+      "eligible_local_descriptive": true,
+      "source_ids": [
+        "G16"
+      ],
+      "attribution": "Rural Payments Agency annual report and accounts 2024–25, Crown copyright 2025, OGL v3.0, Complaints section/table; exact HTML link.",
+      "locator": "Complaints handled table FY2024–25; report-specific rights front matter; main DOM hash stable, raw variant",
+      "paraphrased_claims": [
+        "The FY2024–25 table records 388 complaint dispositions across the combined categories of complaints resolved, withdrawn or cancelled."
+      ],
+      "unknown": [
+        "The three components are not separately established in this table; cannot claim 388 were all resolved."
+      ],
+      "right_scope": "Same normalized main text, report-specific conditional OGL and no separate source/copyright marker observed in selected table; own factual paraphrase with attribution only.",
+      "source_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "id": "A_DEV_ACAS",
+      "eligible_local_descriptive": true,
+      "source_ids": [
+        "G01"
+      ],
+      "attribution": "Acas annual report and accounts 2024–25, Crown copyright 2025, OGL v3.0, printed p45/55; Acas Q4 helpline statistical bulletin 4 July 2025 §§2/5, copyright notice reviewed 21 September 2022. Cite both links.",
+      "locator": "PDF index47/57; Q4 bulletin table and glossary, rights page",
+      "paraphrased_claims": [
+        "Annual report records 594110 answered helpline voice calls in FY2024–25.",
+        "Q4 bulletin shows rounded quarterly call volumes 130100, 144800, 158700 and 165100 across FY2024–25; its glossary defines call volume as inbound calls answered by advisers."
+      ],
+      "analyst_note": {
+        "rounded_sum": 598700,
+        "annual_report": 594110,
+        "difference": 4590,
+        "conditional_rounding_bound": 200,
+        "condition": "Assume the same disjoint event series and nearest-hundred rounding. Then rounding alone cannot reconcile these published figures. Actual cause unknown; no crosswalk proven. This is a derived analyst check, not a quotation or statement by Acas."
+      },
+      "unknown": [
+        "Cannot infer unique callers, cause of discrepancy, or which publication is more complete."
+      ],
+      "right_scope": "Exact annual PDF and bulletin/copyright main hashes match. Annual PDF OGL3 conditional; Acas site permits research reuse with attribution and third-party/exclusion caveats; no separate marker observed in selected table. Own limited facts only.",
+      "source_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "id": "A_DEV_INZ",
+      "eligible_local_descriptive": true,
+      "source_ids": [
+        "S14"
+      ],
+      "attribution": "Immigration New Zealand, Immigration datasets and Migration Data Explorer, Crown copyright on behalf of Ministry, CC BY 3.0 New Zealand, index wording as observed 24 December 2026; exact index link.",
+      "locator": "Migration Data Explorer section; current site copyright policy",
+      "paraphrased_claims": [
+        "Explorer figures are randomly rounded to multiples of three for privacy.",
+        "Published values may therefore differ slightly from earlier published data."
+      ],
+      "unknown": [
+        "Rounded explorer display is not proof of exact underlying counts; no inference on the actual random rounding realization."
+      ],
+      "right_scope": "Index main hash stable, rights page CC BY 3.0 NZ with third-party exclusions and Crown/Ministry attribution; use only index explanation, not linked MBIE app data or personal data; no marker in paragraph.",
+      "source_independence_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "eligible_local_descriptive_count": 4,
+  "scientific_gates": {
+    "actual_n": 0,
+    "scientific_admission": false,
+    "human_gold": false,
+    "real_pilot": false,
+    "model_training": false,
+    "external_source_dispatch": false
+  }
+}
