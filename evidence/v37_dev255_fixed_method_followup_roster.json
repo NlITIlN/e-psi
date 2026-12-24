@@ -1,0 +1,92 @@
+{
+  "schema": "e-psi-v37-dev255_fixed_method_followup_roster",
+  "partition": "method-development/evaluation",
+  "source_matrix_sha256": "db4ae728067bcd2073efc2462eaf7856c86b25a3a275eb57b8703b7096c6f04d",
+  "predecessor_commit": "46b49ea02ce24370bb0f819f1b01752b5881f8b0",
+  "scope": "Finite method-only follow-up on exactly eight already exposed provisional reported counts. No new candidate slots, no substitution or independently sampled case, no numerical values in search queries. One exact search per row in fixed order; capture every returned URL token, failures and rights status; no retries or narrowing after observing results. Official primary sources only, select earliest source with explicitly matching metric and period definition where possible, record ambiguity. Metadata first and report-specific rights before use, no raw text or external dispatch. No expansion of original report search.",
+  "rows": [
+    {
+      "slot": "G01",
+      "metric": "Acas national helpline answered voice calls",
+      "query": "site:acas.org.uk helpline calls answered statistics data methodology annual 2024 2025",
+      "status": "frozen",
+      "source_urls": [],
+      "method_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G03",
+      "metric": "Charity Commission removals from register",
+      "query": "site:gov.uk Charity Commission charities removed from register official reporting definitions 2024 2025",
+      "status": "frozen",
+      "source_urls": [],
+      "method_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G07",
+      "metric": "Forestry Commission restocking notices issued",
+      "query": "site:gov.uk Forestry Commission alleged illegal felling restocking notices issued statistics definitions 2024 2025",
+      "status": "frozen",
+      "source_urls": [],
+      "method_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G10",
+      "metric": "IPO tribunal decisions",
+      "query": "site:gov.uk Intellectual Property Office tribunal decisions statistics counting methodology 2024 2025",
+      "status": "frozen",
+      "source_urls": [],
+      "method_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G11",
+      "metric": "Insolvency Service prosecutions cases brought",
+      "query": "site:gov.uk Insolvency Service criminal prosecutions cases brought management information definition 2024 2025",
+      "status": "frozen",
+      "source_urls": [],
+      "method_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G13",
+      "metric": "Natural England MPA condition assessments completed and published",
+      "query": "site:gov.uk Natural England Marine Protected Area condition assessments monitoring method assessment reporting 2024 2025",
+      "status": "frozen",
+      "source_urls": [],
+      "method_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G14",
+      "metric": "Ofsted state-funded school actual inspections",
+      "query": "site:gov.uk Ofsted state funded schools inspections official statistics methodology counting inspections financial year 2024 2025",
+      "status": "frozen",
+      "source_urls": [],
+      "method_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G16",
+      "metric": "RPA complaint dispositions resolved withdrawn cancelled",
+      "query": "site:gov.uk Rural Payments Agency complaints resolved withdrawn cancelled reporting definition 2024 2025",
+      "status": "frozen",
+      "source_urls": [],
+      "method_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
