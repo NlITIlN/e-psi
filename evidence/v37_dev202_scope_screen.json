@@ -1,0 +1,230 @@
+{
+  "schema": "v37_dev202_prospective_scope_screen_v1",
+  "observed_date": "2026-12-24",
+  "prior_pins": {
+    "evidence/v37_dev199_prospective_roster.json": "bf44060bafbf02567dada1238b109a2dfcb8dc2c71f34bd465198626a346266a",
+    "evidence/v37_dev200_discovery_wave1.json": "613e5d64869986ece5c6286800f4ca470e8de97fe77a393706c8445b72dac97e",
+    "evidence/v37_dev201_discovery_continuation.json": "5af30da1ece7267eba35942aeaf6d0c3ed34c7f3602e416f69f70fd6a70de257"
+  },
+  "rows": [
+    {
+      "slot": "S01",
+      "status": "genre_scope_potential",
+      "title": "FY 2024 Annual Performance Report",
+      "genre": "APR",
+      "pages": 29,
+      "version_status": "Jan 2025 in filenames only; two identical web-render page/line counts and matching opening text, not byte equality",
+      "urls": [
+        "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=3",
+        "https://www.gsa.gov/system/files/GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=25"
+      ],
+      "locator": "PDF page 3 (printed 2), purpose: FY2024 actual versus plan",
+      "risk": "interagency shared metrics; exclude government-wide derived counts until traced",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "S02",
+      "status": "genre_scope_potential",
+      "title": "Fiscal Year 2024 Annual Performance Report",
+      "genre": "APR",
+      "pages": 101,
+      "version_status": "SBA landing labels Jan 16 2025; target filename contains 2025-0123 and upload path Feb2025; do not infer publication chronology",
+      "urls": [
+        "https://www.sba.gov/document/report--congressional-budget-justification-annual-performance-report/",
+        "https://cdn.www.sba.gov/app/uploads/2025/02/23230711/FY24%20SBA%20APR-2025-0123-508.pdf?download=1"
+      ],
+      "locator": "cover and contents, FY2024 performance report; actual tables not yet reviewed",
+      "risk": "GSA/SBA procurement/shared agency reporting; trace specific measures",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "S03",
+      "status": "not_confirmed",
+      "reason": "budget justification and FOIA portal, no matching actual agency-wide report in recorded return",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "S04",
+      "status": "unknown_exposure",
+      "reason": "failed result capture; reserve publisher domain",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "S05",
+      "status": "unknown_exposure",
+      "reason": "failed result capture; reserve publisher domain",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "O01",
+      "status": "unknown_exposure",
+      "reason": "failed result capture; reserve publisher domain",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "O02",
+      "status": "genre_scope_potential",
+      "title": "Annual Performance Report for Fiscal Year 2024",
+      "genre": "APR",
+      "pages": 48,
+      "version_status": "dated Jan 17 2025 on cover; later June 24 2025 Annual Report is lower priority, cites APR separately",
+      "urls": [
+        "https://www.mspb.gov/About/annual_reports/MSPB_Annual_Report_for_FY_2024.PDF#page=1",
+        "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=4"
+      ],
+      "locator": "foreword PDF page 5; actual annual results vs March 2024 targets; exclude individual cases",
+      "risk": "OSC/MSPB civil service case process and OPM upstream overlap; precautionary linked risk",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "O03",
+      "status": "genre_scope_potential",
+      "title": "Performance and Accountability Report for Fiscal Year 2024",
+      "genre": "PAR",
+      "pages": 86,
+      "version_status": "official reports index lists 2024 PAR alongside distinct Annual Report to Congress; exact issue date pending",
+      "urls": [
+        "https://osc.gov/resources/reports/",
+        "https://osc.gov/~assets/docs/fy-2024-performance-and-accountability-report.pdf"
+      ],
+      "locator": "PDF cover/page 3 contents, aggregate performance section tables 1-10, avoid individual cases",
+      "risk": "OSC/MSPB case pipeline and OPM upstream overlap; precautionary linked risk",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "O04",
+      "status": "not_confirmed",
+      "reason": "no attributable merged search result; not evidence report does not exist",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "O05",
+      "status": "not_confirmed",
+      "reason": "official strategy/performance listing shows FY2024 agency financial report and budget submissions, no explicit qualifying APR/PAR/AR; do not substitute AFR",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "I01",
+      "status": "out_of_scope_confirmed",
+      "reason": "ambiguous annual-report media locator explicitly Grizzly Bear Recovery Program, not agency-wide, although media page marks public domain; no substitution",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "I02",
+      "status": "not_confirmed",
+      "reason": "project/program/water-year results, not confirmed agency-wide FY2024",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "I03",
+      "status": "not_confirmed",
+      "reason": "returned research news article not agency-wide annual report",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "I04",
+      "status": "not_confirmed",
+      "reason": "regional Southern Research Station report, not service-wide",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    },
+    {
+      "slot": "I05",
+      "status": "genre_scope_potential",
+      "title": "FY 2024 Performance and Accountability Report",
+      "genre": "PAR",
+      "pages": 73,
+      "version_status": "Nov 2024 on cover; official index explicitly lists 2024 PAR; annual report lower priority",
+      "urls": [
+        "https://www.fmc.gov/wp-content/uploads/2024/11/FMC-FY2024-PAR.pdf#page=2",
+        "https://www.fmc.gov/about/strategies-budgets-and-performance/performance-and-accountability-reports/"
+      ],
+      "locator": "cover and contents performance overview and Annual Performance Report section; avoid individual cases",
+      "risk": "maritime regulation and OPM government-wide reporting possible overlaps; check exact measures",
+      "scientific_admitted": false,
+      "rights_verified": false,
+      "original_hash": null,
+      "independence_verified": false,
+      "seen": true
+    }
+  ],
+  "scope_potential_count": 5,
+  "admitted_candidate_count": 0,
+  "scientific_actual_n": 0,
+  "reference_gold": false,
+  "external_dispatch": false,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false,
+  "new_followed_links": [
+    "https://cdn.www.sba.gov/app/uploads/2025/02/23230711/FY24%20SBA%20APR-2025-0123-508.pdf?download=1",
+    "https://osc.gov/~assets/docs/fy-2024-performance-and-accountability-report.pdf"
+  ],
+  "scope_only": true,
+  "possible_link_pairs": [
+    [
+      "O02",
+      "O03"
+    ],
+    [
+      "S01",
+      "S02"
+    ]
+  ],
+  "note": "Observed public web-render excerpts and official index; no raw PDF retrieval or extraction, no rights or independence established; no new search. Links to official reports were followed only for matching predeclared genres. Potentially related publishers are not counted as independent."
+}
