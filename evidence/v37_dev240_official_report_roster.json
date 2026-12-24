@@ -1,0 +1,201 @@
+{
+  "schema": "e-psi-v37-dev240_official_report_roster",
+  "partition": "method-development/evaluation",
+  "status": "locked_before_report_discovery",
+  "owner_decision_message": "Sentinel_fd2f6489ae948191b1487661e43ee675",
+  "owner_choice": "official_reports",
+  "prior_exclusion_commit": "eb367e664ae5a5d9558e7d6561ac2cbf4f7bf74d",
+  "candidate_domain": "GOV.UK official annual reports of UK public-service bodies for explicit FY2024-25; operational aggregates only, actual period bounds checked",
+  "policy_basis": [
+    "https://www.gov.uk/help/terms-conditions",
+    "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  ],
+  "scientific_design_approved": false,
+  "source_records": [],
+  "scientific_admission": false,
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false,
+  "slots": [
+    {
+      "slot": "G01",
+      "publisher_label": "Acas",
+      "query": "site:gov.uk/government/publications \"Acas\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G02",
+      "publisher_label": "Animal and Plant Health Agency",
+      "query": "site:gov.uk/government/publications \"Animal and Plant Health Agency\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G03",
+      "publisher_label": "Charity Commission for England and Wales",
+      "query": "site:gov.uk/government/publications \"Charity Commission for England and Wales\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G04",
+      "publisher_label": "Companies House",
+      "query": "site:gov.uk/government/publications \"Companies House\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G05",
+      "publisher_label": "Environment Agency",
+      "query": "site:gov.uk/government/publications \"Environment Agency\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G06",
+      "publisher_label": "Food Standards Agency",
+      "query": "site:gov.uk/government/publications \"Food Standards Agency\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G07",
+      "publisher_label": "Forestry Commission",
+      "query": "site:gov.uk/government/publications \"Forestry Commission\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G08",
+      "publisher_label": "Health and Safety Executive",
+      "query": "site:gov.uk/government/publications \"Health and Safety Executive\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G09",
+      "publisher_label": "HM Land Registry",
+      "query": "site:gov.uk/government/publications \"HM Land Registry\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G10",
+      "publisher_label": "Intellectual Property Office",
+      "query": "site:gov.uk/government/publications \"Intellectual Property Office\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G11",
+      "publisher_label": "Insolvency Service",
+      "query": "site:gov.uk/government/publications \"Insolvency Service\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G12",
+      "publisher_label": "Met Office",
+      "query": "site:gov.uk/government/publications \"Met Office\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G13",
+      "publisher_label": "Natural England",
+      "query": "site:gov.uk/government/publications \"Natural England\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G14",
+      "publisher_label": "Ofsted",
+      "query": "site:gov.uk/government/publications \"Ofsted\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G15",
+      "publisher_label": "Planning Inspectorate",
+      "query": "site:gov.uk/government/publications \"Planning Inspectorate\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G16",
+      "publisher_label": "Rural Payments Agency",
+      "query": "site:gov.uk/government/publications \"Rural Payments Agency\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G17",
+      "publisher_label": "Student Loans Company",
+      "query": "site:gov.uk/government/publications \"Student Loans Company\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G18",
+      "publisher_label": "Valuation Office Agency",
+      "query": "site:gov.uk/government/publications \"Valuation Office Agency\" \"annual report\" 2024 2025",
+      "status": "unqueried",
+      "urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    }
+  ]
+}
