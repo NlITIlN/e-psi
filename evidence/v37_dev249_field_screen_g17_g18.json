@@ -1,0 +1,45 @@
+{
+  "schema": "e-psi-v37-dev249_field_screen_g17_g18",
+  "partition": "method-development/evaluation",
+  "edition_capture_sha256": "9b949d69c5bd0ffef531c78e9af542b76cb6f2f60248e14e7e2f94eb3ca5be46",
+  "protocol_sha256": "df8a1dc5354e1fb386110d8cb8f01a8c869d017e44717809bc89395ac88e0f51",
+  "scope": "Last two fixed slots; one exact PDF byte match and one HTML raw variation with stable normalized main hash; detection completeness not guaranteed.",
+  "rows": [
+    {
+      "slot": "G17",
+      "source_url": "https://www.gov.uk/government/publications/slc-annual-report-and-accounts-2024-to-2025/slc-annual-report-and-accounts-2024-2025",
+      "edition_sha256": "d09336a8db77a17706d68b02befea31962e9759a29323a0f18075d2da985dc8f",
+      "status": "no_qualifying_annual_service_output_table_found",
+      "raw_match": false,
+      "observed_sha256": "91be08680b9f7c15b1002ce10ea8d60e11badb0a71d059d290a5be18789df177",
+      "main_match": true,
+      "report_rights_status": "conditional report OGL3; no conflict in inspected front matter",
+      "proposed_label": null,
+      "reported_count": null,
+      "locator": "HTML performance overview, APRA, customer, shareholder, colleague measures before 4. Accountability Report; 21 detected tables",
+      "reason": "First geographic table loan book balance, financial stock; directorate list; annual APRA and customer performance mostly ratios, scores, finance. Narrative 2.0m processed applications refers to academic year, approximate and not table, cannot substitute. Raw varied but main matched.",
+      "publisher_data_lineage": "SLC joint administration and HMRC/DfE relationships; Companies House filing potential duplicate, not independent",
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G18",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6878f3f42bad77c3dae4dd91/Annual_Report___Accounts_2024-25.pdf",
+      "edition_sha256": "39cae579b67d09d6f8187e0325a129390c488d2e128bdeb9573ee60d5f4bf7e0",
+      "status": "no_qualifying_annual_service_output_table_detected",
+      "raw_match": true,
+      "main_match": null,
+      "report_rights_status": "conditional report OGL3 original PDF page index3; no conflicting front notice detected",
+      "proposed_label": null,
+      "reported_count": null,
+      "locator": "PDF index5–50 (printed pp6–51) before financial commentary; exact original PDF local parse, hosted renderer unavailable",
+      "reason": "Three detected tables: percentage graphic on index38, targets versus actual rates/duration index44, sustainability index46. No actual annual discrete agency output count in detected tables; visual completeness pending. Prose not substituted.",
+      "publisher_data_lineage": "Valuation Office Agency reports HMRC/DWP case performance; relationships to assess",
+      "independence_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
