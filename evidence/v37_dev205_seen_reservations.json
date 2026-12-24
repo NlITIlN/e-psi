@@ -1,0 +1,356 @@
+{
+  "schema": "v37_dev205_prospective_seen_reservations_v1",
+  "prior_pins": {
+    "evidence/v37_dev199_prospective_roster.json": "bf44060bafbf02567dada1238b109a2dfcb8dc2c71f34bd465198626a346266a",
+    "evidence/v37_dev200_discovery_wave1.json": "613e5d64869986ece5c6286800f4ca470e8de97fe77a393706c8445b72dac97e",
+    "evidence/v37_dev201_discovery_continuation.json": "5af30da1ece7267eba35942aeaf6d0c3ed34c7f3602e416f69f70fd6a70de257",
+    "evidence/v37_dev202_scope_screen.json": "90694f87df49cc226d7e5e0bb9b349adeb3874571a93f078f929d9b5ea20f19e",
+    "evidence/v37_dev203_source_policy_screen.json": "473286a9d2e83babf50ec7ff60d59d0c1ba22e204db304b38c9205b15f9bf190",
+    "evidence/v37_dev204_transient_pdf_fingerprints.json": "6e510babc283f2e983ef813423db929fc25cba4524420078236d8b8ae8ba981c"
+  },
+  "rows": [
+    {
+      "slot": "S01",
+      "root": "dev199_fy2024_slot_s01",
+      "publisher": "General Services Administration",
+      "domain": "gsa.gov",
+      "urls": [
+        "https://itvmo.gsa.gov/about/",
+        "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+        "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=2",
+        "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=21",
+        "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=3",
+        "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=8",
+        "https://www.gsa.gov/system/files/GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+        "https://www.gsa.gov/system/files/GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=25",
+        "https://www.gsa.gov/system/files?file=GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf"
+      ],
+      "raw_hashes": [
+        "244c4165dc34c34ce392a4cf9a759bbc14e9c9fdb5db6425cd61a2771fb64be5"
+      ],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+        "https://gsa.gov/system/files/GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+        "https://gsa.gov/system/files?file=GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+        "https://itvmo.gsa.gov/about"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "S02",
+      "root": "dev199_fy2024_slot_s02",
+      "publisher": "Small Business Administration",
+      "domain": "sba.gov",
+      "urls": [
+        "https://cdn.www.sba.gov/app/uploads/2025/02/23230711/FY24%20SBA%20APR-2025-0123-508.pdf?download=1",
+        "https://www.sba.gov/document/report--congressional-budget-justification-annual-performance-report/",
+        "https://www.sba.gov/document/support-investment-capital-advisory-committee-icac-annual-report/"
+      ],
+      "raw_hashes": [
+        "9c77f8b5315542ffee8886741ea6edf49f2074953c0186f8ff1f3dc87d20ff85"
+      ],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://cdn.www.sba.gov/app/uploads/2025/02/23230711/FY24%20SBA%20APR-2025-0123-508.pdf?download=1",
+        "https://sba.gov/document/report--congressional-budget-justification-annual-performance-report",
+        "https://sba.gov/document/support-investment-capital-advisory-committee-icac-annual-report"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "S03",
+      "root": "dev199_fy2024_slot_s03",
+      "publisher": "AmeriCorps",
+      "domain": "americorps.gov",
+      "urls": [
+        "https://americorps.gov/sites/default/files/document/AmeriCorps-FY-2024-CBJ-508.pdf#page=78",
+        "https://www.americorps.gov/about/agency-overview/foia-privacy-act"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://americorps.gov/about/agency-overview/foia-privacy-act",
+        "https://americorps.gov/sites/default/files/document/AmeriCorps-FY-2024-CBJ-508.pdf"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "S04",
+      "root": "dev199_fy2024_slot_s04",
+      "publisher": "Peace Corps",
+      "domain": "peacecorps.gov",
+      "urls": [],
+      "raw_hashes": [],
+      "unknown_exposure": true,
+      "canonical_urls": [],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "S05",
+      "root": "dev199_fy2024_slot_s05",
+      "publisher": "National Endowment for the Arts",
+      "domain": "arts.gov",
+      "urls": [],
+      "raw_hashes": [],
+      "unknown_exposure": true,
+      "canonical_urls": [],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "O01",
+      "root": "dev199_fy2024_slot_o01",
+      "publisher": "Equal Employment Opportunity Commission",
+      "domain": "eeoc.gov",
+      "urls": [],
+      "raw_hashes": [],
+      "unknown_exposure": true,
+      "canonical_urls": [],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "O02",
+      "root": "dev199_fy2024_slot_o02",
+      "publisher": "Merit Systems Protection Board",
+      "domain": "mspb.gov",
+      "urls": [
+        "https://www.mspb.gov/About/annual.htm",
+        "https://www.mspb.gov/About/annual_reports/MSPB_Annual_Report_for_FY_2024.PDF#page=1",
+        "https://www.mspb.gov/about/annual.htm",
+        "https://www.mspb.gov/about/annual_reports/MSPB_Annual_Report_for_FY_2024.PDF#page=5",
+        "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=11",
+        "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=2",
+        "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=3",
+        "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=4"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://mspb.gov/About/annual.htm",
+        "https://mspb.gov/About/annual_reports/MSPB_Annual_Report_for_FY_2024.PDF",
+        "https://mspb.gov/about/annual.htm",
+        "https://mspb.gov/about/annual_reports/MSPB_Annual_Report_for_FY_2024.PDF",
+        "https://mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "O03",
+      "root": "dev199_fy2024_slot_o03",
+      "publisher": "Office of Special Counsel",
+      "domain": "osc.gov",
+      "urls": [
+        "https://osc.gov/about/foia/reports/",
+        "https://osc.gov/resources/reports/",
+        "https://osc.gov/~assets/docs/fy-2024-performance-and-accountability-report.pdf",
+        "https://www.osc.gov/about//foia/reports/",
+        "https://www.osc.gov/about/foia/reports/",
+        "https://www.osc.gov/news/2025-01-06/osc-s-2024-accomplishments-include-record-breaking-results-and-first-ever-actions/",
+        "https://www.osc.gov/resources/reports/"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://osc.gov/about//foia/reports",
+        "https://osc.gov/about/foia/reports",
+        "https://osc.gov/news/2025-01-06/osc-s-2024-accomplishments-include-record-breaking-results-and-first-ever-actions",
+        "https://osc.gov/resources/reports",
+        "https://osc.gov/~assets/docs/fy-2024-performance-and-accountability-report.pdf"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "O04",
+      "root": "dev199_fy2024_slot_o04",
+      "publisher": "Federal Labor Relations Authority",
+      "domain": "flra.gov",
+      "urls": [],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "O05",
+      "root": "dev199_fy2024_slot_o05",
+      "publisher": "Federal Election Commission",
+      "domain": "fec.gov",
+      "urls": [
+        "https://www.fec.gov/about/reports-about-fec/foia-reports/chief-foia-officer-report-2024/",
+        "https://www.fec.gov/about/reports-about-fec/foia-reports/foia-annual-report-fy-2024-pdf/",
+        "https://www.fec.gov/about/reports-about-fec/foia-reports/foia-annual-report-fy-2024-xml/",
+        "https://www.fec.gov/about/reports-about-fec/strategy-budget-and-performance/",
+        "https://www.fec.gov/resources/cms-content/documents/FEC-FY-2024-Agency-Financial-Report.pdf#page=7",
+        "https://www.fec.gov/resources/cms-content/documents/FOIA_annual_report_fiscal_year_2024.pdf#page=1"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://fec.gov/about/reports-about-fec/foia-reports/chief-foia-officer-report-2024",
+        "https://fec.gov/about/reports-about-fec/foia-reports/foia-annual-report-fy-2024-pdf",
+        "https://fec.gov/about/reports-about-fec/foia-reports/foia-annual-report-fy-2024-xml",
+        "https://fec.gov/about/reports-about-fec/strategy-budget-and-performance",
+        "https://fec.gov/resources/cms-content/documents/FEC-FY-2024-Agency-Financial-Report.pdf",
+        "https://fec.gov/resources/cms-content/documents/FOIA_annual_report_fiscal_year_2024.pdf"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "I01",
+      "root": "dev199_fy2024_slot_i01",
+      "publisher": "Fish and Wildlife Service",
+      "domain": "fws.gov",
+      "urls": [
+        "https://www.fws.gov/media/2023-fish-and-aquatic-conservation-annual-report-uncharted-waters-building-resilience-face",
+        "https://www.fws.gov/media/2024-annual-report",
+        "https://www.fws.gov/media/2024-annual-report-monitoring-conducted-compliance-u-s-fish-and-wildlife-service-incidental",
+        "https://www.fws.gov/media/fiscal-year-2024-fish-and-wildlife-service-budget-justification",
+        "https://www.fws.gov/sites/default/files/documents/2026-06/2024-gbrp-annual-report.pdf#page=2"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://fws.gov/media/2023-fish-and-aquatic-conservation-annual-report-uncharted-waters-building-resilience-face",
+        "https://fws.gov/media/2024-annual-report",
+        "https://fws.gov/media/2024-annual-report-monitoring-conducted-compliance-u-s-fish-and-wildlife-service-incidental",
+        "https://fws.gov/media/fiscal-year-2024-fish-and-wildlife-service-budget-justification",
+        "https://fws.gov/sites/default/files/documents/2026-06/2024-gbrp-annual-report.pdf"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "I02",
+      "root": "dev199_fy2024_slot_i02",
+      "publisher": "Bureau of Reclamation",
+      "domain": "usbr.gov",
+      "urls": [
+        "https://data.usbr.gov/catalog/4494/item/128580",
+        "https://www.usbr.gov/mp/bdo/lto/apr.html",
+        "https://www.usbr.gov/mp/ptms/",
+        "https://www.usbr.gov/mp/ptms/docs/maa-2024-annual-report.pdf#page=2",
+        "https://www.usbr.gov/pn/fcrps/documents/gooseisland2024.pdf#page=1",
+        "https://www.usbr.gov/uc/DocLibrary/Reports/Paradox/uc-2024annualreport-paradoxvalleyseismicnetwork-508-20250800.pdf#page=1"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://data.usbr.gov/catalog/4494/item/128580",
+        "https://usbr.gov/mp/bdo/lto/apr.html",
+        "https://usbr.gov/mp/ptms",
+        "https://usbr.gov/mp/ptms/docs/maa-2024-annual-report.pdf",
+        "https://usbr.gov/pn/fcrps/documents/gooseisland2024.pdf",
+        "https://usbr.gov/uc/DocLibrary/Reports/Paradox/uc-2024annualreport-paradoxvalleyseismicnetwork-508-20250800.pdf"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "I03",
+      "root": "dev199_fy2024_slot_i03",
+      "publisher": "Army Corps of Engineers",
+      "domain": "usace.army.mil",
+      "urls": [
+        "https://www.usace.army.mil/Media/News/NewsSearch/Article/4006589/impact-of-usace-rd-continues-to-make-history/"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://usace.army.mil/Media/News/NewsSearch/Article/4006589/impact-of-usace-rd-continues-to-make-history"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "I04",
+      "root": "dev199_fy2024_slot_i04",
+      "publisher": "Forest Service",
+      "domain": "fs.usda.gov",
+      "urls": [
+        "https://research.fs.usda.gov/sites/default/files/2025-07/srs_fy_2024_annual_report.pdf#page=1"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://research.fs.usda.gov/sites/default/files/2025-07/srs_fy_2024_annual_report.pdf"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    },
+    {
+      "slot": "I05",
+      "root": "dev199_fy2024_slot_i05",
+      "publisher": "Federal Maritime Commission",
+      "domain": "fmc.gov",
+      "urls": [
+        "https://www.fmc.gov/about/freedom-of-information-act-requests-reports/foia-annual-reports-and-chief-foia-officer-reports/",
+        "https://www.fmc.gov/about/strategies-budgets-and-performance/annual-reports/",
+        "https://www.fmc.gov/about/strategies-budgets-and-performance/performance-and-accountability-reports/",
+        "https://www.fmc.gov/wp-content/uploads/2024/11/FMC-FY2024-PAR.pdf#page=17",
+        "https://www.fmc.gov/wp-content/uploads/2024/11/FMC-FY2024-PAR.pdf#page=2",
+        "https://www.fmc.gov/wp-content/uploads/2024/11/FMC-FY2024-PAR.pdf#page=35",
+        "https://www.fmc.gov/wp-content/uploads/2025/04/FY-2024-Annual-Report.pdf#page=4",
+        "https://www.fmc.gov/wp-content/uploads/2025/04/FY-2024-Annual-Report.pdf#page=7"
+      ],
+      "raw_hashes": [],
+      "unknown_exposure": false,
+      "canonical_urls": [
+        "https://fmc.gov/about/freedom-of-information-act-requests-reports/foia-annual-reports-and-chief-foia-officer-reports",
+        "https://fmc.gov/about/strategies-budgets-and-performance/annual-reports",
+        "https://fmc.gov/about/strategies-budgets-and-performance/performance-and-accountability-reports",
+        "https://fmc.gov/wp-content/uploads/2024/11/FMC-FY2024-PAR.pdf",
+        "https://fmc.gov/wp-content/uploads/2025/04/FY-2024-Annual-Report.pdf"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false
+    }
+  ],
+  "policy_urls": [
+    "https://www.fmc.gov/open-government-at-the-fmc/",
+    "https://www.fmc.gov/site-policies/",
+    "https://www.fmc.gov/site-policies/privacy-security-notice/",
+    "https://www.gsa.gov/website-information/website-policies",
+    "https://www.mspb.gov/privacy/website_privacy_policy.htm",
+    "https://www.osc.gov/about/foia/handbook/",
+    "https://www.osc.gov/about/policies/",
+    "https://www.sba.gov/about-sba/open-government/about-the-sba-gov-website/"
+  ],
+  "unknown_domains": [
+    "arts.gov",
+    "eeoc.gov",
+    "peacecorps.gov"
+  ],
+  "possible_links": [
+    [
+      "O02",
+      "O03"
+    ],
+    [
+      "S01",
+      "S02"
+    ]
+  ],
+  "counts": {
+    "slots": 15,
+    "exact_urls": 56,
+    "canonical_urls": 43,
+    "hashes": 2,
+    "policy_urls": 8,
+    "unknown_domains": 3
+  },
+  "scope": "Discovery seen exclusion only. Exact URL/hash collision, precautionary slot links, unknown exposure publisher domains. Not exhaustive semantic deduplication, not independent families.",
+  "scientific_actual_n": 0,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
