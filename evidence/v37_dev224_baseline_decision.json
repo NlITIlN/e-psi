@@ -1,0 +1,53 @@
+{
+  "schema": "e-psi-v37-dev224-baseline-decision",
+  "partition": "method-development/evaluation",
+  "decision_time": "2026-12-24T14:56:46+03:00",
+  "owner_choice": "technical_baseline_and_pilot_preparation",
+  "baseline": {
+    "replay_commit": "b7f28498c7e88b709fc69184983de1a8f53f53b1",
+    "integrated_regression_commit": "b7163550e74c64219c9e633e65a6fb8f2b99cfde",
+    "passed": 1433,
+    "collected": 1434,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "stage_count": 10,
+    "immutable_tag_commit": "ec331e5c49670db579b48b82d55ef4af29aecd3b"
+  },
+  "draft_protocol_commit": "91551b43d8dbd90394c5f83acf6201ddbbe8a7bb",
+  "historical": {
+    "unmapped": [
+      "T01",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T17",
+      "T18"
+    ],
+    "search_deferred": true,
+    "original_runner_recovered": false,
+    "equivalence_adopted": false
+  },
+  "pilot": {
+    "preparation_approved": true,
+    "descriptive_target_family_count": [
+      12,
+      15
+    ],
+    "scientific_design_approved": false,
+    "source_admission": false,
+    "actual_scientific_n": 0,
+    "real_launch_authorized": false,
+    "human_reviewers_assigned": false,
+    "external_source_dispatch": false,
+    "calibration": false,
+    "holdout": false,
+    "weight_training": false
+  }
+}
