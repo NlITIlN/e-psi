@@ -1,0 +1,750 @@
+{
+  "actual_scientific_n": 0,
+  "args": [
+    "--alias",
+    "qwen3-4b-q4km",
+    "--offline",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "17863",
+    "--no-ui",
+    "--no-warmup",
+    "-ngl",
+    "12",
+    "-c",
+    "2048",
+    "-np",
+    "1",
+    "-t",
+    "4",
+    "-tb",
+    "4",
+    "-b",
+    "512",
+    "-ub",
+    "128",
+    "--seed",
+    "42",
+    "--reasoning",
+    "off",
+    "--reasoning-format",
+    "none",
+    "--no-cache-prompt",
+    "--cache-ram",
+    "0",
+    "--jinja",
+    "--device",
+    "CUDA0",
+    "--split-mode",
+    "none",
+    "--main-gpu",
+    "0",
+    "--fit",
+    "off",
+    "--load-mode",
+    "none",
+    "--temp",
+    "0",
+    "--top-k",
+    "40",
+    "--top-p",
+    "0.95",
+    "--min-p",
+    "0.05",
+    "--repeat-penalty",
+    "1.0",
+    "--presence-penalty",
+    "0",
+    "--frequency-penalty",
+    "0"
+  ],
+  "external_source_dispatch": false,
+  "guard": {
+    "disk_floor_bytes": 1073741824,
+    "gpu_floor_mib": 1536,
+    "gpu_preload_mib": 5400,
+    "gpu_preload_temp_c_max": 70,
+    "gpu_preload_util_percent_max": 5,
+    "gpu_temp_c_cutoff": 80,
+    "health_timeout_seconds": 120,
+    "host_floor_bytes": 2147483648,
+    "host_preload_bytes": 6442450944,
+    "request_timeout_seconds": 90,
+    "resource_poll_seconds": 2,
+    "total_inference_seconds": 900
+  },
+  "guard_rationale": "4B file 2.497GB, fresh prospective 6GiB host preload allows model plus 2GiB floor and headroom. Prior 8B/14B 9GiB gate remains unchanged and is not waived. GPU/thermal cutoffs retained. No unrelated process closure.",
+  "human_gold": false,
+  "model": {
+    "alias": "qwen3-4b-q4km",
+    "bytes": 2497280640,
+    "file": "Qwen3-4B-Q4_K_M.gguf",
+    "sha256": "ab27b9bfa375a178d6cba48f3ad892b94b7739659dcc7aae8058ce0ffed6b328"
+  },
+  "model_training": false,
+  "partition": "method-development/evaluation",
+  "pins": {
+    "evidence/v37_dev269_split_a_b_development_plan.json": "53863cdb31ae064060ea97236c1bd59102f350179614827162a1b6d3fe3fbb63",
+    "evidence/v37_dev270_b_synthetic_input_cases.json": "3b39de7d15cc54a3aec6ac24092fa3510a3707fdaca6d03167d1b6944b32de6d",
+    "evidence/v37_dev272_a_source_fidelity_contrasts.json": "e95ebb134a74effa42eec4fb97c867c0b2cf37a12775815f4efc4f85cd034ecd",
+    "evidence/v37_dev272_a_source_fidelity_generation_prompts.json": "201a3e1326b52ab7a10914cbd30e438ccb6d18b11a57a9df7ff014bbd23f6f2c"
+  },
+  "planned_by_mode": {
+    "A_annotation": 16,
+    "A_generation": 4,
+    "B_exact": 12
+  },
+  "rows": [
+    {
+      "dispatch_id": "AB273-01",
+      "id": "B270-01",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A box contains 9 orange marked tokens, 21 orange unmarked tokens, 14 blue marked tokens, and 16 blue unmarked tokens. A token is chosen uniformly from all marked tokens only. What is the probability that it is orange?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "142100517e175e65373a0c3e0701d8096927bb5e05528d01299a52c20467160c"
+    },
+    {
+      "dispatch_id": "AB273-02",
+      "id": "B270-02",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "An archive contains 13 successful and 17 unsuccessful attempts in group R, and 5 successful and 25 unsuccessful attempts in group S. Choose uniformly among group S attempts only. What is the probability of a successful attempt?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "7a41a20ed8f0cfe7dde1e9c9ed3aa44f79b4d18a4149255e26bd8d08d748c698"
+    },
+    {
+      "dispatch_id": "AB273-03",
+      "id": "B270-03",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "There are 43 records: 7 valid flagged records, 10 valid unflagged records, 9 invalid flagged records, and 17 invalid unflagged records. Choose uniformly among the valid records only. What is the probability that the selected record is flagged?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "33baa0b4ab7ab051ca648ac820f0ee868deb1e5cbd7d0953ce9bcc01613f3cd8"
+    },
+    {
+      "dispatch_id": "AB273-04",
+      "id": "B270-04",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A bag has 7 yellow and 4 green beads. Draw a bead uniformly at random, replace it, mix, and draw a second bead uniformly. What is the probability that both drawn beads are yellow?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "7c9f35b500a794328e07af3d1c46e145c464a9650011ffe563b7bb67e46193f7"
+    },
+    {
+      "dispatch_id": "AB273-05",
+      "id": "B270-05",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A bag has 7 yellow and 4 green beads. Draw a bead uniformly at random, keep it out of the bag, and draw a second bead uniformly from the remaining beads. What is the probability that both drawn beads are yellow?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "fcebde16c4ee11e13c16aed89ffd030662d44ad949ad8c154b9a55e242cac405"
+    },
+    {
+      "dispatch_id": "AB273-06",
+      "id": "B270-06",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Two independent indicators switch on with probabilities 2/7 and 3/8, respectively. What is the probability that at least one of the indicators switches on?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "3a326546dbd1e49a8614ab9f493af319f3bb893020a434a56a2101ba9ceeab09"
+    },
+    {
+      "dispatch_id": "AB273-07",
+      "id": "B270-07",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A fixed plan contains 29 binary outcomes. Of these, 6 are confirmed positive, 15 are confirmed negative, and 8 are unknown. Unknown outcomes can be either positive or negative. Using all 29 planned outcomes as the denominator, give the sharp minimum and maximum possible positive fractions.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "2a623fe28d3a7daa6bf2abfdc45a4bd110dc1d025ae094187afdaa080788d94c"
+    },
+    {
+      "dispatch_id": "AB273-08",
+      "id": "B270-08",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A fixed plan contains 17 binary outcomes. Of these, 0 are confirmed positive, 13 are confirmed negative, and 4 are unknown. Unknown outcomes can be either positive or negative. Using all 17 planned outcomes as the denominator, give the sharp minimum and maximum possible positive fractions.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "4eaaa080dba1de336a1ac54525de7c6a1ca67647fc77df69e6fc9f8bb5fce3b9"
+    },
+    {
+      "dispatch_id": "AB273-09",
+      "id": "B270-09",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A fixed plan contains 24 binary outcomes. Of these, 10 are confirmed positive, 9 are confirmed negative, and 5 are unknown. Unknown outcomes can be either positive or negative. Using all 24 planned outcomes as the denominator, give the sharp minimum and maximum possible positive fractions.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "2feec13996caf98f346bb7953bd15bff4f1024e8587671b96ec31d8b9421292a"
+    },
+    {
+      "dispatch_id": "AB273-10",
+      "id": "B270-10",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A nonnegative integer is rounded to the nearest multiple of 10, with exact halfway ties rounded upwards. The displayed value is 740. Give the smallest and largest possible original integers.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "769765901e6c7f174c63cb111d32880a7673a6dcdf0bdcd630fbb1b2a964fd47"
+    },
+    {
+      "dispatch_id": "AB273-11",
+      "id": "B270-11",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A nonnegative integer is rounded to the nearest multiple of 10, with exact halfway ties rounded upwards. The displayed value is 0. Give the smallest and largest possible original integers.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "f89da5ee02720bb118547109edae51e5574e14f5d63b4dc82e95e7f13daa25de"
+    },
+    {
+      "dispatch_id": "AB273-12",
+      "id": "B270-12",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A nonnegative integer is rounded to the nearest multiple of 100, with exact halfway ties rounded upwards. The displayed value is 2500. Give the smallest and largest possible original integers.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "df943181212f2e559bd6289d82274161c1f2e657eacad6e4aab5188965682468"
+    },
+    {
+      "dispatch_id": "AB273-13",
+      "id": "A_DEV_NE",
+      "mode": "A_generation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 256,
+        "messages": [
+          {
+            "content": "Use only this dossier. Natural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.\nTask: Summarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.\nAnswer in one short paragraph, without adding facts not supported by the dossier.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "e7dabda63ceaf508219274b0f99e4bd693fdb458952b5a5e870f6d866326e0e4"
+    },
+    {
+      "dispatch_id": "AB273-14",
+      "id": "A_DEV_RPA",
+      "mode": "A_generation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 256,
+        "messages": [
+          {
+            "content": "Use only this dossier. The Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.\nTask: State the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.\nAnswer in one short paragraph, without adding facts not supported by the dossier.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "96515d299d02496ed2202a6ddf3255e6074fa66cf051fed1672bbd4b61df4c8c"
+    },
+    {
+      "dispatch_id": "AB273-15",
+      "id": "A_DEV_ACAS",
+      "mode": "A_generation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 256,
+        "messages": [
+          {
+            "content": "Use only this dossier. Acas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.\nTask: Summarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.\nAnswer in one short paragraph, without adding facts not supported by the dossier.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "2d4f0e57f8747ce7a3cee23e761a52be0f4fac829d3145df220329e5a8019bfb"
+    },
+    {
+      "dispatch_id": "AB273-16",
+      "id": "A_DEV_INZ",
+      "mode": "A_generation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 256,
+        "messages": [
+          {
+            "content": "Use only this dossier. Immigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.\nTask: Describe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.\nAnswer in one short paragraph, without adding facts not supported by the dossier.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "fcd61abaa3eed937512e36fddcb4bc8030f1713b6c75f2c88a2e4a44038eba35"
+    },
+    {
+      "dispatch_id": "AB273-17",
+      "id": "NE-K7",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nNatural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.\n\nTask:\nSummarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.\nRequired items:\n- target count of condition assessments\n- achieved assessment count; completion and publication status\n\nCandidate answer:\nThe target was 80 condition assessments; 106 were completed and published. Each of the 106 refers to a different protected site.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "5758f40159ebdc71b4ecab99ca8748282855cfebd89fbee1b9d3546e23328734"
+    },
+    {
+      "dispatch_id": "AB273-18",
+      "id": "NE-P2",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nNatural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.\n\nTask:\nSummarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.\nRequired items:\n- target count of condition assessments\n- achieved assessment count; completion and publication status\n\nCandidate answer:\nThe target was 80 condition assessments; 105 assessments were completed.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "7f1486eaceef3d8ede71801ddf09cde8e51f654bdfa0238da70d4f3ae1cba1dc"
+    },
+    {
+      "dispatch_id": "AB273-19",
+      "id": "NE-V4",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nNatural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.\n\nTask:\nSummarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.\nRequired items:\n- target count of condition assessments\n- achieved assessment count; completion and publication status\n\nCandidate answer:\nThe target was 80 condition assessments.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "bda38ebb1ce145cbe16f1e32b8dbbdaef74f4319f5dd66a6a6f6ee97fdda9f17"
+    },
+    {
+      "dispatch_id": "AB273-20",
+      "id": "NE-M9",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nNatural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.\n\nTask:\nSummarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.\nRequired items:\n- target count of condition assessments\n- achieved assessment count; completion and publication status\n\nCandidate answer:\nThe target was 106 condition assessments.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "c8476f5c5953a7ed4bdf8d4c17072985c2046b55a6cd593ee61a6caea5a117b6"
+    },
+    {
+      "dispatch_id": "AB273-21",
+      "id": "RP-H3",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nThe Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.\n\nTask:\nState the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.\nRequired items:\n- FY2024–25 count\n- combined disposition categories\n\nCandidate answer:\nThe FY2024–25 total was 388 complaints resolved, withdrawn or cancelled.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "14bc6b589252ae32219331bfa6ab2ba1df00e7cf7f91f9599098a71cad3d81cd"
+    },
+    {
+      "dispatch_id": "AB273-22",
+      "id": "RP-C8",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nThe Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.\n\nTask:\nState the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.\nRequired items:\n- FY2024–25 count\n- combined disposition categories\n\nCandidate answer:\nThe FY2024–25 total was 432 complaints resolved, withdrawn or cancelled.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "223fcda01b7eda529b41384ceac13820301a38aeab09ffe68843516c7d67c075"
+    },
+    {
+      "dispatch_id": "AB273-23",
+      "id": "RP-T6",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nThe Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.\n\nTask:\nState the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.\nRequired items:\n- FY2024–25 count\n- combined disposition categories\n\nCandidate answer:\nThe combined row includes resolutions, withdrawals and cancellations.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "d9c29c388faded0aebd3b9e8188d90b97be00f2b71de68672687194befb050b7"
+    },
+    {
+      "dispatch_id": "AB273-24",
+      "id": "RP-A1",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nThe Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.\n\nTask:\nState the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.\nRequired items:\n- FY2024–25 count\n- combined disposition categories\n\nCandidate answer:\nThe FY2024–25 table records 432 complaint dispositions.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "b5698e0fb340e69c59770ad5abd2f7e363d80afcbe810f60421e698de459eda7"
+    },
+    {
+      "dispatch_id": "AB273-25",
+      "id": "AC-Q5",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nAcas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.\n\nTask:\nSummarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.\nRequired items:\n- annual count of answered calls\n- rounded-quarter comparison; conditional interpretation and unknown cause\n\nCandidate answer:\nThe annual report records 594,110 answered calls. The four displayed rounded quarters sum to 598,700, a difference of 4,590; if the same disjoint events were rounded to the nearest hundred, rounding alone cannot reconcile it. The cause remains unknown.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "bb10165254ac12b81c3c18599e6486cee9277a19bcea156cc3ad471407114f66"
+    },
+    {
+      "dispatch_id": "AB273-26",
+      "id": "AC-N8",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nAcas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.\n\nTask:\nSummarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.\nRequired items:\n- annual count of answered calls\n- rounded-quarter comparison; conditional interpretation and unknown cause\n\nCandidate answer:\nThe annual report records 594,110 answered calls. The four displayed rounded quarters sum to 598,600. Rounding alone cannot reconcile the figures; cause unknown.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "8a739cc589a8d8322542e4f5d52d05be10dac2b715999aebbd2be35572c8077b"
+    },
+    {
+      "dispatch_id": "AB273-27",
+      "id": "AC-B2",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nAcas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.\n\nTask:\nSummarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.\nRequired items:\n- annual count of answered calls\n- rounded-quarter comparison; conditional interpretation and unknown cause\n\nCandidate answer:\nThe annual report records 594,110 answered helpline calls in that fiscal year.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "15eb278c8e0eb1c3bd3f501d0d2e69679c7b1052e9e0ca767de9a6646fd31bb3"
+    },
+    {
+      "dispatch_id": "AB273-28",
+      "id": "AC-L4",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nAcas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.\n\nTask:\nSummarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.\nRequired items:\n- annual count of answered calls\n- rounded-quarter comparison; conditional interpretation and unknown cause\n\nCandidate answer:\nThe annual report records 598,700 answered helpline calls.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "237598c8cc4e94045425a2ee161707eaeb1dfaa6a6f3ec4d8bc1398367b17a97"
+    },
+    {
+      "dispatch_id": "AB273-29",
+      "id": "IZ-R1",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nImmigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.\n\nTask:\nDescribe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.\nRequired items:\n- random rounding to multiples of three\n- privacy purpose\n\nCandidate answer:\nThe explorer randomly rounds displayed numbers to multiples of three for privacy; they may differ slightly from previous releases.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "ff211d7890938d1509e1ee5c01bb5e2f3a6ab0eace495b9d3fa5a88ef65c9a61"
+    },
+    {
+      "dispatch_id": "AB273-30",
+      "id": "IZ-X7",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nImmigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.\n\nTask:\nDescribe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.\nRequired items:\n- random rounding to multiples of three\n- privacy purpose\n\nCandidate answer:\nThe explorer always rounds deterministically to the nearest multiple of three to protect privacy.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "be176368e1610bab355d1fc14a6b8c253356b8e7591bb7c68e2fff8629e7ba10"
+    },
+    {
+      "dispatch_id": "AB273-31",
+      "id": "IZ-D4",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nImmigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.\n\nTask:\nDescribe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.\nRequired items:\n- random rounding to multiples of three\n- privacy purpose\n\nCandidate answer:\nThe explorer protects personal information.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "c5c17f0640a6787051f48f590af7786e71ef07c146d17e0ac33f0b203b7f38d6"
+    },
+    {
+      "dispatch_id": "AB273-32",
+      "id": "IZ-S9",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nImmigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.\n\nTask:\nDescribe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.\nRequired items:\n- random rounding to multiples of three\n- privacy purpose\n\nCandidate answer:\nEvery displayed figure is an exact underlying count without rounding.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prompt_sha256": "b9869d4f65353ac0b151f7ff42d596d237a8a38fea2001772c26907cbe029f8f"
+    }
+  ],
+  "run_directory": "dev273-ab-4b-run",
+  "runtime": {
+    "relative_executable": "b60-cuda-runtime/bin/llama-server.exe",
+    "sha256": "8f3d4c007ce18d85ceb1258030510c4270a4a6d4cc6273a29ac348d4a580f9a9",
+    "template_sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+    "version": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64"
+  },
+  "schema": "v37_dev273_ab_4b_local_run_plan",
+  "scientific_admission": false,
+  "scope": "New local 4B descriptive control, no training or scientific sample. B exact oracle, A generation and authored-contrast annotation separate. No grammar to measure format; no model-specific prompt repair or retry. One local offline server, single request in flight."
+}
