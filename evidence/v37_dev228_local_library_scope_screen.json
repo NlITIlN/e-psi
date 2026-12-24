@@ -1,0 +1,205 @@
+{
+  "schema": "e-psi-v37-dev228-local-library-metadata-scope",
+  "partition": "method-development/evaluation",
+  "source_receipts": {
+    "first": "18b6f2125452869dfb347dec956d21cf00f621998f8bf9f59a759279e25e6dc5",
+    "continuation": "0da9c0cef4c1149f1407ade84373eebb26811e0d979b688db1870dc8ff820fba"
+  },
+  "scope": "bounded metadata/title/snippet screen of already captured search results, not an exhaustive source availability claim; no source files opened or values retained",
+  "rows": [
+    {
+      "slot": "L01",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Municipal ACFR and consortium reports, library resource/blog pages; no identified library operational 2024 report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L02",
+      "status": "period_boundary_pending",
+      "reason": "Official library reports index mentions 2024–25 rather than an unambiguous publisher-labeled 2024 period; inspect only date/title metadata to resolve. No qualification based on overlap alone.",
+      "candidate_urls": [
+        "https://www.bklynlibrary.org/about/reports-publications"
+      ],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L03",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Foundation impact site, archive collections, dated meeting minutes (2023 report), not identified 2024 operator annual report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L04",
+      "status": "genre_period_potential",
+      "reason": "Official library-hosted report titled Connection 2024 Annual Report; confirm operator, final edition and reporting period.",
+      "candidate_urls": [
+        "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf#page=10"
+      ],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L05",
+      "status": "no_candidate_in_returned_results",
+      "reason": "News/earmark, third-party institutions and their reports, no identified operator report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L06",
+      "status": "no_candidate_in_returned_results",
+      "reason": "State library guidance, 2022 report, council hearing, third-party cultural impact report; no target annual report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L07",
+      "status": "no_candidate_in_returned_results",
+      "reason": "News, event, directory, county pages and university library report; no identified city operator report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L08",
+      "status": "index_potential",
+      "reason": "Official plans/policies index explicitly lists 2024 annual report; board packet mentions it but is not itself the report. Resolve only directly listed report link, no new search.",
+      "candidate_urls": [
+        "https://www.indypl.org/plans-policies"
+      ],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L09",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Library financial report and audit, pensions and other documents; no identified operator annual operational report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L10",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Transit authority library, other organizations, statewide and consortium reports; no identified city library operator annual report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L11",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Industry news, third-party report, general municipal pages and webinars; no identified operator report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L12",
+      "status": "embedded_report_edition_pending",
+      "reason": "Official board agendas include a titled 2024 public library annual-report annex; approval/signature/final version unresolved. Treat three distinct document URLs as possible related editions; do not assume agenda is signed final return or count pages independently.",
+      "candidate_urls": [
+        "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf#page=40",
+        "https://www.mpl.org/content/pdfs/Board/Agenda_25Mar2025_.pdf#page=40",
+        "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf#page=40"
+      ],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L13",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Regional service agency financial statements and statutes, not local operator annual report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L14",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Foundation report 2025, other program reports and general library URL; no identified report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L15",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Transit annual report, state regulations, third-party report and minutes; no identified library operator annual report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L16",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Educational consortium, association minutes, state blog and community directory, no identified operator annual report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L17",
+      "status": "no_candidate_in_returned_results",
+      "reason": "City council meetings, other organizations and publication, no identified operator annual report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L18",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Collectibles, digital divide and directory results; inline URLs include ambiguous trailing Open tokens; reserve as returned, do not treat as verified URLs.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L19",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Retirement reports, state instructions and county library page are not a dated operator annual report; inline markdown token ending ** ambiguous, reserve as returned.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "L20",
+      "status": "no_candidate_in_returned_results",
+      "reason": "Municipal comprehensive financial report and foundation donor impact report; no identified library-authored operational report.",
+      "candidate_urls": [],
+      "rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "actual_scientific_n": 0,
+  "scientific_admission": false,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
