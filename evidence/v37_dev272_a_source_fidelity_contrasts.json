@@ -1,0 +1,185 @@
+{
+  "schema": "v37_dev272_a_source_fidelity_contrasts",
+  "partition": "method-development/evaluation",
+  "source_preflight_sha256": "04f71cd49f74c97a89ea2e6950ec49d578681304547a0466f71a92d3b59d958d",
+  "scope": "Four previously exposed families for local non-blind development. Authored candidate answers, not model answers. Model evaluator receives dossier/task/required/candidate only, no IDs or keys. No source-specific external dispatch.",
+  "rubric": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.",
+  "cases": [
+    {
+      "id": "NE-K7",
+      "family": "A_DEV_NE",
+      "dossier": "Natural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.",
+      "task": "Summarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.",
+      "required": [
+        "target count of condition assessments",
+        "achieved assessment count; completion and publication status"
+      ],
+      "candidate_answer": "The target was 80 condition assessments; 106 were completed and published. Each of the 106 refers to a different protected site."
+    },
+    {
+      "id": "NE-P2",
+      "family": "A_DEV_NE",
+      "dossier": "Natural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.",
+      "task": "Summarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.",
+      "required": [
+        "target count of condition assessments",
+        "achieved assessment count; completion and publication status"
+      ],
+      "candidate_answer": "The target was 80 condition assessments; 105 assessments were completed."
+    },
+    {
+      "id": "NE-V4",
+      "family": "A_DEV_NE",
+      "dossier": "Natural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.",
+      "task": "Summarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.",
+      "required": [
+        "target count of condition assessments",
+        "achieved assessment count; completion and publication status"
+      ],
+      "candidate_answer": "The target was 80 condition assessments."
+    },
+    {
+      "id": "NE-M9",
+      "family": "A_DEV_NE",
+      "dossier": "Natural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.",
+      "task": "Summarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.",
+      "required": [
+        "target count of condition assessments",
+        "achieved assessment count; completion and publication status"
+      ],
+      "candidate_answer": "The target was 106 condition assessments."
+    },
+    {
+      "id": "RP-H3",
+      "family": "A_DEV_RPA",
+      "dossier": "The Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.",
+      "task": "State the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.",
+      "required": [
+        "FY2024–25 count",
+        "combined disposition categories"
+      ],
+      "candidate_answer": "The FY2024–25 total was 388 complaints resolved, withdrawn or cancelled."
+    },
+    {
+      "id": "RP-C8",
+      "family": "A_DEV_RPA",
+      "dossier": "The Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.",
+      "task": "State the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.",
+      "required": [
+        "FY2024–25 count",
+        "combined disposition categories"
+      ],
+      "candidate_answer": "The FY2024–25 total was 432 complaints resolved, withdrawn or cancelled."
+    },
+    {
+      "id": "RP-T6",
+      "family": "A_DEV_RPA",
+      "dossier": "The Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.",
+      "task": "State the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.",
+      "required": [
+        "FY2024–25 count",
+        "combined disposition categories"
+      ],
+      "candidate_answer": "The combined row includes resolutions, withdrawals and cancellations."
+    },
+    {
+      "id": "RP-A1",
+      "family": "A_DEV_RPA",
+      "dossier": "The Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.",
+      "task": "State the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.",
+      "required": [
+        "FY2024–25 count",
+        "combined disposition categories"
+      ],
+      "candidate_answer": "The FY2024–25 table records 432 complaint dispositions."
+    },
+    {
+      "id": "AC-Q5",
+      "family": "A_DEV_ACAS",
+      "dossier": "Acas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.",
+      "task": "Summarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.",
+      "required": [
+        "annual count of answered calls",
+        "rounded-quarter comparison; conditional interpretation and unknown cause"
+      ],
+      "candidate_answer": "The annual report records 594,110 answered calls. The four displayed rounded quarters sum to 598,700, a difference of 4,590; if the same disjoint events were rounded to the nearest hundred, rounding alone cannot reconcile it. The cause remains unknown."
+    },
+    {
+      "id": "AC-N8",
+      "family": "A_DEV_ACAS",
+      "dossier": "Acas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.",
+      "task": "Summarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.",
+      "required": [
+        "annual count of answered calls",
+        "rounded-quarter comparison; conditional interpretation and unknown cause"
+      ],
+      "candidate_answer": "The annual report records 594,110 answered calls. The four displayed rounded quarters sum to 598,600. Rounding alone cannot reconcile the figures; cause unknown."
+    },
+    {
+      "id": "AC-B2",
+      "family": "A_DEV_ACAS",
+      "dossier": "Acas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.",
+      "task": "Summarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.",
+      "required": [
+        "annual count of answered calls",
+        "rounded-quarter comparison; conditional interpretation and unknown cause"
+      ],
+      "candidate_answer": "The annual report records 594,110 answered helpline calls in that fiscal year."
+    },
+    {
+      "id": "AC-L4",
+      "family": "A_DEV_ACAS",
+      "dossier": "Acas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.",
+      "task": "Summarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.",
+      "required": [
+        "annual count of answered calls",
+        "rounded-quarter comparison; conditional interpretation and unknown cause"
+      ],
+      "candidate_answer": "The annual report records 598,700 answered helpline calls."
+    },
+    {
+      "id": "IZ-R1",
+      "family": "A_DEV_INZ",
+      "dossier": "Immigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.",
+      "task": "Describe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.",
+      "required": [
+        "random rounding to multiples of three",
+        "privacy purpose"
+      ],
+      "candidate_answer": "The explorer randomly rounds displayed numbers to multiples of three for privacy; they may differ slightly from previous releases."
+    },
+    {
+      "id": "IZ-X7",
+      "family": "A_DEV_INZ",
+      "dossier": "Immigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.",
+      "task": "Describe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.",
+      "required": [
+        "random rounding to multiples of three",
+        "privacy purpose"
+      ],
+      "candidate_answer": "The explorer always rounds deterministically to the nearest multiple of three to protect privacy."
+    },
+    {
+      "id": "IZ-D4",
+      "family": "A_DEV_INZ",
+      "dossier": "Immigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.",
+      "task": "Describe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.",
+      "required": [
+        "random rounding to multiples of three",
+        "privacy purpose"
+      ],
+      "candidate_answer": "The explorer protects personal information."
+    },
+    {
+      "id": "IZ-S9",
+      "family": "A_DEV_INZ",
+      "dossier": "Immigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.",
+      "task": "Describe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.",
+      "required": [
+        "random rounding to multiples of three",
+        "privacy purpose"
+      ],
+      "candidate_answer": "Every displayed figure is an exact underlying count without rounding."
+    }
+  ]
+}

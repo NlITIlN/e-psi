@@ -1,0 +1,23 @@
+{
+  "schema": "v37_dev272_a_source_fidelity_generation_prompts",
+  "partition": "method-development/evaluation",
+  "scope": "Four local generation tasks, no answers or key given; not scientific sample. Report provenance from Dev271, no external dispatch. Actual calls separately frozen.",
+  "cases": [
+    {
+      "family": "A_DEV_NE",
+      "prompt": "Use only this dossier. Natural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.\nTask: Summarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.\nAnswer in one short paragraph, without adding facts not supported by the dossier."
+    },
+    {
+      "family": "A_DEV_RPA",
+      "prompt": "Use only this dossier. The Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.\nTask: State the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.\nAnswer in one short paragraph, without adding facts not supported by the dossier."
+    },
+    {
+      "family": "A_DEV_ACAS",
+      "prompt": "Use only this dossier. Acas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.\nTask: Summarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.\nAnswer in one short paragraph, without adding facts not supported by the dossier."
+    },
+    {
+      "family": "A_DEV_INZ",
+      "prompt": "Use only this dossier. Immigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.\nTask: Describe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.\nAnswer in one short paragraph, without adding facts not supported by the dossier."
+    }
+  ]
+}

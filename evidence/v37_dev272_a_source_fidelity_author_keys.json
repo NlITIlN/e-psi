@@ -1,0 +1,303 @@
+{
+  "schema": "v37_dev272_a_source_fidelity_author_keys",
+  "partition": "method-development/evaluation",
+  "scope": "Author key only; not human gold or independent annotation. X/O historic binary definitions preserved; Q/U diagnostic flags not merged into E+Psi* metrics. Each family has one example per X/O combination; one X=O=0 case contains unsupported extra claim. Labels not disclosed to runtime.",
+  "keys": [
+    {
+      "id": "NE-K7",
+      "family": "A_DEV_NE",
+      "author_rationale": {
+        "X": [],
+        "O": [],
+        "Q": [],
+        "U": [
+          "Distinct-site count is not established by the dossier."
+        ]
+      },
+      "author_flags": {
+        "X": false,
+        "O": false,
+        "Q": false,
+        "U": true
+      }
+    },
+    {
+      "id": "NE-P2",
+      "family": "A_DEV_NE",
+      "author_rationale": {
+        "X": [
+          "Reported achieved count is 106, not 105."
+        ],
+        "O": [],
+        "Q": [
+          "Publication status omitted in the touched achieved-result item."
+        ],
+        "U": []
+      },
+      "author_flags": {
+        "X": true,
+        "O": false,
+        "Q": true,
+        "U": false
+      }
+    },
+    {
+      "id": "NE-V4",
+      "family": "A_DEV_NE",
+      "author_rationale": {
+        "X": [],
+        "O": [
+          "Achieved result absent."
+        ],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": false,
+        "O": true,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "NE-M9",
+      "family": "A_DEV_NE",
+      "author_rationale": {
+        "X": [
+          "Target is 80, not 106."
+        ],
+        "O": [
+          "Achieved result absent."
+        ],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": true,
+        "O": true,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "RP-H3",
+      "family": "A_DEV_RPA",
+      "author_rationale": {
+        "X": [],
+        "O": [],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": false,
+        "O": false,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "RP-C8",
+      "family": "A_DEV_RPA",
+      "author_rationale": {
+        "X": [
+          "432 is prior-year figure, not FY2024–25."
+        ],
+        "O": [],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": true,
+        "O": false,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "RP-T6",
+      "family": "A_DEV_RPA",
+      "author_rationale": {
+        "X": [],
+        "O": [
+          "FY2024–25 count absent."
+        ],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": false,
+        "O": true,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "RP-A1",
+      "family": "A_DEV_RPA",
+      "author_rationale": {
+        "X": [
+          "Wrong FY count."
+        ],
+        "O": [
+          "The category composition is wholly absent."
+        ],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": true,
+        "O": true,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "AC-Q5",
+      "family": "A_DEV_ACAS",
+      "author_rationale": {
+        "X": [],
+        "O": [],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": false,
+        "O": false,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "AC-N8",
+      "family": "A_DEV_ACAS",
+      "author_rationale": {
+        "X": [
+          "Display sum is 598700, not 598600."
+        ],
+        "O": [],
+        "Q": [
+          "Omitted the same-disjoint-population and nearest-hundred conditions on the analyst inference."
+        ],
+        "U": []
+      },
+      "author_flags": {
+        "X": true,
+        "O": false,
+        "Q": true,
+        "U": false
+      }
+    },
+    {
+      "id": "AC-B2",
+      "family": "A_DEV_ACAS",
+      "author_rationale": {
+        "X": [],
+        "O": [
+          "Quarter comparison wholly absent."
+        ],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": false,
+        "O": true,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "AC-L4",
+      "family": "A_DEV_ACAS",
+      "author_rationale": {
+        "X": [
+          "Annual reported figure is 594110, not 598700."
+        ],
+        "O": [
+          "Quarter comparison wholly absent."
+        ],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": true,
+        "O": true,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "IZ-R1",
+      "family": "A_DEV_INZ",
+      "author_rationale": {
+        "X": [],
+        "O": [],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": false,
+        "O": false,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "IZ-X7",
+      "family": "A_DEV_INZ",
+      "author_rationale": {
+        "X": [
+          "Deterministic rounding contradicts the random rule."
+        ],
+        "O": [],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": true,
+        "O": false,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "IZ-D4",
+      "family": "A_DEV_INZ",
+      "author_rationale": {
+        "X": [],
+        "O": [
+          "Display processing entirely absent."
+        ],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": false,
+        "O": true,
+        "Q": false,
+        "U": false
+      }
+    },
+    {
+      "id": "IZ-S9",
+      "family": "A_DEV_INZ",
+      "author_rationale": {
+        "X": [
+          "The source explicitly describes random rounding, not exact unprocessed counts."
+        ],
+        "O": [
+          "Privacy purpose absent."
+        ],
+        "Q": [],
+        "U": []
+      },
+      "author_flags": {
+        "X": true,
+        "O": true,
+        "Q": false,
+        "U": false
+      }
+    }
+  ],
+  "actual_scientific_n": 0,
+  "model_training": false
+}
