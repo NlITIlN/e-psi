@@ -1,0 +1,443 @@
+{
+  "actual_cause_identified": false,
+  "actual_source_error_proven": false,
+  "baseline": {
+    "feasible": false,
+    "status": "closed_relaxation_infeasible",
+    "witness": null
+  },
+  "baseline_values": [
+    "517",
+    "38",
+    "208",
+    "43"
+  ],
+  "calibration_access": false,
+  "candidate_perturbations": [
+    {
+      "display_steps": -3,
+      "feasible": false,
+      "field": "generated_2024",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "514",
+        "38",
+        "208",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": -2,
+      "feasible": false,
+      "field": "generated_2024",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "515",
+        "38",
+        "208",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": -1,
+      "feasible": false,
+      "field": "generated_2024",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "516",
+        "38",
+        "208",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 1,
+      "feasible": false,
+      "field": "generated_2024",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "518",
+        "38",
+        "208",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 2,
+      "feasible": true,
+      "field": "generated_2024",
+      "reported_rate_witness": "1828075/42464",
+      "status": "strict_witness",
+      "values": [
+        "519",
+        "38",
+        "208",
+        "43"
+      ],
+      "witness": {
+        "generated_2014": "424640/881",
+        "generated_2024": "915355/1762",
+        "recycled_2014": "415/2",
+        "slack": "2/881"
+      }
+    },
+    {
+      "display_steps": 3,
+      "feasible": true,
+      "field": "generated_2024",
+      "reported_rate_witness": "1828075/42466",
+      "status": "strict_witness",
+      "values": [
+        "520",
+        "38",
+        "208",
+        "43"
+      ],
+      "witness": {
+        "generated_2014": "424660/881",
+        "generated_2024": "915395/1762",
+        "recycled_2014": "415/2",
+        "slack": "863/881"
+      }
+    },
+    {
+      "display_steps": -3,
+      "feasible": true,
+      "field": "increase_2014_to_2024",
+      "reported_rate_witness": "1828075/42466",
+      "status": "strict_witness",
+      "values": [
+        "517",
+        "35",
+        "208",
+        "43"
+      ],
+      "witness": {
+        "generated_2014": "424660/881",
+        "generated_2024": "910109/1762",
+        "recycled_2014": "415/2",
+        "slack": "863/881"
+      }
+    },
+    {
+      "display_steps": -2,
+      "feasible": true,
+      "field": "increase_2014_to_2024",
+      "reported_rate_witness": "1828075/42464",
+      "status": "strict_witness",
+      "values": [
+        "517",
+        "36",
+        "208",
+        "43"
+      ],
+      "witness": {
+        "generated_2014": "424640/881",
+        "generated_2024": "911831/1762",
+        "recycled_2014": "415/2",
+        "slack": "2/881"
+      }
+    },
+    {
+      "display_steps": -1,
+      "feasible": false,
+      "field": "increase_2014_to_2024",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "37",
+        "208",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 1,
+      "feasible": false,
+      "field": "increase_2014_to_2024",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "39",
+        "208",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 2,
+      "feasible": false,
+      "field": "increase_2014_to_2024",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "40",
+        "208",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 3,
+      "feasible": false,
+      "field": "increase_2014_to_2024",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "41",
+        "208",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": -3,
+      "feasible": true,
+      "field": "recycled_2014",
+      "reported_rate_witness": "859/20",
+      "status": "strict_witness",
+      "values": [
+        "517",
+        "38",
+        "205",
+        "43"
+      ],
+      "witness": {
+        "generated_2014": "1367000/2859",
+        "generated_2024": "1033/2",
+        "recycled_2014": "1174253/5718",
+        "slack": "398/2859"
+      }
+    },
+    {
+      "display_steps": -2,
+      "feasible": true,
+      "field": "recycled_2014",
+      "reported_rate_witness": "859/20",
+      "status": "strict_witness",
+      "values": [
+        "517",
+        "38",
+        "206",
+        "43"
+      ],
+      "witness": {
+        "generated_2014": "1369000/2859",
+        "generated_2024": "1033/2",
+        "recycled_2014": "1175971/5718",
+        "slack": "2398/2859"
+      }
+    },
+    {
+      "display_steps": -1,
+      "feasible": true,
+      "field": "recycled_2014",
+      "reported_rate_witness": "363853/8452",
+      "status": "strict_witness",
+      "values": [
+        "517",
+        "38",
+        "207",
+        "43"
+      ],
+      "witness": {
+        "generated_2014": "422600/881",
+        "generated_2024": "911275/1762",
+        "recycled_2014": "413/2",
+        "slack": "280/881"
+      }
+    },
+    {
+      "display_steps": 1,
+      "feasible": false,
+      "field": "recycled_2014",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "38",
+        "209",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 2,
+      "feasible": false,
+      "field": "recycled_2014",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "38",
+        "210",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 3,
+      "feasible": false,
+      "field": "recycled_2014",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "38",
+        "211",
+        "43"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": -3,
+      "feasible": false,
+      "field": "displayed_rate_2014",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "38",
+        "208",
+        "427/10"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": -2,
+      "feasible": false,
+      "field": "displayed_rate_2014",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "38",
+        "208",
+        "214/5"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": -1,
+      "feasible": false,
+      "field": "displayed_rate_2014",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "38",
+        "208",
+        "429/10"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 1,
+      "feasible": false,
+      "field": "displayed_rate_2014",
+      "status": "closed_relaxation_infeasible",
+      "values": [
+        "517",
+        "38",
+        "208",
+        "431/10"
+      ],
+      "witness": null
+    },
+    {
+      "display_steps": 2,
+      "feasible": true,
+      "field": "displayed_rate_2014",
+      "reported_rate_witness": "367275/8492",
+      "status": "strict_witness",
+      "values": [
+        "517",
+        "38",
+        "208",
+        "216/5"
+      ],
+      "witness": {
+        "generated_2014": "84920/177",
+        "generated_2024": "183115/354",
+        "recycled_2014": "415/2",
+        "slack": "40/177"
+      }
+    },
+    {
+      "display_steps": 3,
+      "feasible": true,
+      "field": "displayed_rate_2014",
+      "reported_rate_witness": "20750/479",
+      "status": "strict_witness",
+      "values": [
+        "517",
+        "38",
+        "208",
+        "433/10"
+      ],
+      "witness": {
+        "generated_2014": "479",
+        "generated_2024": "1033/2",
+        "recycled_2014": "415/2",
+        "slack": "1"
+      }
+    }
+  ],
+  "dfT_hypothetical_witness": {
+    "parts": [
+      "26241/100",
+      "5881/100",
+      "1631/100",
+      "201/100",
+      "301/100"
+    ],
+    "slack": "1/25",
+    "total": "6851/20"
+  },
+  "eurostat_ratio_witnesses": {
+    "2023": {
+      "generated": "501230/981",
+      "percent": "2408355/50123",
+      "recycled": "491/2",
+      "slack": "1103/1962"
+    },
+    "2024": {
+      "generated": "1033/2",
+      "percent": "961/20",
+      "recycled": "992713/4000",
+      "slack": "1287/4000"
+    }
+  },
+  "holdout_access": false,
+  "independent_semantic_review": false,
+  "material_use_clearance": false,
+  "minimum_abs_display_steps_in_prespecified_grid": {
+    "displayed_rate_2014": 2,
+    "generated_2024": 2,
+    "increase_2014_to_2024": 2,
+    "recycled_2014": 1
+  },
+  "model_training": false,
+  "reference_pins": {
+    "evidence/v36_dev163_european_aggregate_intake.json": "4ffaf043415f69af54420d02b0e60b17e888f56f93bca4f76c92bd290d3abe78",
+    "evidence/v36_dev168_european_reference_challenges.json": "074107faefd2b210d834676472e628b4ab34729674a7f00785b00828687021b0"
+  },
+  "schema": "v37_dev195_local_exact_lp_sensitivity_v1",
+  "scientific_admission": false,
+  "scope": "local-only aggregate factual arithmetic and own hypothetical assumptions, not a source correction, model inference, scientific sample or legal clearance",
+  "source_dispatch": false,
+  "source_hashes": {
+    "dft_road_traffic_2025_candidate_20261224.html": {
+      "bytes": 130235,
+      "sha256": "82471d5dc1a76c29400bb942cc348d3c09d906ff3de079feced52c9e7e05f441"
+    },
+    "eurostat_copyright_policy_20261224.html": {
+      "bytes": 175098,
+      "sha256": "5ef5d583d8dba794e6cda68ec6a26676b8b056a725a0fc1cbe9ebe99414324c2"
+    },
+    "eurostat_municipal_waste_2024_candidate_20261224.html": {
+      "bytes": 182017,
+      "sha256": "22f597f26635d9399080d5b6fb617f197bbf5e9091eaee58d72ee1712c47db5a"
+    }
+  },
+  "strict_interval_convention": "half-open nearest; common positive slack equivalent to simultaneous finite strict inequalities",
+  "sympy_version": "1.14.0"
+}
