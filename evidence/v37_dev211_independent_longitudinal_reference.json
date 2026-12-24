@@ -1,0 +1,95 @@
+{
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false,
+  "new_model_calls": 0,
+  "pins": {
+    "evidence/v37_dev210_longitudinal_adapter.json": "b1e476945c0b7f9ab6ce8ec88d3fcc9af6ec5bf73725b48bacbcad7a4042ada5",
+    "longitudinal_adapter_dev210.py": "7a051d78de291981e0e5f3c09720ebfdfcf116db735fab8b4d8e1c9277899bf6",
+    "longitudinal_reference_dev211.py": "b0ed6b514de9abb0d0574b87c1fb2056ef7f661b25dea27709df247938aeb06e",
+    "static_adapter_dev207.py": "3e92cb4759025a4ab884c3b0c39cb29ea2192700366711ce045c0ded3cf075d0",
+    "trajectory_dev21.py": "b4dcc72cab4f94334d8477d4be3b596be160a208b26b6430f27d189718f35ffb"
+  },
+  "result": {
+    "cap_controls": 3,
+    "complete_fixtures": 238,
+    "complete_negative_convergence": 8,
+    "distinct_delta_paths_total": 8286,
+    "explicit_status_controls": 4,
+    "fixtures": 1820,
+    "historical_ids_closed": 0,
+    "labeled_completions": 9796,
+    "scientific_actual_n": 0,
+    "suites": [
+      {
+        "arms": [
+          "treatment",
+          "control"
+        ],
+        "axes": 2,
+        "distinct_delta_paths": 15,
+        "fixtures": 9,
+        "horizon": 1,
+        "labeled_completions": 16
+      },
+      {
+        "arms": [
+          "treatment",
+          "control"
+        ],
+        "axes": 2,
+        "distinct_delta_paths": 225,
+        "fixtures": 81,
+        "horizon": 2,
+        "labeled_completions": 256
+      },
+      {
+        "arms": [
+          "treatment",
+          "control"
+        ],
+        "axes": 2,
+        "distinct_delta_paths": 3375,
+        "fixtures": 729,
+        "horizon": 3,
+        "labeled_completions": 4096
+      },
+      {
+        "arms": [
+          "treatment",
+          "control"
+        ],
+        "axes": 3,
+        "distinct_delta_paths": 34,
+        "fixtures": 16,
+        "horizon": 1,
+        "labeled_completions": 36
+      },
+      {
+        "arms": [
+          "treatment",
+          "control"
+        ],
+        "axes": 3,
+        "distinct_delta_paths": 1156,
+        "fixtures": 256,
+        "horizon": 2,
+        "labeled_completions": 1296
+      },
+      {
+        "arms": [
+          "treatment",
+          "treatment",
+          "control"
+        ],
+        "axes": 2,
+        "distinct_delta_paths": 3481,
+        "fixtures": 729,
+        "horizon": 2,
+        "labeled_completions": 4096
+      }
+    ]
+  },
+  "schema": "dev211_fictional_independent_longitudinal_v1",
+  "scientific_admission": false
+}
