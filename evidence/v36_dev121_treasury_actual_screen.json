@@ -1,0 +1,31 @@
+{
+  "after": {
+    "head": "9188c2c4c6d33046115f20e20c59be5db464b68c",
+    "tracked_count": 1390,
+    "tracked_fingerprint": "bb16e4c2e7019a0a0e936d31eb6ecd0621b6b07782b7a1c62e652a9df9de9ac2"
+  },
+  "before": {
+    "head": "9188c2c4c6d33046115f20e20c59be5db464b68c",
+    "tracked_count": 1390,
+    "tracked_fingerprint": "bb16e4c2e7019a0a0e936d31eb6ecd0621b6b07782b7a1c62e652a9df9de9ac2"
+  },
+  "calibration_access": false,
+  "candidate_sha256": "f7e5f4437ed2e13186b288e3f32f71986376f4d63c70127077a7dd9a862e2d3c",
+  "elapsed_seconds": 429.864,
+  "holdout_access": false,
+  "independence_verified": false,
+  "known_coverage_only": true,
+  "model_dispatch": false,
+  "model_training": false,
+  "prior_result": {
+    "admitted": false,
+    "direct_collisions": [],
+    "excluded": false,
+    "independence_verified": false,
+    "linked_collisions": []
+  },
+  "schema": "v36_dev121_actual_treasury_prior_screen_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "tested_head": "9188c2c4c6d33046115f20e20c59be5db464b68c"
+}
