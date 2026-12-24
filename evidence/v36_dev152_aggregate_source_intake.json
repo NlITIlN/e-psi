@@ -1,0 +1,158 @@
+{
+  "blm": {
+    "estimate_delta": 12336,
+    "fy2025_flows": {
+      "Adoptions": [
+        3618,
+        712,
+        4330
+      ],
+      "Animals Trained": [
+        346,
+        21,
+        367
+      ],
+      "Removals": [
+        6199,
+        1654,
+        7853
+      ],
+      "Sales": [
+        2387,
+        1331,
+        3718
+      ],
+      "Transfers": [
+        31,
+        1,
+        32
+      ]
+    },
+    "max_aml": 25592,
+    "offrange_capacity": 78751,
+    "offrange_population": 58025,
+    "offrange_reference": "May 2026",
+    "placements_minus_removals": 227,
+    "population_estimate": 85466,
+    "prior_estimate": 73130,
+    "reference_date": "2026-03-01",
+    "root": "blm_wild_horse_burro_program_statistics_series",
+    "trained2020_missing": [
+      null,
+      null,
+      null
+    ]
+  },
+  "calibration_access": false,
+  "holdout_access": false,
+  "independence_verified": false,
+  "model_training": false,
+  "ncua": {
+    "complex_breakdown": [
+      456,
+      283,
+      739
+    ],
+    "growth_diagnostics": {
+      "Federally insured credit unions": {
+        "difference_from_displayed": "-168",
+        "percent_from_displayed": "-1120/297",
+        "reported_difference": "-168",
+        "reported_percent": "-3.8"
+      },
+      "Number of members": {
+        "difference_from_displayed": "12/5",
+        "percent_from_displayed": "2400/1423",
+        "reported_difference": "2.4",
+        "reported_percent": "1.7"
+      },
+      "Total assets": {
+        "difference_from_displayed": "1257/10",
+        "percent_from_displayed": "62850/11537",
+        "reported_difference": "126",
+        "reported_percent": "5.4"
+      },
+      "Total loans": {
+        "difference_from_displayed": "759/10",
+        "percent_from_displayed": "6325/1371",
+        "reported_difference": "76",
+        "reported_percent": "4.6"
+      }
+    },
+    "root": "ncua_credit_union_call_report_quarterly_series",
+    "same_family_html_pdf": true,
+    "selected_pdf_rows_2024Q4_2025Q3_2025Q4_pct_abs": {
+      "Credit unions with low-income designation": [
+        "2425",
+        "2392",
+        "2390",
+        "-1.4",
+        "-35"
+      ],
+      "Federal credit unions": [
+        "2794",
+        "2715",
+        "2686",
+        "-3.9",
+        "-108"
+      ],
+      "Federally insured credit unions": [
+        "4455",
+        "4331",
+        "4287",
+        "-3.8",
+        "-168"
+      ],
+      "Federally insured, state-chartered credit unions": [
+        "1661",
+        "1616",
+        "1601",
+        "-3.6",
+        "-60"
+      ],
+      "Number of members": [
+        "142.3",
+        "144.8",
+        "144.7",
+        "1.7",
+        "2.4"
+      ],
+      "Total assets": [
+        "2307.4",
+        "2397.8",
+        "2433.1",
+        "5.4",
+        "126"
+      ],
+      "Total loans": [
+        "1645.2",
+        "1702.7",
+        "1721.1",
+        "4.6",
+        "76"
+      ]
+    }
+  },
+  "original_and_policy_hashes": {
+    "blm_digital_rights_policy_20261224.html": "724cd2844494bd3f49f4a90d2357528aeedbdad1fcd30ff1f5affa36c5eff822",
+    "blm_wild_horse_burro_candidate_20261224.html": "4dee92c55eb5a8e169b39b12be6242af844edb626f7fc9b27b2dc3b54d70d393",
+    "ncua_public_data_policy_20261224.html": "f500fbfacb800ae499bc644627cd93a9d24fe949944bf79548c554cb529ae500",
+    "ncua_q4_2025_release_candidate_20261224.html": "a8ffebf713e705fc9b977da87b9bea6a62a55636d073d4ed67963935d85126de",
+    "ncua_q4_2025_summary_candidate_20261224.pdf": "ee252de3a728a92948aa8887a778f67c57fe17b01eef1d8b943a6131358e3498"
+  },
+  "pdf_derivative_hashes": {
+    "ncua_q4_2025_summary_p12_text.txt": "0eac4a2f90b697e22eb3dc50b934a7700d925cd1d8181fc37713b71633538571",
+    "ncua_q4_2025_summary_p12_visual.png": "ef2c500ae3a08f3b6b18180ad0f8e0ab03159867b6e0d708964c713fd75d2288",
+    "ncua_q4_2025_summary_p2_text.txt": "c6a752347a383554ebc6f22341c819e204f3904155863861ba77b1df3f71381d",
+    "ncua_q4_2025_summary_p2_visual.png": "88d044d41e1ee99e8ea9342c47d120f7dc21fbc6d034cf877d149d1d0b5d52a4"
+  },
+  "retrieval_sha256": "325274fb3f38865f157cd18fc3ddc372462d9d6f7ccb0f07355048244090e0c2",
+  "scientific_admission": false,
+  "scope": "source-only already-seen development candidates; no independent admission or material-use grant",
+  "source_dispatch": false,
+  "ssa_discovery_only": true,
+  "ssa_statuses": [
+    403,
+    403
+  ]
+}
