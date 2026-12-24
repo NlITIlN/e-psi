@@ -1,0 +1,75 @@
+{
+  "schema": "e-psi-v37-dev257_method_title_screen",
+  "partition": "method-development/evaluation",
+  "discovery_sha256": "c48cddfd75b217a603d6c9ab0c26601b843d192f1abf040187f26f1f487d3179",
+  "scope": "Title/metadata only. One fixed primary-source URL from each existing method search where relevant; no substitute source values. All chosen before opening. Six partial or unresolved distinctions retained.",
+  "rows": [
+    {
+      "slot": "G01",
+      "selected_method_url": "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025",
+      "scope_status": "potential_exact_period_method",
+      "reason": "Full FY2024–25 helpline index matches same publisher and fiscal period; quarters subordinate sources, no summing before methodology.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G03",
+      "selected_method_url": null,
+      "scope_status": "no_exact_method_title",
+      "reason": "No title identifies removal-count methodology for FY2024–25. Legislation or individual inquiries can define powers but not count rule. Original/other annual report variants cannot substitute.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G07",
+      "selected_method_url": "https://www.gov.uk/government/publications/forestry-commission-enforcement-policy/forestry-commission-enforcement-policy-guidance-notes",
+      "scope_status": "limited_context_only",
+      "reason": "Enforcement policy guidance is potentially relevant to issuing restocking notices; no exact FY count methodology title, limited role/definition check only.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G10",
+      "selected_method_url": "https://www.gov.uk/government/statistics/facts-and-figures-patents-trade-marks-designs-and-hearings-2024/facts-and-figures-patents-trade-marks-designs-and-hearings-2024",
+      "scope_status": "limited_context_only",
+      "reason": "Official facts and figures 2024 includes hearings but calendar-year publication not same FY; limited scope/method check, cannot use as count crosswalk unless explicit.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G11",
+      "selected_method_url": "https://www.gov.uk/government/groups/insolvency-service-criminal-enforcement-team",
+      "scope_status": "limited_context_only",
+      "reason": "Official criminal enforcement team role; not annual prosecution-count methodology. Limited ownership check only; 2023–24 enforcement outcomes methodology wrong period and metrics.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G13",
+      "selected_method_url": "https://www.gov.uk/government/publications/natural-england-key-performance-indicator-information/natural-england-key-performance-indicator-information-2024-to-2025",
+      "scope_status": "potential_exact_period_method",
+      "reason": "Exact Natural England KPI information 2024–25 title promising for definitions; do not adopt adjacent environmental network status sources as count.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G14",
+      "selected_method_url": "https://www.gov.uk/government/statistics/state-funded-schools-inspections-and-outcomes-as-at-31-december-2024/methodology-state-funded-schools-inspections-and-outcomes-as-at-31-december-2024",
+      "scope_status": "limited_context_only",
+      "reason": "Ofsted state-funded school inspection methodology at Dec 2024 covers part of FY, not full annual corporate plan metric. Limited scope check; no crosswalk without explicit evidence.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G16",
+      "selected_method_url": "https://www.gov.uk/government/organisations/rural-payments-agency/about/complaints-procedure",
+      "scope_status": "limited_context_only",
+      "reason": "Official RPA complaints procedure limited interpretation of complaint process, not evidence that withdrawn/cancelled complaints are agency resolved or count method.",
+      "method_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}

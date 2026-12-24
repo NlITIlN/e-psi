@@ -1,0 +1,5 @@
+# Dev257 — Fixed methods-only title screen
+
+**Method-development/evaluation partition.** In fixed slot order, seven primary-source URLs selected from Dev256 search metadata before content opens; one slot has no suitable method title. Two promising exact fiscal-period sources (Acas and Natural England); five limited context sources (Forestry Commission enforcement policy, IPO 2024 calendar-year statistics, Insolvency Service criminal enforcement role, Ofsted December 2024 methodology, RPA complaints procedure). G03 no exact removal-count methodology title. Limited context sources cannot establish the exact report count absent an explicit crosswalk.
+
+No source body retained or opened in this step. No alternate after seeing values. Dev256 search token with a public WordPress nonce-like parameter will be redacted by raw SHA and safe host/path when building the append-only exposure extension; never open or propagate that token. No scientific n, admission, source dispatch, training, real pilot, human gold, calibration or holdout.
