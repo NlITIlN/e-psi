@@ -1,0 +1,184 @@
+{
+  "calibration_access": false,
+  "candidate": {
+    "aliases": [
+      "U.S. Treasury Monthly Treasury Statement November 2026 FY2027",
+      "Treasury MTS receipts outlays and deficit Table 1 monthly series"
+    ],
+    "lineage_reviewed": true,
+    "root": "treasury_mts_nov2026_fy2027_series",
+    "source_snapshot_sha256": "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5",
+    "source_text": "Own factual summary of US Treasury Bureau of the Fiscal Service November 2026 Monthly Treasury Statement, printed p.5 Table 1. Amounts displayed in millions of US dollars, receipts/outlays/deficit in that order; negative deficit denotes surplus. FY2026 April: 837343,622319,-215024. FY2027 October: 368940,773004,404064; November: 357099,539677,182578; FY2027 YTD: 726040,1312681,586641. The agency notes rounding may prevent exact sums of displayed subtotals. Monthly and fiscal YTD aggregates are related, not independent samples; actual unrounded figures are not supplied by these selected rows.",
+    "source_urls": [
+      "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/"
+    ],
+    "template_ids": [
+      "treasury_mts_displayed_fiscal_aggregation_dev120"
+    ],
+    "template_skeleton": "monthly receipts outlays deficit, fiscal YTD display sums, rounding discrepancy and negative sign convention"
+  },
+  "diagnostic_scope": {
+    "locator": "printed page 5 Table 1, plus note on rounding; printed pp.3,37 context; no figures/photos",
+    "registry_sha256": "ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff",
+    "related_roots": [],
+    "root": "treasury_mts_nov2026_fy2027_series",
+    "schema": "v36_dev105_prospective_synthetic_source_v1",
+    "source_sha256": "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5",
+    "synthetic": true,
+    "urls": [
+      "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement",
+      "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf"
+    ],
+    "version": "Monthly Treasury Statement through 2026-11-30, FY2027"
+  },
+  "diagnostic_screen": {
+    "calibration_access": false,
+    "claims_authenticated": false,
+    "collision_reasons": {
+      "declared_relation": [],
+      "root": [],
+      "source_sha256": [],
+      "url": []
+    },
+    "failed": [],
+    "holdout_access": false,
+    "human_reference": false,
+    "independence_verified": false,
+    "independent_unit_id": null,
+    "known_collision": false,
+    "legal_clearance": false,
+    "model_training": false,
+    "nominal_n": null,
+    "policy_exposure": {
+      "hash": false,
+      "urls": []
+    },
+    "scientific_acceptance": false,
+    "scientific_admission": false,
+    "scope_sha256": "a6825f2f6aaf23fbb67184639265b36ee58f1455f39eb9e7121b8630896c0391",
+    "status": "unverified",
+    "unverified": [
+      "material_specific_rights",
+      "lineage_review",
+      "independent_sampling_design",
+      "human_reference_protocol",
+      "method_preregistration",
+      "partition_frozen_before_variants",
+      "calibration_protocol_fixed",
+      "authenticated_external_review_and_real_design_absent"
+    ]
+  },
+  "exclude_future_calibration_holdout": true,
+  "full_historical_screen": "pending",
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "known_lineage_review_scope": "declared series/URL metadata reviewed, not verified independent source families",
+  "legal_clearance": false,
+  "local_factual_summary": "Own factual summary of US Treasury Bureau of the Fiscal Service November 2026 Monthly Treasury Statement, printed p.5 Table 1. Amounts displayed in millions of US dollars, receipts/outlays/deficit in that order; negative deficit denotes surplus. FY2026 April: 837343,622319,-215024. FY2027 October: 368940,773004,404064; November: 357099,539677,182578; FY2027 YTD: 726040,1312681,586641. The agency notes rounding may prevent exact sums of displayed subtotals. Monthly and fiscal YTD aggregates are related, not independent samples; actual unrounded figures are not supplied by these selected rows.",
+  "model_dispatch": false,
+  "model_training": false,
+  "reference": {
+    "actual_rounding_rule_identified": false,
+    "actual_unrounded_values_identified": false,
+    "displayed_monthly_sum": [
+      726039,
+      1312681,
+      586642
+    ],
+    "displayed_rows": {
+      "FY2026_April": [
+        837343,
+        622319,
+        -215024
+      ],
+      "FY2027_November": [
+        357099,
+        539677,
+        182578
+      ],
+      "FY2027_October": [
+        368940,
+        773004,
+        404064
+      ],
+      "FY2027_YTD": [
+        726040,
+        1312681,
+        586641
+      ]
+    },
+    "displayed_ytd_minus_monthly_sum": [
+      1,
+      0,
+      -1
+    ],
+    "each_displayed_outlays_minus_receipts_matches_deficit": true,
+    "hypothetical_rounding_worlds": [
+      {
+        "november": [
+          "3570993/10",
+          "539677",
+          "1825777/10"
+        ],
+        "october": [
+          "3689403/10",
+          "773004",
+          "4040637/10"
+        ],
+        "ytd": [
+          "3630198/5",
+          "1312681",
+          "2933207/5"
+        ]
+      },
+      {
+        "november": [
+          "1785497/5",
+          "539677",
+          "912888/5"
+        ],
+        "october": [
+          "1844702/5",
+          "773004",
+          "2020318/5"
+        ],
+        "ytd": [
+          "3630199/5",
+          "1312681",
+          "2933206/5"
+        ]
+      }
+    ]
+  },
+  "related_series": "MTS all monthly and annual editions, tables, API versions, related Daily Treasury Statement / Combined Statement and overlapping debt tables conservatively related pending semantic lineage review; not independently admitted even absent exact root collision",
+  "rights_observation": "Official Fiscal Data API documentation License and Authorization permits reuse of its data for commercial and noncommercial purposes; publication metadata itself has policy evidence, not blanket permission for cover photos, logos, other third-party content. Keep raw original local for provenance, use selected agency-authored tabular facts only; no external disclosure. FS 901-1 is prior published 2021 policy marked next review 2025, not a current blanket authorization.",
+  "schema": "v36_dev120_treasury_source_candidate_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "seen": true,
+  "source": {
+    "bytes": 1125422,
+    "content_type": "application/pdf",
+    "final_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+    "http_status": 200,
+    "last_modified": "Thu, 10 Dec 2026 18:58:23 GMT",
+    "retrieved_utc": "2026-12-23T23:58:11.188738+00:00",
+    "sha256": "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5",
+    "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf"
+  },
+  "source_only_prereg_sha256": "0d955c3e81054b107607d23717832761e87a2d9d20d2656d580e33f7a21732ab",
+  "visual_evidence": {
+    "control_characters": 174,
+    "crosschecked_official_rendered_table": true,
+    "extractor": "PyMuPDF 2.3",
+    "normalized_page_text_sha256": "379242267fc6fe492bad758b66b6304982e610b46ef1230ff1ba82bbe26460d5",
+    "page_count": 38,
+    "page_png_sha256": "65d43f6011226685253925cbb07e81d5e2f9a863aa1182c4a770d0e60ff0fca0",
+    "page_text_sha256": "2dcd71456279e7a8b624e62f3d30f46bb6df1ac91c7d1b4a233d6fe860508330",
+    "printed_page": 5,
+    "visual_read": true,
+    "warning": "encoded header/YTD font and row ordering mean plain extraction unsafe"
+  }
+}
