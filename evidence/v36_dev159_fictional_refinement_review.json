@@ -1,0 +1,81 @@
+{
+  "actual_rationale_observations": {
+    "period_scope": "Qwen response 1 conflates union of snapshots with every record present at any time. Response 2 and the other providers preserve transient possibility.",
+    "rounding_scope": "Qwen response 1 gives a closed enclosing interval; the exact attainable interval is open at both ends. This enclosure is valid as a weak bound, not evidence that the branch explicitly claims endpoints attainable."
+  },
+  "aggregate_branch_accuracy_not_independent_metric": true,
+  "all_observed_branches_same_labels": 17,
+  "branch_results": {
+    "deepseek": {
+      "matching_labels": 18,
+      "mismatches": [],
+      "qualified_labels": 18
+    },
+    "gemini_ai_studio": {
+      "matching_labels": 18,
+      "mismatches": [],
+      "qualified_labels": 18
+    },
+    "qwen_response_1": {
+      "matching_labels": 17,
+      "mismatches": [
+        {
+          "expected": "U",
+          "id": "ea220ea922",
+          "observed": "C",
+          "rationale": "Total distinct records across all snapshots is at most 14+17+11=42, so 50 is impossible."
+        }
+      ],
+      "qualified_labels": 18
+    },
+    "qwen_response_2": {
+      "matching_labels": 18,
+      "mismatches": [],
+      "qualified_labels": 18
+    }
+  },
+  "calibration_access": false,
+  "case_count": 18,
+  "disputed_ids": [
+    "ea220ea922"
+  ],
+  "holdout_access": false,
+  "human_reference": false,
+  "independent_witnesses": {
+    "attainable_difference_interval": {
+      "both_open": true,
+      "lower": "33/5",
+      "upper": "34/5"
+    },
+    "disjoint_snapshot_union": 42,
+    "nested_period_union_witness": 17,
+    "period_union_witness": 50,
+    "snapshot_sizes": [
+      14,
+      17,
+      11
+    ],
+    "transient_extra": 8
+  },
+  "legal_clearance": false,
+  "model_training": false,
+  "pins": {
+    "evidence/v36_dev158_fictional_refinement_packet.json": "80492a7b7868858cc4e6034a4990bd23c5445a6cb7984fd399c0b3206c359d0f",
+    "evidence/v36_dev158_gemini_final_rendered.json": "b033248cd187db2ecc36a459488cfcbbc4578ab54526de85abff433407ee38ba",
+    "evidence/v36_dev158_review_partial_rendered.json": "2957053fd6c27611725d1d2e0b4aad869132fe681fb1cb2c38c256039ff77158"
+  },
+  "prompt_sha256": "aad52707d93494346b5df5eaeacf66eb29170f9005528e645e999eb70a760904",
+  "provider_count": 3,
+  "provider_urls": {
+    "deepseek": "https://chat.deepseek.com/a/chat/s/bf61c167-09d9-47c7-9879-35c79ee1b7b6",
+    "gemini_ai_studio": "https://aistudio.google.com/prompts/1DIb9ur6Rlt5XwOfvzPS7hxyyE_5xEdy_",
+    "qwen": "https://chat.qwen.ai/c/ad8e6441-5a7a-4492-bde6-b63e796af545"
+  },
+  "qwen_preference_selected": false,
+  "qwen_provider_branch_disagreement": true,
+  "rendered_response_branches": 4,
+  "schema": "v36_dev159_fictional_refinement_review_v1",
+  "scientific_admission": false,
+  "scope": "wholly fictional standalone classification, no source documents, private formula or independent scientific samples. Both Qwen branches retained without feedback/selection.",
+  "source_dispatch": false
+}
