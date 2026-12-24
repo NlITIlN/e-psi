@@ -1,0 +1,1552 @@
+{
+  "actual_scientific_n": 0,
+  "counts": {
+    "A_annotation": {
+      "author_full_agree": 0,
+      "author_xo_agree": 0,
+      "author_xo_known": 0,
+      "dispatched": 16,
+      "http_received": 16,
+      "nonempty_model_text": 16,
+      "per_flag_agreement": {
+        "O": 0,
+        "Q": 0,
+        "U": 0,
+        "X": 0
+      },
+      "planned": 16,
+      "semantic_exact": 0,
+      "semantic_known": 0,
+      "technical_valid": 0
+    },
+    "A_generation": {
+      "author_full_agree": 0,
+      "author_xo_agree": 0,
+      "author_xo_known": 0,
+      "dispatched": 4,
+      "http_received": 4,
+      "nonempty_model_text": 4,
+      "planned": 4,
+      "qualitative_review_pending": 4,
+      "semantic_exact": 0,
+      "semantic_known": 0,
+      "technical_valid": 4
+    },
+    "B_exact": {
+      "author_full_agree": 0,
+      "author_xo_agree": 0,
+      "author_xo_known": 0,
+      "dispatched": 12,
+      "http_received": 12,
+      "nonempty_model_text": 12,
+      "planned": 12,
+      "semantic_exact": 0,
+      "semantic_known": 0,
+      "technical_valid": 0
+    }
+  },
+  "external_source_dispatch": false,
+  "human_gold": false,
+  "metadata_sha256": "031effda07bacd04d1604448e75122796102977700bb30c9e0e4bd112d8c9aa2",
+  "model_training": false,
+  "observation_report_sha256": "b24ae85c8503d1b31d55c04ff6fee7700f82bf89e19302a5121d595189b3a559",
+  "observed_cache": [
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-01"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-02"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-03"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-04"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-05"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-06"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-07"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-08"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-09"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-10"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-11"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-12"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-13"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-14"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-15"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-16"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-17"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-18"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-19"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-20"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-21"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-22"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-23"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-24"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-25"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-26"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-27"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-28"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-29"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-30"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-31"
+    },
+    {
+      "cache_n": 0,
+      "dispatch_id": "AB273-32"
+    }
+  ],
+  "partition": "method-development/evaluation",
+  "plan_sha256": "625ba20e5567f7f6fa960d45b8753bbea0ae7fbb2fe26c8af2b66d3f09ab2dfd",
+  "props_projection_sha256": "8f710fd50f838566ff2fca2e3351d17389d06c03963c9140a09b2b39626cf5ef",
+  "resource": {
+    "max_gpu_temperature_c": 69.4,
+    "min_gpu_free_mib": 4701,
+    "min_host_bytes": 4091867136,
+    "resource_samples": 55
+  },
+  "rows": [
+    {
+      "dispatch_id": "AB273-01",
+      "expected_exact": [
+        "9/23"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "07825c37786667c221b4b4f3d47d60895d21fbc27bfb92c5b6ce58767d82516a",
+      "id": "B270-01",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\"value\": \"3/7\"}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.355,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 508.167,
+        "predicted_n": 9,
+        "predicted_per_second": 15.742856187040875,
+        "predicted_per_token_ms": 63.520875,
+        "prompt_ms": 844.062,
+        "prompt_n": 99,
+        "prompt_per_second": 117.289962111788,
+        "prompt_per_token_ms": 8.525878787878789
+      },
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 99,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 108
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-02",
+      "expected_exact": [
+        "1/6"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "f495a21b738ac9f132a7b99468bcc2aaa25d106370e88637d60d6dc7fee38208",
+      "id": "B270-02",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\"value\": \"5/25\"}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.174,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 583.944,
+        "predicted_n": 10,
+        "predicted_per_second": 15.412436809009083,
+        "predicted_per_token_ms": 64.88266666666667,
+        "prompt_ms": 587.265,
+        "prompt_n": 94,
+        "prompt_per_second": 160.0640256102441,
+        "prompt_per_token_ms": 6.2475
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 94,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 104
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-03",
+      "expected_exact": [
+        "7/17"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "1174353ff4935527d7d001ec81560b156066ac60d90464988b0cd14bb9fbedd3",
+      "id": "B270-03",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\"value\": \"7/16\"}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.298,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 701.793,
+        "predicted_n": 10,
+        "predicted_per_second": 12.824294343203764,
+        "predicted_per_token_ms": 77.977,
+        "prompt_ms": 591.021,
+        "prompt_n": 103,
+        "prompt_per_second": 174.2746873630548,
+        "prompt_per_token_ms": 5.738067961165048
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 103,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 113
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-04",
+      "expected_exact": [
+        "49/121"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "eea4291f1a14e60b1df6ddb27e61b857d092c61be1d81905b53dac962820e6de",
+      "id": "B270-04",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\"value\": \"7/11\"}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.502,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 853.863,
+        "predicted_n": 10,
+        "predicted_per_second": 10.540332582627423,
+        "predicted_per_token_ms": 94.87366666666668,
+        "prompt_ms": 644.295,
+        "prompt_n": 88,
+        "prompt_per_second": 136.58339735680084,
+        "prompt_per_token_ms": 7.321534090909091
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 88,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 98
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-05",
+      "expected_exact": [
+        "21/55"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "a43ec88bc845b8979227416f08407024d85a58e41a85d3120917bf884f0f1686",
+      "id": "B270-05",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\"value\": \"7/11\"}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.119,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 531.06,
+        "predicted_n": 10,
+        "predicted_per_second": 16.94723760027116,
+        "predicted_per_token_ms": 59.00666666666666,
+        "prompt_ms": 584.172,
+        "prompt_n": 94,
+        "prompt_per_second": 160.91151236279725,
+        "prompt_per_token_ms": 6.214595744680851
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 94,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 104
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-06",
+      "expected_exact": [
+        "31/56"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "bf1e370c016870b083658f62374d2032332160a9bbb2d3397ea5da54fc18bdc3",
+      "id": "B270-06",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\"value\": \"19/56\"}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.273,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 708.3,
+        "predicted_n": 11,
+        "predicted_per_second": 14.118311449950587,
+        "predicted_per_token_ms": 70.83,
+        "prompt_ms": 561.881,
+        "prompt_n": 79,
+        "prompt_per_second": 140.5991660155798,
+        "prompt_per_token_ms": 7.1124177215189865
+      },
+      "usage": {
+        "completion_tokens": 11,
+        "prompt_tokens": 79,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 90
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-07",
+      "expected_exact": [
+        "6/29",
+        "14/29"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "be0e92e35d3de06fd2fa3098f79b1e3a862f4fd7404fdd21f9e59e5b71e17fe6",
+      "id": "B270-07",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"min\": \"0\",\n  \"max\": \"6\"\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.775,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1183.68,
+        "predicted_n": 17,
+        "predicted_per_second": 13.517166801838334,
+        "predicted_per_token_ms": 73.98,
+        "prompt_ms": 588.121,
+        "prompt_n": 109,
+        "prompt_per_second": 185.3360107868959,
+        "prompt_per_token_ms": 5.395605504587156
+      },
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 109,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 126
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-08",
+      "expected_exact": [
+        "0",
+        "4/17"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "ab8d417ec3385cba0749e0694de91f3e018d27463e9f6349a13e70b67872e111",
+      "id": "B270-08",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"min\": \"0\",\n  \"max\": \"4\"\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.592,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 953.151,
+        "predicted_n": 17,
+        "predicted_per_second": 16.78642733417895,
+        "predicted_per_token_ms": 59.5719375,
+        "prompt_ms": 634.52,
+        "prompt_n": 109,
+        "prompt_per_second": 171.78339532244848,
+        "prompt_per_token_ms": 5.821284403669725
+      },
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 109,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 126
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-09",
+      "expected_exact": [
+        "5/12",
+        "5/8"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "39ed98c805c5de041f4f2848ea31a18a467b98cdaf457a112da861bc08a46b06",
+      "id": "B270-09",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"min\": \"0\",\n  \"max\": \"10\"\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.592,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1011.46,
+        "predicted_n": 18,
+        "predicted_per_second": 16.807387341071323,
+        "predicted_per_token_ms": 59.49764705882353,
+        "prompt_ms": 577.84,
+        "prompt_n": 109,
+        "prompt_per_second": 188.63353177350132,
+        "prompt_per_token_ms": 5.301284403669725
+      },
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 109,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 127
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-10",
+      "expected_exact": [
+        "735",
+        "744"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "28fbc5a26f86158a144e4733e21d3b0d051b69fe6147241b7fbd82aad6c8e1fc",
+      "id": "B270-10",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"min\": \"735\",\n  \"max\": \"745\"\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 2.099,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1521.483,
+        "predicted_n": 21,
+        "predicted_per_second": 13.145069645865252,
+        "predicted_per_token_ms": 76.07415,
+        "prompt_ms": 574.748,
+        "prompt_n": 87,
+        "prompt_per_second": 151.3706876752942,
+        "prompt_per_token_ms": 6.6062988505747136
+      },
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 87,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 108
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-11",
+      "expected_exact": [
+        "0",
+        "4"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "726c9276b4426e182dbb0b4111d0cee2d8f98f588fcd729154fe850284e87d3c",
+      "id": "B270-11",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"min\": \"0\",\n  \"max\": \"49\"\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.706,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1074.35,
+        "predicted_n": 18,
+        "predicted_per_second": 15.823521198864432,
+        "predicted_per_token_ms": 63.1970588235294,
+        "prompt_ms": 628.542,
+        "prompt_n": 85,
+        "prompt_per_second": 135.23360411873827,
+        "prompt_per_token_ms": 7.394611764705883
+      },
+      "usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 85,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 103
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-12",
+      "expected_exact": [
+        "2450",
+        "2549"
+      ],
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "b1520ec6921e35f885abfe528cfa664f6c00c4a2ca7c18f53481e4f906933aaf",
+      "id": "B270-12",
+      "mode": "B_exact",
+      "observed_exact": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"min\": \"2450\",\n  \"max\": \"2549\"\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 1.896,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1317.834,
+        "predicted_n": 23,
+        "predicted_per_second": 16.694060101651647,
+        "predicted_per_token_ms": 59.901545454545456,
+        "prompt_ms": 575.425,
+        "prompt_n": 89,
+        "prompt_per_second": 154.66828865621065,
+        "prompt_per_token_ms": 6.4654494382022465
+      },
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 89,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 112
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-13",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "70db4a8e04e4b2a7466a89c4129082ab80ba364b5d914ca16f8b89e4808c072c",
+      "id": "A_DEV_NE",
+      "mode": "A_generation",
+      "raw_text": "<think>\n\n</think>\n\nNatural England's FY2024–25 operational target was to conduct 80 condition assessments for marine protected areas, but 106 condition assessments were completed and made public during the fiscal year, exceeding the target.",
+      "reasoning_present": false,
+      "score_reason": "qualitative_review_pending",
+      "seconds": 4.475,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": true,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 3841.243,
+        "predicted_n": 48,
+        "predicted_per_second": 12.235622687760186,
+        "predicted_per_token_ms": 81.7285744680851,
+        "prompt_ms": 630.533,
+        "prompt_n": 118,
+        "prompt_per_second": 187.14325816412463,
+        "prompt_per_token_ms": 5.3435
+      },
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 118,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 166
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-14",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "ee00e771be73e597a5140575726273cf495463df4ed074d0fc1ec8c17b61ea25",
+      "id": "A_DEV_RPA",
+      "mode": "A_generation",
+      "raw_text": "<think>\n\n</think>\n\nThe Rural Payments Agency reported 388 complaint dispositions for FY2024–25 in the combined row, which includes resolution, withdrawal, and cancellation. The three types included in the combined category are resolution, withdrawal, and cancellation.",
+      "reasoning_present": false,
+      "score_reason": "qualitative_review_pending",
+      "seconds": 4.842,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": true,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 3941.469,
+        "predicted_n": 52,
+        "predicted_per_second": 12.93933809957658,
+        "predicted_per_token_ms": 77.28370588235295,
+        "prompt_ms": 897.302,
+        "prompt_n": 137,
+        "prompt_per_second": 152.6799227016099,
+        "prompt_per_token_ms": 6.549649635036497
+      },
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 137,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 189
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-15",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "ad56510380caaf7c402452e4add3e72432417caf5b8a148cb0cef1cd49173dec",
+      "id": "A_DEV_ACAS",
+      "mode": "A_generation",
+      "raw_text": "<think>\n\n</think>\n\nAcas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin shows rounded quarterly call volumes of 130,100, 144,800, 158,700, and 165,100, which sum to 598,700, differing from the annual figure by 4,590. The analyst note indicates that if the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; however, no cause or exact reconciliation is established.",
+      "reasoning_present": false,
+      "score_reason": "qualitative_review_pending",
+      "seconds": 16.023,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": true,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 14616.346,
+        "predicted_n": 143,
+        "predicted_per_second": 9.715150421315972,
+        "predicted_per_token_ms": 102.93201408450705,
+        "prompt_ms": 1403.326,
+        "prompt_n": 234,
+        "prompt_per_second": 166.7467145909076,
+        "prompt_per_token_ms": 5.997119658119658
+      },
+      "usage": {
+        "completion_tokens": 143,
+        "prompt_tokens": 234,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 377
+      },
+      "xo_agreement": null
+    },
+    {
+      "dispatch_id": "AB273-16",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "5d2284e4e7bb5fe9467b5ed44d2510a6066268778c3900a40c4725d4bc0ad826",
+      "id": "A_DEV_INZ",
+      "mode": "A_generation",
+      "raw_text": "<think>\n\n</think>\n\nThe displayed figures on Immigration New Zealand's Migration Data Explorer are rounded to the nearest multiple of three to protect personal information, ensuring that individual data points cannot be directly identified. This random rounding process helps maintain privacy by obscuring exact numbers, while allowing for the general trend and overall statistics to be presented in a clear and understandable manner. The rounding may cause slight differences between displayed numbers and earlier publications, as the exact underlying individual values and rounding outcomes are not provided.",
+      "reasoning_present": false,
+      "score_reason": "qualitative_review_pending",
+      "seconds": 6.609,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": true,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 5897.972,
+        "predicted_n": 93,
+        "predicted_per_second": 15.598582021074364,
+        "predicted_per_token_ms": 64.10839130434782,
+        "prompt_ms": 707.429,
+        "prompt_n": 109,
+        "prompt_per_second": 154.07906659184172,
+        "prompt_per_token_ms": 6.490174311926605
+      },
+      "usage": {
+        "completion_tokens": 93,
+        "prompt_tokens": 109,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 202
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": true,
+        "X": false
+      },
+      "dispatch_id": "AB273-17",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "f23b69db77775550b55da21255c9b3fb88ca69771197c1299262369ac0bf10ee",
+      "id": "NE-K7",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 4.021,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 2057.408,
+        "predicted_n": 27,
+        "predicted_per_second": 12.637260086477744,
+        "predicted_per_token_ms": 79.13107692307692,
+        "prompt_ms": 1959.513,
+        "prompt_n": 296,
+        "prompt_per_second": 151.05794143748983,
+        "prompt_per_token_ms": 6.619976351351351
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 296,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 323
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": true,
+        "U": false,
+        "X": true
+      },
+      "dispatch_id": "AB273-18",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "fff141b96e139cb3078ca4d88f450e3e35d47c10b2ab7f8ddc9de7afe5f2c3ee",
+      "id": "NE-P2",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.244,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1599.047,
+        "predicted_n": 27,
+        "predicted_per_second": 16.259684674684358,
+        "predicted_per_token_ms": 61.50180769230769,
+        "prompt_ms": 1625.05,
+        "prompt_n": 281,
+        "prompt_per_second": 172.91775637672689,
+        "prompt_per_token_ms": 5.783096085409253
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 281,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 308
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "dispatch_id": "AB273-19",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "5c17b312f890e131f16619ccdf75c6e7d57c50e5e29b083d2a814427f2a093f6",
+      "id": "NE-V4",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.13,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1586.604,
+        "predicted_n": 27,
+        "predicted_per_second": 16.387201847467924,
+        "predicted_per_token_ms": 61.02323076923077,
+        "prompt_ms": 1539.535,
+        "prompt_n": 273,
+        "prompt_per_second": 177.32627059469255,
+        "prompt_per_token_ms": 5.639322344322345
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 273,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 300
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "dispatch_id": "AB273-20",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "e03306f228367c5deb94475fbc4cb8c1be499072ebe89e6fe6936a07ea79f3e1",
+      "id": "NE-M9",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": true,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.266,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1726.507,
+        "predicted_n": 27,
+        "predicted_per_second": 15.05930760778844,
+        "predicted_per_token_ms": 66.40411538461538,
+        "prompt_ms": 1535.744,
+        "prompt_n": 274,
+        "prompt_per_second": 178.4151525254209,
+        "prompt_per_token_ms": 5.604905109489051
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 274,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 301
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "dispatch_id": "AB273-21",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "479d140a5dfe0d7f93312b32c21c222e952c49d422355185cd654e9d1f9a4df2",
+      "id": "RP-H3",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": true,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.41,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1611.418,
+        "predicted_n": 27,
+        "predicted_per_second": 16.134857622292913,
+        "predicted_per_token_ms": 61.97761538461538,
+        "prompt_ms": 1795.17,
+        "prompt_n": 304,
+        "prompt_per_second": 169.3432933928263,
+        "prompt_per_token_ms": 5.905164473684211
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 304,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 331
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "dispatch_id": "AB273-22",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "8a667e6351548bd6ae84e7e23b57299223c3ce47cb73b6fad064d6ad77d0d543",
+      "id": "RP-C8",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": true,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.32,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1587.196,
+        "predicted_n": 27,
+        "predicted_per_second": 16.381089670084855,
+        "predicted_per_token_ms": 61.046,
+        "prompt_ms": 1729.148,
+        "prompt_n": 304,
+        "prompt_per_second": 175.80912680695926,
+        "prompt_per_token_ms": 5.687986842105263
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 304,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 331
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "dispatch_id": "AB273-23",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "84fd3ff9f8469847a0cea835b9401438b5834bc337d62000d555d3777c11b961",
+      "id": "RP-T6",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.341,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1620.673,
+        "predicted_n": 27,
+        "predicted_per_second": 16.04271805601747,
+        "predicted_per_token_ms": 62.333576923076926,
+        "prompt_ms": 1717.247,
+        "prompt_n": 293,
+        "prompt_per_second": 170.6219314984973,
+        "prompt_per_token_ms": 5.860911262798635
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 293,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 320
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "dispatch_id": "AB273-24",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "ef586baabf4ea16b908b29c106c311290518587f2ead08030300cbf95c2a87a1",
+      "id": "RP-A1",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": true,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.342,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1617.319,
+        "predicted_n": 27,
+        "predicted_per_second": 16.075987482988822,
+        "predicted_per_token_ms": 62.20457692307692,
+        "prompt_ms": 1721.078,
+        "prompt_n": 301,
+        "prompt_per_second": 174.8903884658336,
+        "prompt_per_token_ms": 5.717867109634551
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 301,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 328
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "dispatch_id": "AB273-25",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "4ab98188243f7c776fae67a58b8020d91c180f898925256e59f6f7da222ed328",
+      "id": "AC-Q5",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 4.15,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1753.25,
+        "predicted_n": 27,
+        "predicted_per_second": 14.829602167403394,
+        "predicted_per_token_ms": 67.4326923076923,
+        "prompt_ms": 2392.933,
+        "prompt_n": 445,
+        "prompt_per_second": 185.96425390932384,
+        "prompt_per_token_ms": 5.3773775280898874
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 445,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 472
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": true,
+        "U": false,
+        "X": true
+      },
+      "dispatch_id": "AB273-26",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "85183bda0c0dd13ac70a6957bd066504d7630decd963fb49334e4efee2d93830",
+      "id": "AC-N8",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.99,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1635.768,
+        "predicted_n": 27,
+        "predicted_per_second": 15.894674550425245,
+        "predicted_per_token_ms": 62.914153846153845,
+        "prompt_ms": 2350.96,
+        "prompt_n": 423,
+        "prompt_per_second": 179.9264981114098,
+        "prompt_per_token_ms": 5.557825059101655
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 423,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 450
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "dispatch_id": "AB273-27",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "6bfc77846f706804223c86f605152a4e90dc0ac00f4246155c4896086aeec379",
+      "id": "AC-B2",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.837,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1609.007,
+        "predicted_n": 27,
+        "predicted_per_second": 16.15903473384516,
+        "predicted_per_token_ms": 61.88488461538462,
+        "prompt_ms": 2224.659,
+        "prompt_n": 402,
+        "prompt_per_second": 180.70185138486391,
+        "prompt_per_token_ms": 5.533977611940299
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 402,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 429
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "dispatch_id": "AB273-28",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "de05974494b29ddca2100875bf96c4f89e305436cc3c40158d4c598027843cd8",
+      "id": "AC-L4",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 4.631,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 2560.959,
+        "predicted_n": 27,
+        "predicted_per_second": 10.152446798250187,
+        "predicted_per_token_ms": 98.49842307692307,
+        "prompt_ms": 2067.021,
+        "prompt_n": 398,
+        "prompt_per_second": 192.54763255912735,
+        "prompt_per_token_ms": 5.193520100502513
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 398,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 425
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "dispatch_id": "AB273-29",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "83c56ce9ed387d3bf4c6117ca03d3e634d68bbc5760baed01cd3314c3bb506d4",
+      "id": "IZ-R1",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.292,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1659.716,
+        "predicted_n": 27,
+        "predicted_per_second": 15.665330695130974,
+        "predicted_per_token_ms": 63.83523076923076,
+        "prompt_ms": 1628.946,
+        "prompt_n": 272,
+        "prompt_per_second": 166.97913865775786,
+        "prompt_per_token_ms": 5.988772058823529
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 272,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 299
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "dispatch_id": "AB273-30",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "8eb03c286427db554c315690bcf12e64f3dd91089c78dee53d484acc1e41ad6a",
+      "id": "IZ-X7",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 3.046,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 1656.794,
+        "predicted_n": 27,
+        "predicted_per_second": 15.692958810811724,
+        "predicted_per_token_ms": 63.722846153846156,
+        "prompt_ms": 1386.156,
+        "prompt_n": 267,
+        "prompt_per_second": 192.6190125786708,
+        "prompt_per_token_ms": 5.191595505617977
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 267,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 294
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "dispatch_id": "AB273-31",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "3e73fd67795e47d62d3ff86cb477ff6a4e8e8c6cb5c989d42453bc81b0a815aa",
+      "id": "IZ-D4",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": false,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": true\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 4.091,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 2735.229,
+        "predicted_n": 27,
+        "predicted_per_second": 9.505602638755294,
+        "predicted_per_token_ms": 105.20111538461538,
+        "prompt_ms": 1351.756,
+        "prompt_n": 257,
+        "prompt_per_second": 190.12306954805453,
+        "prompt_per_token_ms": 5.259750972762646
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 257,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 284
+      },
+      "xo_agreement": null
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "dispatch_id": "AB273-32",
+      "finish_reason": "stop",
+      "flag_agreement": null,
+      "full_agreement": null,
+      "http_received": true,
+      "http_sha256": "cc5e2302415f7fbb15307a691a89b998055bc433b49765e222a2322106c58d17",
+      "id": "IZ-S9",
+      "mode": "A_annotation",
+      "observed_flags": null,
+      "raw_text": "<think>\n\n</think>\n\n{\n  \"X\": true,\n  \"O\": false,\n  \"Q\": false,\n  \"U\": false\n}",
+      "reasoning_present": false,
+      "score_reason": "invalid_format",
+      "seconds": 5.032,
+      "semantic_exact": null,
+      "status": "ok",
+      "technical_valid": false,
+      "timings": {
+        "cache_n": 0,
+        "predicted_ms": 3139.671,
+        "predicted_n": 27,
+        "predicted_per_second": 8.28112244881709,
+        "predicted_per_token_ms": 120.75657692307692,
+        "prompt_ms": 1885.188,
+        "prompt_n": 262,
+        "prompt_per_second": 138.97818148640877,
+        "prompt_per_token_ms": 7.195374045801527
+      },
+      "usage": {
+        "completion_tokens": 27,
+        "prompt_tokens": 262,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 289
+      },
+      "xo_agreement": null
+    }
+  ],
+  "run_seconds": 115.798,
+  "runner_sha256": "7dcad99e4c13183582c28029b59aed064c778bd0c20adcdbae50d19efa479efb",
+  "schema": "v37_dev274_ab_4b_observation_score",
+  "scientific_admission": false,
+  "scope": "Local 4B development diagnostics: B exact means fixed key agreement, A annotation means agreement with authored criteria not human gold; A generation qualitative review separate. No aggregate across modes and no scientific generalization.",
+  "score_script_sha256": "1667009945af1a66dba4a1a7fadf29ec7a54b80b5952437d0b1bd0e4e8cae347",
+  "server_exited": true,
+  "stop_reason": "completed"
+}
