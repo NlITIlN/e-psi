@@ -1,0 +1,52 @@
+{
+  "calibration_access": false,
+  "candidate_dispatch_authorized": false,
+  "holdout_access": false,
+  "inventory_sha256": "8b4366db828d70327853766669455e381a8eb40f63e3495f18a80c53f01c413a",
+  "key_separate": true,
+  "model_training": false,
+  "parent": "695dc06f42ce46b9dc3770da2c0690dc1b008f2a",
+  "planned_challenges": 4,
+  "planned_variants": 12,
+  "schema": "v36_dev156_aggregate_reference_prereg_v1",
+  "scientific_admission": false,
+  "scope": "local already-seen method-development/evaluation author draft; not human gold, independent reference, or authorized dispatch",
+  "source_records": [
+    {
+      "challenge_ids": [
+        "ncua_period_membership",
+        "ncua_reported_rounding"
+      ],
+      "constructs": [
+        "annual increase vs quarterly decline and unobserved gross transitions",
+        "displayed absolute difference vs rounded agency report and latent values"
+      ],
+      "original_sha256": [
+        "a8ffebf713e705fc9b977da87b9bea6a62a55636d073d4ed67963935d85126de",
+        "ee252de3a728a92948aa8887a778f67c57fe17b01eef1d8b943a6131358e3498"
+      ],
+      "root": "ncua_credit_union_call_report_quarterly_series",
+      "scope_sha256": "75c59cddf2bd7ef2ea40a21c96182f7f31bdbc876983fc680ee760143e23531a"
+    },
+    {
+      "challenge_ids": [
+        "blm_flow_cohort",
+        "blm_missing_vs_zero"
+      ],
+      "constructs": [
+        "fiscal-year removal/placement counts vs unobserved matched cohort and separate stock dates",
+        "blank FY2020 fields vs numeric zero and data provenance"
+      ],
+      "original_sha256": [
+        "4dee92c55eb5a8e169b39b12be6242af844edb626f7fc9b27b2dc3b54d70d393"
+      ],
+      "root": "blm_wild_horse_burro_program_statistics_series",
+      "scope_sha256": "77c41a68f1c7035f07b2a84b82ab67f2073e5e6767b6d7fcbf74fab35cebeae4"
+    }
+  ],
+  "variants": [
+    "faithful",
+    "contradiction",
+    "unsupported"
+  ]
+}
