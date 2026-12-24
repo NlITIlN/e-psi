@@ -1,0 +1,251 @@
+{
+  "example_bits": "1111000101",
+  "failed_example": {
+    "actual_source_use": false,
+    "calibration_access": false,
+    "draws": [
+      {
+        "N": 5,
+        "attempts": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "conditional_inclusion_probability": "2/5",
+        "consumed": 16,
+        "n": 2,
+        "rank": null,
+        "status": "rejection_cap",
+        "stratum": "fictional-alpha",
+        "subset": null,
+        "subset_count": 10
+      }
+    ],
+    "entropy_sha256": "c25d1d0b6df8febd77d50f3bee862b0f853d76b629f6656bbf1e8778f8116aef",
+    "fair_independent_bits_verified": false,
+    "frame_sha256": "c811ef7be1ecb4d15fd9e1de24e02ed2162a2037552d873bbaf5eadc17fa1fc9",
+    "holdout_access": false,
+    "independence_verified": false,
+    "max_attempts": 4,
+    "model_training": false,
+    "scientific_admission": false,
+    "scope": "method-development/evaluation only; fictional technical sampling fixture",
+    "selection": null,
+    "status": "incomplete_no_partial_sample",
+    "total_consumed": 16
+  },
+  "failed_example_bits": "1111111111111111",
+  "frame": {
+    "payload": {
+      "actual_source_use": false,
+      "eligible_strata": {
+        "fictional-alpha": [
+          "fictional-family-00",
+          "fictional-family-01",
+          "fictional-family-02",
+          "fictional-family-03",
+          "fictional-family-04"
+        ],
+        "fictional-beta": [
+          "fictional-family-06",
+          "fictional-family-07",
+          "fictional-family-08"
+        ]
+      },
+      "independence_verified": false,
+      "max_attempts": 4,
+      "quotas": {
+        "fictional-alpha": 2,
+        "fictional-beta": 2
+      },
+      "rows": [
+        {
+          "component_id": "fictional-component-00",
+          "disposition": "eligible",
+          "family_id": "fictional-family-00",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": false,
+          "source_sha256": "0e67cc5a9530592bd6c55c8a0c7b9bd3d59b74cef0e71d02d24ffc563e9c8f47",
+          "stratum": "fictional-alpha",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-01",
+          "disposition": "eligible",
+          "family_id": "fictional-family-01",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": false,
+          "source_sha256": "27ee3e43a21ecd0720ab7cce428badbdbc393f1b91a3a4d5ab4669a3a9d195c0",
+          "stratum": "fictional-alpha",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-02",
+          "disposition": "eligible",
+          "family_id": "fictional-family-02",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": false,
+          "source_sha256": "629e4297bbd2171e6551692d37f86904bd9c6fddf8504583a6f42a30c6c955dc",
+          "stratum": "fictional-alpha",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-03",
+          "disposition": "eligible",
+          "family_id": "fictional-family-03",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": false,
+          "source_sha256": "0ee1cc8a44115c67e155203cdf90c19a2f33de4cc2137131f67e7aea009d6313",
+          "stratum": "fictional-alpha",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-04",
+          "disposition": "eligible",
+          "family_id": "fictional-family-04",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": false,
+          "source_sha256": "85ae5760e1c2ce049fe826c6e8dc59ca0cc3e6590f41f30c6ba18ff7f84012cc",
+          "stratum": "fictional-alpha",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-05",
+          "disposition": "excluded",
+          "family_id": "fictional-family-05",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": true,
+          "source_sha256": "fd96a671b8acb612baa83e812e63592a2584a5b8e67d48a9f41e10330b3bd462",
+          "stratum": "fictional-alpha",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-06",
+          "disposition": "eligible",
+          "family_id": "fictional-family-06",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": false,
+          "source_sha256": "7c74a788e584cb03813228def846430e69a9896cfedc58072089116701a59e6c",
+          "stratum": "fictional-beta",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-07",
+          "disposition": "eligible",
+          "family_id": "fictional-family-07",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": false,
+          "source_sha256": "c97f1ec52ae77d44b8a34b3e1db1c97e380e66d3ef82f89cf29e23b171bbdb49",
+          "stratum": "fictional-beta",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-08",
+          "disposition": "eligible",
+          "family_id": "fictional-family-08",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "permitted",
+          "seen": false,
+          "source_sha256": "3827a2f1aa3d2865441f3297d013c3decbdecfefbc245e35c8bc5058e0fd1475",
+          "stratum": "fictional-beta",
+          "version": "fictional-edition-1"
+        },
+        {
+          "component_id": "fictional-component-09",
+          "disposition": "excluded",
+          "family_id": "fictional-family-09",
+          "provenance": "verified",
+          "reference_plan": "fixed",
+          "rights": "denied",
+          "seen": false,
+          "source_sha256": "0c68d146886d1e7962cc0fa8a13e044e88f075ed01ee6ed02e963cde79260f87",
+          "stratum": "fictional-beta",
+          "version": "fictional-edition-1"
+        }
+      ],
+      "scientific_admission": false,
+      "scope": "method-development/evaluation only; fictional technical sampling fixture",
+      "target": "descriptive finite frame"
+    },
+    "sha256": "c811ef7be1ecb4d15fd9e1de24e02ed2162a2037552d873bbaf5eadc17fa1fc9"
+  },
+  "randomness_assertion": "none; a toy deterministic bit transcript, not proof of actual independent fair bits",
+  "scientific_actual_n": 0,
+  "source_dispatch": false,
+  "successful_example": {
+    "actual_source_use": false,
+    "calibration_access": false,
+    "draws": [
+      {
+        "N": 5,
+        "attempts": [
+          15,
+          1
+        ],
+        "conditional_inclusion_probability": "2/5",
+        "consumed": 8,
+        "n": 2,
+        "rank": 1,
+        "status": "selected",
+        "stratum": "fictional-alpha",
+        "subset": [
+          "fictional-family-00",
+          "fictional-family-02"
+        ],
+        "subset_count": 10
+      },
+      {
+        "N": 3,
+        "attempts": [
+          1
+        ],
+        "conditional_inclusion_probability": "2/3",
+        "consumed": 2,
+        "n": 2,
+        "rank": 1,
+        "status": "selected",
+        "stratum": "fictional-beta",
+        "subset": [
+          "fictional-family-06",
+          "fictional-family-08"
+        ],
+        "subset_count": 3
+      }
+    ],
+    "entropy_sha256": "6f4dfcb0296383bfcbd8dfa8f84986eb306cd03bfe7f0c55a9ee093e675aa71b",
+    "fair_independent_bits_verified": false,
+    "frame_sha256": "c811ef7be1ecb4d15fd9e1de24e02ed2162a2037552d873bbaf5eadc17fa1fc9",
+    "holdout_access": false,
+    "independence_verified": false,
+    "max_attempts": 4,
+    "model_training": false,
+    "scientific_admission": false,
+    "scope": "method-development/evaluation only; fictional technical sampling fixture",
+    "selection": [
+      "fictional-family-00",
+      "fictional-family-02",
+      "fictional-family-06",
+      "fictional-family-08"
+    ],
+    "status": "complete_fictional_replay",
+    "total_consumed": 10
+  }
+}
