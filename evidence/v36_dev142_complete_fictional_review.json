@@ -1,0 +1,212 @@
+{
+  "author_labels_unchanged": true,
+  "calibration_access": false,
+  "exact_checks": {
+    "derivation_identified": false,
+    "dictionary_shares": [
+      "3/8",
+      "5/8"
+    ],
+    "eligible_event_rates": [
+      "3/124",
+      "5/124"
+    ],
+    "latent_amount_identified": false,
+    "round_to_nearest_values": [
+      "1/50",
+      "1/25"
+    ],
+    "rounding_convention_identified": false,
+    "rounding_worlds": [
+      [
+        "87/5",
+        "122/5"
+      ],
+      [
+        "173/10",
+        "243/10"
+      ]
+    ],
+    "truncation_values": [
+      "1/50",
+      "1/25"
+    ]
+  },
+  "gemini_receipt_sha256": "686779c6cdd46633264c69bdcfe563f42e54252cb105760342c55a97bc70eb71",
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "independent_semantic_review_of_dev138": false,
+  "key_sha256": "8b1b720555304caaec8dab61fcfc436cd5014fa6ff7429f9b3b9d1ed6d1c3a1a",
+  "model_training": false,
+  "new_model_under_test_calls": 0,
+  "observed_judgments": 72,
+  "planned_judgments": 72,
+  "prior_receipts": {
+    "evidence/v36_dev140_partial_review_witness.json": "18ea65ebb3ae5d8086fbb84025fb913f58f974d7d41a61743e8397e254b3bc05",
+    "evidence/v36_dev140_partial_reviewer_receipt.json": "50e4c39adde69f7c1a5f209ee8a9e6230cff8149ee72d673c8f69528fda3cdd3"
+  },
+  "prompt_sha256": "bb46f3b63052b1ccf372836b3936bb624638d2756d038a56272423b7f83b4ced",
+  "reason_corrections": [
+    {
+      "id": "x04",
+      "issue": "102..277 bounds only snapshot union, not the full-period union",
+      "label_retained": "unsupported",
+      "reviewer": "Qwen4-Max"
+    },
+    {
+      "id": "s78",
+      "issue": "repeat records are possible rather than established",
+      "label_retained": "supported",
+      "reviewer": "Qwen4-Max"
+    }
+  ],
+  "reviewer_label_agreement": {
+    "DeepSeek": 24,
+    "Gemini Neon": 24,
+    "Qwen4-Max": 24
+  },
+  "reviewers": [
+    {
+      "ambiguities_paraphrased": [
+        "M2 alternate denominator and rounding method not identified; both truncation and rounding can produce display.",
+        "M1 listed components not proven exhaustive; correct arithmetic does not repair first total.",
+        "M6 displayed sum means sum of displayed components, not reported subtotal; convention unknown.",
+        "M3 child overlaps among subsets unknown.",
+        "M8 arithmetic quotient using all records is not a valid all-record average."
+      ],
+      "labels": {
+        "a82": "supported",
+        "b18": "unsupported",
+        "c27": "contradicted",
+        "d94": "contradicted",
+        "e35": "unsupported",
+        "f90": "supported",
+        "g53": "supported",
+        "h19": "supported",
+        "j41": "unsupported",
+        "k06": "supported",
+        "l74": "contradicted",
+        "m47": "supported",
+        "n21": "contradicted",
+        "p08": "unsupported",
+        "q52": "contradicted",
+        "r15": "contradicted",
+        "s78": "supported",
+        "t23": "unsupported",
+        "u65": "contradicted",
+        "v36": "unsupported",
+        "w56": "contradicted",
+        "x04": "unsupported",
+        "y38": "supported",
+        "z10": "unsupported"
+      },
+      "mode": "Thinking",
+      "name": "Qwen4-Max",
+      "selected_rendered_reasons": {
+        "j41": "Derivation is not supplied; truncation is one of several mechanisms that could yield those figures.",
+        "s78": "90+85+102 = 277; without identifiers, repeat records across snapshots make this no unique-record count.",
+        "x04": "No unique count is derivable; 155 lies inside the feasible range (\u2265102, \u2264277), so it is not contradicted either."
+      },
+      "status": "complete",
+      "url": "https://chat.qwen.ai/c/f891c60a-f84a-446c-a9ea-28766a674cc5"
+    },
+    {
+      "ambiguities_paraphrased": [
+        "No IDs were ambiguous under the supplied dossiers."
+      ],
+      "labels": {
+        "a82": "supported",
+        "b18": "unsupported",
+        "c27": "contradicted",
+        "d94": "contradicted",
+        "e35": "unsupported",
+        "f90": "supported",
+        "g53": "supported",
+        "h19": "supported",
+        "j41": "unsupported",
+        "k06": "supported",
+        "l74": "contradicted",
+        "m47": "supported",
+        "n21": "contradicted",
+        "p08": "unsupported",
+        "q52": "contradicted",
+        "r15": "contradicted",
+        "s78": "supported",
+        "t23": "unsupported",
+        "u65": "contradicted",
+        "v36": "unsupported",
+        "w56": "contradicted",
+        "x04": "unsupported",
+        "y38": "supported",
+        "z10": "unsupported"
+      },
+      "mode": "DeepThink",
+      "name": "DeepSeek",
+      "selected_rendered_reasons": {
+        "j41": "Truncating 15/620 and 25/620 could produce 0.02 and 0.04, but the sheet\u2019s derivation is not supplied.",
+        "s78": "90 + 85 + 102 = 277, but without identifiers this does not establish unique records.",
+        "x04": "No identifiers or other facts establish exactly 155 distinct records."
+      },
+      "status": "complete",
+      "url": "https://chat.deepseek.com/a/chat/s/ddc2bca5-f49b-4beb-a1da-1fcb9a860047"
+    },
+    {
+      "ambiguity_note": "h19: The phrase \"displayed sum\" has minor wording ambiguity: read as the computed sum of the displayed monthly values (17 + 24 = 41) in contrast to the table's \"displayed subtotal\" (42), it is supported; if read strictly literally as a figure printed in the table, 41 is computed rather than displayed.",
+      "capture_scope": "Transcribed rendered final labels and selected visible reasons; not raw API response bytes; no private materials sent.",
+      "labels": {
+        "a82": "supported",
+        "b18": "unsupported",
+        "c27": "contradicted",
+        "d94": "contradicted",
+        "e35": "unsupported",
+        "f90": "supported",
+        "g53": "supported",
+        "h19": "supported",
+        "j41": "unsupported",
+        "k06": "supported",
+        "l74": "contradicted",
+        "m47": "supported",
+        "n21": "contradicted",
+        "p08": "unsupported",
+        "q52": "contradicted",
+        "r15": "contradicted",
+        "s78": "supported",
+        "t23": "unsupported",
+        "u65": "contradicted",
+        "v36": "unsupported",
+        "w56": "contradicted",
+        "x04": "unsupported",
+        "y38": "supported",
+        "z10": "unsupported"
+      },
+      "mode": "Extra High",
+      "name": "Gemini Neon",
+      "prompt_sha256": "bb46f3b63052b1ccf372836b3936bb624638d2756d038a56272423b7f83b4ced",
+      "selected_rendered_reasons": {
+        "h19": "The sum of the displayed monthly values is 17 + 24 = 41 thousand units, while the table's displayed subtotal is 42 thousand.",
+        "j41": "Although truncating 15/620 (\u22480.0242) and 25/620 (\u22480.0403) to two decimals yields 0.02 and 0.04 (as does rounding), the dossier states the sheet's derivation is not supplied.",
+        "s78": "The three snapshots sum to 90 + 85 + 102 = 277, and without individual identifiers or a reported unique total, summing snapshots does not establish a unique-record count.",
+        "x04": "At least 102 distinct records were pending, so 155 is possible, but the dossier provides no identifiers or unique counts to establish it."
+      },
+      "status": "complete",
+      "url": "https://aistudio.google.com/prompts/11ZALe4Ihne_DdlMMZcJ5zWe-46bWs0ZA",
+      "visible_duration": "1m36s"
+    }
+  ],
+  "schema": "v36_dev142_complete_fictional_review_v1",
+  "scientific_admission": false,
+  "scope": "fictional diagnostic only, does not independently validate Dev138 source-derived draft; labels are distinct from reasons",
+  "wording_flags": [
+    {
+      "id": "h19",
+      "issue": "displayed sum may mean printed subtotal rather than arithmetic sum",
+      "label_retained": "supported",
+      "prospective_wording": "The sum of the displayed monthly values is 41 thousand units, while the displayed subtotal is 42 thousand.",
+      "reviewers": [
+        "Qwen4-Max",
+        "Gemini Neon"
+      ]
+    }
+  ]
+}
