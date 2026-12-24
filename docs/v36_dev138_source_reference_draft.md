@@ -1,0 +1,9 @@
+# Dev138: bounded local author-reference draft
+
+**Method-development/evaluation partition only.** No model training, no evaluation admission or model dispatch.
+
+Dev137 prereg fixed exactly eight captured source candidates, two challenges per root and three variants (faithful, contradiction, unsupported). Dev138 authored those 16 dossiers and 48 statements with explicit author rationales. Each challenge binds to the exact source receipt, original document hash and source scope hash; row IDs are hash-derived and output sorted by ID, not label. The local prompt-only projection contains no expected label, rationale or key. Its key is a separate logical projection in the same private receipt. No model or reviewer received the prompts or keys.
+
+The replay checks primary receipt hashes and arithmetic/qualifier scope for all eight roots: EIA displayed capacity/energy residual; LOC bilingual qualifier/version; NARA cross-unit decomposition and percentage; USGS withholding and exclusion; Treasury displayed sums and surplus; NLM conditional denominator; FDA parent counts and monthly stocks; FTC source discrepancy and percentage share. It checks structure, label counts and prompt/key binding, **not** independent semantic agreement on the authored variants. Independent semantic review and appropriate source-use authorization remain pending. A contradiction must be contradicted by a provided fact, and an unsupported claim should not be conflated with a contradiction. Sources are already seen; 48 variants are not 48 independent observations.
+
+This is a fixed local development fixture, not gold or an accepted dataset. Next action: check the draft challenge-by-challenge for ambiguity, then use an approved synthetic abstraction for independent reviewers if suitable. No scientific acceptance, no calibration or holdout exposure.

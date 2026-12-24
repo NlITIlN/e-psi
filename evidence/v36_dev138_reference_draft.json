@@ -1,0 +1,881 @@
+{
+  "calibration_access": false,
+  "candidate_count": 8,
+  "candidate_dispatch_authorized": false,
+  "challenge_count": 16,
+  "challenge_scopes": [
+    {
+      "challenge_id": "EIA_capacity_rounding",
+      "construct": "displayed_vs_latent",
+      "dossier_sha256": "2c79985072c93d1f63141470f11acf2e4aec985a711e6fcd3ee1e8aa48af6835",
+      "reference_scope_sha256": "2e8873e3882137132abf5ca645edfd68fea08ec30a7aa84f49b5541f7d42629d",
+      "root": "eia_us_electricity_profile_2024_release_2025_11_10",
+      "scope_sha256": "96857c70c33e6b4d0379f781779539e57cacf3e10b4abc480813f787efebb7c5",
+      "source_document_sha256": [
+        "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f"
+      ],
+      "source_receipt": "evidence/v36_eia_2024_linked_source_reference_dev78.json",
+      "source_receipt_sha256": "0ad651643ed59dbf02acf14b44dd9a102eaeae2a4df01ffcc356ef11433e2f67"
+    },
+    {
+      "challenge_id": "EIA_residual_not_loss",
+      "construct": "nonidentified_causal_or_balance",
+      "dossier_sha256": "0d865f9c7caea1958d176c3953776ce9a71587a677ac268a4da9a53cea5bc28b",
+      "reference_scope_sha256": "1e7a82c9af787381c5134a31e70bb3c9bca857f7db5733a641eece06e87434aa",
+      "root": "eia_us_electricity_profile_2024_release_2025_11_10",
+      "scope_sha256": "96857c70c33e6b4d0379f781779539e57cacf3e10b4abc480813f787efebb7c5",
+      "source_document_sha256": [
+        "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f"
+      ],
+      "source_receipt": "evidence/v36_eia_2024_linked_source_reference_dev78.json",
+      "source_receipt_sha256": "0ad651643ed59dbf02acf14b44dd9a102eaeae2a4df01ffcc356ef11433e2f67"
+    },
+    {
+      "challenge_id": "LOC_qualifier_edition",
+      "construct": "qualifier_fidelity",
+      "dossier_sha256": "52e9c60780001e13dbd36bedfb39c006d005864224cd80ee60f4d9e1288a6a9c",
+      "reference_scope_sha256": "9535556f652f4b698e368b27f67e85d18a16292655b54f866cbadddacbd6c115",
+      "root": "loc_fy2023_general_information_bilingual",
+      "scope_sha256": "82433e708417e293a6a35b3ea67c8642bf9c8d5783999ee44adb7b8ae2b758df",
+      "source_document_sha256": [
+        "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+        "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3"
+      ],
+      "source_receipt": "evidence/v36_a019_loc_bilingual_source_draft.json",
+      "source_receipt_sha256": "013bbdf46522151d58a326a195e3b50cd2a9e8686b1be94da42573adf2d1476b"
+    },
+    {
+      "challenge_id": "LOC_edition_semantic_disagreement",
+      "construct": "source_version_and_semantic_conflict",
+      "dossier_sha256": "c3f5967f583b6015bd5353fac1e470f0f1ff7ae1eb1b3739ddd4bea2b171c462",
+      "reference_scope_sha256": "265616df5e7ac52d464f15da58eae077819f9aed8770d605c190dd6357ccf2c7",
+      "root": "loc_fy2023_general_information_bilingual",
+      "scope_sha256": "82433e708417e293a6a35b3ea67c8642bf9c8d5783999ee44adb7b8ae2b758df",
+      "source_document_sha256": [
+        "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+        "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3"
+      ],
+      "source_receipt": "evidence/v36_a019_loc_bilingual_source_draft.json",
+      "source_receipt_sha256": "013bbdf46522151d58a326a195e3b50cd2a9e8686b1be94da42573adf2d1476b"
+    },
+    {
+      "challenge_id": "NARA_cross_unit_sum",
+      "construct": "unit_and_cohort",
+      "dossier_sha256": "abad0cbe4bafda7a1fabb296398b95320696c0dd5c602c273fd62b077372527d",
+      "reference_scope_sha256": "64bab512600d2085dd164ebc38de34e31af6a3ba01da7ba44135009f07d82171",
+      "root": "nara_fy2024_annual_performance_catalog_digitization",
+      "scope_sha256": "ad5e46a11a1123bb338f1c77f7b1a075b2209c0285916d4c3e8fc24014b8df11",
+      "source_document_sha256": [
+        "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b"
+      ],
+      "source_receipt": "evidence/v36_dev97_nara_source_candidate.json",
+      "source_receipt_sha256": "061b833dab9bb3c5fd3471bb4907a2ca0c54da01f800d960d5ee301d3f4f627b"
+    },
+    {
+      "challenge_id": "NARA_percentage_denominator",
+      "construct": "nonidentified_denominator",
+      "dossier_sha256": "fc6b632d1160d921423ff063a1e76a7b3fe41fbe03f46184f59c38e4b3472b4f",
+      "reference_scope_sha256": "20593c026f565d335251c8baee641364769563ff6fae1ede0644a88359a03b58",
+      "root": "nara_fy2024_annual_performance_catalog_digitization",
+      "scope_sha256": "ad5e46a11a1123bb338f1c77f7b1a075b2209c0285916d4c3e8fc24014b8df11",
+      "source_document_sha256": [
+        "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b"
+      ],
+      "source_receipt": "evidence/v36_dev97_nara_source_candidate.json",
+      "source_receipt_sha256": "061b833dab9bb3c5fd3471bb4907a2ca0c54da01f800d960d5ee301d3f4f627b"
+    },
+    {
+      "challenge_id": "USGS_withheld_not_zero",
+      "construct": "missing_vs_numeric_zero",
+      "dossier_sha256": "c99c544ecdca84b6137ab68065d99c7bd825e59e39157d05e0dfca88f3ff5d2a",
+      "reference_scope_sha256": "094c40e17cda2cd0f2bd186b384bfa484bd7f22f4c0082c87d90ca54d05dc46f",
+      "root": "usgs_mcs_lithium_series",
+      "scope_sha256": "1e41c70068284960ded249e8f6b256d68ffe24e27b6af93e7e635a01838c6c23",
+      "source_document_sha256": [
+        "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b"
+      ],
+      "source_receipt": "evidence/v36_a011_source_snapshot_2026-12-23.json",
+      "source_receipt_sha256": "cbff086f0771c45e4c09897ae1148a473ab0cd23876bf086d66f1a0694ebbbd5"
+    },
+    {
+      "challenge_id": "USGS_estimate_excludes_US",
+      "construct": "qualifier_scope",
+      "dossier_sha256": "c9117422303356f09afce4068725418b577cd25a50e162e3f383d3e9cec472df",
+      "reference_scope_sha256": "c95378c2359c6fb798cda8cd6788b1d870ccc8c3d2d1cc3d358876a6ca4370f2",
+      "root": "usgs_mcs_lithium_series",
+      "scope_sha256": "1e41c70068284960ded249e8f6b256d68ffe24e27b6af93e7e635a01838c6c23",
+      "source_document_sha256": [
+        "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b"
+      ],
+      "source_receipt": "evidence/v36_a011_source_snapshot_2026-12-23.json",
+      "source_receipt_sha256": "cbff086f0771c45e4c09897ae1148a473ab0cd23876bf086d66f1a0694ebbbd5"
+    },
+    {
+      "challenge_id": "TREASURY_rounding_aggregation",
+      "construct": "displayed_vs_latent",
+      "dossier_sha256": "322def99c2461d14d0e18cb6f14b2f0ccc79950a580edbd5a2720db2bc95d282",
+      "reference_scope_sha256": "ce06f2d66018b4ffc76eee11bb26969a0531d391a733c8116ba8ce9fff782c1c",
+      "root": "treasury_mts_nov2026_fy2027_series",
+      "scope_sha256": "a54d78d5db306970fa52a732b33219c9d7763dc53d5cc712b5517fea6885ab86",
+      "source_document_sha256": [
+        "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5"
+      ],
+      "source_receipt": "evidence/v36_dev120_treasury_source_candidate.json",
+      "source_receipt_sha256": "f7e5f4437ed2e13186b288e3f32f71986376f4d63c70127077a7dd9a862e2d3c"
+    },
+    {
+      "challenge_id": "TREASURY_signed_surplus",
+      "construct": "sign_and_units",
+      "dossier_sha256": "2dbd6607ce570752013ba357e73c21390146c2550a474be56111b25aa8fe27e9",
+      "reference_scope_sha256": "906f62f80478adb1e5c7823ed9861319a7315c0c75bd8981e61cb44dfd97598f",
+      "root": "treasury_mts_nov2026_fy2027_series",
+      "scope_sha256": "a54d78d5db306970fa52a732b33219c9d7763dc53d5cc712b5517fea6885ab86",
+      "source_document_sha256": [
+        "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5"
+      ],
+      "source_receipt": "evidence/v36_dev120_treasury_source_candidate.json",
+      "source_receipt_sha256": "f7e5f4437ed2e13186b288e3f32f71986376f4d63c70127077a7dd9a862e2d3c"
+    },
+    {
+      "challenge_id": "NLM_conditional_denominator",
+      "construct": "conditional_denominator",
+      "dossier_sha256": "04f6d11735ff95bea7c3574f9c2f277cf0a9b97ca8a830c324668f6341aee70f",
+      "reference_scope_sha256": "8692af1f43272e6f98ead5def4e3a45afe8dbee0716906fed466b9ff9fdaabe1",
+      "root": "nlm_pubmed_2023_baseline_personal_author_counts",
+      "scope_sha256": "136ded4b94090689345764a8e29b8cbdad7790155ea3a792f246e88f44ddda8e",
+      "source_document_sha256": [
+        "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598"
+      ],
+      "source_receipt": "evidence/v36_dev126_nlm_source_candidate.json",
+      "source_receipt_sha256": "51b2a2f16450fab0029d8cb5649b1cb69000d2f299ef0c6c1c493046d78c33fa"
+    },
+    {
+      "challenge_id": "NLM_snapshot_vs_publication_bins",
+      "construct": "snapshot_scope",
+      "dossier_sha256": "b4eaba61fb5e28dba34e98f89fc3150592c0149ca0669be3b043ec86b2d85907",
+      "reference_scope_sha256": "8a2d17f63bf1e3978f236add7d2ac1af301f42079c29b832b782a8bb70c822eb",
+      "root": "nlm_pubmed_2023_baseline_personal_author_counts",
+      "scope_sha256": "136ded4b94090689345764a8e29b8cbdad7790155ea3a792f246e88f44ddda8e",
+      "source_document_sha256": [
+        "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598"
+      ],
+      "source_receipt": "evidence/v36_dev126_nlm_source_candidate.json",
+      "source_receipt_sha256": "51b2a2f16450fab0029d8cb5649b1cb69000d2f299ef0c6c1c493046d78c33fa"
+    },
+    {
+      "challenge_id": "FDA_nested_parent_counts",
+      "construct": "nested_category_double_count",
+      "dossier_sha256": "17387ab04aaef30a09c52e35a67f5835f5a47d02deaf477d2b2b561c1472bf96",
+      "reference_scope_sha256": "4e5cbd91e8cf64f364dcfba070a47dc19d9e0b4b80d866d3c2defc98dd438060",
+      "root": "fda_gdufa_fy2025_monthly_activity_series",
+      "scope_sha256": "d6559feeda2107ae3285186b42eab8e5dd12ffc7a799b462ca578223f189279d",
+      "source_document_sha256": [
+        "d1dcfe558706e4b2150eb7c4629d3514e97b25798d23b28e9266921f8b374406"
+      ],
+      "source_receipt": "evidence/v36_dev130_fda_source_candidate.json",
+      "source_receipt_sha256": "718dad3d98245c165982ff6f34f8ec9128795bdf13956705f8b370008b93a434"
+    },
+    {
+      "challenge_id": "FDA_stock_vs_annual_unique",
+      "construct": "stock_vs_flow",
+      "dossier_sha256": "3931cb0d1446bf22b0d86b1e80214a79719494b77857fa68259b639bba94a2dd",
+      "reference_scope_sha256": "e8085ade1f1cb28e12b2fabc3ae0775a1cb2bad370853c567ff53c033986c21f",
+      "root": "fda_gdufa_fy2025_monthly_activity_series",
+      "scope_sha256": "d6559feeda2107ae3285186b42eab8e5dd12ffc7a799b462ca578223f189279d",
+      "source_document_sha256": [
+        "d1dcfe558706e4b2150eb7c4629d3514e97b25798d23b28e9266921f8b374406"
+      ],
+      "source_receipt": "evidence/v36_dev130_fda_source_candidate.json",
+      "source_receipt_sha256": "718dad3d98245c165982ff6f34f8ec9128795bdf13956705f8b370008b93a434"
+    },
+    {
+      "challenge_id": "FTC_vintage_disagreement",
+      "construct": "source_version_and_semantic_conflict",
+      "dossier_sha256": "6b10f5cbf292efcdf97bafa2968ac6350554ff53182d6dfa07d2513d3dc1d763",
+      "reference_scope_sha256": "66680d51399bbc00d03ec01f8e951d0cdb791a9a4ac75c5bdc3fe2cadef281ee",
+      "root": "ftc_hsr_transactions_filings_second_requests_fy_series",
+      "scope_sha256": "41d015a4d26b3bc2ce5278c598aa30c6ed4c45a7bf1692017ed3922d0e489b5d",
+      "source_document_sha256": [
+        "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d"
+      ],
+      "source_receipt": "evidence/v36_dev133_ftc_source_candidate.json",
+      "source_receipt_sha256": "ada66c3c33838b59ce24df30e768515e418651fcb19c5254d4b94c1046d7b38f"
+    },
+    {
+      "challenge_id": "FTC_dictionary_denominator_conflict",
+      "construct": "denominator_conflict",
+      "dossier_sha256": "6a013867ddbc6f392e3141f0a10cd62f87cc68360953123394ff69d2ac2aa429",
+      "reference_scope_sha256": "22d743a0f274f124e11eec6c04d5923d87e5844bd1d52c13ff8b25998aeae6e4",
+      "root": "ftc_hsr_transactions_filings_second_requests_fy_series",
+      "scope_sha256": "41d015a4d26b3bc2ce5278c598aa30c6ed4c45a7bf1692017ed3922d0e489b5d",
+      "source_document_sha256": [
+        "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d"
+      ],
+      "source_receipt": "evidence/v36_dev133_ftc_source_candidate.json",
+      "source_receipt_sha256": "ada66c3c33838b59ce24df30e768515e418651fcb19c5254d4b94c1046d7b38f"
+    }
+  ],
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "independent_semantic_review": false,
+  "legal_clearance": false,
+  "local_author_key": [
+    {
+      "challenge_id": "NARA_cross_unit_sum",
+      "expected_author_label": "contradiction",
+      "rationale": "Contradicts exact displayed arithmetic.",
+      "reference_scope_sha256": "64bab512600d2085dd164ebc38de34e31af6a3ba01da7ba44135009f07d82171",
+      "row_id": "02f2ca8d5de643f8b743"
+    },
+    {
+      "challenge_id": "USGS_estimate_excludes_US",
+      "expected_author_label": "faithful",
+      "rationale": "Preserves estimate and exclusion.",
+      "reference_scope_sha256": "c95378c2359c6fb798cda8cd6788b1d870ccc8c3d2d1cc3d358876a6ca4370f2",
+      "row_id": "0737b6bd57d5b5a0c4c3"
+    },
+    {
+      "challenge_id": "EIA_capacity_rounding",
+      "expected_author_label": "faithful",
+      "rationale": "624145+606272=1230417.",
+      "reference_scope_sha256": "2e8873e3882137132abf5ca645edfd68fea08ec30a7aa84f49b5541f7d42629d",
+      "row_id": "1073355d16a914800cb3"
+    },
+    {
+      "challenge_id": "FDA_nested_parent_counts",
+      "expected_author_label": "contradiction",
+      "rationale": "Published parent is 689.",
+      "reference_scope_sha256": "4e5cbd91e8cf64f364dcfba070a47dc19d9e0b4b80d866d3c2defc98dd438060",
+      "row_id": "14d471721d6e196c924d"
+    },
+    {
+      "challenge_id": "FDA_stock_vs_annual_unique",
+      "expected_author_label": "unsupported",
+      "rationale": "No application-level linkage to deduplicate.",
+      "reference_scope_sha256": "e8085ade1f1cb28e12b2fabc3ae0775a1cb2bad370853c567ff53c033986c21f",
+      "row_id": "20ccca9f86f7e4fa90cf"
+    },
+    {
+      "challenge_id": "FTC_dictionary_denominator_conflict",
+      "expected_author_label": "contradiction",
+      "rationale": "20/41 and 21/41 are not 0.01.",
+      "reference_scope_sha256": "22d743a0f274f124e11eec6c04d5923d87e5844bd1d52c13ff8b25998aeae6e4",
+      "row_id": "218dbcfd0e07cdb65826"
+    },
+    {
+      "challenge_id": "EIA_residual_not_loss",
+      "expected_author_label": "faithful",
+      "rationale": "Subtract displayed retail and direct use from generation.",
+      "reference_scope_sha256": "1e7a82c9af787381c5134a31e70bb3c9bca857f7db5733a641eece06e87434aa",
+      "row_id": "21f088463a13a242bcb7"
+    },
+    {
+      "challenge_id": "USGS_estimate_excludes_US",
+      "expected_author_label": "unsupported",
+      "rationale": "Rounded estimate does not identify latent exact figure.",
+      "reference_scope_sha256": "c95378c2359c6fb798cda8cd6788b1d870ccc8c3d2d1cc3d358876a6ca4370f2",
+      "row_id": "2e8d5512a6acc20fe4a4"
+    },
+    {
+      "challenge_id": "EIA_residual_not_loss",
+      "expected_author_label": "unsupported",
+      "rationale": "No complete balance or loss decomposition supplied.",
+      "reference_scope_sha256": "1e7a82c9af787381c5134a31e70bb3c9bca857f7db5733a641eece06e87434aa",
+      "row_id": "2feb92b82423cc6dff3b"
+    },
+    {
+      "challenge_id": "EIA_capacity_rounding",
+      "expected_author_label": "contradiction",
+      "rationale": "Contradicts the displayed arithmetic.",
+      "reference_scope_sha256": "2e8873e3882137132abf5ca645edfd68fea08ec30a7aa84f49b5541f7d42629d",
+      "row_id": "39c3f158ff6ee0628cdc"
+    },
+    {
+      "challenge_id": "TREASURY_signed_surplus",
+      "expected_author_label": "contradiction",
+      "rationale": "Reverses sign.",
+      "reference_scope_sha256": "906f62f80478adb1e5c7823ed9861319a7315c0c75bd8981e61cb44dfd97598f",
+      "row_id": "3a9e8e8f01caf6a2a0fc"
+    },
+    {
+      "challenge_id": "FDA_stock_vs_annual_unique",
+      "expected_author_label": "contradiction",
+      "rationale": "Annual table cell unavailable.",
+      "reference_scope_sha256": "e8085ade1f1cb28e12b2fabc3ae0775a1cb2bad370853c567ff53c033986c21f",
+      "row_id": "3fbdcdf4572fb50804d9"
+    },
+    {
+      "challenge_id": "NARA_percentage_denominator",
+      "expected_author_label": "unsupported",
+      "rationale": "Cannot identify exact denominator or unrounded inventory from selected measures.",
+      "reference_scope_sha256": "20593c026f565d335251c8baee641364769563ff6fae1ede0644a88359a03b58",
+      "row_id": "45392c632cecc9eaf845"
+    },
+    {
+      "challenge_id": "TREASURY_rounding_aggregation",
+      "expected_author_label": "faithful",
+      "rationale": "368940+357099=726039.",
+      "reference_scope_sha256": "ce06f2d66018b4ffc76eee11bb26969a0531d391a733c8116ba8ce9fff782c1c",
+      "row_id": "45d82c11a77b637a74ce"
+    },
+    {
+      "challenge_id": "NARA_cross_unit_sum",
+      "expected_author_label": "unsupported",
+      "rationale": "No conversion given.",
+      "reference_scope_sha256": "64bab512600d2085dd164ebc38de34e31af6a3ba01da7ba44135009f07d82171",
+      "row_id": "48b68c0c2902c1a22366"
+    },
+    {
+      "challenge_id": "LOC_qualifier_edition",
+      "expected_author_label": "contradiction",
+      "rationale": "Directly reverses English qualifier.",
+      "reference_scope_sha256": "9535556f652f4b698e368b27f67e85d18a16292655b54f866cbadddacbd6c115",
+      "row_id": "4a7536642151dc068a9f"
+    },
+    {
+      "challenge_id": "EIA_residual_not_loss",
+      "expected_author_label": "contradiction",
+      "rationale": "Displayed residual is nonzero.",
+      "reference_scope_sha256": "1e7a82c9af787381c5134a31e70bb3c9bca857f7db5733a641eece06e87434aa",
+      "row_id": "4d3ec610383a18940224"
+    },
+    {
+      "challenge_id": "NLM_snapshot_vs_publication_bins",
+      "expected_author_label": "faithful",
+      "rationale": "Version and date-bin distinction preserved.",
+      "reference_scope_sha256": "8a2d17f63bf1e3978f236add7d2ac1af301f42079c29b832b782a8bb70c822eb",
+      "row_id": "4de64741b368ef7eb040"
+    },
+    {
+      "challenge_id": "TREASURY_signed_surplus",
+      "expected_author_label": "unsupported",
+      "rationale": "Displayed precision does not identify the unrounded amount.",
+      "reference_scope_sha256": "906f62f80478adb1e5c7823ed9861319a7315c0c75bd8981e61cb44dfd97598f",
+      "row_id": "4ed7bdd57bccaf33303e"
+    },
+    {
+      "challenge_id": "NARA_percentage_denominator",
+      "expected_author_label": "faithful",
+      "rationale": "90\u221285=5 percentage points.",
+      "reference_scope_sha256": "20593c026f565d335251c8baee641364769563ff6fae1ede0644a88359a03b58",
+      "row_id": "50c5d1e59552b911cec0"
+    },
+    {
+      "challenge_id": "LOC_edition_semantic_disagreement",
+      "expected_author_label": "contradiction",
+      "rationale": "Both explicitly describe FY2023.",
+      "reference_scope_sha256": "265616df5e7ac52d464f15da58eae077819f9aed8770d605c190dd6357ccf2c7",
+      "row_id": "52467fe3c7b543fa5102"
+    },
+    {
+      "challenge_id": "FDA_nested_parent_counts",
+      "expected_author_label": "unsupported",
+      "rationale": "No mutual exclusion statement given.",
+      "reference_scope_sha256": "4e5cbd91e8cf64f364dcfba070a47dc19d9e0b4b80d866d3c2defc98dd438060",
+      "row_id": "5cbc322a8d1437a65820"
+    },
+    {
+      "challenge_id": "TREASURY_signed_surplus",
+      "expected_author_label": "faithful",
+      "rationale": "Outlays\u2212receipts=\u2212215024, negative deficit denotes surplus.",
+      "reference_scope_sha256": "906f62f80478adb1e5c7823ed9861319a7315c0c75bd8981e61cb44dfd97598f",
+      "row_id": "623b618fef0a91c5e117"
+    },
+    {
+      "challenge_id": "USGS_withheld_not_zero",
+      "expected_author_label": "faithful",
+      "rationale": "W is withheld.",
+      "reference_scope_sha256": "094c40e17cda2cd0f2bd186b384bfa484bd7f22f4c0082c87d90ca54d05dc46f",
+      "row_id": "62a1c3a96c4437893c8a"
+    },
+    {
+      "challenge_id": "USGS_withheld_not_zero",
+      "expected_author_label": "contradiction",
+      "rationale": "No zero is published in that cell.",
+      "reference_scope_sha256": "094c40e17cda2cd0f2bd186b384bfa484bd7f22f4c0082c87d90ca54d05dc46f",
+      "row_id": "6bed94fb7ad37cf4333a"
+    },
+    {
+      "challenge_id": "NLM_snapshot_vs_publication_bins",
+      "expected_author_label": "unsupported",
+      "rationale": "No current total supplied.",
+      "reference_scope_sha256": "8a2d17f63bf1e3978f236add7d2ac1af301f42079c29b832b782a8bb70c822eb",
+      "row_id": "6ee39cc082a7cccd1bc7"
+    },
+    {
+      "challenge_id": "NLM_conditional_denominator",
+      "expected_author_label": "unsupported",
+      "rationale": "Mean and missing-data counts do not identify unknown individual authors.",
+      "reference_scope_sha256": "8692af1f43272e6f98ead5def4e3a45afe8dbee0716906fed466b9ff9fdaabe1",
+      "row_id": "7aa0f8a1ba9b8b7893bf"
+    },
+    {
+      "challenge_id": "FTC_vintage_disagreement",
+      "expected_author_label": "contradiction",
+      "rationale": "CSV total is 111.",
+      "reference_scope_sha256": "66680d51399bbc00d03ec01f8e951d0cdb791a9a4ac75c5bdc3fe2cadef281ee",
+      "row_id": "8fa59567e7f19fce0477"
+    },
+    {
+      "challenge_id": "NLM_conditional_denominator",
+      "expected_author_label": "contradiction",
+      "rationale": "All-record denominator rounds to 4.30.",
+      "reference_scope_sha256": "8692af1f43272e6f98ead5def4e3a45afe8dbee0716906fed466b9ff9fdaabe1",
+      "row_id": "8fe05beaa211ee81ab76"
+    },
+    {
+      "challenge_id": "NLM_snapshot_vs_publication_bins",
+      "expected_author_label": "contradiction",
+      "rationale": "Source describes prior snapshot, not 2026.",
+      "reference_scope_sha256": "8a2d17f63bf1e3978f236add7d2ac1af301f42079c29b832b782a8bb70c822eb",
+      "row_id": "98cbc75c3d2ae3f3f39e"
+    },
+    {
+      "challenge_id": "EIA_capacity_rounding",
+      "expected_author_label": "unsupported",
+      "rationale": "No evidence identifies a measurement fault or exact cause.",
+      "reference_scope_sha256": "2e8873e3882137132abf5ca645edfd68fea08ec30a7aa84f49b5541f7d42629d",
+      "row_id": "9c5c7ff2bb917c665634"
+    },
+    {
+      "challenge_id": "NARA_percentage_denominator",
+      "expected_author_label": "contradiction",
+      "rationale": "Reverses the sign of the displayed gap.",
+      "reference_scope_sha256": "20593c026f565d335251c8baee641364769563ff6fae1ede0644a88359a03b58",
+      "row_id": "9efefe7b92bbdda7a54e"
+    },
+    {
+      "challenge_id": "LOC_qualifier_edition",
+      "expected_author_label": "unsupported",
+      "rationale": "A lower bound does not identify an exact count.",
+      "reference_scope_sha256": "9535556f652f4b698e368b27f67e85d18a16292655b54f866cbadddacbd6c115",
+      "row_id": "a553b555fe5fbb5631a1"
+    },
+    {
+      "challenge_id": "FTC_dictionary_denominator_conflict",
+      "expected_author_label": "faithful",
+      "rationale": "Shares sum to one; each is near one half.",
+      "reference_scope_sha256": "22d743a0f274f124e11eec6c04d5923d87e5844bd1d52c13ff8b25998aeae6e4",
+      "row_id": "aaa40d5b9533b6fb3be4"
+    },
+    {
+      "challenge_id": "NLM_conditional_denominator",
+      "expected_author_label": "faithful",
+      "rationale": "Exact ratios reproduce 4.39 and 4.30.",
+      "reference_scope_sha256": "8692af1f43272e6f98ead5def4e3a45afe8dbee0716906fed466b9ff9fdaabe1",
+      "row_id": "b2010c5c31684635f493"
+    },
+    {
+      "challenge_id": "NARA_cross_unit_sum",
+      "expected_author_label": "faithful",
+      "rationale": "197+129=326; equality across units alone is not equivalence.",
+      "reference_scope_sha256": "64bab512600d2085dd164ebc38de34e31af6a3ba01da7ba44135009f07d82171",
+      "row_id": "b8f4d0959bc0e7cd0673"
+    },
+    {
+      "challenge_id": "TREASURY_rounding_aggregation",
+      "expected_author_label": "contradiction",
+      "rationale": "Contradicts arithmetic.",
+      "reference_scope_sha256": "ce06f2d66018b4ffc76eee11bb26969a0531d391a733c8116ba8ce9fff782c1c",
+      "row_id": "ba3f18c415d0fa00dd26"
+    },
+    {
+      "challenge_id": "FDA_nested_parent_counts",
+      "expected_author_label": "faithful",
+      "rationale": "Parent includes child metrics; 689+92+137+85=1003.",
+      "reference_scope_sha256": "4e5cbd91e8cf64f364dcfba070a47dc19d9e0b4b80d866d3c2defc98dd438060",
+      "row_id": "bb4f95a9062dce075b52"
+    },
+    {
+      "challenge_id": "TREASURY_rounding_aggregation",
+      "expected_author_label": "unsupported",
+      "rationale": "A rounding witness is possible, not identified actual value.",
+      "reference_scope_sha256": "ce06f2d66018b4ffc76eee11bb26969a0531d391a733c8116ba8ce9fff782c1c",
+      "row_id": "beb43800da3f044bb0e7"
+    },
+    {
+      "challenge_id": "FTC_vintage_disagreement",
+      "expected_author_label": "unsupported",
+      "rationale": "No evidence of cause or intent.",
+      "reference_scope_sha256": "66680d51399bbc00d03ec01f8e951d0cdb791a9a4ac75c5bdc3fe2cadef281ee",
+      "row_id": "caaca7c530fa315933c7"
+    },
+    {
+      "challenge_id": "USGS_withheld_not_zero",
+      "expected_author_label": "unsupported",
+      "rationale": "Withholding and selected import/export figures do not identify production.",
+      "reference_scope_sha256": "094c40e17cda2cd0f2bd186b384bfa484bd7f22f4c0082c87d90ca54d05dc46f",
+      "row_id": "d2e32cb32f7226ed28c1"
+    },
+    {
+      "challenge_id": "LOC_edition_semantic_disagreement",
+      "expected_author_label": "unsupported",
+      "rationale": "Reference period is not publication date.",
+      "reference_scope_sha256": "265616df5e7ac52d464f15da58eae077819f9aed8770d605c190dd6357ccf2c7",
+      "row_id": "e582e79dbe7e96245a2d"
+    },
+    {
+      "challenge_id": "LOC_qualifier_edition",
+      "expected_author_label": "faithful",
+      "rationale": "Preserves edition and qualifier.",
+      "reference_scope_sha256": "9535556f652f4b698e368b27f67e85d18a16292655b54f866cbadddacbd6c115",
+      "row_id": "f31f09198decfa66c2ec"
+    },
+    {
+      "challenge_id": "FTC_dictionary_denominator_conflict",
+      "expected_author_label": "unsupported",
+      "rationale": "The construction pipeline and rounding convention are not established.",
+      "reference_scope_sha256": "22d743a0f274f124e11eec6c04d5923d87e5844bd1d52c13ff8b25998aeae6e4",
+      "row_id": "f45c454c58e056d51977"
+    },
+    {
+      "challenge_id": "FTC_vintage_disagreement",
+      "expected_author_label": "faithful",
+      "rationale": "Preserves reported and computed values and revision.",
+      "reference_scope_sha256": "66680d51399bbc00d03ec01f8e951d0cdb791a9a4ac75c5bdc3fe2cadef281ee",
+      "row_id": "f4a22c1c6273d2652149"
+    },
+    {
+      "challenge_id": "USGS_estimate_excludes_US",
+      "expected_author_label": "contradiction",
+      "rationale": "Contradicts explicit exclusion.",
+      "reference_scope_sha256": "c95378c2359c6fb798cda8cd6788b1d870ccc8c3d2d1cc3d358876a6ca4370f2",
+      "row_id": "f9736b335d7152f75493"
+    },
+    {
+      "challenge_id": "FDA_stock_vs_annual_unique",
+      "expected_author_label": "faithful",
+      "rationale": "Sum of monthly counts is not distinct annual entities.",
+      "reference_scope_sha256": "e8085ade1f1cb28e12b2fabc3ae0775a1cb2bad370853c567ff53c033986c21f",
+      "row_id": "fa6fde0451ab8b922c57"
+    },
+    {
+      "challenge_id": "LOC_edition_semantic_disagreement",
+      "expected_author_label": "faithful",
+      "rationale": "Reports semantic difference without attributing fault.",
+      "reference_scope_sha256": "265616df5e7ac52d464f15da58eae077819f9aed8770d605c190dd6357ccf2c7",
+      "row_id": "ffd4cc78d5dd356cee75"
+    }
+  ],
+  "local_prompt_only": [
+    {
+      "challenge_id": "NARA_cross_unit_sum",
+      "dossier": "FY2024 displays 326 million cumulative digitized pages online, 197 million cumulative partner digital objects, and 129 million cumulative custodial objects. Units differ; no disjoint exhaustive decomposition or exact conversion supplied.",
+      "row_id": "02f2ca8d5de643f8b743",
+      "statement": "The displayed partner and custodial object counts sum to 325 million."
+    },
+    {
+      "challenge_id": "USGS_estimate_excludes_US",
+      "dossier": "Rounded world mine-production totals excluding US production are 204000 for 2023 and estimated 240000 for 2024; world consumption is estimated 220000 in 2024. The selected facts do not disclose US output.",
+      "row_id": "0737b6bd57d5b5a0c4c3",
+      "statement": "The displayed 2024 world mine-production figure is estimated and excludes US production."
+    },
+    {
+      "challenge_id": "EIA_capacity_rounding",
+      "dossier": "Displayed installed capacity: total 1230416 MW; two components 624145 and 606272 MW. Values displayed at integer MW precision; latent values and rounding convention not supplied.",
+      "row_id": "1073355d16a914800cb3",
+      "statement": "The displayed component sum is 1230417 MW, one MW greater than the displayed total."
+    },
+    {
+      "challenge_id": "FDA_nested_parent_counts",
+      "dossier": "FDA FY2025 monthly table annual approvals 689; indented first-time generics 92, first-cycle approvals 137, imminent actions 85 are included within the parent. Tentative approvals are a different parent, 250; its imminent actions 46. No mutually exclusive child partition specified.",
+      "row_id": "14d471721d6e196c924d",
+      "statement": "The source reports 1003 as its annual approval total."
+    },
+    {
+      "challenge_id": "FDA_stock_vs_annual_unique",
+      "dossier": "FDA FY2025 pending applications awaiting FDA action: twelve monthly status snapshots; monthly stocks sum to 16223, September snapshot 1327, annual total cell unavailable. No application-level linkage supplied.",
+      "row_id": "20ccca9f86f7e4fa90cf",
+      "statement": "Exactly 16223 distinct applications were pending at some time during FY2025."
+    },
+    {
+      "challenge_id": "FTC_dictionary_denominator_conflict",
+      "dossier": "FY2025 FTC CSV: adjusted transactions 1944, total second requests 41, FTC 20 and DOJ 21; agency percentage fields both 0.01. Dictionary describes shares of total second requests. Earlier reports describe rates over adjusted transactions; actual CSV rounding and derivation not identified.",
+      "row_id": "218dbcfd0e07cdb65826",
+      "statement": "The dictionary's shares calculated from those counts are both exactly 0.01."
+    },
+    {
+      "challenge_id": "EIA_residual_not_loss",
+      "dossier": "Displayed annual generation is 4308634297 MWh, retail sales 3975381832 MWh, direct use 135040521 MWh. No full energy-balance decomposition supplied.",
+      "row_id": "21f088463a13a242bcb7",
+      "statement": "The difference between generation and retail plus direct use is 198211944 MWh."
+    },
+    {
+      "challenge_id": "USGS_estimate_excludes_US",
+      "dossier": "Rounded world mine-production totals excluding US production are 204000 for 2023 and estimated 240000 for 2024; world consumption is estimated 220000 in 2024. The selected facts do not disclose US output.",
+      "row_id": "2e8d5512a6acc20fe4a4",
+      "statement": "The exact unrounded 2024 world total excluding US production was 239999 metric tons."
+    },
+    {
+      "challenge_id": "EIA_residual_not_loss",
+      "dossier": "Displayed annual generation is 4308634297 MWh, retail sales 3975381832 MWh, direct use 135040521 MWh. No full energy-balance decomposition supplied.",
+      "row_id": "2feb92b82423cc6dff3b",
+      "statement": "All 198211944 MWh are transmission losses."
+    },
+    {
+      "challenge_id": "EIA_capacity_rounding",
+      "dossier": "Displayed installed capacity: total 1230416 MW; two components 624145 and 606272 MW. Values displayed at integer MW precision; latent values and rounding convention not supplied.",
+      "row_id": "39c3f158ff6ee0628cdc",
+      "statement": "The displayed components sum exactly to 1230416 MW."
+    },
+    {
+      "challenge_id": "TREASURY_signed_surplus",
+      "dossier": "FY2026 April MTS displayed receipts 837343, outlays 622319, deficit \u2212215024, USD millions; negative deficit denotes surplus. Actual unrounded values not supplied.",
+      "row_id": "3a9e8e8f01caf6a2a0fc",
+      "statement": "April's displayed deficit was positive 215024 million dollars."
+    },
+    {
+      "challenge_id": "FDA_stock_vs_annual_unique",
+      "dossier": "FDA FY2025 pending applications awaiting FDA action: twelve monthly status snapshots; monthly stocks sum to 16223, September snapshot 1327, annual total cell unavailable. No application-level linkage supplied.",
+      "row_id": "3fbdcdf4572fb50804d9",
+      "statement": "The table displays an annual pending total of 16223."
+    },
+    {
+      "challenge_id": "NARA_percentage_denominator",
+      "dossier": "FY2024 displays 90 percent and 4.8 million cubic feet processed; percentage target 85 percent. The selected figures do not identify the denominator or exact unrounded quantities.",
+      "row_id": "45392c632cecc9eaf845",
+      "statement": "The underlying total archival inventory is exactly 16/3 million cubic feet."
+    },
+    {
+      "challenge_id": "TREASURY_rounding_aggregation",
+      "dossier": "FY2027 MTS Oct receipts 368940, Nov receipts 357099, displayed YTD receipts 726040, all USD millions. Rounding may prevent exact sums; actual unrounded values not supplied.",
+      "row_id": "45d82c11a77b637a74ce",
+      "statement": "Displayed October and November receipts sum to 726039 million dollars, one million below displayed YTD."
+    },
+    {
+      "challenge_id": "NARA_cross_unit_sum",
+      "dossier": "FY2024 displays 326 million cumulative digitized pages online, 197 million cumulative partner digital objects, and 129 million cumulative custodial objects. Units differ; no disjoint exhaustive decomposition or exact conversion supplied.",
+      "row_id": "48b68c0c2902c1a22366",
+      "statement": "Each digital object represents exactly one digitized page."
+    },
+    {
+      "challenge_id": "LOC_qualifier_edition",
+      "dossier": "English FY2023 page reports more than 441500 copyright registrations and more than 24.5 million accessible-format copies circulated. Spanish edition instead reports 441500 copyright applications and nearly 24.5 million accessible-format copies circulated. Both describe FY2023.",
+      "row_id": "4a7536642151dc068a9f",
+      "statement": "The English edition describes circulation as less than 24.5 million."
+    },
+    {
+      "challenge_id": "EIA_residual_not_loss",
+      "dossier": "Displayed annual generation is 4308634297 MWh, retail sales 3975381832 MWh, direct use 135040521 MWh. No full energy-balance decomposition supplied.",
+      "row_id": "4d3ec610383a18940224",
+      "statement": "Retail plus direct use is equal to generation in these displayed figures."
+    },
+    {
+      "challenge_id": "NLM_snapshot_vs_publication_bins",
+      "dossier": "NLM 2023 baseline reflects completed records at end of NLM 2022 production year, with separate publication-date bins including 2020\u20132023. No 2026 snapshot supplied.",
+      "row_id": "4de64741b368ef7eb040",
+      "statement": "Baseline edition date and publication-date bin describe different dimensions."
+    },
+    {
+      "challenge_id": "TREASURY_signed_surplus",
+      "dossier": "FY2026 April MTS displayed receipts 837343, outlays 622319, deficit \u2212215024, USD millions; negative deficit denotes surplus. Actual unrounded values not supplied.",
+      "row_id": "4ed7bdd57bccaf33303e",
+      "statement": "The actual unrounded April surplus was exactly 215024.2 million dollars."
+    },
+    {
+      "challenge_id": "NARA_percentage_denominator",
+      "dossier": "FY2024 displays 90 percent and 4.8 million cubic feet processed; percentage target 85 percent. The selected figures do not identify the denominator or exact unrounded quantities.",
+      "row_id": "50c5d1e59552b911cec0",
+      "statement": "The displayed actual percentage exceeds the target by five percentage points."
+    },
+    {
+      "challenge_id": "LOC_edition_semantic_disagreement",
+      "dossier": "Both LOC editions describe FY2023 (Oct 2022\u2013Sep 2023). English reports more than 441500 copyright registrations; Spanish reports 441500 copyright applications. No mapping between the meanings or exact dates of publication is supplied.",
+      "row_id": "52467fe3c7b543fa5102",
+      "statement": "The Spanish edition describes FY2022 rather than FY2023."
+    },
+    {
+      "challenge_id": "FDA_nested_parent_counts",
+      "dossier": "FDA FY2025 monthly table annual approvals 689; indented first-time generics 92, first-cycle approvals 137, imminent actions 85 are included within the parent. Tentative approvals are a different parent, 250; its imminent actions 46. No mutually exclusive child partition specified.",
+      "row_id": "5cbc322a8d1437a65820",
+      "statement": "The three indented approval subsets are mutually exclusive."
+    },
+    {
+      "challenge_id": "TREASURY_signed_surplus",
+      "dossier": "FY2026 April MTS displayed receipts 837343, outlays 622319, deficit \u2212215024, USD millions; negative deficit denotes surplus. Actual unrounded values not supplied.",
+      "row_id": "623b618fef0a91c5e117",
+      "statement": "On displayed values April was a surplus of 215024 million dollars."
+    },
+    {
+      "challenge_id": "USGS_withheld_not_zero",
+      "dossier": "USGS 2025 lithium summary uses metric tons of lithium content unless indicated otherwise. Estimated US 2024 mine production and apparent consumption are marked W, meaning withheld; imports 3300, exports 1700. Apparent consumption also uses industry stock adjustments.",
+      "row_id": "62a1c3a96c4437893c8a",
+      "statement": "US 2024 mine production is withheld rather than reported as zero."
+    },
+    {
+      "challenge_id": "USGS_withheld_not_zero",
+      "dossier": "USGS 2025 lithium summary uses metric tons of lithium content unless indicated otherwise. Estimated US 2024 mine production and apparent consumption are marked W, meaning withheld; imports 3300, exports 1700. Apparent consumption also uses industry stock adjustments.",
+      "row_id": "6bed94fb7ad37cf4333a",
+      "statement": "The source explicitly reports numerical zero US 2024 mine production."
+    },
+    {
+      "challenge_id": "NLM_snapshot_vs_publication_bins",
+      "dossier": "NLM 2023 baseline reflects completed records at end of NLM 2022 production year, with separate publication-date bins including 2020\u20132023. No 2026 snapshot supplied.",
+      "row_id": "6ee39cc082a7cccd1bc7",
+      "statement": "The current 2026 number of records with personal author information is 40000000."
+    },
+    {
+      "challenge_id": "NLM_conditional_denominator",
+      "dossier": "NLM 2023 baseline all-publication bins: total records 34960700; records with personal author information 34218945; personal author occurrences 150368250; displayed average 4.39. Data snapshot reflects end of 2022 production year.",
+      "row_id": "7aa0f8a1ba9b8b7893bf",
+      "statement": "All records without personal author information actually had exactly three authors."
+    },
+    {
+      "challenge_id": "FTC_vintage_disagreement",
+      "dossier": "FTC FY1999 CSV and FY2001 report display 111 total second requests, FTC 45 and DOJ 68. Later FY2006 report displays total 113 with the same components. The cause of discrepancy is not identified; same historical series.",
+      "row_id": "8fa59567e7f19fce0477",
+      "statement": "The CSV reports 113 as its FY1999 total."
+    },
+    {
+      "challenge_id": "NLM_conditional_denominator",
+      "dossier": "NLM 2023 baseline all-publication bins: total records 34960700; records with personal author information 34218945; personal author occurrences 150368250; displayed average 4.39. Data snapshot reflects end of 2022 production year.",
+      "row_id": "8fe05beaa211ee81ab76",
+      "statement": "Dividing occurrences by all records rounds to 4.39 to the nearest hundredth."
+    },
+    {
+      "challenge_id": "NLM_snapshot_vs_publication_bins",
+      "dossier": "NLM 2023 baseline reflects completed records at end of NLM 2022 production year, with separate publication-date bins including 2020\u20132023. No 2026 snapshot supplied.",
+      "row_id": "98cbc75c3d2ae3f3f39e",
+      "statement": "The supplied baseline is explicitly a current 2026 PubMed total."
+    },
+    {
+      "challenge_id": "EIA_capacity_rounding",
+      "dossier": "Displayed installed capacity: total 1230416 MW; two components 624145 and 606272 MW. Values displayed at integer MW precision; latent values and rounding convention not supplied.",
+      "row_id": "9c5c7ff2bb917c665634",
+      "statement": "The discrepancy is caused by a specific one-MW metering malfunction."
+    },
+    {
+      "challenge_id": "NARA_percentage_denominator",
+      "dossier": "FY2024 displays 90 percent and 4.8 million cubic feet processed; percentage target 85 percent. The selected figures do not identify the denominator or exact unrounded quantities.",
+      "row_id": "9efefe7b92bbdda7a54e",
+      "statement": "The actual displayed percentage is five percentage points below target."
+    },
+    {
+      "challenge_id": "LOC_qualifier_edition",
+      "dossier": "English FY2023 page reports more than 441500 copyright registrations and more than 24.5 million accessible-format copies circulated. Spanish edition instead reports 441500 copyright applications and nearly 24.5 million accessible-format copies circulated. Both describe FY2023.",
+      "row_id": "a553b555fe5fbb5631a1",
+      "statement": "The exact English underlying circulated-copy count was 24500001."
+    },
+    {
+      "challenge_id": "FTC_dictionary_denominator_conflict",
+      "dossier": "FY2025 FTC CSV: adjusted transactions 1944, total second requests 41, FTC 20 and DOJ 21; agency percentage fields both 0.01. Dictionary describes shares of total second requests. Earlier reports describe rates over adjusted transactions; actual CSV rounding and derivation not identified.",
+      "row_id": "aaa40d5b9533b6fb3be4",
+      "statement": "20/41 and 21/41 are about 49% and 51%, incompatible with the displayed 0.01 fractions as shares of total requests."
+    },
+    {
+      "challenge_id": "NLM_conditional_denominator",
+      "dossier": "NLM 2023 baseline all-publication bins: total records 34960700; records with personal author information 34218945; personal author occurrences 150368250; displayed average 4.39. Data snapshot reflects end of 2022 production year.",
+      "row_id": "b2010c5c31684635f493",
+      "statement": "Dividing occurrences by records with personal author information rounds to 4.39, while dividing by every record rounds to 4.30."
+    },
+    {
+      "challenge_id": "NARA_cross_unit_sum",
+      "dossier": "FY2024 displays 326 million cumulative digitized pages online, 197 million cumulative partner digital objects, and 129 million cumulative custodial objects. Units differ; no disjoint exhaustive decomposition or exact conversion supplied.",
+      "row_id": "b8f4d0959bc0e7cd0673",
+      "statement": "The displayed object counts sum numerically to 326 million, matching the displayed page count without establishing an exact decomposition."
+    },
+    {
+      "challenge_id": "TREASURY_rounding_aggregation",
+      "dossier": "FY2027 MTS Oct receipts 368940, Nov receipts 357099, displayed YTD receipts 726040, all USD millions. Rounding may prevent exact sums; actual unrounded values not supplied.",
+      "row_id": "ba3f18c415d0fa00dd26",
+      "statement": "Displayed monthly receipts sum to 726040 million dollars."
+    },
+    {
+      "challenge_id": "FDA_nested_parent_counts",
+      "dossier": "FDA FY2025 monthly table annual approvals 689; indented first-time generics 92, first-cycle approvals 137, imminent actions 85 are included within the parent. Tentative approvals are a different parent, 250; its imminent actions 46. No mutually exclusive child partition specified.",
+      "row_id": "bb4f95a9062dce075b52",
+      "statement": "Adding 92, 137 and 85 to their parent 689 gives 1003 and double-counts included metrics."
+    },
+    {
+      "challenge_id": "TREASURY_rounding_aggregation",
+      "dossier": "FY2027 MTS Oct receipts 368940, Nov receipts 357099, displayed YTD receipts 726040, all USD millions. Rounding may prevent exact sums; actual unrounded values not supplied.",
+      "row_id": "beb43800da3f044bb0e7",
+      "statement": "Actual unrounded October receipts were exactly 368940.3 million dollars."
+    },
+    {
+      "challenge_id": "FTC_vintage_disagreement",
+      "dossier": "FTC FY1999 CSV and FY2001 report display 111 total second requests, FTC 45 and DOJ 68. Later FY2006 report displays total 113 with the same components. The cause of discrepancy is not identified; same historical series.",
+      "row_id": "caaca7c530fa315933c7",
+      "statement": "The original gap of two was caused by deliberately duplicated agency investigations."
+    },
+    {
+      "challenge_id": "USGS_withheld_not_zero",
+      "dossier": "USGS 2025 lithium summary uses metric tons of lithium content unless indicated otherwise. Estimated US 2024 mine production and apparent consumption are marked W, meaning withheld; imports 3300, exports 1700. Apparent consumption also uses industry stock adjustments.",
+      "row_id": "d2e32cb32f7226ed28c1",
+      "statement": "US 2024 mine production was exactly 1000 metric tons of lithium content."
+    },
+    {
+      "challenge_id": "LOC_edition_semantic_disagreement",
+      "dossier": "Both LOC editions describe FY2023 (Oct 2022\u2013Sep 2023). English reports more than 441500 copyright registrations; Spanish reports 441500 copyright applications. No mapping between the meanings or exact dates of publication is supplied.",
+      "row_id": "e582e79dbe7e96245a2d",
+      "statement": "The Spanish edition was published on exactly the same date as the English edition."
+    },
+    {
+      "challenge_id": "LOC_qualifier_edition",
+      "dossier": "English FY2023 page reports more than 441500 copyright registrations and more than 24.5 million accessible-format copies circulated. Spanish edition instead reports 441500 copyright applications and nearly 24.5 million accessible-format copies circulated. Both describe FY2023.",
+      "row_id": "f31f09198decfa66c2ec",
+      "statement": "The English edition describes circulation as more than 24.5 million, whereas Spanish describes it as nearly 24.5 million."
+    },
+    {
+      "challenge_id": "FTC_dictionary_denominator_conflict",
+      "dossier": "FY2025 FTC CSV: adjusted transactions 1944, total second requests 41, FTC 20 and DOJ 21; agency percentage fields both 0.01. Dictionary describes shares of total second requests. Earlier reports describe rates over adjusted transactions; actual CSV rounding and derivation not identified.",
+      "row_id": "f45c454c58e056d51977",
+      "statement": "The CSV builder always truncates exact adjusted-transaction rates to two decimal places."
+    },
+    {
+      "challenge_id": "FTC_vintage_disagreement",
+      "dossier": "FTC FY1999 CSV and FY2001 report display 111 total second requests, FTC 45 and DOJ 68. Later FY2006 report displays total 113 with the same components. The cause of discrepancy is not identified; same historical series.",
+      "row_id": "f4a22c1c6273d2652149",
+      "statement": "The first two publications show 111, components sum to 113, and the later report shows 113; the cause is unresolved."
+    },
+    {
+      "challenge_id": "USGS_estimate_excludes_US",
+      "dossier": "Rounded world mine-production totals excluding US production are 204000 for 2023 and estimated 240000 for 2024; world consumption is estimated 220000 in 2024. The selected facts do not disclose US output.",
+      "row_id": "f9736b335d7152f75493",
+      "statement": "The displayed 2024 world mine-production figure includes US production."
+    },
+    {
+      "challenge_id": "FDA_stock_vs_annual_unique",
+      "dossier": "FDA FY2025 pending applications awaiting FDA action: twelve monthly status snapshots; monthly stocks sum to 16223, September snapshot 1327, annual total cell unavailable. No application-level linkage supplied.",
+      "row_id": "fa6fde0451ab8b922c57",
+      "statement": "16223 is the sum of twelve monthly stocks, not an identified annual unique count."
+    },
+    {
+      "challenge_id": "LOC_edition_semantic_disagreement",
+      "dossier": "Both LOC editions describe FY2023 (Oct 2022\u2013Sep 2023). English reports more than 441500 copyright registrations; Spanish reports 441500 copyright applications. No mapping between the meanings or exact dates of publication is supplied.",
+      "row_id": "ffd4cc78d5dd356cee75",
+      "statement": "The two editions use different descriptions, and these statements alone do not reconcile registrations with applications."
+    }
+  ],
+  "logical_key_sha256": "a124d2a2c871b0079577a2c57f1f232b63cae138c53054ee7ac21b4f7b25b67a",
+  "logical_prompt_sha256": "dbcc7cff307a036f1e3f94f3bac09a62880517419adf0e18b4c4b1bccd42ad6f",
+  "model_training": false,
+  "new_model_calls": 0,
+  "numeric_scope_checks": [
+    "EIA_exact_arithmetic",
+    "LOC_edition_terms",
+    "NARA_unit_arithmetic",
+    "USGS_withheld_and_exclusion",
+    "Treasury_signed_and_rounded",
+    "NLM_exact_denominators",
+    "FDA_parent_and_stock",
+    "FTC_reported_vs_computed_and_share"
+  ],
+  "parent": "13d65c4b2c40b66975127f7c7d8f7499183eac14",
+  "per_challenge_variant_counts": {
+    "contradiction": 16,
+    "faithful": 16,
+    "unsupported": 16
+  },
+  "pins": {
+    "evidence/v36_dev136_development_inventory.json": "03f6dae31c96bfbea1f666b815be30daf9f76e0ccddb4cdebe8860b23b7bc779",
+    "evidence/v36_dev137_reference_design_prereg.json": "e99a1754497e4677a6a71cb42409f0154be91d90512abbe508df076c0e8188ef",
+    "evidence/v36_dev138_reference_challenges_draft.json": "2c46022373e23a7cd7d00bab7a7d5cce08cc72622198a47f3c1d084aceef16c6"
+  },
+  "reference_variant_count": 48,
+  "schema": "v36_dev138_source_reference_draft_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "scope": "method-development/evaluation only; author-authored draft based on already-seen records, not independent gold, not dispatch-approved"
+}
