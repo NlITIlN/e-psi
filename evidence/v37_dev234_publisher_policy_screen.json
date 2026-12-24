@@ -1,0 +1,306 @@
+{
+  "schema": "e-psi-v37-dev234_publisher_policy_screen",
+  "partition": "method-development/evaluation",
+  "discovery_sha256": "a171aff20a586ada22c22aeaad67a7923bae2f11712cf8337089a5d406fe8588",
+  "rows": [
+    {
+      "slot": "R01",
+      "status": "preliminary_cached_official",
+      "policy_url": "https://data.calgary.ca/stories/s/u45n-7awa/",
+      "license": "City of Calgary Open Government Licence",
+      "reason": "Official cached terms expressly permit use and transformations with attribution; live renderer returned no lines. Reconfirm current text and dataset linkage before use.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R02",
+      "status": "blocked_incomplete_current_license",
+      "policy_url": "https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28/",
+      "license": "Open Government Licence - Edmonton (portal title)",
+      "reason": "City portal title visible, zero lines; city general page and prior agreement PDF unavailable to renderer. Cached older page excerpt shows limitations, not full present grant.",
+      "publisher_policy_eligible": false,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R03",
+      "status": "blocked_publisher_mismatch",
+      "policy_url": "https://www.halifaxopendata.ca/",
+      "license": "Unverified municipal terms",
+      "reason": "Halifax Water license is distinct entity, municipal portal unavailable via text renderer.",
+      "publisher_policy_eligible": false,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R04",
+      "status": "preliminary_cached_official",
+      "policy_url": "https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions",
+      "license": "City of Hamilton Open Data Licence",
+      "reason": "Official cached policy permits copying and modification with attribution and conditions; direct renderer unavailable; linked Acceptable Use Agreement and current version require verification before use.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R05",
+      "status": "preliminary_direct",
+      "policy_url": "https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf#page=1",
+      "license": "City of Kingston Open Data Licence 1.0",
+      "reason": "Official PDF permits adaptation and use, commercial included, subject to credit and exclusions. Actual dataset linkage required.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R06",
+      "status": "preliminary_direct",
+      "policy_url": "https://kitchener-ca.govstack.com/council-and-city-administration/data-and-maps/open-data-licence/",
+      "license": "Open Government Licence - Corporation of the City of Kitchener",
+      "reason": "City-branded GovStack page identifies city as provider and links official domain, permits covered data reuse/adaptation with credit. Check portal authority and actual dataset terms.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R07",
+      "status": "preliminary_cached_official",
+      "policy_url": "https://london.ca/government/council-civic-administration/open-data",
+      "license": "City of London Open Data Terms of Use",
+      "reason": "Official cached terms permit use/modification/distribution; terms must accompany any transfer to another recipient and recipient agreement required; no dispatch authorized. Current rendering failed; reconfirm before actual handling.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R08",
+      "status": "blocked_incomplete_current_license",
+      "policy_url": "https://www5.moncton.ca/docs/Open_Data_Terms_of_Use.pdf",
+      "license": "Unverified Moncton terms",
+      "reason": "Official inline PDF URL unavailable to text renderer; third-party policy summary not authority.",
+      "publisher_policy_eligible": false,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R09",
+      "status": "preliminary_direct_policy",
+      "policy_url": "https://portail-m4s.s3.montreal.ca/pdf/28271_lium_-_politique_et_direction_an_final.pdf#page=5",
+      "license": "Montreal open data policy, CC BY 4.0",
+      "reason": "City policy explicitly chooses CC BY 4.0; CC deed confirms reuse/adaptation with attribution/change indication and caveats. The policy does not prove any particular resource is licensed.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R10",
+      "status": "preliminary_cached_official",
+      "policy_url": "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data/open-data-licence-version-20",
+      "license": "City of Ottawa Open Data licence 2.0",
+      "reason": "Official cached terms allow transformation with credit and third-party exclusions; renderer unavailable. Reconfirm applicable current terms.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R11",
+      "status": "blocked_publisher_linkage",
+      "policy_url": "http://donnees.ville.quebec.qc.ca/licence.aspx",
+      "license": "Unverified city license",
+      "reason": "Old city URL unavailable; provincial catalogue generic licence page not sufficient proof of current city terms or applicability.",
+      "publisher_policy_eligible": false,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R12",
+      "status": "preliminary_direct",
+      "policy_url": "https://www.regina.ca/city-government/open-data/open-government-licence/",
+      "license": "Open Government Licence - City of Regina, based on Canada OGL 2.0",
+      "reason": "Official text separates Open Data from Open Information, grants data modifications and redistribution under credit and conditions. Restrict to data, not general information.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R13",
+      "status": "blocked_license_terms_incomplete",
+      "policy_url": "https://www.saskatoon.ca/services-residents/connect-your-city/open-data",
+      "license": "Policy statement, licence unspecified",
+      "reason": "Official page states reuse and distribution free; directly linked new portal returned no text. Need actual license version and applicability.",
+      "publisher_policy_eligible": false,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R14",
+      "status": "blocked_no_official_license",
+      "policy_url": "",
+      "license": null,
+      "reason": "No official relevant licence in fixed return.",
+      "publisher_policy_eligible": false,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R15",
+      "status": "preliminary_direct",
+      "policy_url": "https://open.toronto.ca/open-data-licence/",
+      "license": "Open Government Licence - Toronto, based on Ontario OGL 1.0",
+      "reason": "Official text permits adaptation and redistribution with attribution; exclusions include privacy and third-party rights.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R16",
+      "status": "preliminary_cached_official",
+      "policy_url": "https://opendata.vancouver.ca/pages/licence/",
+      "license": "Open Government Licence - Vancouver, v1.0",
+      "reason": "Official cached text permits reuse/adaptation, attribution and exclusion obligations; direct page text sparse. Reconfirm current version before actual use.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R17",
+      "status": "blocked_incomplete_current_license",
+      "policy_url": "http://www.victoria.ca/EN/main/online-services/open-data-catalogue/open-data-licence.html",
+      "license": "Unverified city license",
+      "reason": "Old official URL returned by third-party context unavailable in web text renderer; no current grant established.",
+      "publisher_policy_eligible": false,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R18",
+      "status": "preliminary_cached_official",
+      "policy_url": "https://data.winnipeg.ca/stories/s/Open-Data-Licence/rwzh-4ijx/",
+      "license": "Open Government Licence - Winnipeg",
+      "reason": "Official cached text permits transformation with attribution and privacy/third-party carveouts; live renderer zero lines. Reconfirm before actual source handling.",
+      "publisher_policy_eligible": true,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "observed_reference_batches": [
+    {
+      "batch": "dev234_batch0",
+      "header_urls": [
+        "https://data.calgary.ca/stories/s/u45n-7awa/",
+        "https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf#page=1"
+      ],
+      "inline_url_tokens": [
+        "https://www.edmonton.ca/city_government/initiatives_innovation/open-data",
+        "https://www.hamilton.ca/city-council/data-maps/open-data/open-data-licence-terms-and-conditions",
+        "https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf"
+      ],
+      "sensitive_token_count": 0
+    },
+    {
+      "batch": "dev234_batch4",
+      "header_urls": [
+        "https://kitchener-ca.govstack.com/council-and-city-administration/data-and-maps/open-data-licence/",
+        "https://portail-m4s.s3.montreal.ca/pdf/28271_lium_-_politique_et_direction_an_final.pdf#page=5"
+      ],
+      "inline_url_tokens": [
+        "https://london.ca/government/council-civic-administration/open-data",
+        "https://portail-m4s.s3.montreal.ca/pdf/28271_lium_-_politique_et_direction_an_final.pdf",
+        "https://ottawa.ca/en/city-hall/open-transparent-and-accountable-government/open-data/open-data-licence-version-20"
+      ],
+      "sensitive_token_count": 0
+    },
+    {
+      "batch": "dev234_batch8",
+      "header_urls": [
+        "https://www.regina.ca/city-government/open-data/open-government-licence/",
+        "https://open.toronto.ca/open-data-licence/",
+        "https://opendata.vancouver.ca/pages/licence/",
+        "https://data.winnipeg.ca/stories/s/Open-Data-Licence/rwzh-4ijx/"
+      ],
+      "inline_url_tokens": [],
+      "sensitive_token_count": 0
+    },
+    {
+      "batch": "dev234_extra0",
+      "header_urls": [
+        "https://data.edmonton.ca/stories/s/City-of-Edmonton-Open-Data-Terms-of-Use/msh8-if28/"
+      ],
+      "inline_url_tokens": [
+        "https://www.edmonton.ca/sites/default/files/public-files/documents/Web-version2.1-OpenDataAgreement.pdf#page=3",
+        "https://www.edmonton.ca/sites/default/files/public-files/documents/Web-version2.1-OpenDataAgreement.pdf",
+        "https://www5.moncton.ca/docs/Open_Data_Terms_of_Use.pdf",
+        "http://donnees.ville.quebec.qc.ca/licence.aspx",
+        "https://donnees.ville.quebec.qc.ca/licence.aspx"
+      ],
+      "sensitive_token_count": 0
+    },
+    {
+      "batch": "dev234_extra4",
+      "header_urls": [
+        "https://www.donneesquebec.ca/fr/licence/",
+        "https://www.saskatoon.ca/services-residents/connect-your-city/open-data"
+      ],
+      "inline_url_tokens": [
+        "https://www.donneesquebec.ca/fr/licence/#cc-by",
+        "http://www.victoria.ca/EN/main/online-services/open-data-catalogue/open-data-licence.html",
+        "https://www.victoria.ca/EN/main/online-services/open-data-catalogue/open-data-licence.html",
+        "https://www.halifaxopendata.ca/"
+      ],
+      "sensitive_token_count": 0
+    },
+    {
+      "batch": "dev234_follow",
+      "header_urls": [
+        "https://opendata.saskatoon.ca/",
+        "https://portail-m4s.s3.montreal.ca/pdf/28271_lium_-_politique_et_direction_an_final.pdf#page=5",
+        "https://www.regina.ca/city-government/open-data/open-government-licence/",
+        "https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf#page=1"
+      ],
+      "inline_url_tokens": [
+        "https://www.cityofkingston.ca/media/wtpgpkb0/gis_license_opendata.pdf"
+      ],
+      "sensitive_token_count": 0
+    },
+    {
+      "batch": "dev234_cc",
+      "header_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "inline_url_tokens": [
+        "https://creativecommons.org/licenses/by/4.0/】"
+      ],
+      "sensitive_token_count": 0
+    }
+  ],
+  "counts": {
+    "slots": 18,
+    "preliminary_direct": 5,
+    "preliminary_cached": 6,
+    "blocked": 7
+  },
+  "actual_scientific_n": 0,
+  "scientific_admission": false,
+  "dataset_source_search_performed": false,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
