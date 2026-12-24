@@ -1,0 +1,4084 @@
+{
+  "admitted": false,
+  "calibration_access": false,
+  "counts": {
+    "ambiguous_tokens": 6,
+    "exact_tokens": 250,
+    "occurrences": 265,
+    "policy_canonical": 10,
+    "policy_tokens": 10,
+    "source_canonical": 217,
+    "source_tokens": 234,
+    "unknown_hosts": 6
+  },
+  "holdout_access": false,
+  "independence_verified": false,
+  "model_training": false,
+  "prior_pins": {
+    "evidence/v37_dev205_seen_reservations.json": "da10fe7af6dc2d7b79528f2c21fec6406ab10ac6d3161d807a97351d22f9faf4",
+    "evidence/v37_dev206_actual_composed_source_screen.json": "1ec9a4d0342729d73aca8f8b69f0b2068e6fec826a7d9f18b08eb63cecf7240d",
+    "evidence/v37_dev225_local_library_discovery_roster.json": "ac4eba90f0385a03d653e860026a7b2517d4ab33a0485c4ee141c1113e27013c",
+    "evidence/v37_dev226_local_library_discovery_wave1.json": "18b6f2125452869dfb347dec956d21cf00f621998f8bf9f59a759279e25e6dc5",
+    "evidence/v37_dev227_local_library_discovery_continuation.json": "0da9c0cef4c1149f1407ade84373eebb26811e0d979b688db1870dc8ff820fba",
+    "evidence/v37_dev228_local_library_scope_screen.json": "630eb82c4f61073748f3f77b2a7620041f0c97a6bd99985218251d50b230acef",
+    "evidence/v37_dev229_local_library_rights_version_screen.json": "a901ec0723c21891f2e9363d9bf351a78e070daccd2b9625c37f8e17a3797aea"
+  },
+  "records": [
+    {
+      "ambiguous": false,
+      "canonical": "https://lasewers.org/treatment_plants/hyperion/tour/index.htm",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "http://lasewers.org/treatment_plants/hyperion/tour/index.htm",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://navigatela.lacity.org/",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "http://navigatela.lacity.org/",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nlc.nebraska.gov/nebraskamemories/participation.aspx",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "http://nlc.nebraska.gov/nebraskamemories/participation.aspx",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://rightsstatements.org/vocab/InC/1.0",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": true,
+      "raw": "http://rightsstatements.org/vocab/InC/1.0/",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": true,
+      "canonical": null,
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "http://ut.countingopinions.com**",
+      "source_roots": [],
+      "unknown_host": "ut.countingopinions.com**"
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://wsoweb.ladwp.com/Aqueduct/historyoflaa/waterquality.htm",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "http://wsoweb.ladwp.com/Aqueduct/historyoflaa/waterquality.htm",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://laparks.org/",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "http://www.laparks.org",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://lapl.org/branches",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "http://www.lapl.org/branches",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://zimas.lacity.org/",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "http://zimas.lacity.org/",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://0xsero.github.io/us-library-census-wiki/about.html",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L03"
+        },
+        {
+          "kind": "header",
+          "origin": "L07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://0xsero.github.io/us-library-census-wiki/about.html",
+      "source_roots": [
+        "dev225_local_library_slot_l03",
+        "dev225_local_library_slot_l07"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://allthingsnebraska.unl.edu/community-assets",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://allthingsnebraska.unl.edu/community-assets/",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://allthingsnebraska.unl.edu/community-assets?rc=119",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://allthingsnebraska.unl.edu/community-assets/?rc=119",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://app.omnilex.ai/fr/sources/legislation/us-la-regs-official--title-25/la-admin-code-tit-25-cultural-resources",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://app.omnilex.ai/fr/sources/legislation/us-la-regs-official--title-25/la-admin-code-tit-25-cultural-resources",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://app.omnilex.ai/it/sources/legislation/us-la-regs-official--title-25/la-admin-code-tit-25-cultural-resources",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://app.omnilex.ai/it/sources/legislation/us-la-regs-official--title-25/la-admin-code-tit-25-cultural-resources",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://asura.asu.edu/",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://asura.asu.edu",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://asura.asu.edu/sites/g/files/litvpz301/files/2025-05/2023_2024AnnualReport.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://asura.asu.edu/sites/g/files/litvpz301/files/2025-05/2023_2024AnnualReport.pdf#page=13",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://blc.org/about-boston-library-consortium",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://blc.org/about-boston-library-consortium",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://bpb-us-e2.wpmucdn.com/sites.ua.edu/dist/f/423/files/2025/03/Kaurri-Williams-Cockfield-cis675-fall2024.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://bpb-us-e2.wpmucdn.com/sites.ua.edu/dist/f/423/files/2025/03/Kaurri-Williams-Cockfield-cis675-fall2024.pdf#page=12",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://bridgemi.com/michigan-government/michigan-earmark-requests-2025-see-what-lawmakers-asked",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://bridgemi.com/michigan-government/michigan-earmark-requests-2025-see-what-lawmakers-asked/",
+      "source_roots": [
+        "dev225_local_library_slot_l05"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://calendar.houstonlibrary.org/hours",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://calendar.houstonlibrary.org/hours",
+      "source_roots": [
+        "dev225_local_library_slot_l07"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://cdnc.heyzine.com/files/uploaded/51ff7851f7a7201196414419dc88f8b454df4284.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cdnc.heyzine.com/files/uploaded/51ff7851f7a7201196414419dc88f8b454df4284.pdf#page=33",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://centipedia.org/articles/boston-public-library",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://centipedia.org/articles/boston-public-library",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev229_rights2"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L12"
+        },
+        {
+          "kind": "inline",
+          "origin": "dev229_rights2"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf#page=40",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf#page=59",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf#page=65",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev229_metadata"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L12"
+        },
+        {
+          "kind": "inline",
+          "origin": "dev229_metadata"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf#page=40",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf#page=59",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://cityofno.granicus.com/GeneratedAgendaViewer.php?event_id=4142cc76-221d-4cf3-b582-4a4dedfb8a26",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cityofno.granicus.com/GeneratedAgendaViewer.php?event_id=4142cc76-221d-4cf3-b582-4a4dedfb8a26",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://cityofno.granicus.com/MinutesViewer.php?clip_id=4976&embedded=1&is_archiving=0&view_id=7",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cityofno.granicus.com/MinutesViewer.php?clip_id=4976&embedded=1&is_archiving=0&view_id=7",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://clf.ucmo.edu/CLF%202025%20Annual%20Report.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://clf.ucmo.edu/CLF%202025%20Annual%20Report.pdf#page=7",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://cob.oc.gov/sites/cob/files/2026-06/06-03-26%20Revised%202%20CFCOC%20minutes%20packet.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cob.oc.gov/sites/cob/files/2026-06/06-03-26%20Revised%202%20CFCOC%20minutes%20packet.pdf#page=50",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://comptroller.nyc.gov/reports/annual-contracts-report?source=email",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://comptroller.nyc.gov/reports/annual-contracts-report/?source=email",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://comptroller.nyc.gov/reports/annual-state-of-the-citys-economy-and-finances-2025",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://comptroller.nyc.gov/reports/annual-state-of-the-citys-economy-and-finances-2025/",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://comptroller.nyc.gov/reports/annual-summary-contracts-report-for-the-city-of-new-york-2025",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://comptroller.nyc.gov/reports/annual-summary-contracts-report-for-the-city-of-new-york-2025/",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://content.boston.gov/sites/default/files/file/2025/07/acfr-Final-Draft-12.31.2024.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://content.boston.gov/sites/default/files/file/2025/07/acfr-Final-Draft-12.31.2024.pdf#page=28",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://content.govdelivery.com/bulletins/gd/KYLOUISVILLE-38a10d2?wgt_ref=KYLOUISVILLE_WIDGET_120",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://content.govdelivery.com/bulletins/gd/KYLOUISVILLE-38a10d2?wgt_ref=KYLOUISVILLE_WIDGET_120",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2025/03/Libraries-1.pdf",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2025/03/Libraries-1.pdf",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://countycommons.us/us/ut/salt-lake",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://countycommons.us/us/ut/salt-lake",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://cplfoundation.org/awards",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cplfoundation.org/awards",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denvergov.org/files/assets/public/v/1/finance/documents/elevate-denver/annual-reports/elevatedenver_2024_annualreport_final.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://denvergov.org/files/assets/public/v/1/finance/documents/elevate-denver/annual-reports/elevatedenver_2024_annualreport_final.pdf#page=38",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denverlibrary.org/computer-internet-policy",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://denverlibrary.org/computer-internet-policy",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denverlibrary.org/content/library-use-policy",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://denverlibrary.org/content/library-use-policy",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://digital.denverlibrary.org/pages/terms",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        },
+        {
+          "kind": "inline",
+          "origin": "dev229_rights2"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://digital.denverlibrary.org/pages/terms",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://embed-rech-01.dialog.cm/435mag8/docs/kcmag_december_2026-sm",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://embed-rech-01.dialog.cm/435mag8/docs/kcmag_december_2026-sm",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://embed-rech-01.dialog.cm/azhcc/docs/datos_az16_book_issuu_rv",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://embed-rech-01.dialog.cm/azhcc/docs/datos_az16_book_issuu_rv",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://empowereverychicagoan.org/",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://empowereverychicagoan.org",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://empowereverychicagoan.org/",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://empowereverychicagoan.org/",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/Boston_Public_Library",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/Boston_Public_Library",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/Government_of_Louisville%2C_Kentucky",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/Government_of_Louisville%2C_Kentucky",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/Hennepin_County%2C_Minnesota",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/Hennepin_County%2C_Minnesota",
+      "source_roots": [
+        "dev225_local_library_slot_l13"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/Indianapolis_Public_Library",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/Indianapolis_Public_Library",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/Kansas_City%2C_Missouri",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/Kansas_City%2C_Missouri",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/List_of_largest_libraries",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/List_of_largest_libraries",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/Louisville_Free_Public_Library",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/Louisville_Free_Public_Library",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/Nashville_Public_Library",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/Nashville_Public_Library",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://en.wikipedia.org/wiki/Seattle_Public_Library",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L20"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://en.wikipedia.org/wiki/Seattle_Public_Library",
+      "source_roots": [
+        "dev225_local_library_slot_l20"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://fifthave.org/wp-content/uploads/2024/12/FAC-FY24-Annual-Report_Final-w.-signatures-.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://fifthave.org/wp-content/uploads/2024/12/FAC-FY24-Annual-Report_Final-w.-signatures-.pdf#page=3",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://files.ceqanet.lci.ca.gov/300817-2/attachment/tPZKYW97nPMNGkdBxfckakre6x4kf5H4pdgAHTmYHTtzxE34VkCj3f6t8NW7sfK4pBN5mo4StTRlUruX0",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://files.ceqanet.lci.ca.gov/300817-2/attachment/tPZKYW97nPMNGkdBxfckakre6x4kf5H4pdgAHTmYHTtzxE34VkCj3f6t8NW7sfK4pBN5mo4StTRlUruX0#page=108",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://findingaids.library.nyu.edu/cbh/arc_288/all",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://findingaids.library.nyu.edu/cbh/arc_288/all/",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://fliphtml5.com/amcii/wwoh/THD-2024-12-01",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://fliphtml5.com/amcii/wwoh/THD-2024-12-01/",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://goodgoat.net/public-meeting-insights/phoenix-city-council/2026-10-07-formal-meeting",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://goodgoat.net/public-meeting-insights/phoenix-city-council/2026-10-07-formal-meeting/",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://govtribe.com/file/government-file/5-3-mpl-25-013-midtown-project-mpl-bldg-program-narrative-dot-pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://govtribe.com/file/government-file/5-3-mpl-25-013-midtown-project-mpl-bldg-program-narrative-dot-pdf",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://history.denverlibrary.org/about/conditions-and-image-permissions",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://history.denverlibrary.org/about/conditions-and-image-permissions",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://houston.innovationmap.com/tag/camden-property-trust",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://houston.innovationmap.com/tag/camden-property-trust",
+      "source_roots": [
+        "dev225_local_library_slot_l07"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://ideasinthingsphl.com/about",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://ideasinthingsphl.com/about/",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indd.adobe.com/view/9147e173-02df-42af-9f86-14cc2c9966d2",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://indd.adobe.com/view/9147e173-02df-42af-9f86-14cc2c9966d2",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indyencyclopedia.org/new-timeline/the-indianapolis-public-library",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://indyencyclopedia.org/new-timeline/the-indianapolis-public-library/",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/plans-policies/library-circulation-policies",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://indypl.org/plans-policies/library-circulation-policies",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/public-records-request-form",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://indypl.org/public-records-request-form",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/services/ask-a-librarian",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://indypl.org/services/ask-a-librarian",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf#page=13",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf#page=14",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf#page=20",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://islamicartssociety.org/our-events",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://islamicartssociety.org/our-events/",
+      "source_roots": [
+        "dev225_local_library_slot_l07"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://jeffersonpva.ky.gov/wp-content/uploads/2026/02/Email-Copy-Final-Annual-Report-2025-2-compressed.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://jeffersonpva.ky.gov/wp-content/uploads/2026/02/Email-Copy-Final-Annual-Report-2025-2-compressed.pdf#page=8",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://kclibrary.org/sites/default/files/2024-02/Kansas%20City%20Public%20Library%20-%20Audit%20Report%202023.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://kclibrary.org/sites/default/files/2024-02/Kansas%20City%20Public%20Library%20-%20Audit%20Report%202023.pdf#page=6",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://kclibrary.org/sites/default/files/2024-12/CAFR%202023-2024.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://kclibrary.org/sites/default/files/2024-12/CAFR%202023-2024.pdf#page=6",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://kcstare.com/stories/where-does-my-property-tax-go-in-kansas-city",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://kcstare.com/stories/where-does-my-property-tax-go-in-kansas-city/",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://kdla.ky.gov/Library-Support/Library-Staff-Development/Pages/Archived-Webinars.aspx",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://kdla.ky.gov/Library-Support/Library-Staff-Development/Pages/Archived-Webinars.aspx",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://legisarchive.nashville.gov/mc/resolutions-2003-2007.htm",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://legisarchive.nashville.gov/mc/resolutions-2003-2007.htm",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://library.nashville.org/",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://library.nashville.org",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://library.utah.gov/wp-content/uploads/2024-General-Instructions.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://library.utah.gov/wp-content/uploads/2024-General-Instructions.pdf#page=1",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://libraryarchives.metro.net/dpgtl/2024-07-official-annual-report-metro-library.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://libraryarchives.metro.net/dpgtl/2024-07-official-annual-report-metro-library.pdf#page=34",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://livingmethod.com/seed-libraries-2026",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://livingmethod.com/seed-libraries-2026/",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://local-gov-matters.org/us/illinois/chicago/meetings/2026-11-06-committee-on-budget-and-government-operations-2027-budget-hearings-meeting",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://local-gov-matters.org/us/illinois/chicago/meetings/2026-11-06-committee-on-budget-and-government-operations-2027-budget-hearings-meeting/",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://lookingforlilith.org/about/annualreport",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://lookingforlilith.org/about/annualreport/",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://louisvilleky.gov/government/safe-louisville",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://louisvilleky.gov/government/safe-louisville",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://masslibsystem.org/wp-content/uploads/FY24-MLS-Annual-Report.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://masslibsystem.org/wp-content/uploads/FY24-MLS-Annual-Report.pdf#page=3",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://masslibsystem.org/wp-content/uploads/FY25-MLS-Annual-Report.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://masslibsystem.org/wp-content/uploads/FY25-MLS-Annual-Report.pdf#page=19",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://media.carnegie.org/filer_public/9b/9d/9b9dc337-4131-4dcf-85b6-2426e563fe3c/carnegie_ar_fy2023-24-fin.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://media.carnegie.org/filer_public/9b/9d/9b9dc337-4131-4dcf-85b6-2426e563fe3c/carnegie_ar_fy2023-24-fin.pdf#page=34",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://michiganrailroads.com/bibliography",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://michiganrailroads.com/bibliography",
+      "source_roots": [
+        "dev225_local_library_slot_l05"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://msu-prod.dotcmscloud.com/wayne/2024%20Annual%20Report-Final.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://msu-prod.dotcmscloud.com/wayne/2024%20Annual%20Report-Final.pdf#page=5",
+      "source_roots": [
+        "dev225_local_library_slot_l05"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": true,
+      "canonical": null,
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://muninetworks.org/Open",
+      "source_roots": [],
+      "unknown_host": "muninetworks.org"
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://myacc.org/wp-content/uploads/2025/05/ACC-AR2024.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://myacc.org/wp-content/uploads/2025/05/ACC-AR2024.pdf#page=20",
+      "source_roots": [
+        "dev225_local_library_slot_l05"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://neads.org/wp-content/uploads/2025/01/NEADS_AR24_web-1.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://neads.org/wp-content/uploads/2025/01/NEADS_AR24_web-1.pdf#page=21",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Agencies/Learning_Community_Coordinating_Council/454_20250123-202551.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Agencies/Learning_Community_Coordinating_Council/454_20250123-202551.pdf#page=27",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Agencies/Learning_Community_Coordinating_Council/454_20250123-202551.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Agencies/Learning_Community_Coordinating_Council/454_20250123-202551.pdf#page=47",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nebraskalibraries.org/images/downloads/2023_Board_Meeting_Minutes/2023_nla_annual_meeting_notes___draft.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nebraskalibraries.org/images/downloads/2023_Board_Meeting_Minutes/2023_nla_annual_meeting_notes___draft.pdf#page=2",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nlcblogs.nebraska.gov/nlcblog/page/28?links=false",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nlcblogs.nebraska.gov/nlcblog/page/28/?links=false",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nlcblogs.nebraska.gov/nlcblog/page/29",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nlcblogs.nebraska.gov/nlcblog/page/29/",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nlv.gov.vn/ef/89th-world-library-and-information-congress-wlic-2025-of-the-international-federation-of-library-associations-and-institutions-ifla.html",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nlv.gov.vn/ef/89th-world-library-and-information-congress-wlic-2025-of-the-international-federation-of-library-associations-and-institutions-ifla.html",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nolacityarchives.org/2024/07/22/from-common-and-basin-to-tulane-and-loyola-2",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nolacityarchives.org/2024/07/22/from-common-and-basin-to-tulane-and-loyola-2/",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nplf.org/annual-report-2025",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nplf.org/annual-report-2025/",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://omahawestrotary.org/stories",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://omahawestrotary.org/stories",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://onlinelibrary.utah.gov/utah/counties/salt-lake-county",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://onlinelibrary.utah.gov/utah/counties/salt-lake-county/",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://pa-gov.libguides.com/public-library-operations-board-governance/public-library-services-in-pennsylvania",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://pa-gov.libguides.com/public-library-operations-board-governance/public-library-services-in-pennsylvania",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/andrea-bozzo-john-martinez",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/andrea-bozzo-john-martinez",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/ann-and-frank-reed",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/ann-and-frank-reed",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/arthur-kc-baldadian",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/arthur-kc-baldadian",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/betsy-weiner",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/betsy-weiner",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/betty-routledge",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/betty-routledge",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/brian-p-kavanagh",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/brian-p-kavanagh",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/caring-for-colorado-foundation",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/caring-for-colorado-foundation",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/carlos-martinez",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/carlos-martinez",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/christine-david-abell",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/christine-david-abell",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/hal-ann-logan",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/hal-ann-logan",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/hamilton-family-charitable-trust",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/hamilton-family-charitable-trust",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/harry-roth-and-lisa-heller",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/harry-roth-and-lisa-heller",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/jude-tuma",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/jude-tuma",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/karen-brandvick-baker-ross-baker",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L20"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/karen-brandvick-baker-ross-baker",
+      "source_roots": [
+        "dev225_local_library_slot_l20"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/laurie-mathews",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/laurie-mathews",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/lelia-carroll",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/lelia-carroll",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/lia-and-william-poorvu",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/lia-and-william-poorvu",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/liza-and-jonathan-seltzer",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/liza-and-jonathan-seltzer",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/mark-karen-sather",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/mark-karen-sather",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/meg-johnson-gene-lang",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/meg-johnson-gene-lang",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/paula-bernstein",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/paula-bernstein",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/peter-and-pamela-freyd",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/peter-and-pamela-freyd",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/robert-and-alice-schloss",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/robert-and-alice-schloss",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/ronald-snell",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/ronald-snell",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/sherley-young",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/sherley-young",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://patronview.com/patrons/susan-paul-kotarba",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://patronview.com/patrons/susan-paul-kotarba",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": true,
+      "canonical": null,
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://plumassun.org/2026/08/23/plumas-sierra-telecom-awarded-14-7m-in-grants/Open",
+      "source_roots": [],
+      "unknown_host": "plumassun.org"
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://poliscopic.com/meetings/phoenix-cc/City%20Council%20Formal%20Meeting-6/18/2025",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://poliscopic.com/meetings/phoenix-cc/City%20Council%20Formal%20Meeting-6/18/2025",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://poliscopic.com/meetings/phoenix-cc/Economic%20Development%20and%20Equity%20Subcommittee-6/28/2023",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://poliscopic.com/meetings/phoenix-cc/Economic%20Development%20and%20Equity%20Subcommittee-6/28/2023",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://poliscopic.com/meetings/phoenix-cc/Economic%20Development%20and%20Equity%20Subcommittee-6/28/2023?item=117",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://poliscopic.com/meetings/phoenix-cc/Economic%20Development%20and%20Equity%20Subcommittee-6/28/2023?item=117",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://poliscopic.com/meetings/phoenix-cc/phoenix-pdf-2021-04-07?item=76",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://poliscopic.com/meetings/phoenix-cc/phoenix-pdf-2021-04-07?item=76",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://poliscopic.com/meetings/phoenix-ed/Economic%20Development%20and%20the%20Arts%20Subcommittee-3/20/2024?item=10",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://poliscopic.com/meetings/phoenix-ed/Economic%20Development%20and%20the%20Arts%20Subcommittee-3/20/2024?item=10",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://ppld.org/sites/default/files/2025-11/PPLD%20in%20Comparison_accessible.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://ppld.org/sites/default/files/2025-11/PPLD%20in%20Comparison_accessible.pdf#page=1",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://ppld.org/sites/default/files/2026-02/09.2025_PPLD%20in%20Comparison.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://ppld.org/sites/default/files/2026-02/09.2025_PPLD%20in%20Comparison.pdf#page=1",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://raisely-images.imgix.net/f87ef850-1b48-11ee-b540-852c9c7f5ac6/uploads/impact-report-2024-dfsgp-pdf-f2a79e.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://raisely-images.imgix.net/f87ef850-1b48-11ee-b540-852c9c7f5ac6/uploads/impact-report-2024-dfsgp-pdf-f2a79e.pdf#page=7",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://repository.belmont.edu/2025.html",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://repository.belmont.edu/2025.html",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://research.digitaldivide.info/countries/united-states",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://research.digitaldivide.info/countries/united-states/",
+      "source_roots": [
+        "dev225_local_library_slot_l18"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://socalren.org/sites/default/files/53488_CPUC_AR_2024_Master_File_Consolidated_FINAL%20SUBMITTED.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://socalren.org/sites/default/files/53488_CPUC_AR_2024_Master_File_Consolidated_FINAL%20SUBMITTED.pdf#page=97",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://spirit.indypl.org/boardMeetingAdminDev/files/December%2015%2C%202025%20Regular%20Board%20Meeting%20Documents-NEW_20251211101432.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://spirit.indypl.org/boardMeetingAdminDev/files/December%2015%2C%202025%20Regular%20Board%20Meeting%20Documents-NEW_20251211101432.pdf#page=51",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://spirit.indypl.org/boardMeetingAdminDev/files/January%2026%2C%202026%20Regular%20Board%20Meeting%20Documents_REDUCED_20260122083512.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://spirit.indypl.org/boardMeetingAdminDev/files/January%2026%2C%202026%20Regular%20Board%20Meeting%20Documents_REDUCED_20260122083512.pdf#page=112",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://spirit.indypl.org/boardMeetingAdminDev/files/January%2026%2C%202026%20Regular%20Board%20Meeting%20Documents_REDUCED_20260122083512.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://spirit.indypl.org/boardMeetingAdminDev/files/January%2026%2C%202026%20Regular%20Board%20Meeting%20Documents_REDUCED_20260122083512.pdf#page=120",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://spirit.indypl.org/boardMeetingAdminDev/files/June%2023%2C%202025%20Regular%20Board%20Meeting%20Documents_20250618105445.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://spirit.indypl.org/boardMeetingAdminDev/files/June%2023%2C%202025%20Regular%20Board%20Meeting%20Documents_20250618105445.pdf#page=11",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://static1.squarespace.com/static/51db1632e4b03e2f06323846/t/697bb0e31bb97b0d611b15a8/1769713892046/2024-25%2BAnnual%2BReport.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://static1.squarespace.com/static/51db1632e4b03e2f06323846/t/697bb0e31bb97b0d611b15a8/1769713892046/2024-25%2BAnnual%2BReport.pdf#page=11",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://static1.squarespace.com/static/6064bfbbeeec5c01d7da5e3e/t/670f157601d1e779f0e5dbd3/1729041797971/GOAL_AnnualReport2024_WEB.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://static1.squarespace.com/static/6064bfbbeeec5c01d7da5e3e/t/670f157601d1e779f0e5dbd3/1729041797971/GOAL_AnnualReport2024_WEB.pdf#page=2",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://supportspl.org/wp-content/uploads/2025/05/SPLF-2024-Annual-Report-on-Donor-Impact-Final-for-Web.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L20"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://supportspl.org/wp-content/uploads/2025/05/SPLF-2024-Annual-Report-on-Donor-Impact-Final-for-Web.pdf#page=5",
+      "source_roots": [
+        "dev225_local_library_slot_l20"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://supportspl.org/wp-content/uploads/2025/05/SPLF-2024-Annual-Report-on-Donor-Impact-Final-for-Web.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L20"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://supportspl.org/wp-content/uploads/2025/05/SPLF-2024-Annual-Report-on-Donor-Impact-Final-for-Web.pdf#page=7",
+      "source_roots": [
+        "dev225_local_library_slot_l20"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://thelibrarycardmuseum.com/",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://thelibrarycardmuseum.com/",
+      "source_roots": [
+        "dev225_local_library_slot_l18"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://thelibrarycardmuseum.com/author/tlcmadmin",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L05"
+        },
+        {
+          "kind": "header",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://thelibrarycardmuseum.com/author/tlcmadmin/",
+      "source_roots": [
+        "dev225_local_library_slot_l05",
+        "dev225_local_library_slot_l18"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://urbangreenlab.org/wp-content/uploads/2025/02/UGL_2024AnnualReport_FINAL.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://urbangreenlab.org/wp-content/uploads/2025/02/UGL_2024AnnualReport_FINAL.pdf#page=14",
+      "source_roots": [
+        "dev225_local_library_slot_l14"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://webproda.cpuc.ca.gov/-/media/cpuc-website/industries-and-topics/reports/2025_casf_ar_final_04092026.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://webproda.cpuc.ca.gov/-/media/cpuc-website/industries-and-topics/reports/2025_casf_ar_final_04092026.pdf#page=124",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://weshare.indypl.org/wp-content/uploads/2023/04/2013_PhotoRelease_HalfSheet_20210804132535-English.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://weshare.indypl.org/wp-content/uploads/2023/04/2013_PhotoRelease_HalfSheet_20210804132535-English.pdf#page=1",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://wikimili.com/en/Louisville_Free_Public_Library",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://wikimili.com/en/Louisville_Free_Public_Library",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://academia.edu/130007990/A_History_of_State_Documents_Classifications",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.academia.edu/130007990/A_History_of_State_Documents_Classifications",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://aecdaily.com/news.php?parent_id=304803",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aecdaily.com/news.php?parent_id=304803",
+      "source_roots": [
+        "dev225_local_library_slot_l11"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://bklynlibrary.org/about/reports-publications",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        },
+        {
+          "kind": "inline",
+          "origin": "dev229_metadata"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bklynlibrary.org/about/reports-publications",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://bklynlibrary.org/blog/2024/12/03/11-holiday-gifts-for",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bklynlibrary.org/blog/2024/12/03/11-holiday-gifts-for",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://bpl.org/author/kreynolds",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bpl.org/author/kreynolds/",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://bpl.org/resource",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bpl.org/resource/",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://ccfc.ca.gov/pdf/about/budget_perf/annual_report_pdfs/F5CA_AnnualReport_2025_D6.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.ccfc.ca.gov/pdf/about/budget_perf/annual_report_pdfs/F5CA_AnnualReport_2025_D6.pdf#page=21",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://chipublib.org/fa-chicago-public-library-archives-branch-library-documents",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.chipublib.org/fa-chicago-public-library-archives-branch-library-documents/",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://chipublib.org/fa-patrick-t-reardon-chicago-urban-affairs-research-files",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.chipublib.org/fa-patrick-t-reardon-chicago-urban-affairs-research-files/",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://chipublib.org/news/board-of-directors-meeting-minutes-may-16-2023",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.chipublib.org/news/board-of-directors-meeting-minutes-may-16-2023/",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://chipublib.org/news/board-of-directors-meeting-minutes-september-17-2024",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.chipublib.org/news/board-of-directors-meeting-minutes-september-17-2024/",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://ci.seattle.wa.us/documents/Departments/InvestorRelations/2024%20Documents/2023%20Annual%20Report%20-%20Final%20%28with%20page%20numbers%29%202024-06-27.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L20"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.ci.seattle.wa.us/documents/Departments/InvestorRelations/2024%20Documents/2023%20Annual%20Report%20-%20Final%20%28with%20page%20numbers%29%202024-06-27.pdf#page=141",
+      "source_roots": [
+        "dev225_local_library_slot_l20"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://civus.org/proceedings/proc_246605ee-6ce7-4175-9a0b-6499d4f8c20e",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.civus.org/proceedings/proc_246605ee-6ce7-4175-9a0b-6499d4f8c20e",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": true,
+      "canonical": null,
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.davidson.edu/news/2025/02/06/bridging-digital-divide-during-my-summer-e2dOpen",
+      "source_roots": [],
+      "unknown_host": "davidson.edu"
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denverlibrary.org/ask",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.denverlibrary.org/ask",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denverlibrary.org/ask?ctx=1.3082.0.0.6",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.denverlibrary.org/ask?ctx=1.3082.0.0.6",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denverlibrary.org/media",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.denverlibrary.org/media",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denverlibrary.org/sites/dplorg/files/2025/05/2025%20Library%20Commissioner%20Orientation%20Handbook_FINAL%20%284%29.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.denverlibrary.org/sites/dplorg/files/2025/05/2025%20Library%20Commissioner%20Orientation%20Handbook_FINAL%20%284%29.pdf#page=5",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev229_metadata"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        },
+        {
+          "kind": "header",
+          "origin": "dev229_metadata"
+        },
+        {
+          "kind": "header",
+          "origin": "dev229_metadata2"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf#page=10",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://digitalindy.org/digital/collection/downey/id/59125",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.digitalindy.org/digital/collection/downey/id/59125/",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://envirostor.dtsc.ca.gov/public",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.envirostor.dtsc.ca.gov/public/",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://flipsnack.com/68AF5699E8C/cpl-2023-annual-report/full-view.html",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.flipsnack.com/68AF5699E8C/cpl-2023-annual-report/full-view.html",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://gflalliance.org/clientuploads/Annual%20Reports/GFLA_Annual_Report_2024-25_for_website.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.gflalliance.org/clientuploads/Annual%20Reports/GFLA_Annual_Report_2024-25_for_website.pdf#page=9",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://harriscountytx.gov/Home/Financial-Transparency/Financial-Transparency/Financial-Transparency/Financial-Transparency/Government/Court-Agenda/Financial-Transparency/About/Financial-Transparency/Financial-Transparency/Financial-Transparency/Online-Services/Mobile-Applications/Financial-Transparency/Financial-Transparency/Government/Court-Agenda/Online-Services/Mobile-Applications/Financial-Transparency/Financial-Transparency/About/Employee-Links",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.harriscountytx.gov/Home/Financial-Transparency/Financial-Transparency/Financial-Transparency/Financial-Transparency/Government/Court-Agenda/Financial-Transparency/About/Financial-Transparency/Financial-Transparency/Financial-Transparency/Online-Services/Mobile-Applications/Financial-Transparency/Financial-Transparency/Government/Court-Agenda/Online-Services/Mobile-Applications/Financial-Transparency/Financial-Transparency/About/Employee-Links",
+      "source_roots": [
+        "dev225_local_library_slot_l07"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://harriscountytx.gov/Home/Financial-Transparency/Financial-Transparency/Financial-Transparency/Financial-Transparency/Online-Services/Mobile-Applications/Government/Court-Agenda/Financial-Transparency/Financial-Transparency/Financial-Transparency/About/About/Financial-Transparency/Financial-Transparency/Financial-Transparency/Government/Court-Agenda/Financial-Transparency/Financial-Transparency/About/Employee-Links",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.harriscountytx.gov/Home/Financial-Transparency/Financial-Transparency/Financial-Transparency/Financial-Transparency/Online-Services/Mobile-Applications/Government/Court-Agenda/Financial-Transparency/Financial-Transparency/Financial-Transparency/About/About/Financial-Transparency/Financial-Transparency/Financial-Transparency/Government/Court-Agenda/Financial-Transparency/Financial-Transparency/About/Employee-Links",
+      "source_roots": [
+        "dev225_local_library_slot_l07"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/about-the-library/holiday-closings",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/about-the-library/holiday-closings",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/contact",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/contact",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/contact?choice=rent-a-space",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/contact?choice=rent-a-space",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/copyright-notice",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        },
+        {
+          "kind": "header",
+          "origin": "dev229_rights2"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.indypl.org/copyright-notice",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/plans-policies",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        },
+        {
+          "kind": "header",
+          "origin": "dev229_metadata"
+        },
+        {
+          "kind": "header",
+          "origin": "dev229_metadata2"
+        },
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/plans-policies",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/plans-policies/2024-annual-reports",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_indy"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/plans-policies/2024-annual-reports",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/plans-policies/acceptable-use-policy",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.indypl.org/plans-policies/acceptable-use-policy",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/plans-policies/materials-selection-policy",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.indypl.org/plans-policies/materials-selection-policy",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/plans-policies/web-content-policy",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_indy"
+        },
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.indypl.org/plans-policies/web-content-policy",
+      "source_roots": [],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/sitemap",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/sitemap",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/uploads/blog/pdfs/2024-Annual-Report-Readerspread-Optimized.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_indy"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/uploads/blog/pdfs/2024-Annual-Report-Readerspread-Optimized.pdf",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/uploads/blog/pdfs/IMPL-Final-ACFR-2024.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev229_rights"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/uploads/blog/pdfs/IMPL-Final-ACFR-2024.pdf#page=9",
+      "source_roots": [
+        "dev229_bounded_metadata_exposure"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/uploads/blog/pdfs/IPL-2023-Annual-Report-web-single-pages.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/uploads/blog/pdfs/IPL-2023-Annual-Report-web-single-pages.pdf#page=14",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/uploads/blog/pdfs/IPL-2023-Annual-Report-web-single-pages.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/uploads/blog/pdfs/IPL-2023-Annual-Report-web-single-pages.pdf#page=9",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://indypl.org/uploads/blog/pdfs/IPL-2023-Annual-Report-web-spreads-update-07.10.24.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.indypl.org/uploads/blog/pdfs/IPL-2023-Annual-Report-web-spreads-update-07.10.24.pdf#page=5",
+      "source_roots": [
+        "dev225_local_library_slot_l08"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://kcpsrs.org/wp-content/uploads/2024/10/KCPSRS-Newsletter-Sept-2024-Last-Draft-INACTIVE.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.kcpsrs.org/wp-content/uploads/2024/10/KCPSRS-Newsletter-Sept-2024-Last-Draft-INACTIVE.pdf#page=2",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://kcpsrs.org/wp-content/uploads/2025/09/KCPSRS-2025-Annual-Report-FINAL.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.kcpsrs.org/wp-content/uploads/2025/09/KCPSRS-2025-Annual-Report-FINAL.pdf#page=18",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://kcpsrs.org/wp-content/uploads/2025/09/KCPSRS-2025-Annual-Report-FINAL.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.kcpsrs.org/wp-content/uploads/2025/09/KCPSRS-2025-Annual-Report-FINAL.pdf#page=24",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://lastateparks.com/sites/default/files/2024-05/Title25%20v01-11.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.lastateparks.com/sites/default/files/2024-05/Title25%20v01-11.pdf#page=54",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://library.rice.edu/annual-reports/2024/highlights",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.library.rice.edu/annual-reports/2024/highlights",
+      "source_roots": [
+        "dev225_local_library_slot_l07"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://linkedin.com/in/lisa-cain-04b5253",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.linkedin.com/in/lisa-cain-04b5253",
+      "source_roots": [
+        "dev225_local_library_slot_l03"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://melsa.org/2024-melsa-financial-statements",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.melsa.org/2024-melsa-financial-statements/",
+      "source_roots": [
+        "dev225_local_library_slot_l13"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://mpl.org/about",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mpl.org/about/",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://mpl.org/content/pdfs/Board/Agenda_25Mar2025_.pdf",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev229_metadata2"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mpl.org/content/pdfs/Board/Agenda_25Mar2025_.pdf",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://mpl.org/content/pdfs/Board/Agenda_25Mar2025_.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L12"
+        },
+        {
+          "kind": "inline",
+          "origin": "dev229_metadata2"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mpl.org/content/pdfs/Board/Agenda_25Mar2025_.pdf#page=40",
+      "source_roots": [
+        "dev225_local_library_slot_l12"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://municipalpost.com/index.php?municipio=Houston%2C+TX",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.municipalpost.com/index.php?municipio=Houston%2C+TX",
+      "source_roots": [
+        "dev225_local_library_slot_l07"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://municode.com/library/co/denver",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.municode.com/library/co/denver",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Agencies/Learning_Community_Coordinating_Council/454_20250123-202551.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L16"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nebraskalegislature.gov/FloorDocs/109/PDF/Agencies/Learning_Community_Coordinating_Council/454_20250123-202551.pdf#page=47",
+      "source_roots": [
+        "dev225_local_library_slot_l16"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://norta.com/admin/RTA/media/PDF-Documents/Annual%20Reports/2024-Annual-Report-web.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.norta.com/admin/RTA/media/PDF-Documents/Annual%20Reports/2024-Annual-Report-web.pdf#page=9",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://norta.com/getmedia/fa1667d1-5904-424d-b056-9868131477f1/2024-Annual-Report-web.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.norta.com/getmedia/fa1667d1-5904-424d-b056-9868131477f1/2024-Annual-Report-web.pdf#page=9",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://oclc.org/en/annual-report/2024/home.html",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.oclc.org/en/annual-report/2024/home.html",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": true,
+      "canonical": null,
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.oregon.gov/biz/programs/oregon_broadband_office/Pages/default.aspxOpen",
+      "source_roots": [],
+      "unknown_host": "oregon.gov"
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://pa.gov/agencies/statelibrary/library-development/funding-support/2022-keystone-legislative-report",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.pa.gov/agencies/statelibrary/library-development/funding-support/2022-keystone-legislative-report",
+      "source_roots": [
+        "dev225_local_library_slot_l06"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://parksforcalifornia.org/project/22384",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.parksforcalifornia.org/project/22384/",
+      "source_roots": [
+        "dev225_local_library_slot_l10"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://revisor.mn.gov/statutes/2024/cite/383B/2024-11-01%2019%3A50%3A48%2B00%3A00/full",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.revisor.mn.gov/statutes/2024/cite/383B/2024-11-01%2019%3A50%3A48%2B00%3A00/full",
+      "source_roots": [
+        "dev225_local_library_slot_l13"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://revisor.mn.gov/statutes/2024/cite/383B/full",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.revisor.mn.gov/statutes/2024/cite/383B/full",
+      "source_roots": [
+        "dev225_local_library_slot_l13"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://revisor.mn.gov/statutes/2026/cite/383B/full",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.revisor.mn.gov/statutes/2026/cite/383B/full",
+      "source_roots": [
+        "dev225_local_library_slot_l13"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://revisor.mn.gov/statutes/cite/383B/full",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.revisor.mn.gov/statutes/cite/383B/full",
+      "source_roots": [
+        "dev225_local_library_slot_l13"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://scribd.com/document/1071462996/2025-2-24The-Warrant-Impact-Study-no-print-bar",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.scribd.com/document/1071462996/2025-2-24The-Warrant-Impact-Study-no-print-bar",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://scribd.com/document/381570823/Mayor-19",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.scribd.com/document/381570823/Mayor-19",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://scribd.com/document/791440406/Phoenix-City-Code-II-10-21-24",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L17"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.scribd.com/document/791440406/Phoenix-City-Code-II-10-21-24",
+      "source_roots": [
+        "dev225_local_library_slot_l17"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://scribd.com/document/897296005/2024-Comprehensive-Annual-Financial-Report-ACFR-for-the-City-and-County-of-Denver",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.scribd.com/document/897296005/2024-Comprehensive-Annual-Financial-Report-ACFR-for-the-City-and-County-of-Denver",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://seattle.gov/documents/Departments/InvestorRelations/2026%20Documents/2024%20Annual%20Rep-Investor%20Relations.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L20"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.seattle.gov/documents/Departments/InvestorRelations/2026%20Documents/2024%20Annual%20Rep-Investor%20Relations.pdf#page=146",
+      "source_roots": [
+        "dev225_local_library_slot_l20"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://seattle.gov/documents/departments/investorrelations/2025%20documents/2024%20annual%20rep%20-%20city%20of%20seattle.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L20"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.seattle.gov/documents/departments/investorrelations/2025%20documents/2024%20annual%20rep%20-%20city%20of%20seattle.pdf#page=144",
+      "source_roots": [
+        "dev225_local_library_slot_l20"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://studypool.com/discuss/84246863/continuation-of-project-2",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.studypool.com/discuss/84246863/continuation-of-project-2",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://stufflibrary.org/lending-libraries",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L07"
+        },
+        {
+          "kind": "header",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stufflibrary.org/lending-libraries",
+      "source_roots": [
+        "dev225_local_library_slot_l07",
+        "dev225_local_library_slot_l18"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://thehistorymakers.org/sites/default/files/2024-12/THM%202024%20Annual%20Report_web-sm.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.thehistorymakers.org/sites/default/files/2024-12/THM%202024%20Annual%20Report_web-sm.pdf#page=48",
+      "source_roots": [
+        "dev225_local_library_slot_l05"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://tulips.tsukuba.ac.jp/lib/sites/default/files/attach/2024annualreport.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.tulips.tsukuba.ac.jp/lib/sites/default/files/attach/2024annualreport.pdf#page=23",
+      "source_roots": [
+        "dev225_local_library_slot_l01"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Periodicals%40ViewPoint%402025%40Cycles%40%40application%40pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Periodicals%40ViewPoint%402025%40Cycles%40%40application%40pdf/#page=6",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Periodicals%40ViewPoint%402025%40ViewPoint_Combined%40%40application%40pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Periodicals%40ViewPoint%402025%40ViewPoint_Combined%40%40application%40pdf/#page=7",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Reports%40ACFR%402024%402%40%40application%40pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Reports%40ACFR%402024%402%40%40application%40pdf/#page=49",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Reports%40ACFR%402024%402%40%40application%40pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Reports%40ACFR%402024%402%40%40application%40pdf/#page=9",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Reports%40SAR%402024_SAR%40%40application%40pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.urs.org/documents/byfilename/%40Public%20Web%20Documents%40URS%40Reports%40SAR%402024_SAR%40%40application%40pdf/#page=2",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": true,
+      "canonical": null,
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L18"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.usnews.com/news/business/articles/2025-02-08/latino-workers-working-to-overcome-a-technological-divide-brought-on-by-automation-aiOpen",
+      "source_roots": [],
+      "unknown_host": "usnews.com"
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://westsidecan.org/html/links.html",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.westsidecan.org/html/links.html",
+      "source_roots": [
+        "dev225_local_library_slot_l09"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://wnylabortoday.com/index.php?pos=4200%2C50%2C5151&src=news&srctype=lister",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.wnylabortoday.com/index.php?pos=4200%2C50%2C5151&src=news&srctype=lister",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://wnylabortoday.com/index.php?pos=4200%2C50%2C6549&src=news&srctype=lister&submenu=0",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.wnylabortoday.com/index.php?pos=4200%2C50%2C6549&src=news&srctype=lister&submenu=0",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://wnylabortoday.com/index.php?pos=4400%2C50%2C5681&src=news&srctype=lister",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.wnylabortoday.com/index.php?pos=4400%2C50%2C5681&src=news&srctype=lister",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://wnylabortoday.com/index.php?pos=4400%2C50%2C6071&src=news&srctype=lister&submenu=0",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.wnylabortoday.com/index.php?pos=4400%2C50%2C6071&src=news&srctype=lister&submenu=0",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://wnylabortoday.com/index.php?pos=4500%2C50%2C5839&src=news&srctype=lister",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L19"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.wnylabortoday.com/index.php?pos=4500%2C50%2C5839&src=news&srctype=lister",
+      "source_roots": [
+        "dev225_local_library_slot_l19"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://york.cuny.edu/library/about/annual-reports",
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "L02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.york.cuny.edu/library/about/annual-reports",
+      "source_roots": [
+        "dev225_local_library_slot_l02"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://youthforcenola.org/annual-report-2024",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.youthforcenola.org/annual-report-2024",
+      "source_roots": [
+        "dev225_local_library_slot_l15"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://youtube.com/watch?v=bWr1psU6dX8",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.youtube.com/watch?v=bWr1psU6dX8",
+      "source_roots": [
+        "dev225_local_library_slot_l04"
+      ],
+      "unknown_host": null
+    },
+    {
+      "ambiguous": false,
+      "canonical": "https://www1.seattle.gov/documents/Departments/CityFinance/FinancialServices/CAFR/2024%20Annual%20Rep%20-%20City%20of%20Seattle.pdf",
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "L20"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www1.seattle.gov/documents/Departments/CityFinance/FinancialServices/CAFR/2024%20Annual%20Rep%20-%20City%20of%20Seattle.pdf#page=146",
+      "source_roots": [
+        "dev225_local_library_slot_l20"
+      ],
+      "unknown_host": null
+    }
+  ],
+  "schema": "v37_dev230_local_library_reservations",
+  "scientific_actual_n": 0,
+  "scope": "exact exposed URLs, policy-only references, raw ambiguous tokens and exact-host precaution; not assumed source family identity or exhaustive semantic deduplication",
+  "slots": [
+    "dev225_local_library_slot_l01",
+    "dev225_local_library_slot_l02",
+    "dev225_local_library_slot_l03",
+    "dev225_local_library_slot_l04",
+    "dev225_local_library_slot_l05",
+    "dev225_local_library_slot_l06",
+    "dev225_local_library_slot_l07",
+    "dev225_local_library_slot_l08",
+    "dev225_local_library_slot_l09",
+    "dev225_local_library_slot_l10",
+    "dev225_local_library_slot_l11",
+    "dev225_local_library_slot_l12",
+    "dev225_local_library_slot_l13",
+    "dev225_local_library_slot_l14",
+    "dev225_local_library_slot_l15",
+    "dev225_local_library_slot_l16",
+    "dev225_local_library_slot_l17",
+    "dev225_local_library_slot_l18",
+    "dev225_local_library_slot_l19",
+    "dev225_local_library_slot_l20"
+  ]
+}
