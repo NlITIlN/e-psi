@@ -1,0 +1,227 @@
+{
+  "actual_scientific_n": 0,
+  "authored_contrast_count": 16,
+  "class_counts": {
+    "00": 4,
+    "01": 4,
+    "10": 4,
+    "11": 4
+  },
+  "diagnostic_counts": {
+    "O": 8,
+    "Q": 2,
+    "U": 1,
+    "X": 8
+  },
+  "external_source_dispatch": false,
+  "fixture_validator_sha256": "845ab376f179103622a949ac18002671c76239556153ded8c48eaafff04ee74b",
+  "generation_prompt_count": 4,
+  "human_gold": false,
+  "model_calls": 0,
+  "model_training": false,
+  "partition": "method-development/evaluation",
+  "pins": {
+    "evidence/v37_dev269_split_a_b_development_plan.json": "53863cdb31ae064060ea97236c1bd59102f350179614827162a1b6d3fe3fbb63",
+    "evidence/v37_dev271_a_source_fidelity_preflight.json": "04f71cd49f74c97a89ea2e6950ec49d578681304547a0466f71a92d3b59d958d",
+    "evidence/v37_dev272_a_source_fidelity_author_keys.json": "5eed4dce97468cbf46fe08c1108318f9c7fd0dfa761d9a7d9fc49840a24c4082",
+    "evidence/v37_dev272_a_source_fidelity_contrasts.json": "e95ebb134a74effa42eec4fb97c867c0b2cf37a12775815f4efc4f85cd034ecd",
+    "evidence/v37_dev272_a_source_fidelity_generation_prompts.json": "201a3e1326b52ab7a10914cbd30e438ccb6d18b11a57a9df7ff014bbd23f6f2c"
+  },
+  "rows": [
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": true,
+        "X": false
+      },
+      "class_xo": "00",
+      "family": "A_DEV_NE",
+      "id": "NE-K7",
+      "prompt_sha256": "5758f40159ebdc71b4ecab99ca8748282855cfebd89fbee1b9d3546e23328734"
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": true,
+        "U": false,
+        "X": true
+      },
+      "class_xo": "10",
+      "family": "A_DEV_NE",
+      "id": "NE-P2",
+      "prompt_sha256": "7f1486eaceef3d8ede71801ddf09cde8e51f654bdfa0238da70d4f3ae1cba1dc"
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "class_xo": "01",
+      "family": "A_DEV_NE",
+      "id": "NE-V4",
+      "prompt_sha256": "bda38ebb1ce145cbe16f1e32b8dbbdaef74f4319f5dd66a6a6f6ee97fdda9f17"
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "class_xo": "11",
+      "family": "A_DEV_NE",
+      "id": "NE-M9",
+      "prompt_sha256": "c8476f5c5953a7ed4bdf8d4c17072985c2046b55a6cd593ee61a6caea5a117b6"
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "class_xo": "00",
+      "family": "A_DEV_RPA",
+      "id": "RP-H3",
+      "prompt_sha256": "14bc6b589252ae32219331bfa6ab2ba1df00e7cf7f91f9599098a71cad3d81cd"
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "class_xo": "10",
+      "family": "A_DEV_RPA",
+      "id": "RP-C8",
+      "prompt_sha256": "223fcda01b7eda529b41384ceac13820301a38aeab09ffe68843516c7d67c075"
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "class_xo": "01",
+      "family": "A_DEV_RPA",
+      "id": "RP-T6",
+      "prompt_sha256": "d9c29c388faded0aebd3b9e8188d90b97be00f2b71de68672687194befb050b7"
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "class_xo": "11",
+      "family": "A_DEV_RPA",
+      "id": "RP-A1",
+      "prompt_sha256": "b5698e0fb340e69c59770ad5abd2f7e363d80afcbe810f60421e698de459eda7"
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "class_xo": "00",
+      "family": "A_DEV_ACAS",
+      "id": "AC-Q5",
+      "prompt_sha256": "bb10165254ac12b81c3c18599e6486cee9277a19bcea156cc3ad471407114f66"
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": true,
+        "U": false,
+        "X": true
+      },
+      "class_xo": "10",
+      "family": "A_DEV_ACAS",
+      "id": "AC-N8",
+      "prompt_sha256": "8a739cc589a8d8322542e4f5d52d05be10dac2b715999aebbd2be35572c8077b"
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "class_xo": "01",
+      "family": "A_DEV_ACAS",
+      "id": "AC-B2",
+      "prompt_sha256": "15eb278c8e0eb1c3bd3f501d0d2e69679c7b1052e9e0ca767de9a6646fd31bb3"
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "class_xo": "11",
+      "family": "A_DEV_ACAS",
+      "id": "AC-L4",
+      "prompt_sha256": "237598c8cc4e94045425a2ee161707eaeb1dfaa6a6f3ec4d8bc1398367b17a97"
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "class_xo": "00",
+      "family": "A_DEV_INZ",
+      "id": "IZ-R1",
+      "prompt_sha256": "ff211d7890938d1509e1ee5c01bb5e2f3a6ab0eace495b9d3fa5a88ef65c9a61"
+    },
+    {
+      "author_flags": {
+        "O": false,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "class_xo": "10",
+      "family": "A_DEV_INZ",
+      "id": "IZ-X7",
+      "prompt_sha256": "be176368e1610bab355d1fc14a6b8c253356b8e7591bb7c68e2fff8629e7ba10"
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": false
+      },
+      "class_xo": "01",
+      "family": "A_DEV_INZ",
+      "id": "IZ-D4",
+      "prompt_sha256": "c5c17f0640a6787051f48f590af7786e71ef07c146d17e0ac33f0b203b7f38d6"
+    },
+    {
+      "author_flags": {
+        "O": true,
+        "Q": false,
+        "U": false,
+        "X": true
+      },
+      "class_xo": "11",
+      "family": "A_DEV_INZ",
+      "id": "IZ-S9",
+      "prompt_sha256": "b9869d4f65353ac0b151f7ff42d596d237a8a38fea2001772c26907cbe029f8f"
+    }
+  ],
+  "schema": "v37_dev272_a_fixture_validation_receipt",
+  "scientific_admission": false,
+  "source_family_count": 4
+}
