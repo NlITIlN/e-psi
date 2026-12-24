@@ -1,0 +1,67 @@
+{
+  "schema": "v37_dev269_split_a_b_development_plan",
+  "partition": "method-development/evaluation",
+  "owner_decision": "2026-12-24 18:01 MSK Sentinel_29f491f684948191bb7cd94dbaea0c61",
+  "prior_closeout": "91e28c89d1113d4590b25a7663a1e5a6c246e15b",
+  "scope": "Prospective separate descriptive source-fidelity development lane A and synthetic exact arithmetic oracle lane B. Work is technical diagnostics of mathematical methodology only. No scientific sample, training/finetuning, real pilot launch, human gold or holdout. Existing sources already exposed; no fresh independent families, no change of frozen prior gates or historic labels.",
+  "A": {
+    "purpose": "Test fidelity to a specific published statement, not independently establish reality/population. Preserve source, date, reported count, unit, scope, qualification, explicit uncertainty, and distinction between targets/actual. Merely absent evidence is unsupported, not contradiction; X/O historical definitions preserved, qualification and unsupported flags tracked separately as diagnostics. No changes to E+Psi* scoring or historic four-class labels; no scientific metrics from exposed examples.",
+    "frozen_development_families": [
+      {
+        "id": "A_DEV_NE",
+        "prior": "G13 Dev248/251/258",
+        "source": "Natural England FY2024–25 annual report and same-family KPI information",
+        "focus": "actual completed and published condition assessments vs target, assessment vs unique site, claim qualified to report",
+        "rights": "report-level Crown OGL3 conditional; verify exact source, third-party and item scope before any source use"
+      },
+      {
+        "id": "A_DEV_RPA",
+        "prior": "G16 Dev248/251/258",
+        "source": "Rural Payments Agency annual report FY2024–25",
+        "focus": "closure total mixes resolved/withdrawn/cancelled, distinguish all closures from successfully resolved, flows and period",
+        "rights": "report-level OGL3 conditional; verify exact edition and field scope"
+      },
+      {
+        "id": "A_DEV_ACAS",
+        "prior": "G01 Dev245/258",
+        "source": "Acas annual report and Q4 bulletin",
+        "focus": "answered call events not unique people; cross-publication discrepancy conditional rounding only, do not resolve by guessing",
+        "rights": "report-level OGL and Acas research reuse terms conditional; verify exact edition and attribution"
+      },
+      {
+        "id": "A_DEV_INZ",
+        "prior": "S14 Dev264",
+        "source": "Immigration NZ Migration Data Explorer index",
+        "focus": "random rounding base 3, not exact underlying counts; MBIE host, not independent families",
+        "rights": "CC BY3 NZ site conditional plus item exceptions, verify precise source use"
+      }
+    ],
+    "rules": [
+      "Use already seen public sources only for local descriptive development; not blind, no scientific independence claim, no reuse as fresh sample or holdout. NE/RPA shared Defra parent precaution, Acas multiple documents one family, INZ MBIE linked family.",
+      "Verify exact source metadata/bytes or documented main-text stable hash, locator, source condition and third-party/attribution before any facts used. Use brief own paraphrases, not source bodies, images or private records. If not confirmed, record blocked without replacement.",
+      "Create 4 contrast responses per eligible family under fixed X/O and separate qualifier/unsupported diagnostic labels; preserve ambiguous cases rather than force class. Development author keys not human gold; no model-based independence claim. No source-specific materials sent externally.",
+      "Build local deterministic format/field validation and synthetic negative controls, separately inspect actual local-model feasibility. Before any live call freeze exact model artifact, runtime, prompt, seed, cutoff and technical failure rules."
+    ]
+  },
+  "B": {
+    "purpose": "Exact synthetic mathematics oracle separate from A. Model solves task; runner independently verifies, not model calculating E+Psi*.",
+    "families": [
+      "conditional count/probability and denominator choice",
+      "conjunctive or independent signal versus marginal",
+      "unknown binary outcomes and exact lower/upper count bounds",
+      "rounding display interval versus exact hidden integer"
+    ],
+    "plan": "Freeze three distinct task cases per family, 12 cases; raw integers/finite sample space, rational answers or exact integer bounds. No real-source numbers, no training or holdout. Two independent computations (integer enumeration plus Fraction or SymPy), exact equality and negative controls; no early decimal rounding. Technical schema separate from semantic accuracy and no scientific population claim.",
+    "model": "Only after oracle/prompt freeze and resource preflight; existing 4B/8B/14B permitted, retired 1.7B excluded. Neutral synthetic reviewer packet only under prior approval, external critiques independently checked."
+  },
+  "scientific_gates": {
+    "actual_n": 0,
+    "scientific_admission": false,
+    "human_gold": false,
+    "real_pilot": false,
+    "model_training": false,
+    "calibration_access": false,
+    "holdout_access": false,
+    "external_source_dispatch": false
+  }
+}
