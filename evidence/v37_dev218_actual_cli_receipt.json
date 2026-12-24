@@ -1,0 +1,149 @@
+{
+  "elapsed_seconds": 5.013,
+  "entrypoint_sha256": "5418268d809e853dfe3958529594a68273a6242986295357dcd64b22251fbd9e",
+  "exit": 0,
+  "historical_ids_closed": 0,
+  "result": {
+    "calibration_access": false,
+    "historical_ids_closed": 0,
+    "historical_runner_complete": false,
+    "historical_unmapped_ids": [
+      "T01",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T17",
+      "T18"
+    ],
+    "holdout_access": false,
+    "legacy_canonical_sha256": "850c1b6bf7ea30af476edf89f6e07aa2a38e0be4748ecfac0d2d07e17f81b962",
+    "model_training": false,
+    "name": "Prospective ten-stage technical replay candidate (not adopted)",
+    "new_model_calls": 0,
+    "pins": {
+      "episode_projection_dev216.py": "73fea52dce3e2e9cece7852f92e8a36782508ab4e8c46c3fe551820c2ccc766e",
+      "episode_projection_reference_dev217.py": "a4ddb785eccf93aa769a26cdc92f8dde8ec8739f41e2103c7050d8212989182f",
+      "evidence/v37_dev213_actual_cli_receipt.json": "111e37a6d13d3d601d3b01ce6ff62c971a39c1c0502f3538b715e48cbcc3d7b0",
+      "evidence/v37_dev216_episode_projection.json": "9e4e560b23f119cf169fa771891ce428ef6cd6acc91ac330de393368ee5c17e8",
+      "evidence/v37_dev217_episode_projection_reference.json": "57fbbf8bb118af3eb5c11694f90fb8058c474cc295ad414054f72a16f0189cb3",
+      "successor_supplement_replay_dev213.py": "19f116b4ef7a5c9d70de37e39b48dc147ba8060e67d916f55d35be56fe44408c"
+    },
+    "predecessor_canonical_sha256": "46c717f85937c7f495274ef3716aad9560b39074e3b270bccc093d00d73da331",
+    "r12_reference": {
+      "cases": 5619,
+      "full_final_with_error_cases": 243,
+      "full_partial_cases": 480,
+      "historical_ids_closed": 0,
+      "observed_receipt_with_zero_recognized_cases": 936,
+      "scientific_actual_n": 0,
+      "suites": [
+        {
+          "labeled_fixtures": 289,
+          "planned_slots": [
+            1,
+            1
+          ]
+        },
+        {
+          "labeled_fixtures": 1105,
+          "planned_slots": [
+            1,
+            2
+          ]
+        },
+        {
+          "labeled_fixtures": 4225,
+          "planned_slots": [
+            2,
+            2
+          ]
+        }
+      ],
+      "zero_recognized_cases": 75
+    },
+    "r12_view_manifests": {
+      "False": {
+        "historical_ids_closed": 0,
+        "plan_sha256": "aed449114bd81c7eca137ab76ccdb941289637857306732d6b1570a3a5639e74",
+        "research_sha256": "5c21f3e963dff53cc40cdb5b681517926cc1c1716a3f59df57331fa8612db04b",
+        "schema": "v37_dev216_fictional_episode_projection_v1",
+        "scientific_actual_n": 0,
+        "user_sha256": "c21321a72cdb38491ae2028d39ecda7f32420fbfb52383d58d09daf42d3b418c"
+      },
+      "True": {
+        "historical_ids_closed": 0,
+        "plan_sha256": "aed449114bd81c7eca137ab76ccdb941289637857306732d6b1570a3a5639e74",
+        "research_sha256": "6f797f30ea9c967fa706b3af228f83eac444624442dbc93e2f04ae19f6586216",
+        "schema": "v37_dev216_fictional_episode_projection_v1",
+        "scientific_actual_n": 0,
+        "user_sha256": "12a7a1b266309594115c992ca7d15ccccb0cc5ad1df66c41a3094c5c724d1ae1"
+      }
+    },
+    "schema": "v37_dev218_offline_replay_supplement_v1",
+    "scientific_acceptance": false,
+    "scientific_actual_n": 0,
+    "stages": [
+      {
+        "canonical_sha256": "4dd01db37256f4ea1ebaf455f05b2b9052d0203fdc882693d286118c2754eedc",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "ac"
+      },
+      {
+        "canonical_sha256": "d6bf18f37f03d70a2997e24a3b2282ca472fb02a0b8755df27a5127a817c2b18",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "b"
+      },
+      {
+        "canonical_sha256": "a1f846969825ed327a7497eac9cfa683ae5da39da3f36a7a4d4a541c6bf26d93",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "supplement"
+      },
+      {
+        "canonical_sha256": "0100e33e4b02e6a8c2c462611e15a8ca1e69cd353db3765608042454dd742343",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "source_denominator"
+      },
+      {
+        "canonical_sha256": "5062231da2f0e409399653d34b45a05aceb609da9103685efe0664512ac431dc",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "eligibility"
+      },
+      {
+        "canonical_sha256": "906e80f86943bc6cd66bb48949a52815e07e8dc8b645d951615380b11ff2aa8f",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "intake"
+      },
+      {
+        "canonical_sha256": "cc2ebd93ae47ad40f0698043eba313f493d6a73007df2617efe9f7c66ba32eeb",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "readiness"
+      },
+      {
+        "canonical_sha256": "49aa0940a6f77adedf01452e2b87c165787aab98c4eb145455baa605860da136",
+        "kind": "synthetic_plan_adapter",
+        "stage": "static_R09"
+      },
+      {
+        "canonical_sha256": "28e188ff4ac4bd3c6f727783793a347b4776b68d10f78f9d7523fcf9e20a8544",
+        "kind": "synthetic_plan_adapter_and_finite_reference",
+        "stage": "dynamics_panel_R11"
+      },
+      {
+        "canonical_sha256": "6d245b28bc4578ce5be3e4026345c08a3f734c2376743f4d2444552db7d880d1",
+        "kind": "synthetic_view_projection_and_slot_reference",
+        "stage": "episode_projection_R12"
+      }
+    ],
+    "successor_adopted": false,
+    "technical_replay_complete": true
+  },
+  "scientific_actual_n": 0,
+  "stderr_empty": true,
+  "stdout_sha256": "9d5d27062f13c707b74e7c67c1ea3bb1969ae19cd469b7503164b065c5387287"
+}
