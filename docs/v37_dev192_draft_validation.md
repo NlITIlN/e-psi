@@ -1,0 +1,3 @@
+# Dev192 — exact frozen draft documentation validation
+
+Method-development/evaluation only. Four focused tests verify all 39 document digests/lengths and the exact crosslink set, 14 requirement IDs, immutable original RC1 passport/spec hashes, and draft/no-scientific-admission scope. All four passed. The original Dev190 draft snapshot and manifest remain unchanged. Dev191 introduced **five** new formal source/config/control files, not six; its archived mathematical result remains 203 core + 274 real, 477 distinct. The documentation-only Dev190 snapshot is not the final v3.7 passport; a later checkpoint must include post-draft integrated proofs and full tracked-revision regression evidence. No new generation, calibration or holdout.
