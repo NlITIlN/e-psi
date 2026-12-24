@@ -1,0 +1,153 @@
+{
+  "calibration_access": false,
+  "cases": {
+    "balanced_12": {
+      "all_correct_observed": true,
+      "all_correct_possible": true,
+      "alpha": "1/20",
+      "calibration_access": false,
+      "class_counts": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "conditional_assumptions": "fixed known class denominators, independent Bernoulli observations within and ACROSS classes, one family per observation, preregistered all-correct-only test and one fixed look",
+      "holdout_access": false,
+      "independence_verified": false,
+      "least_favorable_probabilities": [
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "max_null_all_correct_probability": "16777216/244140625",
+      "model_training": false,
+      "planned": 12,
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "status": "selected_test_no_rejection",
+      "target": "4/5"
+    },
+    "balanced_16": {
+      "all_correct_observed": true,
+      "all_correct_possible": true,
+      "alpha": "1/20",
+      "calibration_access": false,
+      "class_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "conditional_assumptions": "fixed known class denominators, independent Bernoulli observations within and ACROSS classes, one family per observation, preregistered all-correct-only test and one fixed look",
+      "holdout_access": false,
+      "independence_verified": false,
+      "least_favorable_probabilities": [
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "max_null_all_correct_probability": "4294967296/152587890625",
+      "model_training": false,
+      "planned": 16,
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "status": "conditional_all_correct_pass",
+      "target": "4/5"
+    },
+    "balanced_16_one_known_error": {
+      "all_correct_observed": false,
+      "all_correct_possible": false,
+      "alpha": "1/20",
+      "calibration_access": false,
+      "class_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "conditional_assumptions": "fixed known class denominators, independent Bernoulli observations within and ACROSS classes, one family per observation, preregistered all-correct-only test and one fixed look",
+      "holdout_access": false,
+      "independence_verified": false,
+      "least_favorable_probabilities": [
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "max_null_all_correct_probability": "4294967296/152587890625",
+      "model_training": false,
+      "planned": 16,
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "status": "selected_test_no_rejection",
+      "target": "4/5"
+    },
+    "balanced_16_one_unknown": {
+      "all_correct_observed": false,
+      "all_correct_possible": true,
+      "alpha": "1/20",
+      "calibration_access": false,
+      "class_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "conditional_assumptions": "fixed known class denominators, independent Bernoulli observations within and ACROSS classes, one family per observation, preregistered all-correct-only test and one fixed look",
+      "holdout_access": false,
+      "independence_verified": false,
+      "least_favorable_probabilities": [
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "max_null_all_correct_probability": "4294967296/152587890625",
+      "model_training": false,
+      "planned": 16,
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "status": "unresolved_possible_all_correct",
+      "target": "4/5"
+    },
+    "imbalanced_16": {
+      "all_correct_observed": true,
+      "all_correct_possible": true,
+      "alpha": "1/20",
+      "calibration_access": false,
+      "class_counts": [
+        1,
+        1,
+        1,
+        13
+      ],
+      "conditional_assumptions": "fixed known class denominators, independent Bernoulli observations within and ACROSS classes, one family per observation, preregistered all-correct-only test and one fixed look",
+      "holdout_access": false,
+      "independence_verified": false,
+      "least_favorable_probabilities": [
+        "11/15",
+        "11/15",
+        "11/15",
+        "1"
+      ],
+      "max_null_all_correct_probability": "1331/3375",
+      "model_training": false,
+      "planned": 16,
+      "scientific_acceptance": false,
+      "scientific_admission": false,
+      "status": "selected_test_no_rejection",
+      "target": "4/5"
+    }
+  },
+  "feasible_grid_points_checked": 862614,
+  "holdout_access": false,
+  "integer_grid_denominator": 8,
+  "model_training": false,
+  "optimizer_on_grid_cases": 116,
+  "schema": "v36_dev181_macro_ba_all_correct_reference_v1",
+  "scientific_admission": false,
+  "scope": "conditional prospective all-correct-only global macro BA fixed-look test, not the existing BA lower interval and not a selected policy after outcomes"
+}
