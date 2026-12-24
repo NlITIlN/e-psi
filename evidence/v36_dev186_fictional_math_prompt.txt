@@ -1,0 +1,9 @@
+A standalone fictional probability exercise, no external data, no model evaluation and no machine learning task. Please answer independently using exact arithmetic and identify mathematical assumptions. Do not use web search or tools. Three independent groups of coin-like trials have unknown success probabilities p1,p2,p3; within group i the fixed n_i trials are independent Bernoulli(p_i). Consider the prespecified event that every planned trial succeeds. Under the null (p1+p2+p3)/3 <= 2/3, with each p_i in [0,1]:
+
+1. For (n1,n2,n3)=(3,3,3), find the exact maximum null probability of the event. Give one maximizer and a rigorous upper-bound argument.
+2. Repeat for (n1,n2,n3)=(1,3,6). Is the equal-p vector always worst-case? Give an exact maximizing vector, exact null event probability, and justify global optimality.
+3. At a fixed one-sided significance level 1/20, would an all-success observation reject the null in each design? What does a non-rejection imply about the true mean?
+4. Is it valid to apply the same null event probabilities when one planned trial's outcome is unknown? What changes if independence across the three groups is not established, even though each group's marginal Bernoulli model is valid?
+5. Generalize the maximizer to arbitrary fixed positive integer group sizes and an interior mean cap. Explain how to find it by exact arithmetic, including coordinates that hit one, and explain what the all-success-only test cannot claim about partial-success outcomes.
+
+Please distinguish the probability of the predeclared event from any general confidence interval. Show exact fractions, not only decimals.

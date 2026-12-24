@@ -1,0 +1,107 @@
+{
+  "calibration_access": false,
+  "completed_final_answers": 2,
+  "holdout_access": false,
+  "independent_exact_reference": {
+    "breakpoint_tie": {
+      "at_breakpoint": 1,
+      "capped": 1,
+      "lambda_": "1/3",
+      "p": [
+        "1",
+        "1/3"
+      ],
+      "value": "1/3"
+    },
+    "equal": "512/19683",
+    "equal_vector_wrong_unequal": "1024/59049",
+    "fixed_missing_pattern_cases": [
+      {
+        "counts": [
+          2,
+          3,
+          3
+        ],
+        "p": [
+          "1/2",
+          "3/4",
+          "3/4"
+        ],
+        "value": "729/16384"
+      },
+      {
+        "counts": [
+          1,
+          2,
+          6
+        ],
+        "p": [
+          "1/3",
+          "2/3",
+          "1"
+        ],
+        "value": "4/27"
+      },
+      {
+        "counts": [
+          1,
+          3,
+          5
+        ],
+        "p": [
+          "1/4",
+          "3/4",
+          "1"
+        ],
+        "value": "27/256"
+      }
+    ],
+    "unequal": "27/256",
+    "zero_observed_group_possible_sup": "1"
+  },
+  "model_training": false,
+  "new_question": "dependence-free all-success upper envelope when only within-group independence holds; Qwen and DeepSeek give Frechet min marginals, need independent proof and exact reference",
+  "no_preference_feedback": true,
+  "normalized_prompt_sha256": "6954c04543c731f5745f2040292f4c2817dbf0f4b2994884b97d13e653e1a958",
+  "pins": {
+    "v36_dev186_deepseek_final.json": "d2696b24218137bbd5f25315807c71485181085ec1d06fd5dc3758025f50c034",
+    "v36_dev186_fictional_math_author_key.txt": "41ca3af76f84fffe51315c4279986e7a67b2b8da381fe5bde57077919f91047f",
+    "v36_dev186_fictional_math_prompt.txt": "df6b4ba2152552da39efd37f9cba992d3b30258c4a11c7d959e05ab34846bb01",
+    "v36_dev186_qwen_final.json": "2a9c207e4f19a27e73bb0bf651697fb34c742f136ce387671ccf057342a25eb6"
+  },
+  "providers": [
+    {
+      "caveats": [
+        "breakpoint index not unique at an exact tie; unique optimizer remains true",
+        "no coordinate hits one iff strict inequality, at equality one or more hit one",
+        "unknown-as-success shortcut is not licensed without a fixed/ignorable missing pattern or a separate missingness bound"
+      ],
+      "core_answers": "matches exact example probabilities and conditional decisions",
+      "model": "Qwen4-Max Thinking",
+      "provider": "Qwen",
+      "status": "final_captured",
+      "url": "https://chat.qwen.ai/c/a5341e45-239e-4882-ad5c-f2f35b097bbb"
+    },
+    {
+      "caveats": [
+        "breakpoint wording could be read as a single index; equality explicitly allowed, deduplicate identical vectors"
+      ],
+      "core_answers": "matches exact example probabilities and conditional decisions",
+      "model": "DeepThink Search off",
+      "provider": "DeepSeek",
+      "status": "final_captured",
+      "url": "https://chat.deepseek.com/a/chat/s/513a7e7c-c578-4b7c-8b0b-1e2209e41f50"
+    },
+    {
+      "final_answer": null,
+      "model": "Gemini Neon Extra High",
+      "provider": "Gemini AI Studio",
+      "status": "submitted_observed_thinking_then_no_saved_matching_chat_after_cloud_reconnect"
+    }
+  ],
+  "schema": "v36_dev186_fictional_generic_review_v1",
+  "scientific_admission": false,
+  "scope": "standalone fictional probability problem; no source-specific content, code, passport, formulas of project or actual model outcomes sent",
+  "source_dispatch": false,
+  "submissions": 3
+}
