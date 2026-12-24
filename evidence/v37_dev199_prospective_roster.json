@@ -1,0 +1,150 @@
+{
+  "schema": "v37_dev199_prospective_candidate_discovery_roster_v1",
+  "scope": "method-development/evaluation partition only; purposive technical candidate discovery, not scientific sample",
+  "parent": "7506859459a9aaf53a25285ca29c5c5b5487c41a",
+  "reference_period": "US federal fiscal year 2024 (2023-10-01 through 2024-09-30)",
+  "publication_cutoff": "2026-12-24",
+  "selection_rule": "One slot per publisher and FY2024 agency operations reporting series; deterministic genre priority: FY2024 annual performance report, then FY2024 performance and accountability report, then FY2024 annual report; within genre prefer publisher's final explicit FY2024 edition, latest dated correction published before cutoff, official landing page with exact linked original; unresolved ties remain unresolved. Do not select by numerical facts or model outcomes. No replacement slots, no secondary queries on retrieval refusal, no random draw or scientific inference. If multiple slots or prior roots share upstream units, link conservatively without treating them as independent.",
+  "eligibility_rule": "Official publisher/agency-authored public aggregate operation counts for explicit FY2024; exact version, table or locator, units and period, original bytes and permitted local factual-summary use separately checked; no personal records, classified material, individual-level enforcement cases, photos, third-party exhibits or copied narrative. Unknown rights, version, linkage, or source attribution blocks progression. Search result or title is discovery only. No scientific reference or certification.",
+  "query_rule": "Query exactly the recorded site filter and quoted publisher name / FY2024 / annual performance report OR performance and accountability report OR annual report. Log returned URLs and unsuccessful slots in order. Publisher homepages may have aliases; out-of-scope host/genre not automatically accepted; do not retry an access refusal.",
+  "slots": [
+    {
+      "id": "S01",
+      "stratum": "service",
+      "publisher": "General Services Administration",
+      "domain": "gsa.gov",
+      "query": "site:gsa.gov \"General Services Administration\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "S02",
+      "stratum": "service",
+      "publisher": "Small Business Administration",
+      "domain": "sba.gov",
+      "query": "site:sba.gov \"Small Business Administration\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "S03",
+      "stratum": "service",
+      "publisher": "AmeriCorps",
+      "domain": "americorps.gov",
+      "query": "site:americorps.gov \"AmeriCorps\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "S04",
+      "stratum": "service",
+      "publisher": "Peace Corps",
+      "domain": "peacecorps.gov",
+      "query": "site:peacecorps.gov \"Peace Corps\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "S05",
+      "stratum": "service",
+      "publisher": "National Endowment for the Arts",
+      "domain": "arts.gov",
+      "query": "site:arts.gov \"National Endowment for the Arts\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "O01",
+      "stratum": "oversight",
+      "publisher": "Equal Employment Opportunity Commission",
+      "domain": "eeoc.gov",
+      "query": "site:eeoc.gov \"Equal Employment Opportunity Commission\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "O02",
+      "stratum": "oversight",
+      "publisher": "Merit Systems Protection Board",
+      "domain": "mspb.gov",
+      "query": "site:mspb.gov \"Merit Systems Protection Board\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "O03",
+      "stratum": "oversight",
+      "publisher": "Office of Special Counsel",
+      "domain": "osc.gov",
+      "query": "site:osc.gov \"Office of Special Counsel\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "O04",
+      "stratum": "oversight",
+      "publisher": "Federal Labor Relations Authority",
+      "domain": "flra.gov",
+      "query": "site:flra.gov \"Federal Labor Relations Authority\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "O05",
+      "stratum": "oversight",
+      "publisher": "Federal Election Commission",
+      "domain": "fec.gov",
+      "query": "site:fec.gov \"Federal Election Commission\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "I01",
+      "stratum": "infrastructure",
+      "publisher": "Fish and Wildlife Service",
+      "domain": "fws.gov",
+      "query": "site:fws.gov \"Fish and Wildlife Service\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "I02",
+      "stratum": "infrastructure",
+      "publisher": "Bureau of Reclamation",
+      "domain": "usbr.gov",
+      "query": "site:usbr.gov \"Bureau of Reclamation\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "I03",
+      "stratum": "infrastructure",
+      "publisher": "Army Corps of Engineers",
+      "domain": "usace.army.mil",
+      "query": "site:usace.army.mil \"Army Corps of Engineers\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "I04",
+      "stratum": "infrastructure",
+      "publisher": "Forest Service",
+      "domain": "fs.usda.gov",
+      "query": "site:fs.usda.gov \"Forest Service\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    },
+    {
+      "id": "I05",
+      "stratum": "infrastructure",
+      "publisher": "Federal Maritime Commission",
+      "domain": "fmc.gov",
+      "query": "site:fmc.gov \"Federal Maritime Commission\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+      "state": "planned_no_discovery"
+    }
+  ],
+  "prior_evidence_pins": {
+    "evidence/v36_dev166_development_inventory.json": "d6f1fcee71c961776aad714cd28eb2eef219f61f56434413f074dc315ea5ee51",
+    "evidence/v36_dev104_source_eligibility_manifest.json": "ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff",
+    "evidence/v36_public_source_registry_dev77.json": "1001cf8efd11c2ae11cf3e869d17df9c97367fd39c98c4ed70f4a5ec19f975b6",
+    "evidence/v36_dev178_us_structural_lineage_actual.json": "974b1628b57697f0272e80effc8b615c45a5f48a8177d1c82f33f6da386dbe36",
+    "evidence/v37_dev196_fictional_frame_draw.json": "e354d2b1718477cb8ad7b9db4cc7336aff5ec5f8bb9fa6d0a6f4b7c62c5e62ec",
+    "evidence/v37_dev198_fictional_reference_protocol.json": "ec46841187cceaf604363c361f79f08defe9a6b9381a24bd6a93bd0cb6d28f41",
+    "docs/v37_pause_resume_2026-12-24.md": "f531b629a842181256c9a2afeed1f92ed29f5dc7a1cb71211be0b4bad219b722"
+  },
+  "candidate_count": 0,
+  "scientific_actual_n": 0,
+  "scientific_admission": false,
+  "independence_verified": false,
+  "reference_gold": false,
+  "source_dispatch": false,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
