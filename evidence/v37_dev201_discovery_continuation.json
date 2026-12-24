@@ -1,0 +1,263 @@
+{
+  "schema": "v37_dev201_fixed_discovery_continuation_v1",
+  "observed_date": "2026-12-24",
+  "parent_roster_sha256": "bf44060bafbf02567dada1238b109a2dfcb8dc2c71f34bd465198626a346266a",
+  "prior_discovery_sha256": "613e5d64869986ece5c6286800f4ca470e8de97fe77a393706c8445b72dac97e",
+  "waves": [
+    {
+      "query_slots": [
+        "S04",
+        "S05",
+        "O01"
+      ],
+      "queries": [
+        "site:peacecorps.gov \"Peace Corps\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+        "site:arts.gov \"National Endowment for the Arts\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+        "site:eeoc.gov \"Equal Employment Opportunity Commission\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")"
+      ],
+      "results": [],
+      "provider_status": "search_invoked_parser_failed_before_result_retained",
+      "provider_error": null
+    },
+    {
+      "query_slots": [
+        "O02",
+        "O03",
+        "O04"
+      ],
+      "queries": [
+        "site:mspb.gov \"Merit Systems Protection Board\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+        "site:osc.gov \"Office of Special Counsel\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+        "site:flra.gov \"Federal Labor Relations Authority\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")"
+      ],
+      "results": [
+        {
+          "slot": "O02",
+          "url": "https://www.mspb.gov/About/annual_reports/MSPB_Annual_Report_for_FY_2024.PDF#page=1"
+        },
+        {
+          "slot": "O02",
+          "url": "https://www.mspb.gov/about/annual.htm"
+        },
+        {
+          "slot": "O02",
+          "url": "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=4"
+        },
+        {
+          "slot": "O02",
+          "url": "https://www.mspb.gov/About/annual.htm"
+        },
+        {
+          "slot": "O02",
+          "url": "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=2"
+        },
+        {
+          "slot": "O02",
+          "url": "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=11"
+        },
+        {
+          "slot": "O02",
+          "url": "https://www.mspb.gov/about/annual_reports/MSPB_FY_2024_Annual_Report.pdf#page=3"
+        },
+        {
+          "slot": "O02",
+          "url": "https://www.mspb.gov/about/annual_reports/MSPB_Annual_Report_for_FY_2024.PDF#page=5"
+        },
+        {
+          "slot": "O03",
+          "url": "https://osc.gov/resources/reports/"
+        },
+        {
+          "slot": "O03",
+          "url": "https://osc.gov/about/foia/reports/"
+        },
+        {
+          "slot": "O03",
+          "url": "https://www.osc.gov/resources/reports/"
+        },
+        {
+          "slot": "O03",
+          "url": "https://www.osc.gov/about/foia/reports/"
+        },
+        {
+          "slot": "O03",
+          "url": "https://www.osc.gov/news/2025-01-06/osc-s-2024-accomplishments-include-record-breaking-results-and-first-ever-actions/"
+        },
+        {
+          "slot": "O03",
+          "url": "https://www.osc.gov/about//foia/reports/"
+        }
+      ],
+      "provider_error": false,
+      "provider_status": "returned_results"
+    },
+    {
+      "query_slots": [
+        "O05",
+        "I01",
+        "I02"
+      ],
+      "queries": [
+        "site:fec.gov \"Federal Election Commission\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+        "site:fws.gov \"Fish and Wildlife Service\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+        "site:usbr.gov \"Bureau of Reclamation\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")"
+      ],
+      "results": [
+        {
+          "slot": "O05",
+          "url": "https://www.fec.gov/resources/cms-content/documents/FEC-FY-2024-Agency-Financial-Report.pdf#page=7"
+        },
+        {
+          "slot": "O05",
+          "url": "https://www.fec.gov/resources/cms-content/documents/FOIA_annual_report_fiscal_year_2024.pdf#page=1"
+        },
+        {
+          "slot": "I01",
+          "url": "https://www.fws.gov/media/2024-annual-report"
+        },
+        {
+          "slot": "I02",
+          "url": "https://www.usbr.gov/mp/ptms/docs/maa-2024-annual-report.pdf#page=2"
+        },
+        {
+          "slot": "I02",
+          "url": "https://www.usbr.gov/pn/fcrps/documents/gooseisland2024.pdf#page=1"
+        },
+        {
+          "slot": "I02",
+          "url": "https://www.usbr.gov/uc/DocLibrary/Reports/Paradox/uc-2024annualreport-paradoxvalleyseismicnetwork-508-20250800.pdf#page=1"
+        },
+        {
+          "slot": "O05",
+          "url": "https://www.fec.gov/about/reports-about-fec/foia-reports/foia-annual-report-fy-2024-pdf/"
+        },
+        {
+          "slot": "I01",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-06/2024-gbrp-annual-report.pdf#page=2"
+        },
+        {
+          "slot": "O05",
+          "url": "https://www.fec.gov/about/reports-about-fec/foia-reports/chief-foia-officer-report-2024/"
+        },
+        {
+          "slot": "O05",
+          "url": "https://www.fec.gov/about/reports-about-fec/foia-reports/foia-annual-report-fy-2024-xml/"
+        },
+        {
+          "slot": "I01",
+          "url": "https://www.fws.gov/media/2023-fish-and-aquatic-conservation-annual-report-uncharted-waters-building-resilience-face"
+        },
+        {
+          "slot": "I02",
+          "url": "https://data.usbr.gov/catalog/4494/item/128580"
+        },
+        {
+          "slot": "I02",
+          "url": "https://www.usbr.gov/mp/ptms/"
+        },
+        {
+          "slot": "I01",
+          "url": "https://www.fws.gov/media/2024-annual-report-monitoring-conducted-compliance-u-s-fish-and-wildlife-service-incidental"
+        },
+        {
+          "slot": "I01",
+          "url": "https://www.fws.gov/media/fiscal-year-2024-fish-and-wildlife-service-budget-justification"
+        },
+        {
+          "slot": "O05",
+          "url": "https://www.fec.gov/about/reports-about-fec/strategy-budget-and-performance/"
+        },
+        {
+          "slot": "I02",
+          "url": "https://www.usbr.gov/mp/bdo/lto/apr.html"
+        }
+      ],
+      "provider_error": false,
+      "provider_status": "returned_results"
+    },
+    {
+      "query_slots": [
+        "I03",
+        "I04",
+        "I05"
+      ],
+      "queries": [
+        "site:usace.army.mil \"Army Corps of Engineers\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+        "site:fs.usda.gov \"Forest Service\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+        "site:fmc.gov \"Federal Maritime Commission\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")"
+      ],
+      "results": [
+        {
+          "slot": "I05",
+          "url": "https://www.fmc.gov/about/strategies-budgets-and-performance/performance-and-accountability-reports/"
+        },
+        {
+          "slot": "I05",
+          "url": "https://www.fmc.gov/about/strategies-budgets-and-performance/annual-reports/"
+        },
+        {
+          "slot": "I05",
+          "url": "https://www.fmc.gov/wp-content/uploads/2025/04/FY-2024-Annual-Report.pdf#page=4"
+        },
+        {
+          "slot": "I05",
+          "url": "https://www.fmc.gov/wp-content/uploads/2024/11/FMC-FY2024-PAR.pdf#page=17"
+        },
+        {
+          "slot": "I05",
+          "url": "https://www.fmc.gov/wp-content/uploads/2024/11/FMC-FY2024-PAR.pdf#page=2"
+        },
+        {
+          "slot": "I05",
+          "url": "https://www.fmc.gov/about/freedom-of-information-act-requests-reports/foia-annual-reports-and-chief-foia-officer-reports/"
+        },
+        {
+          "slot": "I05",
+          "url": "https://www.fmc.gov/wp-content/uploads/2024/11/FMC-FY2024-PAR.pdf#page=35"
+        },
+        {
+          "slot": "I05",
+          "url": "https://www.fmc.gov/wp-content/uploads/2025/04/FY-2024-Annual-Report.pdf#page=7"
+        },
+        {
+          "slot": "I03",
+          "url": "https://www.usace.army.mil/Media/News/NewsSearch/Article/4006589/impact-of-usace-rd-continues-to-make-history/"
+        },
+        {
+          "slot": "I04",
+          "url": "https://research.fs.usda.gov/sites/default/files/2025-07/srs_fy_2024_annual_report.pdf#page=1"
+        }
+      ],
+      "provider_error": false,
+      "provider_status": "returned_results"
+    }
+  ],
+  "slot_status": {
+    "S04": "query invoked; result not retained due to parser failure; unresolved",
+    "S05": "query invoked; result not retained due to parser failure; unresolved",
+    "O01": "query invoked; result not retained due to parser failure; unresolved",
+    "O02": "annual and performance report candidates; edition and actual period unresolved",
+    "O03": "reports landing pages, agency scope unresolved",
+    "O04": "no returned attributable URLs in combined result; unresolved",
+    "O05": "strategy/performance landing page; financial or FOIA report not automatically eligible",
+    "I01": "annual report media locator ambiguous; program-specific and budget records not eligible without scope",
+    "I02": "program/project/water-year reports; no agency-wide actual FY2024 confirmed",
+    "I03": "news article, no agency-wide report confirmed",
+    "I04": "regional station report, not agency-wide",
+    "I05": "PAR and annual report locators; explicit priority and version need checking"
+  },
+  "unknown_exposure_domains": [
+    "peacecorps.gov",
+    "arts.gov",
+    "eeoc.gov"
+  ],
+  "unknown_exposure_rule": "The three failed-parse slots are conservatively reserved at publisher/domain level pending explicit exposure resolution; no claim of zero exposure or eligibility. No repeated queries. All retained URL results are seen discovery only; combined search per-query ranks unavailable.",
+  "candidate_count": 0,
+  "scientific_actual_n": 0,
+  "independence_verified": false,
+  "rights_verified": false,
+  "source_dispatch": false,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
