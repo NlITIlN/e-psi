@@ -1,0 +1,56 @@
+[
+  {
+    "bytes": 130235,
+    "captured": true,
+    "content_type": "text/html; charset=utf-8",
+    "etag": "W/\"82471d5dc1a76c29400bb942cc348d3c\"",
+    "file": "dft_road_traffic_2025_candidate_20261224.html",
+    "final_url": "https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+    "finished_utc": "2026-12-24T01:49:10.649096+00:00",
+    "last_modified": null,
+    "max_bytes": 2000000,
+    "sha256": "82471d5dc1a76c29400bb942cc348d3c09d906ff3de079feced52c9e7e05f441",
+    "started_utc": "2026-12-24T01:49:09.571953+00:00",
+    "status": 200,
+    "url": "https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures"
+  },
+  {
+    "captured": false,
+    "error": "ValueError: unexpected redirect",
+    "file": "uk_ogl_v3_policy_20261224.html",
+    "finished_utc": "2026-12-24T01:49:11.368584+00:00",
+    "max_bytes": 2000000,
+    "started_utc": "2026-12-24T01:49:10.649611+00:00",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3"
+  },
+  {
+    "bytes": 182017,
+    "captured": true,
+    "content_type": "text/html;charset=UTF-8",
+    "etag": null,
+    "file": "eurostat_municipal_waste_2024_candidate_20261224.html",
+    "final_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+    "finished_utc": "2026-12-24T01:49:12.165140+00:00",
+    "last_modified": null,
+    "max_bytes": 2000000,
+    "sha256": "22f597f26635d9399080d5b6fb617f197bbf5e9091eaee58d72ee1712c47db5a",
+    "started_utc": "2026-12-24T01:49:11.369122+00:00",
+    "status": 200,
+    "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1"
+  },
+  {
+    "bytes": 175098,
+    "captured": true,
+    "content_type": "text/html;charset=UTF-8",
+    "etag": null,
+    "file": "eurostat_copyright_policy_20261224.html",
+    "final_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+    "finished_utc": "2026-12-24T01:49:12.860043+00:00",
+    "last_modified": null,
+    "max_bytes": 2000000,
+    "sha256": "5ef5d583d8dba794e6cda68ec6a26676b8b056a725a0fc1cbe9ebe99414324c2",
+    "started_utc": "2026-12-24T01:49:12.165571+00:00",
+    "status": 200,
+    "url": "https://ec.europa.eu/eurostat/help/copyright-notice"
+  }
+]

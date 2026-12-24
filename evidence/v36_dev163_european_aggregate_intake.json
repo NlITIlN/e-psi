@@ -1,0 +1,100 @@
+{
+  "calibration_access": false,
+  "dft": {
+    "display_rounding_witnesses": {
+      "england_road": {
+        "displayed_component_sum": "585/2",
+        "displayed_total": "1463/5",
+        "gap": "1/10",
+        "hypothetical_exact_components": [
+          "2977/30",
+          "1379/15",
+          "3043/30"
+        ]
+      },
+      "gb_motor": {
+        "displayed_component_sum": "685/2",
+        "displayed_total": "1713/5",
+        "gap": "1/10",
+        "hypothetical_exact_components": [
+          "13121/50",
+          "2941/50",
+          "408/25",
+          "101/50",
+          "151/50"
+        ]
+      },
+      "gb_road": {
+        "displayed_component_sum": "685/2",
+        "displayed_total": "1713/5",
+        "gap": "1/10",
+        "hypothetical_exact_components": [
+          "1079/15",
+          "4549/30",
+          "3571/30"
+        ]
+      }
+    },
+    "licence_observed_in_publication": true,
+    "motor_total_billion": "342.6",
+    "pedal_cycles_billion": "3.7",
+    "reference_year": 2025,
+    "root": "uk_dft_gb_road_traffic_estimates_series",
+    "standalone_ogl_policy_captured": false,
+    "updated": "2026-09-30"
+  },
+  "eurostat": {
+    "article_vintage_not_current_dataset": true,
+    "conditional_2014_check": {
+      "actual_cause_identified": false,
+      "actual_source_error_proven": false,
+      "assumed_nearest_integer_kg_and_nearest_tenth_percent": true,
+      "assumed_same_scope_and_population": true,
+      "gap_lower_bound": "43/240",
+      "implied_generated_kg_range_open": [
+        478,
+        480
+      ],
+      "incompatible_under_assumptions": true,
+      "reported_percent_upper": "861/20",
+      "strict_lower_recycling_percent": "2075/48"
+    },
+    "joint_questionnaire": true,
+    "news_date": "2026-03-30",
+    "reference_year": 2024,
+    "root": "eurostat_env_wasmun_municipal_waste_series",
+    "rounding_compatibility": {
+      "2023": {
+        "displayed_ratio_percent": "24600/511",
+        "open_possible_ratio_bounds": [
+          "49100/1023",
+          "49300/1021"
+        ],
+        "reported_percent": "48"
+      },
+      "2024": {
+        "displayed_ratio_percent": "24800/517",
+        "open_possible_ratio_bounds": [
+          "1100/23",
+          "49700/1033"
+        ],
+        "reported_percent": "481/10"
+      }
+    },
+    "third_party_image_excluded": true
+  },
+  "holdout_access": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "model_training": false,
+  "original_and_policy_hashes": {
+    "dft_road_traffic_2025_candidate_20261224.html": "82471d5dc1a76c29400bb942cc348d3c09d906ff3de079feced52c9e7e05f441",
+    "eurostat_copyright_policy_20261224.html": "5ef5d583d8dba794e6cda68ec6a26676b8b056a725a0fc1cbe9ebe99414324c2",
+    "eurostat_municipal_waste_2024_candidate_20261224.html": "22f597f26635d9399080d5b6fb617f197bbf5e9091eaee58d72ee1712c47db5a"
+  },
+  "retrieval_sha256": "a15e9898ec6a175e0ea986535da5405c9d3238da36abf9a67e55c47a3cbf4f81",
+  "schema": "v36_dev163_european_aggregate_intake_v1",
+  "scientific_admission": false,
+  "scope": "local already-seen aggregate source candidates, not scientific sample or clearance",
+  "source_dispatch": false
+}
