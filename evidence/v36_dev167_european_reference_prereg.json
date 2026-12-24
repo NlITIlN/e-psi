@@ -1,0 +1,51 @@
+{
+  "calibration_access": false,
+  "candidate_dispatch_authorized": false,
+  "holdout_access": false,
+  "inventory_sha256": "d6f1fcee71c961776aad714cd28eb2eef219f61f56434413f074dc315ea5ee51",
+  "key_separate": true,
+  "model_training": false,
+  "parent": "b0d8aa3b0b18b380499ba8c5df1f7e521796586d",
+  "planned_challenges": 4,
+  "planned_variants": 12,
+  "schema": "v36_dev167_european_reference_prereg_v1",
+  "scientific_admission": false,
+  "scope": "local already-seen method-development/evaluation author draft; not human gold, independent reference, or authorized dispatch",
+  "source_records": [
+    {
+      "challenge_ids": [
+        "dft_display_rounding",
+        "dft_scope_mode"
+      ],
+      "constructs": [
+        "displayed component arithmetic versus latent aggregate reconciliation",
+        "GB versus England scope; motor versus pedal cycles"
+      ],
+      "original_sha256": [
+        "82471d5dc1a76c29400bb942cc348d3c09d906ff3de079feced52c9e7e05f441"
+      ],
+      "root": "uk_dft_gb_road_traffic_estimates_series",
+      "scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "challenge_ids": [
+        "eurostat_display_ratio",
+        "eurostat_conditional_2014"
+      ],
+      "constructs": [
+        "displayed ratio versus reported percentage and exact latent quantity",
+        "conditional incompatibility under same scope and nearest rounding, not actual source fault"
+      ],
+      "original_sha256": [
+        "22f597f26635d9399080d5b6fb617f197bbf5e9091eaee58d72ee1712c47db5a"
+      ],
+      "root": "eurostat_env_wasmun_municipal_waste_series",
+      "scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    }
+  ],
+  "variants": [
+    "faithful",
+    "contradiction",
+    "unsupported"
+  ]
+}
