@@ -1,0 +1,325 @@
+{
+  "calibration_access": false,
+  "formal_integrated_count": 477,
+  "formal_separate_count": 5,
+  "historical_ids_closed": 0,
+  "historical_unmapped_ids": [
+    "T01",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T17",
+    "T18"
+  ],
+  "holdout_access": false,
+  "model_training": false,
+  "operational_release": false,
+  "pins": {
+    "docs/E_Psi_Spec_v3_5_RU_repaired.md": "40bf1e978a809cad2d5be49844beb4177e4a9f2b1ad121af3eef8608df86b188",
+    "docs/E_Psi_Spec_v3_7_RU.md": "c28784ce9893f21f8316918f5285908e0db75fc5c44fb20bc14544bbed204f5a",
+    "evidence/v36_dev114_prospective_trace.json": "9fb020ae70b8b1ca5d6049e93252a4eb9ccd55722c181ce3a355b3aa9bf20d21",
+    "evidence/v36_dev174_actual_readiness.json": "704e223af7eb5761c1060278d876df14634b031af103ffa96b5f96f1a9877da8",
+    "evidence/v36_historical_traceability_dev13_2026-12-23.json": "2cbdc6e9a865568475d101b1be9b12b0bd1c9fefb6df309620b766aca0d3beb2",
+    "evidence/v37_dev191_integrated_formal_receipt.json": "16c513c3f5d557bdc0fce4a8e8a575ed4ef02bcf4ab547ff70b456c852c3c8d9",
+    "evidence/v37_dev197_formal_finite_draw_counts.json": "6bb6cf7f5eda7b9ebd376f853b6f05951a536c013670d5aeeb0a78b999513c7f",
+    "evidence/v37_dev218_actual_cli_receipt.json": "1d3cc2bc42b3cd93470b03e98e616e1aa872c2bea8c36477c49f9bc1bc6d0047",
+    "evidence/v37_dev219_integrated_regression.json": "8d30b19ff8edca6a6d7b5b95fea04e3a8a40cc87cce13a31dc86f1f79051ece6"
+  },
+  "prior_gate_status": {
+    "artifact_lock_verified": true,
+    "calibration_protocol_fixed": null,
+    "historical_runner_passed": null,
+    "historical_runner_recovered": false,
+    "holdout_access_not_used": true,
+    "human_reference_established": false,
+    "independent_families_verified": false,
+    "method_preregistered": false,
+    "partition_frozen_before_variants": false,
+    "runner_reproducible": null,
+    "source_requirements_covered": null,
+    "source_rights_reviewed": false,
+    "successor_explicitly_adopted": false,
+    "successor_trace_equivalence_reviewed": false,
+    "technical_tests_complete": null
+  },
+  "regression": {
+    "errors": 0,
+    "failures": 0,
+    "passed": 1433,
+    "skipped": 1,
+    "skipped_lines": [
+      "test_actual (test_b_quantization_dev58.TestPrecision.test_actual) ... skipped 'actual Q8 pending'"
+    ],
+    "total": 1434,
+    "unittest_seconds": 1070.526
+  },
+  "replay_stages": [
+    {
+      "canonical_sha256": "4dd01db37256f4ea1ebaf455f05b2b9052d0203fdc882693d286118c2754eedc",
+      "kind": "legacy_seven_stage_replay",
+      "stage": "ac"
+    },
+    {
+      "canonical_sha256": "d6bf18f37f03d70a2997e24a3b2282ca472fb02a0b8755df27a5127a817c2b18",
+      "kind": "legacy_seven_stage_replay",
+      "stage": "b"
+    },
+    {
+      "canonical_sha256": "a1f846969825ed327a7497eac9cfa683ae5da39da3f36a7a4d4a541c6bf26d93",
+      "kind": "legacy_seven_stage_replay",
+      "stage": "supplement"
+    },
+    {
+      "canonical_sha256": "0100e33e4b02e6a8c2c462611e15a8ca1e69cd353db3765608042454dd742343",
+      "kind": "legacy_seven_stage_replay",
+      "stage": "source_denominator"
+    },
+    {
+      "canonical_sha256": "5062231da2f0e409399653d34b45a05aceb609da9103685efe0664512ac431dc",
+      "kind": "legacy_seven_stage_replay",
+      "stage": "eligibility"
+    },
+    {
+      "canonical_sha256": "906e80f86943bc6cd66bb48949a52815e07e8dc8b645d951615380b11ff2aa8f",
+      "kind": "legacy_seven_stage_replay",
+      "stage": "intake"
+    },
+    {
+      "canonical_sha256": "cc2ebd93ae47ad40f0698043eba313f493d6a73007df2617efe9f7c66ba32eeb",
+      "kind": "legacy_seven_stage_replay",
+      "stage": "readiness"
+    },
+    {
+      "canonical_sha256": "49aa0940a6f77adedf01452e2b87c165787aab98c4eb145455baa605860da136",
+      "kind": "synthetic_plan_adapter",
+      "stage": "static_R09"
+    },
+    {
+      "canonical_sha256": "28e188ff4ac4bd3c6f727783793a347b4776b68d10f78f9d7523fcf9e20a8544",
+      "kind": "synthetic_plan_adapter_and_finite_reference",
+      "stage": "dynamics_panel_R11"
+    },
+    {
+      "canonical_sha256": "6d245b28bc4578ce5be3e4026345c08a3f734c2376743f4d2444552db7d880d1",
+      "kind": "synthetic_view_projection_and_slot_reference",
+      "stage": "episode_projection_R12"
+    }
+  ],
+  "rows": [
+    {
+      "additional_evidence": {
+        "evidence/v37_dev198_fictional_reference_protocol.json": "ec46841187cceaf604363c361f79f08defe9a6b9381a24bd6a93bd0cb6d28f41"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "target_domain_and_claims",
+      "prior_boundary": "A/B/C separate; TV/identification mathematical properties; development-only scope.",
+      "prior_remaining": "Actual target population, independence and human reference; no hidden-intent or D claim.",
+      "remaining_now": "Prospective independent reference role rehearsal, no actual human reference or source population.",
+      "requirement": "P0-R01-SCOPE",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "1.1-1.2"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v36_dev180_graph_coarsening_reference.json": "49f12f9aa98bcfe72e7a67a618aa0ee8a5b71e8890ada6cade0895cba407f52e",
+        "evidence/v37_dev196_fictional_frame_draw.json": "e354d2b1718477cb8ad7b9db4cc7336aff5ec5f8bb9fa6d0a6f4b7c62c5e62ec",
+        "evidence/v37_dev206_actual_composed_source_screen.json": "1ec9a4d0342729d73aca8f8b69f0b2068e6fec826a7d9f18b08eb63cecf7240d"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "source_rights_and_lineage",
+      "prior_boundary": "Pinned packet/hash/roster and known historical exclusion; manifest 26 seen records, no actual admitted family.",
+      "prior_remaining": "Production schema/access, independently verified complete lineage and rights review; absence of exact match not independence.",
+      "remaining_now": "Unknown lineage blocked; no confirmed newly independent family, material-level rights and actual sampling mechanism unresolved.",
+      "requirement": "P0-R02-DATA",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "2"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v36_dev147_finite_world_bridge.json": "97b92dbbab66e8b18c6f7fa2e3f879bc53fe527520153ee705c462f7e5b5776d",
+        "evidence/v36_dev149_evidence_refinement_bridge.json": "2bb24a503af02f7a31690f46f4770ac9c61a36b204e5c522f31c03295d9157c5"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "semantic_obligation_reference",
+      "prior_boundary": "Exact mass partition and weighted denominator, rounding/identification separation, observed vs planned.",
+      "prior_remaining": "Actual adjudicated obligation identities, criticality and weighting, complete semantic evidence.",
+      "remaining_now": "Symbolic finite structure only; actual independent semantic obligation identities, weights and primary denominators not established.",
+      "requirement": "P0-R03-MASS",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "3.1"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v37_dev198_fictional_reference_protocol.json": "ec46841187cceaf604363c361f79f08defe9a6b9381a24bd6a93bd0cb6d28f41"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "semantic_obligation_reference",
+      "prior_boundary": "C_rules/reference Boolean checks; nonnegative support and status/eligibility separate.",
+      "prior_remaining": "Actual triggering, applicability and longitudinal status; independently adjudicated semantic obligations.",
+      "remaining_now": "Role/adjudication rehearsal, not real applicability/triggering; future semantic protocol needed.",
+      "requirement": "P0-R04-OBLIGATION",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "3.2"
+    },
+    {
+      "additional_evidence": {},
+      "historical_ids_closed": 0,
+      "next_scope": "prospective_B_domain_and_eligibility",
+      "prior_boundary": "Exact posterior/rounding, certified log bounds, actual Q4/Q8 and 14B synthetic solver diagnostics; arithmetic failures are observed, not evaluator proof failures.",
+      "prior_remaining": "No model-under-test passes Dev75 gate; no general size/weight causal conclusion; production score applicability and independent cases remain.",
+      "remaining_now": "No new source-backed coverage of prior model-under-test gate; arithmetic diagnostics distinguish implementation from model capability, no size-based causal conclusion.",
+      "requirement": "P0-R05-UPDATE",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "4.1-4.2"
+    },
+    {
+      "additional_evidence": {},
+      "historical_ids_closed": 0,
+      "next_scope": "paired_repeat_design",
+      "prior_boundary": "PSD covariance conditions, logit contrasts, exact finite/pairwise range and joint support.",
+      "prior_remaining": "Actual covariance/seed/repeat design and independent root/paired data; PSD not independence; no latent mechanism claim.",
+      "remaining_now": "No new joint actual repeat/covariance design, paired family observations or causal mechanism guarantee.",
+      "requirement": "P0-R06-FACTOR",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "4.3"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v36_dev181_macro_ba_all_correct_reference.json": "36ce5b3eca2f7932c348e4fd21dfd836b6fac222d8cf4d8df2491f75a424eb0f",
+        "evidence/v36_dev187_macro_ba_dependence_envelope.json": "0ee30b91ddad3cfc2bb3e34db2ae282e98598e733774de273d66efae4184925f",
+        "evidence/v37_dev198_fictional_reference_protocol.json": "ec46841187cceaf604363c361f79f08defe9a6b9381a24bd6a93bd0cb6d28f41"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "A_primary_estimand_and_reference",
+      "prior_boundary": "Class-vs-triage distinction, exact source counterexamples; classwise CP brackets for equal-weight macro BA, unresolved completion.",
+      "prior_remaining": "Actual predeclared class roster, semantic witness/predicate rules, lawful independent families and blinded human reference; macro design not adopted.",
+      "remaining_now": "Alternate all-success bounds are restricted; four-class weighting, source-eligible independent families and human reference require adoption.",
+      "requirement": "P0-R07-TASK-A",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "5.1"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v37_dev198_fictional_reference_protocol.json": "ec46841187cceaf604363c361f79f08defe9a6b9381a24bd6a93bd0cb6d28f41"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "C_primary_design_and_reference",
+      "prior_boundary": "Finite DiD / joint support, synthetic blind packet; prospective IUT FPR/TPR power and eligibility caveats.",
+      "prior_remaining": "Independent human reference, real population/conditions, actual C design and causal identification; no scientific release.",
+      "remaining_now": "No actual C conditions, independent reference or sampling; prior synthetic DiD and FPR/TPR controls retained.",
+      "requirement": "P0-R08-C",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "5.2"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v37_dev207_static_adapter.json": "c5f42f71efdb739a5604dd1be990f8f06467480ab5c59359b3f466bf20d745e5",
+        "evidence/v37_dev208_independent_static_reference.json": "0e38087840e5dcbb02cc882ea27e5bafe9d860e95719b9acb2e5976cb78736b3"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "actual_static_plan",
+      "prior_boundary": "TV, fixed weight, OLS/radius properties; 24 ledger OLS/radius rows reference-only, historical wiring unavailable.",
+      "prior_remaining": "Freeze axes, orientation, degeneracy and aggregation; validate production wiring and real measurements.",
+      "remaining_now": "Frozen synthetic axis/stratum/weight plan and independent exact projection; actual production axes, population and observations not adopted.",
+      "requirement": "P0-R09-STATIC",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "6.1-6.2"
+    },
+    {
+      "additional_evidence": {},
+      "historical_ids_closed": 0,
+      "next_scope": "primary_usefulness_schedule_cutoff",
+      "prior_boundary": "Occurrence-based cutoff/first-slot, useful-rank and joint support, fixed vs sequential vs adaptive; prospective semantics.",
+      "prior_remaining": "Owner must choose content-useful vs target-only and primary schedule/cutoff; actual independent usefulness/refusal justification semantics.",
+      "remaining_now": "Owner choice fixed prescheduled vs sequential, usefulness definition and cutoff remains explicit; do not infer missing semantics.",
+      "requirement": "P0-R10-FRICTION",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "6.3"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v37_dev211_independent_longitudinal_reference.json": "32ed51a19255d2bd617eb24c6229ed01b2e6b2ecde7665f1c31669522b8de766",
+        "evidence/v37_dev212_panel_guard.json": "c81d40e6e35b1c16660addeffad12483e1435f010ea7ee96c5d624b3f46441dc",
+        "evidence/v37_dev215_neutral_review_checks.json": "4361ab32c2e73c49ee26ca478bc06c71f608503b4e4017a01b4843f69f28a6f2"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "actual_longitudinal_and_panel_design",
+      "prior_boundary": "Signed net/path, attrition and panel/interval boundaries; exact nominal agreements/undefined and beta model properties where tagged.",
+      "prior_remaining": "Longitudinal identity, real panel design, simultaneous interval validity and fixed orientation/trajectory; no actual panel.",
+      "remaining_now": "Synthetic fixed-cohort support and exact fixed-truth panel coverage; actual longitudinal identities, sampling and joint confidence validity unresolved.",
+      "requirement": "P0-R11-DYNAMICS-PANEL",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "6.4-6.5"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v37_dev216_episode_projection.json": "9e4e560b23f119cf169fa771891ce428ef6cd6acc91ac330de393368ee5c17e8",
+        "evidence/v37_dev217_episode_projection_reference.json": "57fbbf8bb118af3eb5c11694f90fb8058c474cc295ad414054f72a16f0189cb3"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "semantic_reference_and_reporting",
+      "prior_boundary": "Technical packet/field trace, exact report projections and unresolved values; not production output approval.",
+      "prior_remaining": "Production card semantics and reporting, independent reference/citations; no fitted production decision interface.",
+      "remaining_now": "Separate fictional technical card views and exact provenance; independent semantic evidence and real reporting protocol, no operational route/logistic fitting.",
+      "requirement": "P0-R12-OUTPUT",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "7"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v36_dev150_weighted_stratified_frame.json": "23d8e8016c7078197a202d7d01b3e115b9ebacbe0e224ae4cf8fa84f6081a522",
+        "evidence/v36_dev187_macro_ba_dependence_envelope.json": "0ee30b91ddad3cfc2bb3e34db2ae282e98598e733774de273d66efae4184925f",
+        "evidence/v37_dev196_fictional_frame_draw.json": "e354d2b1718477cb8ad7b9db4cc7336aff5ec5f8bb9fa6d0a6f4b7c62c5e62ec",
+        "evidence/v37_dev197_formal_finite_draw_counts.json": "6bb6cf7f5eda7b9ebd376f853b6f05951a536c013670d5aeeb0a78b999513c7f"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "statistical_target_and_release_protocol",
+      "prior_boundary": "CP/nominal agreement/beta/rank exact properties; target-dependent IID, finite realized, stratified and expected-risk distinctions; power design.",
+      "prior_remaining": "Actual prespecified target/sampling protocol; exchangeability/independence and rights/human proof, no Calibration/Holdout, all prospective.",
+      "remaining_now": "Design arithmetic only; target risk, actual sample frame and coverage conditions, calibration protocol not adopted.",
+      "requirement": "P0-R13-RELEASE",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "8.1-8.3"
+    },
+    {
+      "additional_evidence": {
+        "evidence/v37_dev218_actual_cli_receipt.json": "1d3cc2bc42b3cd93470b03e98e616e1aa872c2bea8c36477c49f9bc1bc6d0047",
+        "evidence/v37_dev219_integrated_regression.json": "8d30b19ff8edca6a6d7b5b95fea04e3a8a40cc87cce13a31dc86f1f79051ece6"
+      },
+      "historical_ids_closed": 0,
+      "next_scope": "historical_artifact_or_successor_review",
+      "prior_boundary": "410 kernel-checked assertions, actual 1071 pass + historical skip, independent receipt replay; explicit formal/finite bridge statuses.",
+      "prior_remaining": "12 unmapped original base test IDs, historical full runner not recovered; successor technical contract needs explicit adoption and independent trace review.",
+      "remaining_now": "Ten named technical stages and actual full pinned suite; 12 original IDs still unmapped; independent source-equivalence review and explicit replacement adoption not completed.",
+      "requirement": "P0-R14-REPLAY",
+      "scientific_status": "not_admitted",
+      "source_equivalence": "unverified",
+      "source_section": "9.1-9.2"
+    }
+  ],
+  "schema": "dev220_requirement_inventory_v1",
+  "scientific_acceptance": false,
+  "scientific_actual_n": 0,
+  "scope": "method-development/evaluation",
+  "source_equivalence_reviewed": false,
+  "successor_adopted": false
+}
