@@ -38,9 +38,14 @@ def safe(x,g):
     return x["host_bytes"]>=g["host_floor_bytes"] and x["disk_bytes"]>=g["disk_floor_bytes"] and x["gpu"]["free_mib"]>=g["gpu_floor_mib"] and x["gpu"]["temperature_c"]<g["gpu_temp_c_cutoff"]
 def preload(x,g):
     return safe(x,g) and x["host_bytes"]>=g["host_preload_bytes"] and x["gpu"]["free_mib"]>=g["gpu_preload_mib"] and x["gpu"]["temperature_c"]<=g["gpu_preload_temp_c_max"] and x["gpu"]["utilization_percent"]<=g["gpu_preload_util_percent_max"]
+def process_list_has_server(raw):
+    req(type(raw) is bytes and bool(raw.strip()),"process inventory unavailable")
+    return any(line.lstrip().lower().startswith(b'"llama-server.exe",') for line in raw.splitlines())
 def existing_server():
-    r=subprocess.run(["tasklist","/FI","IMAGENAME eq llama-server.exe","/FO","CSV","/NH"],capture_output=True,text=True,timeout=8,creationflags=CREATE_NO_WINDOW,check=True)
-    return any(row and row[0].lower()=="llama-server.exe" for row in csv.reader(r.stdout.splitlines()))
+    # Windows localized tasklist may use OEM encoding even when Python uses UTF-8.
+    # Check ASCII executable field directly; do not decode unrelated process details.
+    r=subprocess.run(["tasklist","/FI","IMAGENAME eq llama-server.exe","/FO","CSV","/NH"],capture_output=True,timeout=8,creationflags=CREATE_NO_WINDOW,check=True)
+    return process_list_has_server(r.stdout)
 def request(key,endpoint,payload=None,timeout=5):
     h={"Authorization":"Bearer "+key}
     if payload is not None:h["Content-Type"]="application/json"

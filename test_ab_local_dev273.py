@@ -34,5 +34,9 @@ class TestDev273(unittest.TestCase):
         d={"choices":[{"finish_reason":"stop","message":{"content":""}}]};self.assertEqual(r.classify_http(json.dumps(d).encode())["status"],"empty_or_other")
     def test_bad_props_rejected(self):
         with self.assertRaises(RuntimeError):r.props_check({"model_alias":"wrong"},p.build())
+    def test_localized_process_inventory(self):
+        self.assertFalse(r.process_list_has_server(bytes([0x88,0x8d,0x94,0x8e])+b": none\r\n"))
+        self.assertTrue(r.process_list_has_server(b'"llama-server.exe","123","Console","1","1 K"\r\n'))
+        with self.assertRaises(RuntimeError):r.process_list_has_server(b"")
     def test_retired_not_in_plan(self):
         self.assertEqual(p.MODEL["file"],"Qwen3-4B-Q4_K_M.gguf")

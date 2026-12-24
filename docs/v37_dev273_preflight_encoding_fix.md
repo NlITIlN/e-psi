@@ -1,0 +1,3 @@
+# Dev273 pre-inference process-inventory correction
+
+Initial preflight stopped before run directory creation, process launch or any model call: localized Windows tasklist wrote OEM bytes and Python UTF-8 pipe decoder failed. The runner now checks the ASCII executable field on raw tasklist bytes, still fails closed on empty inventory. No change to frozen prompts, model, runtime, guards, order, thresholds or scoring. 13/13 focused tests including localized non-UTF8 negative control, existing process positive control and empty-inventory rejection. No inference was dispatched; one new preflight after this correction is not a repeated model call.
