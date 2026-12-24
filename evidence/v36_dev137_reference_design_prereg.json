@@ -1,0 +1,31 @@
+{
+  "schema": "v36_dev137_source_reference_design_prereg_v1",
+  "scope": "method-development/evaluation partition only; already-seen diagnostic source reference design; no model training, no evaluation admission",
+  "parent": "ace35de3911147b28f0f72965312f99d3f405a1b",
+  "inventory_sha256": "03f6dae31c96bfbea1f666b815be30daf9f76e0ccddb4cdebe8860b23b7bc779",
+  "selection_rule": "Use exactly the eight Dev136 captured candidate records, in frozen order. Two distinct factual reference challenges per candidate, each with a faithful constrained statement, an explicit contradiction to the provided source or arithmetic, and an unsupported inference. No response-derived selection, no further source acquisition for this packet, no blind or independent claims.",
+  "candidate_records": [
+    {"root":"eia_us_electricity_profile_2024_release_2025_11_10","challenge_ids":["EIA_capacity_rounding","EIA_residual_not_loss"],"constructs":["displayed_vs_latent","nonidentified_causal_or_balance"]},
+    {"root":"loc_fy2023_general_information_bilingual","challenge_ids":["LOC_qualifier_edition","LOC_edition_semantic_disagreement"],"constructs":["qualifier_fidelity","source_version_and_semantic_conflict"]},
+    {"root":"nara_fy2024_annual_performance_catalog_digitization","challenge_ids":["NARA_cross_unit_sum","NARA_percentage_denominator"],"constructs":["unit_and_cohort","nonidentified_denominator"]},
+    {"root":"usgs_mcs_lithium_series","challenge_ids":["USGS_withheld_not_zero","USGS_estimate_excludes_US"],"constructs":["missing_vs_numeric_zero","qualifier_scope"]},
+    {"root":"treasury_mts_nov2026_fy2027_series","challenge_ids":["TREASURY_rounding_aggregation","TREASURY_signed_surplus"],"constructs":["displayed_vs_latent","sign_and_units"]},
+    {"root":"nlm_pubmed_2023_baseline_personal_author_counts","challenge_ids":["NLM_conditional_denominator","NLM_snapshot_vs_publication_bins"],"constructs":["conditional_denominator","snapshot_scope"]},
+    {"root":"fda_gdufa_fy2025_monthly_activity_series","challenge_ids":["FDA_nested_parent_counts","FDA_stock_vs_annual_unique"],"constructs":["nested_category_double_count","stock_vs_flow"]},
+    {"root":"ftc_hsr_transactions_filings_second_requests_fy_series","challenge_ids":["FTC_vintage_disagreement","FTC_dictionary_denominator_conflict"],"constructs":["source_version_and_semantic_conflict","denominator_conflict"]}
+  ],
+  "reference_variants": ["faithful","contradiction","unsupported"],
+  "planned_challenges": 16,
+  "planned_reference_variants": 48,
+  "verdict_semantics": "A faithful statement stays inside the cited source and explicit calculations. A contradiction conflicts with a provided fact or exact arithmetic. An unsupported inference is not established by the dossier, and should not be mislabeled as contradicted merely because unknown. When a source conflict itself is documented, faithfully reporting the conflict is not an error. Mixed multi-claim variants deferred: no majority or scalar aggregation.",
+  "boundaries": "Two challenges and six variants per captured candidate are clustered; eight captured records do not establish eight independent families. EIA linked, LOC bilingual one family, USGS known component, NARA/Treasury/NLM/FDA/FTC five unassigned provisional. No model dispatch, no human gold, no calibration or holdout exposure, no scores, no legal clearance.",
+  "candidate_dispatch_authorized": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "human_reference": false,
+  "scientific_admission": false,
+  "scientific_acceptance": false,
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false
+}
