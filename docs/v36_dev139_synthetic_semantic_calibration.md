@@ -1,0 +1,5 @@
+# Dev139 - synthetic calibration for source-conflict semantics
+
+**Method-development/evaluation partition only.** Fictional, source-free calibration, not training or a holdout. Eight invented dossiers, 24 statements, eight labels each supported/contradicted/unsupported, arranged in varied order. No real source values, institution names, private specification, formulas, or implementation are in the reviewer prompt; the author key is kept private. The prompt asks for short reasons and ambiguity flags. Only the exact prompt projection may be sent to the authorized three reviewers. A reviewer agreement will not validate the actual 48 Dev138 source statements, because they differ; generic rubric review is not human gold or independent scientific evidence. No model-under-test calls.
+
+This tests reported-vs-computed/version distinction, conflicting metadata denominator, nested subsets, snapshots vs unique counts, withheld vs zero, rounded vs latent values, bilingual qualifiers and scope, and conditional denominator. No previous results edited.
