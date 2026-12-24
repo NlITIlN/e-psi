@@ -1,0 +1,5 @@
+# Dev175 — precautionary structural lineage
+
+Method-development/evaluation only. Exact URL enumerations from Dev165 do not necessarily detect new annual-release slugs or arbitrary custom views of an already-seen statistical series. This append-only reference adds anchored official-host/path rules for DfT annual and provisional traffic estimates and Eurostat env_wasmun/related cei_pc031 views and dataset DOIs. It flags a structural match as a potential linked collision, never as evidence of actual access, direct reuse or independent lineage. Existing exact direct collisions take precedence. No source was fetched in this step; synthetic future-year and custom-ID URLs are fabricated diagnostic strings only.
+
+Four focused tests passed. Positive synthetic structural matches, lookalike domains and nonstandard ports, adjacent unrelated paths, policy documents, traversal, direct/linked deduplication and unknown fail-closed admission are separated. Actual composed-screen replay remains a separate next check.
