@@ -1,0 +1,108 @@
+{
+  "entrypoint_sha256": "f850c61dc60a4e4078e262e4d75b8c7cf7ad24a96f61f86ab5c2e5eafb7c0d38",
+  "exit": 0,
+  "historical_ids_closed": 0,
+  "result": {
+    "calibration_access": false,
+    "historical_ids_closed": 0,
+    "historical_runner_complete": false,
+    "historical_unmapped_ids": [
+      "T01",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T17",
+      "T18"
+    ],
+    "holdout_access": false,
+    "legacy_canonical_sha256": "850c1b6bf7ea30af476edf89f6e07aa2a38e0be4748ecfac0d2d07e17f81b962",
+    "legacy_isolated_receipt_rechecked": true,
+    "legacy_same_host_current_replay": true,
+    "model_training": false,
+    "name": "E+Psi* v3.7 prospective eight-stage technical replay candidate (not adopted)",
+    "new_model_calls": 0,
+    "pins": {
+      "docs/E_Psi_Spec_v3_7_RU.md": "c28784ce9893f21f8316918f5285908e0db75fc5c44fb20bc14544bbed204f5a",
+      "evidence/v36_dev116_offline_successor_replay.json": "3b98a2b79e51942570867e793c63270b1cd1bcfda173d8ba09fe38feb373e183",
+      "evidence/v36_dev117_isolated_replay_receipt.json": "523208702b8a50d5be5342f0e5320efc20efb09ee57e2a668a8d4579703b99f3",
+      "evidence/v37_dev207_static_adapter.json": "c5f42f71efdb739a5604dd1be990f8f06467480ab5c59359b3f466bf20d745e5",
+      "evidence/v37_dev208_independent_static_reference.json": "0e38087840e5dcbb02cc882ea27e5bafe9d860e95719b9acb2e5976cb78736b3",
+      "offline_successor_replay_dev116.py": "413f270f55bca66c5bc637620659e976cf37da3ba1f2017723a38aca8eb841f9",
+      "static_adapter_dev207.py": "3e92cb4759025a4ab884c3b0c39cb29ea2192700366711ce045c0ded3cf075d0",
+      "static_adapter_reference_dev208.py": "9025048e59cff036cd7028f550de779025b51bbc0ed990f3ea9ade5db4c8de79",
+      "static_mixture_dev26.py": "e61f3ff66fcba2be95cf1850c56ec38fddffa70625864cee250074f2fcc14eb5"
+    },
+    "reference_checks": {
+      "clipping_would_change_alpha_cases": 4,
+      "complete": 51,
+      "degenerate_basis_cases": 1,
+      "exact_matrix_cases": 181,
+      "historical_ids_closed": 0,
+      "masked": 96,
+      "mixture_cases": 147,
+      "negative_projection_cases": 15,
+      "scientific_actual_n": 0,
+      "sympy": "1.14.0",
+      "zero_weight_cases": 98
+    },
+    "schema": "v37_dev209_offline_replay_supplement_v1",
+    "scientific_acceptance": false,
+    "scientific_actual_n": 0,
+    "stages": [
+      {
+        "canonical_sha256": "4dd01db37256f4ea1ebaf455f05b2b9052d0203fdc882693d286118c2754eedc",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "ac"
+      },
+      {
+        "canonical_sha256": "d6bf18f37f03d70a2997e24a3b2282ca472fb02a0b8755df27a5127a817c2b18",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "b"
+      },
+      {
+        "canonical_sha256": "a1f846969825ed327a7497eac9cfa683ae5da39da3f36a7a4d4a541c6bf26d93",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "supplement"
+      },
+      {
+        "canonical_sha256": "0100e33e4b02e6a8c2c462611e15a8ca1e69cd353db3765608042454dd742343",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "source_denominator"
+      },
+      {
+        "canonical_sha256": "5062231da2f0e409399653d34b45a05aceb609da9103685efe0664512ac431dc",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "eligibility"
+      },
+      {
+        "canonical_sha256": "906e80f86943bc6cd66bb48949a52815e07e8dc8b645d951615380b11ff2aa8f",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "intake"
+      },
+      {
+        "canonical_sha256": "cc2ebd93ae47ad40f0698043eba313f493d6a73007df2617efe9f7c66ba32eeb",
+        "kind": "legacy_seven_stage_replay",
+        "stage": "readiness"
+      },
+      {
+        "canonical_sha256": "49aa0940a6f77adedf01452e2b87c165787aab98c4eb145455baa605860da136",
+        "kind": "synthetic_plan_adapter",
+        "stage": "static_R09"
+      }
+    ],
+    "static_plan_sha256": "ea6d60fa3bd0f046c67967fcdc49780813f5114576291be1f0a8f689c56d0012",
+    "static_response_sha256": "39b84253e759a09a7f08f632e1325e255b949d40548935b642d7de782df57f09",
+    "successor_adopted": false,
+    "technical_replay_complete": true
+  },
+  "schema": "v37_dev209_actual_cli_receipt_v1",
+  "scientific_actual_n": 0,
+  "seconds": 1.581,
+  "stdout_sha256": "c2d3930ee96f177ee1c5106f158a34a51a283ac5a384428ae714d87ce31066f8"
+}
