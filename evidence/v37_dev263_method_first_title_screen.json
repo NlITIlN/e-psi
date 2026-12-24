@@ -1,0 +1,159 @@
+{
+  "schema": "v37_dev263_method_first_title_screen",
+  "partition": "method-development/evaluation",
+  "discovery_sha256": "41e51b6b0a1a9d72f6fb3343d84ceebdf59aef9a2a96b220199fe4e008b509fa",
+  "scope": "Title/URL metadata only before content open; selected fixed official index/method pairs for 12 slots; 3 no exact candidate title, only S02 and S03 have exact FY evidence in title or filename, S01 exact endpoint. No judgement of values or independence. S11 analytics identifiers are not auth keys but should be hashed/normalized in derived ledger; do not open those variants, only clean returned index.",
+  "rows": [
+    {
+      "slot": "S01",
+      "selected_urls": [
+        "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jun-2025"
+      ],
+      "status": "period_endpoint_candidate_method_link_unverified",
+      "reason": "June 2025 release exact fiscal endpoint, monthly title; no June method title returned. Check directly linked exact release methodology and annual table metadata.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S02",
+      "selected_urls": [
+        "https://meteor.aihw.gov.au/content/775630?operationalSpecification=True",
+        "https://www.aihw.gov.au/hospitals/topics/admitted-patient-care/hospitalisations-and-patient-days"
+      ],
+      "status": "exact_period_definition_living_data_unverified",
+      "reason": "Exact FY2024–25 statistical minimum data set specification and precise measure topic. Current topic page edition/year unknown, no exact data release title; no personal records.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S03",
+      "selected_urls": [
+        "https://www.bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2024-25.pdf#page=8",
+        "https://www.bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-annual-publications"
+      ],
+      "status": "exact_period_structured_release_method_unverified",
+      "reason": "Exact FY filename and annual aviation statistics index; inspect licence and methods only before any table, confirm completed-flight event.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S04",
+      "selected_urls": [
+        "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study"
+      ],
+      "status": "index_only_exact_period_unverified",
+      "reason": "Official student visa statistics index; selected Dec 2024 report is incomplete FY, not used. Check exact FY report metadata on current index.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S05",
+      "selected_urls": [
+        "https://www.asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics/how-to-interpret-asics-corporate-insolvency-statistics",
+        "https://www.asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics"
+      ],
+      "status": "method_and_index_living_period_unverified",
+      "reason": "Explicit interpretation methodology and official statistics index; exact FY edition/appointment counting population pending.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S06",
+      "selected_urls": [
+        "https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data"
+      ],
+      "status": "index_only_exact_measure_period_unverified",
+      "reason": "Direct data index plausibly certificate events but large-scale scope alone cannot replace whole frozen certificate measure; exact FY and non-imputed registration counts not established. Do not select smaller subset unless original measure scope explicit.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S07",
+      "selected_urls": [
+        "https://www.acma.gov.au/glossary-terms-telco-complaints-handling-rankings",
+        "https://www.acma.gov.au/publications/2022-10/report/telco-complaints-handling-performance?rcCode=4597"
+      ],
+      "status": "method_and_index_period_unverified",
+      "reason": "Official glossary and complaints performance index, exact FY not apparent, likely telecom provider upstream; cannot equate complaint handling with regulator service.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S08",
+      "selected_urls": [],
+      "status": "no_exact_candidate_title",
+      "reason": "Partial quarterly reports and plan not FY structured finalised-case series; no exact methodology/annual statistic returned.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S09",
+      "selected_urls": [
+        "https://datainfoplus.stats.govt.nz/Item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/"
+      ],
+      "status": "method_metadata_only_exact_release_unverified",
+      "reason": "Official Building Consents Issued metadata; June 2025 exact release not in search metadata, July/other releases cannot substitute. Check directly linked relevant exact data if present.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S10",
+      "selected_urls": [],
+      "status": "no_exact_candidate_title",
+      "reason": "Tenancy bond programme and affordability methods do not identify exact FY lodged-bond aggregate dataset; annual report wrong year/genre.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S11",
+      "selected_urls": [
+        "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics"
+      ],
+      "status": "index_only_exact_period_unverified",
+      "reason": "Official register statistics index without analytics query; precise FY new registration transaction series not established. Other analytics-bearing links stored historically as exposure; no opening, strip/hash analytics identifier in subsequent ledger.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S12",
+      "selected_urls": [
+        "https://www.justice.govt.nz/justice-sector-policy/research-data/justice-statistics/data-tables/"
+      ],
+      "status": "index_only_exact_period_unverified",
+      "reason": "Official data tables index; no exact case-disposal fiscal method in title. Do not substitute charges/persons or access individual records.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S13",
+      "selected_urls": [
+        "https://www.dia.govt.nz/Citizenship-Grants"
+      ],
+      "status": "measure_title_period_method_unverified",
+      "reason": "Official aggregate topic, date/structured series/method unknown; no personal data. Current annual report is wrong period and excluded.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S14",
+      "selected_urls": [
+        "https://www.immigration.govt.nz/about-us/research-and-statistics/immigration-statistics/statistics/"
+      ],
+      "status": "index_only_exact_scope_unverified",
+      "reason": "Official immigration dataset index. Returned separate residence/visitor/limited-purpose series cannot replace frozen aggregate visa decision scope. MBIE upstream verify.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S15",
+      "selected_urls": [],
+      "status": "no_exact_candidate_title",
+      "reason": "Calendar 2024/2025 exam and scholarship data, definitions of attainment, not specified fiscal qualifications awarded aggregate.",
+      "method_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
