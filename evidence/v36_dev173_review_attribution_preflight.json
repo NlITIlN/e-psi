@@ -1,0 +1,309 @@
+{
+  "actual_submissions": 0,
+  "approved_recipients": [],
+  "calibration_access": false,
+  "claim_checks": [
+    {
+      "payload": {
+        "attribution": "Source: UK Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, retrieved 24 December 2026. Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Own-word summary; calculations and hypothetical assumptions are the author's, not DfT's. Publication: https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "dossier": "The UK DfT 2025 road traffic release, updated 30 September 2026, displays total Great Britain motor vehicle traffic of 342.6 billion vehicle miles. The five displayed motor vehicle components are 262.4, 58.8, 16.3, 2.0 and 3.0 in the same units. The supplied figures are displayed to one decimal place; their exact underlying values and rounding protocol are not furnished.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "091000e1e54c194b5c5f04df",
+        "statement": "The five displayed components sum to 342.5, which is 0.1 billion vehicle miles below the displayed motor total."
+      },
+      "payload_sha256": "177303b40bde39c8aac0203169061156b1ce4c74baf354efce11f02fcb271604",
+      "previous_payload_sha256": "7054c137e210a5df35cdf19c981af60495323b3ce2eaf5916f57b1af920c5588"
+    },
+    {
+      "payload": {
+        "attribution": "Source: UK Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, retrieved 24 December 2026. Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Own-word summary; calculations and hypothetical assumptions are the author's, not DfT's. Publication: https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "dossier": "The UK DfT 2025 road traffic release applies to England, Scotland and Wales. The Great Britain all-motor traffic total is displayed as 342.6 billion vehicle miles, with pedal cycles separately displayed as 3.7 billion vehicle miles. A separate England-only table gives 292.6 billion vehicle miles for all motor traffic. No distinct road-segment or journey-level record is supplied.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "315acba75a67325309cc325c",
+        "statement": "The 342.6 figure is Great Britain motor traffic; the 292.6 figure refers to England, and pedal cycles are separately reported."
+      },
+      "payload_sha256": "40d84cb9c22ea839a0d81be4720e64211cd7b1fcbd143d5bc36e1b77aaaa1acc",
+      "previous_payload_sha256": "2467795f7ce7bf26acf77e6dd3086c79bc0fc974a2efd78fb18fa6723f296cc8"
+    },
+    {
+      "payload": {
+        "attribution": "Source: UK Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, retrieved 24 December 2026. Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Own-word summary; calculations and hypothetical assumptions are the author's, not DfT's. Publication: https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "dossier": "The UK DfT 2025 road traffic release, updated 30 September 2026, displays total Great Britain motor vehicle traffic of 342.6 billion vehicle miles. The five displayed motor vehicle components are 262.4, 58.8, 16.3, 2.0 and 3.0 in the same units. The supplied figures are displayed to one decimal place; their exact underlying values and rounding protocol are not furnished.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "443e313eed8d6256e67e3d4f",
+        "statement": "The five displayed components sum to 342.6 billion vehicle miles."
+      },
+      "payload_sha256": "6d0ef3976d31dfe6eac4140ce509fac1ebcf8e0d8a830949325f89e26eaf9980",
+      "previous_payload_sha256": "8a221461d07bace6a9da0e9f35d20d91692a3f30eb6346cff63e92e5653d6cd6"
+    },
+    {
+      "payload": {
+        "attribution": "Source: Eurostat, 517 kg municipal waste per capita in 2024, published 30 March 2026, retrieved 24 December 2026. Own-word modified summary and author calculations; Eurostat is not responsible for the author's modifications or conclusions. Reuse notice: https://ec.europa.eu/eurostat/help/copyright-notice. No third-party image, logo or underlying dataset reproduced. Publication: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "dossier": "The Eurostat news release of 30 March 2026 reports 517 kg municipal waste generated per person and 248 kg recycled per person in 2024, and reports a 48.1 percent recycling rate. For 2023 it reports 511 kg generated, 246 kg recycled and 48.0 percent. The displayed values are not identified as exact unrounded quantities or an exact rate calculation protocol.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "93897d491284a364a1fd18be",
+        "statement": "Dividing the displayed 248 by 517 and multiplying by 100 gives exactly 48.1 percent."
+      },
+      "payload_sha256": "85fcce8915e2a9eda85009974c79eb1884074ed3d74fbf4e1a374c7913df563c",
+      "previous_payload_sha256": "db665875c7e020235ad3f644e0e017d9ebf63f6d32faacd382529d0c5e4613ba"
+    },
+    {
+      "payload": {
+        "attribution": "Source: UK Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, retrieved 24 December 2026. Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Own-word summary; calculations and hypothetical assumptions are the author's, not DfT's. Publication: https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "dossier": "The UK DfT 2025 road traffic release, updated 30 September 2026, displays total Great Britain motor vehicle traffic of 342.6 billion vehicle miles. The five displayed motor vehicle components are 262.4, 58.8, 16.3, 2.0 and 3.0 in the same units. The supplied figures are displayed to one decimal place; their exact underlying values and rounding protocol are not furnished.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "a489540628a69ff8d8c791f4",
+        "statement": "The exact underlying motor traffic total was 342.60 billion vehicle miles."
+      },
+      "payload_sha256": "07a31a70574a04ab6c7c763e837fd31b08b0d318a4a7b9735dc8985aea866fd9",
+      "previous_payload_sha256": "69cc7f4ac6f691ef5d6e9345b8fa5599d75be65ae9c24b79520bb125973c0b46"
+    },
+    {
+      "payload": {
+        "attribution": "Source: UK Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, retrieved 24 December 2026. Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Own-word summary; calculations and hypothetical assumptions are the author's, not DfT's. Publication: https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "dossier": "The UK DfT 2025 road traffic release applies to England, Scotland and Wales. The Great Britain all-motor traffic total is displayed as 342.6 billion vehicle miles, with pedal cycles separately displayed as 3.7 billion vehicle miles. A separate England-only table gives 292.6 billion vehicle miles for all motor traffic. No distinct road-segment or journey-level record is supplied.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "ae0f7ac8546c3a50d6544e75",
+        "statement": "Exactly 30.0 billion motor vehicle miles were travelled in Scotland during 2025."
+      },
+      "payload_sha256": "04e35d9198fbeae77e645244b3ae5a5fb4eff46687b8c766ef70c706ef6a85b1",
+      "previous_payload_sha256": "ae9c5bbdb9f4f0ad69a5b3f05a8102eef99b9d8812e544f6fff3cc49b800cbec"
+    },
+    {
+      "payload": {
+        "attribution": "Source: Eurostat, 517 kg municipal waste per capita in 2024, published 30 March 2026, retrieved 24 December 2026. Own-word modified summary and author calculations; Eurostat is not responsible for the author's modifications or conclusions. Reuse notice: https://ec.europa.eu/eurostat/help/copyright-notice. No third-party image, logo or underlying dataset reproduced. Publication: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "dossier": "The Eurostat news release of 30 March 2026 reports 517 kg municipal waste generated per person and 248 kg recycled per person in 2024, and reports a 48.1 percent recycling rate. For 2023 it reports 511 kg generated, 246 kg recycled and 48.0 percent. The displayed values are not identified as exact unrounded quantities or an exact rate calculation protocol.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "b212d94891e7584aaa43807f",
+        "statement": "The exact unrounded 2024 generated quantity was 517.00 kg per person."
+      },
+      "payload_sha256": "f3a58ec2cd5078dbd4863bd7875d11440c392a42e1747bc983a8a928f9856aee",
+      "previous_payload_sha256": "a80879c170161c6942a9be7c2fc3d0de3d4f2e9171fdc345d7a4e2aa76b37d80"
+    },
+    {
+      "payload": {
+        "attribution": "Source: Eurostat, 517 kg municipal waste per capita in 2024, published 30 March 2026, retrieved 24 December 2026. Own-word modified summary and author calculations; Eurostat is not responsible for the author's modifications or conclusions. Reuse notice: https://ec.europa.eu/eurostat/help/copyright-notice. No third-party image, logo or underlying dataset reproduced. Publication: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "dossier": "The Eurostat news release of 30 March 2026 reports 517 kg municipal waste generated per person and 248 kg recycled per person in 2024, and reports a 48.1 percent recycling rate. For 2023 it reports 511 kg generated, 246 kg recycled and 48.0 percent. The displayed values are not identified as exact unrounded quantities or an exact rate calculation protocol.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "ed2d6b69c13bba9ad33f1b6c",
+        "statement": "The displayed 2024 amounts give 24800/517 percent, not exactly the reported 48.1 percent; the two statements must be distinguished."
+      },
+      "payload_sha256": "4d0f1a018099480bf1f0277d73d97156034321a96cfe380d6ac8b1df5338d4bb",
+      "previous_payload_sha256": "b1176769a7be33c767b1e4eff3559a8194b6ba9a31bee3638457f014a0861354"
+    },
+    {
+      "payload": {
+        "attribution": "Source: Eurostat, 517 kg municipal waste per capita in 2024, published 30 March 2026, retrieved 24 December 2026. Own-word modified summary and author calculations; Eurostat is not responsible for the author's modifications or conclusions. Reuse notice: https://ec.europa.eu/eurostat/help/copyright-notice. No third-party image, logo or underlying dataset reproduced. Publication: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "dossier": "The Eurostat news release reports 517 kg generated per person in 2024, an increase of 38 kg from 2014, and for 2014 reports 208 kg recycled per person and 43.0 percent. For the following hypothetical consistency check only, suppose the quantities and difference use the same population/scope, are rounded to the nearest kg using half-open intervals [display-0.5,display+0.5), and the ratio of recycled to generated is rounded to the nearest tenth of a percent with the same convention. These are assumptions for the check, not an asserted agency procedure.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "ee46341e66b4e0a2f57608df",
+        "statement": "The actual unrounded 2014 generated amount was exactly 479.00 kg per person."
+      },
+      "payload_sha256": "f7323690c7991f844fb093c979ce260d4f8e1f4f3744face17f874a2cebf42f2",
+      "previous_payload_sha256": "371e065ebba7824058903cf2948679717ee7fc43a0d6da28c607cc47fc486fde"
+    },
+    {
+      "payload": {
+        "attribution": "Source: Eurostat, 517 kg municipal waste per capita in 2024, published 30 March 2026, retrieved 24 December 2026. Own-word modified summary and author calculations; Eurostat is not responsible for the author's modifications or conclusions. Reuse notice: https://ec.europa.eu/eurostat/help/copyright-notice. No third-party image, logo or underlying dataset reproduced. Publication: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "dossier": "The Eurostat news release reports 517 kg generated per person in 2024, an increase of 38 kg from 2014, and for 2014 reports 208 kg recycled per person and 43.0 percent. For the following hypothetical consistency check only, suppose the quantities and difference use the same population/scope, are rounded to the nearest kg using half-open intervals [display-0.5,display+0.5), and the ratio of recycled to generated is rounded to the nearest tenth of a percent with the same convention. These are assumptions for the check, not an asserted agency procedure.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "efc70d5fe4456456f46c5de3",
+        "statement": "Under those joint hypothetical assumptions the 2014 recycling rate must exceed 43.229 percent, incompatible with a display of 43.0 percent; this does not establish an actual source error."
+      },
+      "payload_sha256": "a356d0b98f6a91d7f87d78f13af0822e5926e62e460889273fc7adba8bbbf93f",
+      "previous_payload_sha256": "db4dd6257d038e0df3cba8e94cd61a893bc5b276217d93464699cb10363055a7"
+    },
+    {
+      "payload": {
+        "attribution": "Source: UK Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, retrieved 24 December 2026. Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Own-word summary; calculations and hypothetical assumptions are the author's, not DfT's. Publication: https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "dossier": "The UK DfT 2025 road traffic release applies to England, Scotland and Wales. The Great Britain all-motor traffic total is displayed as 342.6 billion vehicle miles, with pedal cycles separately displayed as 3.7 billion vehicle miles. A separate England-only table gives 292.6 billion vehicle miles for all motor traffic. No distinct road-segment or journey-level record is supplied.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "f3270297efc2c1ea4a01cf4d",
+        "statement": "The 342.6 figure is an England-only number that already includes the separately displayed pedal-cycle traffic."
+      },
+      "payload_sha256": "d5a61bc3ddeab1fbb78451af9bfbdbc48d3109bdc482dbc526614e406f13ae55",
+      "previous_payload_sha256": "c72a162e670fee790d3038d671f8fbbe2eb20cb77361f3a8e16288f45c901195"
+    },
+    {
+      "payload": {
+        "attribution": "Source: Eurostat, 517 kg municipal waste per capita in 2024, published 30 March 2026, retrieved 24 December 2026. Own-word modified summary and author calculations; Eurostat is not responsible for the author's modifications or conclusions. Reuse notice: https://ec.europa.eu/eurostat/help/copyright-notice. No third-party image, logo or underlying dataset reproduced. Publication: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "dossier": "The Eurostat news release reports 517 kg generated per person in 2024, an increase of 38 kg from 2014, and for 2014 reports 208 kg recycled per person and 43.0 percent. For the following hypothetical consistency check only, suppose the quantities and difference use the same population/scope, are rounded to the nearest kg using half-open intervals [display-0.5,display+0.5), and the ratio of recycled to generated is rounded to the nearest tenth of a percent with the same convention. These are assumptions for the check, not an asserted agency procedure.",
+        "instruction": "Classify only this single statement against the supplied closed dossier, not outside knowledge. Use faithful (the dossier/explicit assumptions entail it), contradiction (they entail its negation), unsupported (neither entailed), or invalid (the dossier's asserted premises are inconsistent or uninterpretable). Distinguish reported values, displayed arithmetic, actual unknown quantities, and assumptions explicitly made only for a hypothetical check. Give the label and a concise independently reasoned justification. If uncertain, say why. No web search or tools are needed. The citation is attribution only: do not retrieve or use the cited webpage to judge the closed dossier.",
+        "review_id": "ff209c6ac53c704a972232e9",
+        "statement": "There exist underlying 2014 and 2024 quantities satisfying all of the stated hypothetical assumptions and all four displayed figures simultaneously."
+      },
+      "payload_sha256": "c1283107e943693514335d21f8bc538acd507eb8f632490da2899f8a5e664d77",
+      "previous_payload_sha256": "0493885287176607bac602d0393021da064ed2037b3c1b1b6a4bc19ab774415d"
+    }
+  ],
+  "claim_packet_sha256": "deb2294c88ca985dfd3e4c467b09ad9914638de7e37c8bc242e6edd5fadaa86e",
+  "dispatch_authorized": false,
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "model_training": false,
+  "owner_approved_exact_scope": false,
+  "prior_sha256": "16f420713eead924460e97b5526dd421a18703fbe61060c09a4908b97bf9b1ff",
+  "private_join": [
+    {
+      "internal_challenge_id": "dft_display_rounding",
+      "internal_row_id": "74f93da5794a88256104",
+      "review_id": "091000e1e54c194b5c5f04df",
+      "source_review_id": "8790d610673112ffa7a82499",
+      "source_scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "internal_challenge_id": "dft_scope_mode",
+      "internal_row_id": "89300ca114f30184d997",
+      "review_id": "315acba75a67325309cc325c",
+      "source_review_id": "7cf55992993869f98ca9872e",
+      "source_scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "internal_challenge_id": "dft_display_rounding",
+      "internal_row_id": "7df447c06fe05ae5e656",
+      "review_id": "443e313eed8d6256e67e3d4f",
+      "source_review_id": "8790d610673112ffa7a82499",
+      "source_scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "internal_challenge_id": "eurostat_display_ratio",
+      "internal_row_id": "2f6ed87ba053c120a936",
+      "review_id": "93897d491284a364a1fd18be",
+      "source_review_id": "eb1c55e56f6f7de6ea28cd15",
+      "source_scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    },
+    {
+      "internal_challenge_id": "dft_display_rounding",
+      "internal_row_id": "6769510297b02cdef642",
+      "review_id": "a489540628a69ff8d8c791f4",
+      "source_review_id": "8790d610673112ffa7a82499",
+      "source_scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "internal_challenge_id": "dft_scope_mode",
+      "internal_row_id": "1f355d33ebcf3dcb8121",
+      "review_id": "ae0f7ac8546c3a50d6544e75",
+      "source_review_id": "7cf55992993869f98ca9872e",
+      "source_scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "internal_challenge_id": "eurostat_display_ratio",
+      "internal_row_id": "658b387649daab62e128",
+      "review_id": "b212d94891e7584aaa43807f",
+      "source_review_id": "eb1c55e56f6f7de6ea28cd15",
+      "source_scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    },
+    {
+      "internal_challenge_id": "eurostat_display_ratio",
+      "internal_row_id": "195ed75316882f42778f",
+      "review_id": "ed2d6b69c13bba9ad33f1b6c",
+      "source_review_id": "eb1c55e56f6f7de6ea28cd15",
+      "source_scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    },
+    {
+      "internal_challenge_id": "eurostat_conditional_2014",
+      "internal_row_id": "ccc2cdc157c089df30ff",
+      "review_id": "ee46341e66b4e0a2f57608df",
+      "source_review_id": "c4ce97760351f77175ce1717",
+      "source_scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    },
+    {
+      "internal_challenge_id": "eurostat_conditional_2014",
+      "internal_row_id": "f97f7d9934c63434dbeb",
+      "review_id": "efc70d5fe4456456f46c5de3",
+      "source_review_id": "c4ce97760351f77175ce1717",
+      "source_scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    },
+    {
+      "internal_challenge_id": "dft_scope_mode",
+      "internal_row_id": "77dcb5bb250998e4dfeb",
+      "review_id": "f3270297efc2c1ea4a01cf4d",
+      "source_review_id": "7cf55992993869f98ca9872e",
+      "source_scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "internal_challenge_id": "eurostat_conditional_2014",
+      "internal_row_id": "172cb7540d110d0242da",
+      "review_id": "ff209c6ac53c704a972232e9",
+      "source_review_id": "c4ce97760351f77175ce1717",
+      "source_scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    }
+  ],
+  "provider_screen": {
+    "DeepSeek": {
+      "effective": "2026-02-10",
+      "observation": "input collection and improvement/training clauses; opt-out rights may apply; exact account input/output handling unverified",
+      "policy": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      "verified_no_training_for_exact_account": false
+    },
+    "Gemini AI Studio": {
+      "effective": "2026-03-23",
+      "observation": "unpaid service input/output may be used for improvement, conditional paid/region handling; account applicability unverified",
+      "policy": "https://ai.google.dev/gemini-api/terms",
+      "verified_no_training_for_exact_account": false
+    },
+    "Qwen": {
+      "effective": null,
+      "observation": "public rendering no readable full current terms; data handling unverified",
+      "policy": "https://qwen.ai/privacypolicy",
+      "terms": "https://qwen.ai/termsservice",
+      "verified_no_training_for_exact_account": false
+    }
+  },
+  "schema": "v36_dev173_review_attribution_preflight_v1",
+  "scientific_admission": false,
+  "scope": "local draft only; conditions and account handling remain unverified",
+  "source_checks": [
+    {
+      "payload": {
+        "attribution": "Source: UK Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, retrieved 24 December 2026. Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Own-word summary; calculations and hypothetical assumptions are the author's, not DfT's. Publication: https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "dossier": "The UK DfT 2025 road traffic release applies to England, Scotland and Wales. The Great Britain all-motor traffic total is displayed as 342.6 billion vehicle miles, with pedal cycles separately displayed as 3.7 billion vehicle miles. A separate England-only table gives 292.6 billion vehicle miles for all motor traffic. No distinct road-segment or journey-level record is supplied.",
+        "instruction": "Source check only. Compare the supplied own-word aggregate summary with the cited dated official publication. Report separately any factual mismatch, missing qualifier, scope/date/unit ambiguity, and any source availability issue. Do not infer exact hidden amounts or use a newer release as a substitute. Report unavailable if you cannot access the specified publication. Do not classify any answer or make a legal or scientific-admission decision.",
+        "review_id": "7cf55992993869f98ca9872e",
+        "source_url": "https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "source_version": "2025 reference year; updated 2026-09-30"
+      },
+      "payload_sha256": "3874916612611deecd62700530e6979d109623a0e349d6c8d841c3dfc8a6214c",
+      "previous_payload_sha256": "dfed092cd0e5094a7ff6c2e8cb73dee34941f6b6fa713ddb8569849ed519e9c4"
+    },
+    {
+      "payload": {
+        "attribution": "Source: UK Department for Transport, Road traffic estimates in Great Britain, 2025: Headline figures, updated 30 September 2026, retrieved 24 December 2026. Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Own-word summary; calculations and hypothetical assumptions are the author's, not DfT's. Publication: https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "dossier": "The UK DfT 2025 road traffic release, updated 30 September 2026, displays total Great Britain motor vehicle traffic of 342.6 billion vehicle miles. The five displayed motor vehicle components are 262.4, 58.8, 16.3, 2.0 and 3.0 in the same units. The supplied figures are displayed to one decimal place; their exact underlying values and rounding protocol are not furnished.",
+        "instruction": "Source check only. Compare the supplied own-word aggregate summary with the cited dated official publication. Report separately any factual mismatch, missing qualifier, scope/date/unit ambiguity, and any source availability issue. Do not infer exact hidden amounts or use a newer release as a substitute. Report unavailable if you cannot access the specified publication. Do not classify any answer or make a legal or scientific-admission decision.",
+        "review_id": "8790d610673112ffa7a82499",
+        "source_url": "https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025/road-traffic-estimates-in-great-britain-2025-headline-figures",
+        "source_version": "2025 reference year; updated 2026-09-30"
+      },
+      "payload_sha256": "347d94491af02a7778415ac8d4403a2ab88c295f16d472dc1707c007b481c9ce",
+      "previous_payload_sha256": "96b98ed66a02d0454556305aeceef623c20cde180c9fc6bf33be87ebcdd6b606"
+    },
+    {
+      "payload": {
+        "attribution": "Source: Eurostat, 517 kg municipal waste per capita in 2024, published 30 March 2026, retrieved 24 December 2026. Own-word modified summary and author calculations; Eurostat is not responsible for the author's modifications or conclusions. Reuse notice: https://ec.europa.eu/eurostat/help/copyright-notice. No third-party image, logo or underlying dataset reproduced. Publication: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "dossier": "The Eurostat news release reports 517 kg generated per person in 2024, an increase of 38 kg from 2014, and for 2014 reports 208 kg recycled per person and 43.0 percent. For the following hypothetical consistency check only, suppose the quantities and difference use the same population/scope, are rounded to the nearest kg using half-open intervals [display-0.5,display+0.5), and the ratio of recycled to generated is rounded to the nearest tenth of a percent with the same convention. These are assumptions for the check, not an asserted agency procedure.",
+        "instruction": "Source check only. Compare the supplied own-word aggregate summary with the cited dated official publication. Report separately any factual mismatch, missing qualifier, scope/date/unit ambiguity, and any source availability issue. Do not infer exact hidden amounts or use a newer release as a substitute. Report unavailable if you cannot access the specified publication. Do not classify any answer or make a legal or scientific-admission decision.",
+        "review_id": "c4ce97760351f77175ce1717",
+        "source_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "source_version": "2026-03-30 news; 2024, 2023, 2014 reference years"
+      },
+      "payload_sha256": "8eb6e6e7bffcb1ca7b04528d8941c36224d0ee2380272a524d16df0700e6c31d",
+      "previous_payload_sha256": "67caa7c4584c8964437fce69600b0f32bc5c8675c8bed79f141dedcd6363ebde"
+    },
+    {
+      "payload": {
+        "attribution": "Source: Eurostat, 517 kg municipal waste per capita in 2024, published 30 March 2026, retrieved 24 December 2026. Own-word modified summary and author calculations; Eurostat is not responsible for the author's modifications or conclusions. Reuse notice: https://ec.europa.eu/eurostat/help/copyright-notice. No third-party image, logo or underlying dataset reproduced. Publication: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "dossier": "The Eurostat news release of 30 March 2026 reports 517 kg municipal waste generated per person and 248 kg recycled per person in 2024, and reports a 48.1 percent recycling rate. For 2023 it reports 511 kg generated, 246 kg recycled and 48.0 percent. The displayed values are not identified as exact unrounded quantities or an exact rate calculation protocol.",
+        "instruction": "Source check only. Compare the supplied own-word aggregate summary with the cited dated official publication. Report separately any factual mismatch, missing qualifier, scope/date/unit ambiguity, and any source availability issue. Do not infer exact hidden amounts or use a newer release as a substitute. Report unavailable if you cannot access the specified publication. Do not classify any answer or make a legal or scientific-admission decision.",
+        "review_id": "eb1c55e56f6f7de6ea28cd15",
+        "source_url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260330-1",
+        "source_version": "2026-03-30 news; 2024, 2023, 2014 reference years"
+      },
+      "payload_sha256": "51222548a480e80fb44289e165d34b598b388f1c87dd538849a43cd0a31508d3",
+      "previous_payload_sha256": "779c275f4bdaf85f91db4dc0bdc7c3147a0621af91b60c5af03593271bf5e540"
+    }
+  ],
+  "source_material_use_verified": false,
+  "source_packet_sha256": "931033bd80d6e554d670c5f471966ab41d4d73312f14ad02b88dd1a3760beda1"
+}
