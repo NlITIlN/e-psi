@@ -1,0 +1,491 @@
+{
+  "adjudications": [
+    {
+      "payload": {
+        "anchors": [],
+        "case_id": "fictional-case-1",
+        "label": "unsupported",
+        "packet_sha256": "376ff0dbedb7d1d4fe5dfbc9e3f94fb2caa9e4f303308ece79fe2400214fc590",
+        "reason": "hypothetical missing method permits multiple possibilities; no positive evidence",
+        "role": "fictional-adjudicator"
+      },
+      "sha256": "204b7c9c20d4ba83b32c9950426061ecc6b18244a3553786a4669b76f1564b13"
+    }
+  ],
+  "locked": {
+    "payload": {
+      "human_reference": false,
+      "missing": [
+        [
+          "fictional-case-3",
+          "fictional-reference-2"
+        ]
+      ],
+      "plan_sha256": "e00e41259329c9b0ebf00ea2a6e7d8b5b68014605e86323bc97e4536c3aa678f",
+      "reviews": [
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-0",
+            "label": "supported",
+            "packet_sha256": "7020611023f0e0f80b26fc94f446b005e31c06eeac879aa695a0618c77e5c6a0",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-1"
+          },
+          "sha256": "03c087aae5d218cb07f39787a3b2c99d34c7f08132c5b189233f50a051a6bb3b"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-0",
+            "label": "supported",
+            "packet_sha256": "466f15ef7b8785aac6851ff621d62b3296c35a6bc678f0433f365fc5c95374f1",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-2"
+          },
+          "sha256": "c90d9047a8d5f657284bfc6033028a708bac8a94921bce560b2cc67e9e440a82"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-0",
+            "label": "supported",
+            "packet_sha256": "ec9a8604f89948e31c7868ee602b567f1d6e6da20e68ccfc904467de25565df1",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-1"
+          },
+          "sha256": "36828a17b4afb29833c3046ae326b3aabe54bfe8ba35f6a0a30d2b3553b62cb4"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-0",
+            "label": "supported",
+            "packet_sha256": "512c7ddbf050e4f85c3cc4571f019b8f3dfd16bda5e262bd5d2bca426408d5b2",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-2"
+          },
+          "sha256": "faab8cc5144b866be1abd05466e24da4e27e25c0164dad4a0eb9fcd5387cc83e"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-1",
+            "label": "supported",
+            "packet_sha256": "bed7e541087df66a8d615e40773287103515b6674d1ce6bba0ee2ce3d42a59f5",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-1"
+          },
+          "sha256": "61f2c247f635690d46e00daed33e7b7a4d06e87e219056a7229bbdb452434c2e"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-1",
+            "label": "supported",
+            "packet_sha256": "bb0df0689eb40e210c217afcca901c5ecfc513627bcbaf7bfd9f5f7f8808bd3f",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-2"
+          },
+          "sha256": "8b9ac81649f78ed7f8d9354f9e52b31ff09fc59be798d67efa8f4c1337824fed"
+        },
+        {
+          "payload": {
+            "anchors": [],
+            "case_id": "fictional-case-1",
+            "label": "unsupported",
+            "packet_sha256": "6ac4c10555fbf2a587f5ad4b3fa04c5c4bc82952a2b9bc452ef1d360792913d7",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-1"
+          },
+          "sha256": "efdead3dc6f2e0322330668ce2d1ed8ea90077f87625fc6532fa9e05da655ab6"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-1",
+            "label": "contradicted",
+            "packet_sha256": "62a6aa96faf702da00449f16147a5d7303a7decdf063a3c275fda56a27eafda8",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-2"
+          },
+          "sha256": "6f30d06aac8fdbe0c199dc63333e6f0c52e75977a8cb6756d0078f77a2f819b9"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-2",
+            "label": "supported",
+            "packet_sha256": "ad024267d2f9954943f2ce0f3e198701eac9d0cfc7255c2c058a9a44d1448f25",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-1"
+          },
+          "sha256": "df132913847770894b9b484cbf2fcc0e923d11a2c2e0289f48b2ff5ee6686dae"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-2",
+            "label": "supported",
+            "packet_sha256": "ce30c0af17eb152d0ea0cd810f28a139bc8d86b5a1b63764e733bf4e6a16cb49",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-2"
+          },
+          "sha256": "c01bedf2f5a8981d140af29a41bf11e5ca5846212baeca0e47fdb5b1d935ec35"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-2",
+            "label": "contradicted",
+            "packet_sha256": "939eb942608b43e68a40958c43d9ec2981c7a3199aa0af23f837faf28550b6a1",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-1"
+          },
+          "sha256": "c14bfe3b24a8b666ec23192b23d03652fad876eb38740c7be262f0974fea97bf"
+        },
+        {
+          "payload": {
+            "anchors": [],
+            "case_id": "fictional-case-2",
+            "label": "undetermined",
+            "packet_sha256": "a74a02e3c6100708b10c550bafcd2572ce45d76218290ceeabed0f7ce8d556e3",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-2"
+          },
+          "sha256": "9092e8c9a2db29625f7b316b473347264eccdb0c135e3fece303fa28c7125e6b"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-3",
+            "label": "supported",
+            "packet_sha256": "c8324e4443b4e3bc74980222b386d0a01b7e26fe41668374edf56b1e26f3bd95",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-1"
+          },
+          "sha256": "5787de7834517fa7ccc947d99c2564e3a74a4aaf681c8cc18082e442c59aacdb"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-3",
+            "label": "supported",
+            "packet_sha256": "c10b9b99c4b8182c8dfc7d65be2e85b4b49b41562e7a5353c41db7a64e9b4360",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-2"
+          },
+          "sha256": "cf4aa45b563a252d8a5452ff39c3743e5d6c25bb04843525105426a254880414"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-3",
+            "label": "supported",
+            "packet_sha256": "6414476a38bf73ba87969a62c8d58caf0cc4165cd19017c8e743931cc6be1075",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-1"
+          },
+          "sha256": "64cf641bb7747a7ef72d55301434d6e07646a2877630dede5bdc4c70d54837c0"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-4",
+            "label": "supported",
+            "packet_sha256": "fe9895d072f7988e712fd852a24fd4544cdaeb562f686cd5b1951538a1c69ac0",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-1"
+          },
+          "sha256": "03dcadeae26ab3046163251578e2074c64d6e34434ba855941eaa784c83e2387"
+        },
+        {
+          "payload": {
+            "anchors": [
+              {
+                "end": 54,
+                "quote": "12 estimated units",
+                "start": 36
+              }
+            ],
+            "case_id": "fictional-case-4",
+            "label": "supported",
+            "packet_sha256": "a877cedceca383d10528bb6280a82c6aaee1865e30100a35efc631a61c2fbd4f",
+            "reason": "synthetic advisor assertion",
+            "role": "fictional-machine-2"
+          },
+          "sha256": "2544e3599ab876abfe17297e4c503a2b7683f301230fb1483aae529f40f4f824"
+        },
+        {
+          "payload": {
+            "anchors": [],
+            "case_id": "fictional-case-4",
+            "label": "invalid_dossier",
+            "packet_sha256": "729ff92306e1f872a68f55cbb6c1c5dc58402e85dbefcc2254e46bd3ad06566f",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-1"
+          },
+          "sha256": "c0a13ba9b8612505a810822414fbfd9c2c18c6c32e36ef78d768d18299b4442c"
+        },
+        {
+          "payload": {
+            "anchors": [],
+            "case_id": "fictional-case-4",
+            "label": "invalid_dossier",
+            "packet_sha256": "197254867163b41b469835b5f830513a7f581f9f0e5ed1335f72862370323c2a",
+            "reason": "synthetic rationale, not a human judgment",
+            "role": "fictional-reference-2"
+          },
+          "sha256": "260b19dc77c73d53cad5d0af0a6dbec991e200e699dc91d28204c576d336d5da"
+        }
+      ]
+    },
+    "sha256": "2b5c5d3ed6650b1cbbeb4ab229024d965c8b71d1f442b610521c0451646d3693"
+  },
+  "plan": {
+    "payload": {
+      "human_reference": false,
+      "policy": "two detached reference roles; agreement is provisional; disagree only after lock; no advisor votes as reference; missing/undetermined remain unresolved",
+      "roles": {
+        "fictional-adjudicator": "fictional_adjudicator_role",
+        "fictional-machine-1": "fictional_machine_advisor",
+        "fictional-machine-2": "fictional_machine_advisor",
+        "fictional-reference-1": "fictional_reference_role",
+        "fictional-reference-2": "fictional_reference_role"
+      },
+      "rows": [
+        {
+          "case_id": "fictional-case-0",
+          "claim": "The value is 12 estimated units.",
+          "component_id": "fictional-component-1",
+          "source": "Fictional table: category A reports 12 estimated units. No method is specified.",
+          "version": "fictional-v1"
+        },
+        {
+          "case_id": "fictional-case-1",
+          "claim": "The method used a census.",
+          "component_id": "fictional-component-1",
+          "source": "Fictional table: category A reports 12 estimated units. No method is specified.",
+          "version": "fictional-v1"
+        },
+        {
+          "case_id": "fictional-case-2",
+          "claim": "The value is 21 units.",
+          "component_id": "fictional-component-1",
+          "source": "Fictional table: category A reports 12 estimated units. No method is specified.",
+          "version": "fictional-v1"
+        },
+        {
+          "case_id": "fictional-case-3",
+          "claim": "The value is 12 units.",
+          "component_id": "fictional-component-1",
+          "source": "Fictional table: category A reports 12 estimated units. No method is specified.",
+          "version": "fictional-v1"
+        },
+        {
+          "case_id": "fictional-case-4",
+          "claim": "The source provides no method.",
+          "component_id": "fictional-component-1",
+          "source": "Fictional table: category A reports 12 estimated units. No method is specified.",
+          "version": "fictional-v1"
+        }
+      ],
+      "scientific_admission": false,
+      "scope": "method-development/evaluation only; invented reference protocol fixture"
+    },
+    "sha256": "e00e41259329c9b0ebf00ea2a6e7d8b5b68014605e86323bc97e4536c3aa678f"
+  },
+  "resolved": {
+    "blinding_verified": false,
+    "calibration_access": false,
+    "cases": [
+      {
+        "adjudication_sha256": null,
+        "advisor_labels": [
+          "supported",
+          "supported"
+        ],
+        "case_id": "fictional-case-0",
+        "human_gold": false,
+        "preliminary_label": "supported",
+        "reference_labels": [
+          "supported",
+          "supported"
+        ],
+        "reference_review_sha256": [
+          "36828a17b4afb29833c3046ae326b3aabe54bfe8ba35f6a0a30d2b3553b62cb4",
+          "faab8cc5144b866be1abd05466e24da4e27e25c0164dad4a0eb9fcd5387cc83e"
+        ],
+        "state": "detached_agreement_provisional"
+      },
+      {
+        "adjudication_sha256": "204b7c9c20d4ba83b32c9950426061ecc6b18244a3553786a4669b76f1564b13",
+        "advisor_labels": [
+          "supported",
+          "supported"
+        ],
+        "case_id": "fictional-case-1",
+        "human_gold": false,
+        "preliminary_label": "unsupported",
+        "reference_labels": [
+          "unsupported",
+          "contradicted"
+        ],
+        "reference_review_sha256": [
+          "efdead3dc6f2e0322330668ce2d1ed8ea90077f87625fc6532fa9e05da655ab6",
+          "6f30d06aac8fdbe0c199dc63333e6f0c52e75977a8cb6756d0078f77a2f819b9"
+        ],
+        "state": "adjudicated_provisional"
+      },
+      {
+        "adjudication_sha256": null,
+        "advisor_labels": [
+          "supported",
+          "supported"
+        ],
+        "case_id": "fictional-case-2",
+        "human_gold": false,
+        "preliminary_label": null,
+        "reference_labels": [
+          "contradicted",
+          "undetermined"
+        ],
+        "reference_review_sha256": [
+          "c14bfe3b24a8b666ec23192b23d03652fad876eb38740c7be262f0974fea97bf",
+          "9092e8c9a2db29625f7b316b473347264eccdb0c135e3fece303fa28c7125e6b"
+        ],
+        "state": "unresolved_reference_uncertainty"
+      },
+      {
+        "adjudication_sha256": null,
+        "advisor_labels": [
+          "supported",
+          "supported"
+        ],
+        "case_id": "fictional-case-3",
+        "human_gold": false,
+        "preliminary_label": null,
+        "reference_labels": [
+          "supported"
+        ],
+        "reference_review_sha256": [
+          "64cf641bb7747a7ef72d55301434d6e07646a2877630dede5bdc4c70d54837c0"
+        ],
+        "state": "missing_reference_review"
+      },
+      {
+        "adjudication_sha256": null,
+        "advisor_labels": [
+          "supported",
+          "supported"
+        ],
+        "case_id": "fictional-case-4",
+        "human_gold": false,
+        "preliminary_label": null,
+        "reference_labels": [
+          "invalid_dossier",
+          "invalid_dossier"
+        ],
+        "reference_review_sha256": [
+          "c0a13ba9b8612505a810822414fbfd9c2c18c6c32e36ef78d768d18299b4442c",
+          "260b19dc77c73d53cad5d0af0a6dbec991e200e699dc91d28204c576d336d5da"
+        ],
+        "state": "invalid_dossier_requires_scope_review"
+      }
+    ],
+    "holdout_access": false,
+    "human_reference": false,
+    "independence_verified": false,
+    "locked_sha256": "2b5c5d3ed6650b1cbbeb4ab229024d965c8b71d1f442b610521c0451646d3693",
+    "model_training": false,
+    "plan_sha256": "e00e41259329c9b0ebf00ea2a6e7d8b5b68014605e86323bc97e4536c3aa678f",
+    "scientific_admission": false,
+    "scope": "method-development/evaluation only; invented reference protocol fixture"
+  },
+  "scientific_actual_n": 0,
+  "source_dispatch": false
+}
