@@ -1,0 +1,87 @@
+{
+  "schema": "e-psi-v37-dev223-draft",
+  "partition": "method-development/evaluation",
+  "status": "draft_pending_owner_choice",
+  "owner_choice": null,
+  "technical_baseline_candidate": "b7f28498c7e88b709fc69184983de1a8f53f53b1",
+  "historical_unmapped_ids_count": 12,
+  "scientific_n": 0,
+  "proposed_target_family_count": [
+    12,
+    15
+  ],
+  "approved_target": null,
+  "approved_protocol_digest": null,
+  "launch_authorized": false,
+  "scientific_admission": false,
+  "calibration": false,
+  "holdout": false,
+  "weight_training": false,
+  "external_dispatch": false,
+  "design": {
+    "domain": null,
+    "period": null,
+    "genre": null,
+    "population": null,
+    "unit": null,
+    "inclusion_rules": null,
+    "exclusion_rules": null,
+    "discovery_roster_digest": null,
+    "discovery_slots": [],
+    "source_records": [],
+    "lineage_components": [],
+    "eligible_frame": [],
+    "selected_families": [],
+    "sampling_design": null,
+    "quotas": null,
+    "entropy_commitment": null,
+    "attempt_cap": null
+  },
+  "execution": {
+    "models": [],
+    "runtime": null,
+    "prompt_versions": [],
+    "seeds": [],
+    "resource_preflight": null,
+    "elapsed_cutoff": null,
+    "planned_calls": [],
+    "received_calls": [],
+    "failure_policy": null
+  },
+  "reference": {
+    "A": {
+      "class_definitions": null,
+      "macro_BA_rule": null,
+      "triage_rule": null,
+      "class_coverage": null
+    },
+    "B": {
+      "exact_oracle": null,
+      "rounding_rule": null,
+      "independent_check": null
+    },
+    "C": {
+      "FPR_rule": null,
+      "TPR_rule": null,
+      "eligibility_rule": null
+    },
+    "R10": {
+      "horizon_candidate": 3,
+      "horizon_approved": null,
+      "usefulness_rubric": null,
+      "exact_target_secondary_rule": null,
+      "missingness_rule": null
+    },
+    "human_reviewers": [],
+    "adjudicator": null,
+    "lock_digest": null,
+    "judgments": []
+  },
+  "report": {
+    "technical_coverage": null,
+    "semantic_scores": null,
+    "actual_outcomes": [],
+    "independence_evidence": null,
+    "generalization_claims": []
+  }
+}
