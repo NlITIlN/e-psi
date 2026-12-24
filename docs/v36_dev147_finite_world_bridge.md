@@ -1,0 +1,7 @@
+# Dev147: finite enumeration diagnostic for the formal source semantics
+
+**Method-development/evaluation partition only.** Standalone Python implementation of the three possible-world labels from Dev146, with an explicit inconsistent state for an empty admissible set and a separate incomplete state for missing evaluations. A declared finite universe must itself be justified; completeness is checked only relative to that scope. No historical Task A rubric or release gate is modified.
+
+Exhaustive enumeration: six fictional worlds, all 64 admissibility masks crossed with all 64 proposition masks. All 4,096 complete assignments match an independently expressed universal/existential oracle. Counts: 64 inconsistent, 665 supported, 665 contradicted, 2,702 unsupported. The corresponding 4,096 incomplete-evaluation attempts (not distinct partial assignments) all abstain, rather than treating unseen members as inadmissible. Closed-form counts follow from 2^n, 3^n and 4^n enumerations. Invalid duplicate IDs, out-of-scope bindings and non-boolean truth values fail closed. Concrete examples distinguish a reported number from latent truth when two document versions conflict.
+
+Five focused tests passed. This is a bounded implementation check, not a proof of all real-world entailment, independence, NLP correctness or scientific admission. No local model dispatch, cloud disclosure, calibration/holdout access or weight training.

@@ -1,0 +1,16 @@
+{
+  "complete_cases": 4096,
+  "complete_status_counts": {
+    "contradicted": 665,
+    "inconsistent": 64,
+    "supported": 665,
+    "unsupported": 2702
+  },
+  "historical_A_rubric_changed": false,
+  "holdout_access": false,
+  "incomplete_cases": 4096,
+  "scientific_admission": false,
+  "scope": "fully enumerated fictional finite universe only",
+  "source_dispatch": false,
+  "universe_size": 6
+}
