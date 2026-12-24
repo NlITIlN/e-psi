@@ -1,0 +1,5 @@
+# Dev178 — actual US statistical series structural replay
+
+Method-development/evaluation only. Fresh process at pinned Dev177 55ef0c54054c5ece262256c62f1ab2abd72f376a. Eleven URL-only controls, no HTTP source access. The old full composed screen left seven synthetic future-year/quarter/month URL variants unexcluded. The new composed screen marks each as potentially linked to a reserved family. NCUA report and press patterns belong to one family, SSA is discovery-only. Treasury exact direct exclusion and previously added Eurostat structural link remain unchanged, unrelated and policy URLs remain unexcluded but never admitted.
+
+72.980 seconds; 1,592 tracked and 37 external files matched before/after fingerprints, 21 validators computed once each, 951 cache hits. Exact worker source, stdout and receipt saved; stderr empty. Seven behavior differences are synthetic diagnostic controls, not seven actual sources or proven independent lineage. Four focused receipt tests passed. Receipt SHA-256 974b1628b57697f0272e80effc8b615c45a5f48a8177d1c82f33f6da386dbe36. No dispatch, science, training, calibration or holdout.

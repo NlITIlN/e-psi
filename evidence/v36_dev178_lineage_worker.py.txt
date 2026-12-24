@@ -1,0 +1,40 @@
+import sys,json,time,hashlib
+from pathlib import Path
+D=Path(__file__).resolve().parent;R=D.parent/'e-psi';sys.path.insert(0,str(R))
+from seen_cache_batch_dev164 import fingerprint
+from seen_cache_dev55 import cached_validators,unknown
+from source_screen_dev175 import screen as prior_screen
+from source_screen_dev177 import screen as current_screen
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def candidate(url):
+    c=unknown();c['source_urls']=[url];return c
+cases=[
+('usgs','https://pubs.usgs.gov/periodicals/mcs2099/mcs2099-lithium.pdf','usgs_mcs_lithium_series','linked'),
+('nara','https://www.archives.gov/files/about/plans-reports/performance-plan/nara-annual-performance-report-fy99-final01012000.pdf','nara_fy2024_annual_performance_catalog_digitization','linked'),
+('treasury','https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_209912.pdf','treasury_mts_nov2026_fy2027_series','linked'),
+('fda','https://www.fda.gov/drugs/abbreviated-new-drug-application-anda/generic-drugs-program-activities-report-fy-2099-monthly-performance','fda_gdufa_fy2025_monthly_activity_series','linked'),
+('ncua_pdf','https://ncua.gov/files/publications/analysis/quarterly-data-summary-2099-Q1.pdf','ncua_credit_union_call_report_quarterly_series','linked'),
+('ncua_press','https://ncua.gov/newsroom/press-release/2099/ncua-releases-second-quarter-2099-credit-union-system-performance-data','ncua_credit_union_call_report_quarterly_series','linked'),
+('ssa','https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/2099-12.pdf','ssa_monthly_statistical_snapshot_series','linked'),
+('treasury_exact','https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf','treasury_mts_nov2026_fy2027_series','direct'),
+('eurostat_prior','https://ec.europa.eu/eurostat/databrowser/view/ENV_WASMUN__custom_999999999/default/table?lang=fr','eurostat_env_wasmun_municipal_waste_series','prior_linked'),
+('unrelated','https://example.invalid/files/publications/analysis/quarterly-data-summary-2099-Q1.pdf',None,None),
+('policy','https://www.ssa.gov/websitepolicies.htm',None,None)]
+before=fingerprint();assert before['tracked']['head']=='55ef0c54054c5ece262256c62f1ab2abd72f376a'
+t=time.monotonic();rows=[]
+with cached_validators() as stats:
+    for name,url,root,kind in cases:
+        c=candidate(url);old=prior_screen(c);new=current_screen(c)
+        assert not new['admitted'] and not new['independence_verified']
+        if root:
+            if kind=='linked':
+                assert root in new['linked_collisions'] and new['excluded'] and root not in old['direct_collisions']+old['linked_collisions']
+            elif kind=='direct':assert root in old['direct_collisions'] and old==new
+            elif kind=='prior_linked':assert root in old['linked_collisions'] and old==new
+        else:assert old==new and not new['excluded']
+        rows.append(dict(name=name,url=url,old=old,new=new))
+after=fingerprint();assert before==after
+assert all(x['computed']==1 for x in stats.values())
+out=dict(schema='v36_dev178_us_structural_lineage_actual_v1',scope='actual composed exclusion screen on synthetic URL strings only; no source access or independent admission',before=before,after=after,runner_sha256=sha(Path(__file__)),new_screen_sha256=sha(R/'source_screen_dev177.py'),results=rows,stats=stats,seconds=round(time.monotonic()-t,3),source_dispatch=False,scientific_admission=False,model_training=False,calibration_access=False,holdout_access=False)
+(D/'receipt.json').write_bytes((json.dumps(out,sort_keys=True,indent=2,ensure_ascii=True)+'\n').encode())
+print(json.dumps(dict(seconds=out['seconds'],results=rows),sort_keys=True))
