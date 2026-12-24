@@ -1,0 +1,252 @@
+{
+  "calibration_access": false,
+  "candidate_count": 2,
+  "candidate_dispatch_authorized": false,
+  "challenge_count": 4,
+  "challenge_scopes": [
+    {
+      "challenge_id": "ncua_period_membership",
+      "construct": "annual increase vs quarterly decline and unobserved gross transitions",
+      "dossier_sha256": "a02f14f9a1768a314bde46e092c9564d7255e2a0d74c06da548bdc7b487077e3",
+      "original_sha256": [
+        "a8ffebf713e705fc9b977da87b9bea6a62a55636d073d4ed67963935d85126de",
+        "ee252de3a728a92948aa8887a778f67c57fe17b01eef1d8b943a6131358e3498"
+      ],
+      "reference_scope_sha256": "e023497779b45a0f109f15f5c4f1818feb36003bb860db754dcc759c70ca73cb",
+      "root": "ncua_credit_union_call_report_quarterly_series",
+      "scope_sha256": "75c59cddf2bd7ef2ea40a21c96182f7f31bdbc876983fc680ee760143e23531a"
+    },
+    {
+      "challenge_id": "ncua_reported_rounding",
+      "construct": "displayed absolute difference vs rounded agency report and latent values",
+      "dossier_sha256": "db16b48e7ec74ded5747029aeffaf46e9b333f11cdb544a8e82a4d4bf29c90a6",
+      "original_sha256": [
+        "a8ffebf713e705fc9b977da87b9bea6a62a55636d073d4ed67963935d85126de",
+        "ee252de3a728a92948aa8887a778f67c57fe17b01eef1d8b943a6131358e3498"
+      ],
+      "reference_scope_sha256": "a18c75282b4f2a0a52c6cc70b9a6fe69d9e6d23cd6356cfd72348108050a0150",
+      "root": "ncua_credit_union_call_report_quarterly_series",
+      "scope_sha256": "75c59cddf2bd7ef2ea40a21c96182f7f31bdbc876983fc680ee760143e23531a"
+    },
+    {
+      "challenge_id": "blm_flow_cohort",
+      "construct": "fiscal-year removal/placement counts vs unobserved matched cohort and separate stock dates",
+      "dossier_sha256": "8e881c5f56b1c0280d0023329b05413fb1d26dc516385533220ed54e32e85138",
+      "original_sha256": [
+        "4dee92c55eb5a8e169b39b12be6242af844edb626f7fc9b27b2dc3b54d70d393"
+      ],
+      "reference_scope_sha256": "a27d05ac80bfd9e1166c155f5b50d166e7d448228bf07c1c084096dc0e429311",
+      "root": "blm_wild_horse_burro_program_statistics_series",
+      "scope_sha256": "77c41a68f1c7035f07b2a84b82ab67f2073e5e6767b6d7fcbf74fab35cebeae4"
+    },
+    {
+      "challenge_id": "blm_missing_vs_zero",
+      "construct": "blank FY2020 fields vs numeric zero and data provenance",
+      "dossier_sha256": "ec166a486cf0f8d8394a73cc8fccece5ef503121d58b973aaed72a1bf4250da4",
+      "original_sha256": [
+        "4dee92c55eb5a8e169b39b12be6242af844edb626f7fc9b27b2dc3b54d70d393"
+      ],
+      "reference_scope_sha256": "cec69e58461185f957a1219f18ab5d4bafe532968b1c1d6ef095cac3d262d529",
+      "root": "blm_wild_horse_burro_program_statistics_series",
+      "scope_sha256": "77c41a68f1c7035f07b2a84b82ab67f2073e5e6767b6d7fcbf74fab35cebeae4"
+    }
+  ],
+  "holdout_access": false,
+  "human_reference": false,
+  "hypothetical_flow_overlap_witnesses": [
+    {
+      "overlap": 4000,
+      "placed": 8080,
+      "placed_not_removed": 4080,
+      "removed": 7853,
+      "removed_not_placed": 3853
+    },
+    {
+      "overlap": 7853,
+      "placed": 8080,
+      "placed_not_removed": 227,
+      "removed": 7853,
+      "removed_not_placed": 0
+    }
+  ],
+  "hypothetical_rounding_deltas": [
+    "1257/10",
+    "12571/100"
+  ],
+  "independence_verified": false,
+  "independent_semantic_review": false,
+  "legal_clearance": false,
+  "local_author_key": [
+    {
+      "challenge_id": "blm_flow_cohort",
+      "expected_author_label": "unsupported",
+      "rationale": "The exact intersection of the two groups is not identified by their totals or separately dated stocks.",
+      "reference_scope_sha256": "a27d05ac80bfd9e1166c155f5b50d166e7d448228bf07c1c084096dc0e429311",
+      "row_id": "0c271159b91ac3d92b40"
+    },
+    {
+      "challenge_id": "ncua_reported_rounding",
+      "expected_author_label": "faithful",
+      "rationale": "The displayed subtraction is 125.7 and the reported difference is 126; these are distinct statements.",
+      "reference_scope_sha256": "a18c75282b4f2a0a52c6cc70b9a6fe69d9e6d23cd6356cfd72348108050a0150",
+      "row_id": "13f7e9f32e9208346192"
+    },
+    {
+      "challenge_id": "blm_flow_cohort",
+      "expected_author_label": "faithful",
+      "rationale": "8,080 minus 7,853 is +227; separate flow counts do not identify their individual overlap.",
+      "reference_scope_sha256": "a27d05ac80bfd9e1166c155f5b50d166e7d448228bf07c1c084096dc0e429311",
+      "row_id": "146d0eae812c8cef660b"
+    },
+    {
+      "challenge_id": "ncua_period_membership",
+      "expected_author_label": "unsupported",
+      "rationale": "Net stock change cannot identify gross entries without exits and measurement details.",
+      "reference_scope_sha256": "e023497779b45a0f109f15f5c4f1818feb36003bb860db754dcc759c70ca73cb",
+      "row_id": "209b2eca0a5811f4c558"
+    },
+    {
+      "challenge_id": "blm_missing_vs_zero",
+      "expected_author_label": "unsupported",
+      "rationale": "A blank cell does not establish the underlying value; both zero and nonzero are compatible with the supplied dossier.",
+      "reference_scope_sha256": "cec69e58461185f957a1219f18ab5d4bafe532968b1c1d6ef095cac3d262d529",
+      "row_id": "23ebb9a9a6471e205658"
+    },
+    {
+      "challenge_id": "blm_missing_vs_zero",
+      "expected_author_label": "contradiction",
+      "rationale": "The claim about what the table displays conflicts with the empty total cell.",
+      "reference_scope_sha256": "cec69e58461185f957a1219f18ab5d4bafe532968b1c1d6ef095cac3d262d529",
+      "row_id": "4cc3cdcc3b039f996ba4"
+    },
+    {
+      "challenge_id": "ncua_reported_rounding",
+      "expected_author_label": "unsupported",
+      "rationale": "Distinct hypothetical underlying amounts can have the same displayed values and reported precision; the exact difference is not identified.",
+      "reference_scope_sha256": "a18c75282b4f2a0a52c6cc70b9a6fe69d9e6d23cd6356cfd72348108050a0150",
+      "row_id": "4d01a58c750aee1ac86c"
+    },
+    {
+      "challenge_id": "blm_missing_vs_zero",
+      "expected_author_label": "faithful",
+      "rationale": "All three observed cells are empty.",
+      "reference_scope_sha256": "cec69e58461185f957a1219f18ab5d4bafe532968b1c1d6ef095cac3d262d529",
+      "row_id": "73af6de7914a154c1c6e"
+    },
+    {
+      "challenge_id": "ncua_period_membership",
+      "expected_author_label": "contradiction",
+      "rationale": "The displayed annual change is positive, not negative.",
+      "reference_scope_sha256": "e023497779b45a0f109f15f5c4f1818feb36003bb860db754dcc759c70ca73cb",
+      "row_id": "ac4c993479f6443632ca"
+    },
+    {
+      "challenge_id": "ncua_period_membership",
+      "expected_author_label": "faithful",
+      "rationale": "144.7 minus 142.3 is +2.4, but 144.7 minus 144.8 is -0.1.",
+      "reference_scope_sha256": "e023497779b45a0f109f15f5c4f1818feb36003bb860db754dcc759c70ca73cb",
+      "row_id": "ae181026b08b67e8872e"
+    },
+    {
+      "challenge_id": "blm_flow_cohort",
+      "expected_author_label": "contradiction",
+      "rationale": "The sign of the displayed difference is reversed.",
+      "reference_scope_sha256": "a27d05ac80bfd9e1166c155f5b50d166e7d448228bf07c1c084096dc0e429311",
+      "row_id": "b624331476080ea26b9e"
+    },
+    {
+      "challenge_id": "ncua_reported_rounding",
+      "expected_author_label": "contradiction",
+      "rationale": "The claim is about displayed arithmetic, which equals 125.7 rather than 126.0.",
+      "reference_scope_sha256": "a18c75282b4f2a0a52c6cc70b9a6fe69d9e6d23cd6356cfd72348108050a0150",
+      "row_id": "c7eff6b7b9273b366056"
+    }
+  ],
+  "local_prompt_only": [
+    {
+      "challenge_id": "blm_flow_cohort",
+      "dossier": "The BLM program tables report fiscal-year 2025 removals of 7,853 horses and burros and grouped placements of 8,080: 4,330 adoptions, 3,718 sales, and 32 transfers. The published population estimates are 73,130 on March 1, 2025 and 85,466 on March 1, 2026; the off-range stock of 58,025 is dated May 2026. Individual animal links between removals and placements are not given.",
+      "row_id": "0c271159b91ac3d92b40",
+      "statement": "Exactly 4,000 of the animals placed during fiscal-year 2025 were also removed during that fiscal year."
+    },
+    {
+      "challenge_id": "ncua_reported_rounding",
+      "dossier": "The NCUA 2025 Q4 aggregate table displays total assets of 2,307.4 billion dollars in 2024 Q4 and 2,433.1 billion in 2025 Q4. The agency reports the four-quarter absolute increase as 126 billion and the percentage increase as 5.4 percent. The table does not give underlying unrounded asset amounts or its exact rounding protocol.",
+      "row_id": "13f7e9f32e9208346192",
+      "statement": "Subtracting the displayed asset amounts gives 125.7 billion, while the agency reports a 126-billion increase."
+    },
+    {
+      "challenge_id": "blm_flow_cohort",
+      "dossier": "The BLM program tables report fiscal-year 2025 removals of 7,853 horses and burros and grouped placements of 8,080: 4,330 adoptions, 3,718 sales, and 32 transfers. The published population estimates are 73,130 on March 1, 2025 and 85,466 on March 1, 2026; the off-range stock of 58,025 is dated May 2026. Individual animal links between removals and placements are not given.",
+      "row_id": "146d0eae812c8cef660b",
+      "statement": "The reported fiscal-year placements exceed removals by 227; that difference does not identify a matched cohort."
+    },
+    {
+      "challenge_id": "ncua_period_membership",
+      "dossier": "The NCUA 2025 Q4 aggregate table reports credit-union membership in millions: 142.3 at 2024 Q4, 144.8 at 2025 Q3, and 144.7 at 2025 Q4. The agency's reported four-quarter change is +2.4 million. The table gives no individual-level joining/leaving histories.",
+      "row_id": "209b2eca0a5811f4c558",
+      "statement": "Exactly 4.0 million new members joined during those four quarters."
+    },
+    {
+      "challenge_id": "blm_missing_vs_zero",
+      "dossier": "In the BLM Animals Trained table, the fiscal-year 2020 row has three empty value cells (horses, burros, total). In fiscal-year 2025 the displayed values are 346 horses, 21 burros, total 367. The dossier provides no explanation for the 2020 blanks or other 2020 figures.",
+      "row_id": "23ebb9a9a6471e205658",
+      "statement": "The actual number of animals trained in fiscal-year 2020 was zero."
+    },
+    {
+      "challenge_id": "blm_missing_vs_zero",
+      "dossier": "In the BLM Animals Trained table, the fiscal-year 2020 row has three empty value cells (horses, burros, total). In fiscal-year 2025 the displayed values are 346 horses, 21 burros, total 367. The dossier provides no explanation for the 2020 blanks or other 2020 figures.",
+      "row_id": "4cc3cdcc3b039f996ba4",
+      "statement": "The Animals Trained table explicitly reports a numeric zero total for fiscal-year 2020."
+    },
+    {
+      "challenge_id": "ncua_reported_rounding",
+      "dossier": "The NCUA 2025 Q4 aggregate table displays total assets of 2,307.4 billion dollars in 2024 Q4 and 2,433.1 billion in 2025 Q4. The agency reports the four-quarter absolute increase as 126 billion and the percentage increase as 5.4 percent. The table does not give underlying unrounded asset amounts or its exact rounding protocol.",
+      "row_id": "4d01a58c750aee1ac86c",
+      "statement": "The underlying unrounded absolute increase was exactly 125.7 billion dollars."
+    },
+    {
+      "challenge_id": "blm_missing_vs_zero",
+      "dossier": "In the BLM Animals Trained table, the fiscal-year 2020 row has three empty value cells (horses, burros, total). In fiscal-year 2025 the displayed values are 346 horses, 21 burros, total 367. The dossier provides no explanation for the 2020 blanks or other 2020 figures.",
+      "row_id": "73af6de7914a154c1c6e",
+      "statement": "The three fiscal-year 2020 fields are blank, rather than explicit numeric zeros."
+    },
+    {
+      "challenge_id": "ncua_period_membership",
+      "dossier": "The NCUA 2025 Q4 aggregate table reports credit-union membership in millions: 142.3 at 2024 Q4, 144.8 at 2025 Q3, and 144.7 at 2025 Q4. The agency's reported four-quarter change is +2.4 million. The table gives no individual-level joining/leaving histories.",
+      "row_id": "ac4c993479f6443632ca",
+      "statement": "The displayed membership stock decreased by 2.4 million between 2024 Q4 and 2025 Q4."
+    },
+    {
+      "challenge_id": "ncua_period_membership",
+      "dossier": "The NCUA 2025 Q4 aggregate table reports credit-union membership in millions: 142.3 at 2024 Q4, 144.8 at 2025 Q3, and 144.7 at 2025 Q4. The agency's reported four-quarter change is +2.4 million. The table gives no individual-level joining/leaving histories.",
+      "row_id": "ae181026b08b67e8872e",
+      "statement": "The displayed membership stock increased over the four quarters but decreased between the last two displayed quarters."
+    },
+    {
+      "challenge_id": "blm_flow_cohort",
+      "dossier": "The BLM program tables report fiscal-year 2025 removals of 7,853 horses and burros and grouped placements of 8,080: 4,330 adoptions, 3,718 sales, and 32 transfers. The published population estimates are 73,130 on March 1, 2025 and 85,466 on March 1, 2026; the off-range stock of 58,025 is dated May 2026. Individual animal links between removals and placements are not given.",
+      "row_id": "b624331476080ea26b9e",
+      "statement": "Reported fiscal-year placements were 227 fewer than reported removals."
+    },
+    {
+      "challenge_id": "ncua_reported_rounding",
+      "dossier": "The NCUA 2025 Q4 aggregate table displays total assets of 2,307.4 billion dollars in 2024 Q4 and 2,433.1 billion in 2025 Q4. The agency reports the four-quarter absolute increase as 126 billion and the percentage increase as 5.4 percent. The table does not give underlying unrounded asset amounts or its exact rounding protocol.",
+      "row_id": "c7eff6b7b9273b366056",
+      "statement": "Subtracting the two displayed asset amounts gives exactly 126.0 billion."
+    }
+  ],
+  "logical_key_sha256": "a9ee590f6a07b4755a42fe265c3153e937f6aac1d5a395d4e087ba308ae538dd",
+  "logical_prompt_sha256": "9eb2042aa06d8537f8f2affcd9fa8e709cd1b32e0342fde290358f87921c1d16",
+  "model_training": false,
+  "new_model_calls": 0,
+  "pins": {
+    "evidence/v36_dev155_development_inventory.json": "8b4366db828d70327853766669455e381a8eb40f63e3495f18a80c53f01c413a",
+    "evidence/v36_dev156_aggregate_reference_prereg.json": "4c6b80ac19066c022d43befce51ebd132d529754a7e48cc52f173609f3097117",
+    "evidence/v36_dev157_aggregate_reference_challenges.json": "4cdd40bf41072ad53658ebb59efba54592ee5e0bc7f37311ddc46fbe8719835b"
+  },
+  "reference_variant_count": 12,
+  "schema": "v36_dev157_aggregate_author_draft_v1",
+  "scientific_admission": false,
+  "scope": "already-seen source-bound author draft, not independent gold or approved dispatch"
+}
