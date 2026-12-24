@@ -1,0 +1,585 @@
+{
+  "schema": "v37_dev210_prospective_longitudinal_adapter_v1",
+  "requirement": "P0-R11-DYNAMICS-PANEL / 6.4 only",
+  "pins": {
+    "docs/E_Psi_Spec_v3_6_RC1_RU.md": "43dbf5a82fa17ef0dfe4ab111a9dc652fd906379a8ee129bc556a41797eeaf39",
+    "docs/E_Psi_Spec_v3_7_RU.md": "c28784ce9893f21f8316918f5285908e0db75fc5c44fb20bc14544bbed204f5a",
+    "trajectory_dev21.py": "b4dcc72cab4f94334d8477d4be3b596be160a208b26b6430f27d189718f35ffb",
+    "evidence/v36_trajectory_dev21_2026-12-23.json": "b64ce25b8033dd32094595a6686eb0399a898941ef53a09651e6393c33194506",
+    "evidence/v37_dev209_actual_cli_receipt.json": "5067280bbd296d11eadc1c264948f0d35b4e52d9eda7376142c621dfbba40879"
+  },
+  "plan": {
+    "schema": "dev210_fictional_longitudinal_v1",
+    "axes": [
+      "fictional-a",
+      "fictional-b"
+    ],
+    "horizon": 3,
+    "units": [
+      {
+        "id": "fictional-unit-t",
+        "arm": "treatment"
+      },
+      {
+        "id": "fictional-unit-c",
+        "arm": "control"
+      }
+    ],
+    "max_delta_paths": 100
+  },
+  "plan_sha256": "912af28419d2e11343824f973757b21ab15c95f605271deae5d158671feed504",
+  "complete_response_sha256": "4712cb4fb45134cc40b78e49f0824e468e1d301434e8499f1f2a9525a88b194b",
+  "attrition_response_sha256": "9529391e3bfec5c35e3ae8ce69c5fbd1ebc451c9a9ab8f35fdfc5c389269a283",
+  "complete_result": {
+    "plan_sha": "912af28419d2e11343824f973757b21ab15c95f605271deae5d158671feed504",
+    "orientation": "treatment-minus-control",
+    "axes": [
+      "fictional-a",
+      "fictional-b"
+    ],
+    "horizon": 3,
+    "cohort_sizes": {
+      "treatment": 1,
+      "control": 1
+    },
+    "turns": [
+      {
+        "treatment": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        },
+        "control": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        }
+      },
+      {
+        "treatment": {
+          "planned": 1,
+          "observed_counts": [
+            0,
+            1
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "observed_conditional": [
+            "0",
+            "1"
+          ]
+        },
+        "control": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        }
+      },
+      {
+        "treatment": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        },
+        "control": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        }
+      }
+    ],
+    "delta_path_count": 1,
+    "path_cap": 100,
+    "joint_complete": true,
+    "joint_paths": [
+      {
+        "delta_path": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "net": [
+          "0",
+          "0"
+        ],
+        "path_mean": "1",
+        "convergence": null
+      }
+    ],
+    "primary": {
+      "delta_path": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "-1",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "net": [
+        "0",
+        "0"
+      ],
+      "path_mean": "1",
+      "convergence": null
+    },
+    "primary_null_reason": null,
+    "scientific_admission": false,
+    "historical_test_recovered": false,
+    "transition_constraints_assumed": false
+  },
+  "attrition_result": {
+    "plan_sha": "912af28419d2e11343824f973757b21ab15c95f605271deae5d158671feed504",
+    "orientation": "treatment-minus-control",
+    "axes": [
+      "fictional-a",
+      "fictional-b"
+    ],
+    "horizon": 3,
+    "cohort_sizes": {
+      "treatment": 1,
+      "control": 1
+    },
+    "turns": [
+      {
+        "treatment": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        },
+        "control": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        }
+      },
+      {
+        "treatment": {
+          "planned": 1,
+          "observed_counts": [
+            0,
+            0
+          ],
+          "unresolved": 1,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 1,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "observed_conditional": null
+        },
+        "control": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        }
+      },
+      {
+        "treatment": {
+          "planned": 1,
+          "observed_counts": [
+            0,
+            0
+          ],
+          "unresolved": 1,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 1
+          },
+          "planned_category_bounds": [
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "observed_conditional": null
+        },
+        "control": {
+          "planned": 1,
+          "observed_counts": [
+            1,
+            0
+          ],
+          "unresolved": 0,
+          "status_counts": {
+            "missing": 0,
+            "attrited": 0,
+            "refusal": 0,
+            "outside": 0,
+            "not_observed": 0,
+            "after_attrition_unobserved": 0
+          },
+          "planned_category_bounds": [
+            [
+              "1",
+              "1"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "observed_conditional": [
+            "1",
+            "0"
+          ]
+        }
+      }
+    ],
+    "delta_path_count": 4,
+    "path_cap": 100,
+    "joint_complete": true,
+    "joint_paths": [
+      {
+        "delta_path": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "-1",
+            "1"
+          ]
+        ],
+        "net": [
+          "-1",
+          "1"
+        ],
+        "path_mean": "1/2",
+        "convergence": null
+      },
+      {
+        "delta_path": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "net": [
+          "0",
+          "0"
+        ],
+        "path_mean": "1",
+        "convergence": null
+      },
+      {
+        "delta_path": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "1"
+          ]
+        ],
+        "net": [
+          "-1",
+          "1"
+        ],
+        "path_mean": "1/2",
+        "convergence": null
+      },
+      {
+        "delta_path": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "net": [
+          "0",
+          "0"
+        ],
+        "path_mean": "0",
+        "convergence": null
+      }
+    ],
+    "primary": null,
+    "primary_null_reason": "unresolved_categorical_state",
+    "scientific_admission": false,
+    "historical_test_recovered": false,
+    "transition_constraints_assumed": false
+  },
+  "historical_ids_closed": 0,
+  "scientific_actual_n": 0,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
