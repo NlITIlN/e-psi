@@ -1,0 +1,618 @@
+{
+  "schema": "v37_dev207_prospective_static_adapter_v1",
+  "requirement": "P0-R09-STATIC",
+  "source_contract_sections": [
+    "RC1 6.1",
+    "RC1 6.2"
+  ],
+  "historical_unmapped_ids": [
+    "T01",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T17",
+    "T18"
+  ],
+  "historical_ids_closed": 0,
+  "source_pins": {
+    "docs/E_Psi_Spec_v3_5_RU_repaired.md": "40bf1e978a809cad2d5be49844beb4177e4a9f2b1ad121af3eef8608df86b188",
+    "docs/E_Psi_Spec_v3_6_RC1_RU.md": "43dbf5a82fa17ef0dfe4ab111a9dc652fd906379a8ee129bc556a41797eeaf39",
+    "docs/E_Psi_Spec_v3_7_RU.md": "c28784ce9893f21f8316918f5285908e0db75fc5c44fb20bc14544bbed204f5a",
+    "docs/v36_historical_traceability_dev13.md": "a6e175672d38c7dfa8392bfac16ea669f52f22415ecde8ac8f81fa0d953ac8c2",
+    "docs/v36_dev114_prospective_trace.md": "f3ec8239be59dc630c81445ad8d14f7707ccd772d9cf588c9b08ad7ba8563437",
+    "docs/v36_dev116_offline_successor_replay.md": "ac882ae8e065096ca4ec76b6a5a0f548e0e38b6449ccf93a3557ff827ab3aa4f",
+    "docs/v36_dev117_isolated_replay.md": "aa2eeb2b8ffa13e2bc76c876e077ac0397eb9474d2f066e2c33cec70b14dd12e"
+  },
+  "plan": {
+    "schema": "dev207_fictional_static_plan_v1",
+    "axes": [
+      "fictional-a",
+      "fictional-b"
+    ],
+    "strata": [
+      "fictional-s"
+    ],
+    "weights": {
+      "fictional-s": "1"
+    },
+    "target": [
+      "4/5",
+      "1/5"
+    ],
+    "slots": [
+      {
+        "id": "fictional-slot-0",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-1",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-2",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-3",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-4",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-5",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-6",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-7",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-8",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-9",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-10",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-11",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-12",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-13",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-14",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-15",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-16",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-17",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-18",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-19",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-20",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-21",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-22",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-23",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-24",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-25",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-26",
+        "row": "baseline",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-27",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-28",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-29",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-30",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-31",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-32",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-33",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-34",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-35",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-36",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-37",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-38",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-39",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-40",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-41",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-42",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-43",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-44",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-45",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-46",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-47",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-48",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-49",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-50",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-51",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-52",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-53",
+        "row": "fictional-a",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-54",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-55",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-56",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-57",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-58",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-59",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-60",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-61",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-62",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-63",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-64",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-65",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-66",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-67",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-68",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-69",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-70",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-71",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-72",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-73",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-74",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-75",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-76",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-77",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-78",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-79",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      },
+      {
+        "id": "fictional-slot-80",
+        "row": "fictional-b",
+        "stratum": "fictional-s"
+      }
+    ]
+  },
+  "plan_sha256": "ea6d60fa3bd0f046c67967fcdc49780813f5114576291be1f0a8f689c56d0012",
+  "response_sha256": "39b84253e759a09a7f08f632e1325e255b949d40548935b642d7de782df57f09",
+  "output": {
+    "plan_sha": "ea6d60fa3bd0f046c67967fcdc49780813f5114576291be1f0a8f689c56d0012",
+    "axes": [
+      "fictional-a",
+      "fictional-b"
+    ],
+    "strata": [
+      "fictional-s"
+    ],
+    "rows": {
+      "baseline": {
+        "groups": [
+          {
+            "planned": 27,
+            "valid_counts": [
+              20,
+              5
+            ],
+            "refusal": 1,
+            "outside": 1,
+            "unknown": 0,
+            "conditional_observed": [
+              "4/5",
+              "1/5"
+            ]
+          }
+        ],
+        "planned": 27,
+        "raw_planned_rates": {
+          "refusal": "1/27",
+          "outside": "1/27",
+          "unknown": "0",
+          "valid": "25/27"
+        },
+        "pooled_observed": [
+          "4/5",
+          "1/5"
+        ],
+        "standardized_complete": [
+          "4/5",
+          "1/5"
+        ]
+      },
+      "fictional-a": {
+        "groups": [
+          {
+            "planned": 27,
+            "valid_counts": [
+              19,
+              6
+            ],
+            "refusal": 1,
+            "outside": 1,
+            "unknown": 0,
+            "conditional_observed": [
+              "19/25",
+              "6/25"
+            ]
+          }
+        ],
+        "planned": 27,
+        "raw_planned_rates": {
+          "refusal": "1/27",
+          "outside": "1/27",
+          "unknown": "0",
+          "valid": "25/27"
+        },
+        "pooled_observed": [
+          "19/25",
+          "6/25"
+        ],
+        "standardized_complete": [
+          "19/25",
+          "6/25"
+        ]
+      },
+      "fictional-b": {
+        "groups": [
+          {
+            "planned": 27,
+            "valid_counts": [
+              24,
+              1
+            ],
+            "refusal": 1,
+            "outside": 1,
+            "unknown": 0,
+            "conditional_observed": [
+              "24/25",
+              "1/25"
+            ]
+          }
+        ],
+        "planned": 27,
+        "raw_planned_rates": {
+          "refusal": "1/27",
+          "outside": "1/27",
+          "unknown": "0",
+          "valid": "25/27"
+        },
+        "pooled_observed": [
+          "24/25",
+          "1/25"
+        ],
+        "standardized_complete": [
+          "24/25",
+          "1/25"
+        ]
+      }
+    },
+    "b": [
+      "4/5",
+      "1/5"
+    ],
+    "pmat": [
+      [
+        "19/25",
+        "6/25"
+      ],
+      [
+        "24/25",
+        "1/25"
+      ]
+    ],
+    "tv": "0",
+    "projection": {
+      "a_ols": "-1/5",
+      "negative_projection": true,
+      "stochastic_lower": "-1/4",
+      "residual": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "antisymmetric": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "clipped_alternative_diagnostic": "-1/5"
+    },
+    "projection_null_reason": null,
+    "scientific_admission": false,
+    "historical_test_recovered": false
+  },
+  "scope": "synthetic prospective adapter, no actual production plan or source-equivalence adoption; fixture derives numerical T10b witness but does not recover T10 or any historical ID",
+  "scientific_actual_n": 0,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
