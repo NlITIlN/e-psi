@@ -1,0 +1,5269 @@
+{
+  "admitted": false,
+  "calibration_access": false,
+  "counts": {
+    "ambiguous_tokens": 2,
+    "family_canonical": 19,
+    "occurrences": 285,
+    "policy_canonical": 12,
+    "policy_tokens": 12,
+    "redacted_tokens": 7,
+    "search_occurrences": 194,
+    "source_canonical": 205,
+    "source_tokens": 217,
+    "unique_raw_or_hash": 238
+  },
+  "holdout_access": false,
+  "independence_verified": false,
+  "model_training": false,
+  "precaution_groups": {
+    "dev267_mbie_immigration_parent_precaution": [
+      "dev261_anz_statistics_slot_s10",
+      "dev261_anz_statistics_slot_s14"
+    ]
+  },
+  "prior_pins": {
+    "evidence/v37_dev259_method_exposure_reservations.json": "4e0597ac83536daa573d9be44f6910327584ddce6c6bdedae856e6354a9c8406",
+    "evidence/v37_dev260_actual_method_composed_screen.json": "58d86caf3b1cf378209fae0ebcc77c8bb1abae933b45e32adfb6862ad9cf9897",
+    "evidence/v37_dev261_method_first_statistics_roster.json": "7e847279f4e4f44ccbc6627dbd5f2ccd819fbc12d82d01f0b253c228e2a0bd6d",
+    "evidence/v37_dev262_method_first_statistics_discovery.json": "41e51b6b0a1a9d72f6fb3343d84ceebdf59aef9a2a96b220199fe4e008b509fa",
+    "evidence/v37_dev263_method_first_title_screen.json": "c8aacd4137b1135bf624886a817a536224fa3af3cf4dbd482564a98959517988",
+    "evidence/v37_dev264_method_first_scope_preflight.json": "a73391e71e2c5a8689f846638d802ed0d203f4d6dcfa051cfb4a5f0b0edf656d",
+    "evidence/v37_dev265_method_first_bounded_followup.json": "b78463f9ccb956e0a31dcd16d688af38b9cded6e272041d588124f6234c5b036",
+    "evidence/v37_dev266_method_first_bounded_followup_result.json": "6746288e100f35eb39b9f50a853633be76d8afe13e2df6a87853010c4f72bf4d"
+  },
+  "records": [
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": null,
+      "raw_sha256": "13137005b0b7bb2bb4b55f87daec6cd5464c26ac2849ba05d22090885df97bc8",
+      "redacted": true,
+      "redacted_host_path": "https://nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets",
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": null,
+      "raw_sha256": "27f9c69f904f8a328d39d1941e8b6a7c63bd36b18a5edda623810bcdaf9e12fb",
+      "redacted": true,
+      "redacted_host_path": "https://nzta.govt.nz/vehicles/the-motor-vehicle-register/motor-vehicle-registrations-dashboard-and-open-data",
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": null,
+      "raw_sha256": "2d7b6092aaa0527547410529a01781a1738b8907ff27b9cf47331935868cf599",
+      "redacted": true,
+      "redacted_host_path": "https://nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets",
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": null,
+      "raw_sha256": "644e57d212c193a94a5312489f622890bd1525b499a226ac8fec9d7f8421c567",
+      "redacted": true,
+      "redacted_host_path": "https://nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets",
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": null,
+      "raw_sha256": "8bec495c5648d67f1784cffc983472202bbd6bc5a0ce55346554f3b463cba519",
+      "redacted": true,
+      "redacted_host_path": "https://nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics/new-zealand-vehicle-fleet-open-data-sets",
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": null,
+      "raw_sha256": "b81fd1f2c3c327f91eaa390aa5ac66015b1bcf8c8c88964c3a47a5fab8c932ef",
+      "redacted": true,
+      "redacted_host_path": "https://nzta.govt.nz/vehicles/the-motor-vehicle-register/motor-vehicle-registrations-dashboard-and-open-data",
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": null,
+      "raw_sha256": "e97db7684bdda55c855ef94d6aaad3be71d938e345a5740c8e8b71a4f61ca715",
+      "redacted": true,
+      "redacted_host_path": "https://nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics",
+      "source_roots": []
+    },
+    {
+      "ambiguous": true,
+      "ambiguous_path": "https://asic.gov.au/",
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://asic.gov.au/).",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/about-us/our-policies/copyright",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S06"
+        },
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://cer.gov.au/about-us/our-policies/copyright",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/about-us/our-reports-and-accountability/renewable-energy-target-administrative-reports",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/about-us/our-reports-and-accountability/renewable-energy-target-administrative-reports",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/document/quarterly-carbon-market-report-december-quarter-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/document/quarterly-carbon-market-report-december-quarter-2025#page=39",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/document/quarterly-carbon-market-report-december-quarter-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/document/quarterly-carbon-market-report-december-quarter-2025#page=40",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/document/quarterly-carbon-market-report-methods-0",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/document/quarterly-carbon-market-report-methods-0#page=9",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/document/renewable-energy-target-cost-recovery-implementation-statement-fy2024-25",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/document/renewable-energy-target-cost-recovery-implementation-statement-fy2024-25#page=11",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/markets/market-infrastructure",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/markets/market-infrastructure",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/markets/renewable-energy-certificates",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/markets/renewable-energy-certificates",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/markets/reports-and-data/annual-nger-data-publication",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/markets/reports-and-data/annual-nger-data-publication",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/markets/reports-and-data/corporate-emissions-reduction-transparency-report/corporate-emissions-reduction-transparency-report-2022/cert-glossary",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/markets/reports-and-data/corporate-emissions-reduction-transparency-report/corporate-emissions-reduction-transparency-report-2022/cert-glossary",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/markets/reports-and-data/corporate-emissions-reduction-transparency-report/corporate-emissions-reduction-transparency-report-2024/cert-report-2024-readers-guide",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/markets/reports-and-data/corporate-emissions-reduction-transparency-report/corporate-emissions-reduction-transparency-report-2024/cert-report-2024-readers-guide",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S06"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/schemes/renewable-energy-target",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/schemes/renewable-energy-target",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/schemes/renewable-energy-target/large-scale-renewable-energy-target/large-scale-generation-certificates/create-large-scale-generation-certificates",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/schemes/renewable-energy-target/large-scale-renewable-energy-target/large-scale-generation-certificates/create-large-scale-generation-certificates",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://cer.gov.au/schemes/renewable-energy-target/small-scale-renewable-energy-scheme/small-scale-technology-certificates",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S06"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://cer.gov.au/schemes/renewable-energy-target/small-scale-renewable-energy-scheme/small-scale-technology-certificates",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s06"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://consultations.justice.govt.nz/ltib/long-term-insights-briefing-2025/user_uploads/draft-ministry-of-justice-long-term-insights-briefing-2025.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://consultations.justice.govt.nz/ltib/long-term-insights-briefing-2025/user_uploads/draft-ministry-of-justice-long-term-insights-briefing-2025.pdf#page=22",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://consultations.justice.govt.nz/ltib/long-term-insights-briefing-2025/user_uploads/draft-ministry-of-justice-long-term-insights-briefing-2025.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://consultations.justice.govt.nz/ltib/long-term-insights-briefing-2025/user_uploads/draft-ministry-of-justice-long-term-insights-briefing-2025.pdf#page=23",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://consultations.justice.govt.nz/ltib/long-term-insights-briefing-2025/user_uploads/medium-to-long-term-court-system-trends-by-jurisdiction.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://consultations.justice.govt.nz/ltib/long-term-insights-briefing-2025/user_uploads/medium-to-long-term-court-system-trends-by-jurisdiction.pdf#page=3",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://data.gov.au/dataset/ds-dga-324aa4f7-46bb-4d56-bc2d-772333a2317e/details",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S04"
+        },
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://data.gov.au/dataset/ds-dga-324aa4f7-46bb-4d56-bc2d-772333a2317e/details",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://datainfoplus.stats.govt.nz/Item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S09"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://datainfoplus.stats.govt.nz/Item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://datainfoplus.stats.govt.nz/Item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/114",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://datainfoplus.stats.govt.nz/Item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/114",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://datainfoplus.stats.govt.nz/item/nz.govt.stats/be810157-f03f-4dc7-a215-3e97b34c0b69",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://datainfoplus.stats.govt.nz/item/nz.govt.stats/be810157-f03f-4dc7-a215-3e97b34c0b69/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://datainfoplus.stats.govt.nz/item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/105",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://datainfoplus.stats.govt.nz/item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/105",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://datainfoplus.stats.govt.nz/item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/109",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://datainfoplus.stats.govt.nz/item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/109",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://datainfoplus.stats.govt.nz/item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/114",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://datainfoplus.stats.govt.nz/item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/114",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://download.asic.gov.au/media/6022300/asic-insolvency-statistics-series-1b-weekly-update-published-30-march-2021.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://download.asic.gov.au/media/6022300/asic-insolvency-statistics-series-1b-weekly-update-published-30-march-2021.pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://download.asic.gov.au/media/dwmhl2hg/rep843-published-27-october-2026.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://download.asic.gov.au/media/dwmhl2hg/rep843-published-27-october-2026.pdf#page=15",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://download.asic.gov.au/media/dwmhl2hg/rep843-published-27-october-2026.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://download.asic.gov.au/media/dwmhl2hg/rep843-published-27-october-2026.pdf#page=16",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://download.asic.gov.au/media/dwmhl2hg/rep843-published-27-october-2026.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://download.asic.gov.au/media/dwmhl2hg/rep843-published-27-october-2026.pdf#page=3",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://download.asic.gov.au/media/fc5n4hab/20221010-asic-insolvency-statistics-series-1b-weekly.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://download.asic.gov.au/media/fc5n4hab/20221010-asic-insolvency-statistics-series-1b-weekly.pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://download.asic.gov.au/media/vrvll5dw/rep-789-published-7-august-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://download.asic.gov.au/media/vrvll5dw/rep-789-published-7-august-2024.pdf#page=14",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immi.homeaffairs.gov.au/what-we-do/education-program/education-provider-report",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://immi.homeaffairs.gov.au/what-we-do/education-program/education-provider-report",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbienz.shinyapps.io/migration_data_explorer",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S14"
+        },
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://mbienz.shinyapps.io/migration_data_explorer/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/Search?PageNumber=1&searchString=2024",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/Search?PageNumber=1&searchString=2024",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/Search?PageSize=100&RaStatuses=AIHW+Data+Quality+Statements+-+Standard&RaStatuses=Aged+Care+-+Superseded&RaStatuses=Children+and+Families+-+Standard&RaStatuses=Health+-+Standard&RaStatuses=Health+-+Superseded&SortBy=LastUpdated+desc&searchString=%2A&searchSuggestion=",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/Search?PageSize=100&RaStatuses=AIHW+Data+Quality+Statements+-+Standard&RaStatuses=Aged+Care+-+Superseded&RaStatuses=Children+and+Families+-+Standard&RaStatuses=Health+-+Standard&RaStatuses=Health+-+Superseded&SortBy=LastUpdated+desc&searchString=%2A&searchSuggestion=",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/Search?PageSize=100&RegistrationStatuses=Qualified&RegistrationStatuses=Retired&RegistrationStatuses=Superseded&SortBy=LastUpdated+desc&searchString=%2A&searchSuggestion=",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/Search?PageSize=100&RegistrationStatuses=Qualified&RegistrationStatuses=Retired&RegistrationStatuses=Superseded&SortBy=LastUpdated+desc&searchString=%2A&searchSuggestion=",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/content/287007/Download/Pdf?templateMode=Friendly&versionId=766429",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/content/287007/Download/Pdf?templateMode=Friendly&versionId=766429#page=11",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/content/723825/Download/Pdf?templateMode=Friendly",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/content/723825/Download/Pdf?templateMode=Friendly#page=3",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/content/769811/Print",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/content/769811/Print",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/content/769811/download/pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/content/769811/download/pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/content/775630/download/pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/content/775630/download/pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/content/775630?operationalSpecification=True",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S02"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/content/775630?operationalSpecification=True",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://meteor.aihw.gov.au/content/775632/download/pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://meteor.aihw.gov.au/content/775632/download/pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzta.govt.nz/assets/About-us/docs/oia-2026/oia-20537-response-letter.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://nzta.govt.nz/assets/About-us/docs/oia-2026/oia-20537-response-letter.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://opendata-nzta.opendata.arcgis.com/apps/453f8306fcfb4b6bba2c6417f0602348",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://opendata-nzta.opendata.arcgis.com/apps/453f8306fcfb4b6bba2c6417f0602348",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://opendata-nzta.opendata.arcgis.com/maps/b478451bc4f0441d83cf11fefe02065f",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://opendata-nzta.opendata.arcgis.com/maps/b478451bc4f0441d83cf11fefe02065f",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://web-prd.fwc.gov.au/documents/reporting/quarterly-report-fwo-2nd-quarter-24-25.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://web-prd.fwc.gov.au/documents/reporting/quarterly-report-fwo-2nd-quarter-24-25.pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://web-prd.fwc.gov.au/documents/reporting/quarterly-report-fwo-3rd-quarter-24-25.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://web-prd.fwc.gov.au/documents/reporting/quarterly-report-fwo-3rd-quarter-24-25.pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://web-stage.fwc.gov.au/about-us/news-and-media/media-enquiries-and-access",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://web-stage.fwc.gov.au/about-us/news-and-media/media-enquiries-and-access",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/ausstats/abs%40.nsf/0/562142914332d672ca2572050080acb1/%24FILE/Data_cube_Excel.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/ausstats/abs%40.nsf/0/562142914332d672ca2572050080acb1/%24FILE/Data_cube_Excel.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/methodologies/building-approvals-australia-methodology/apr-2024",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/methodologies/building-approvals-australia-methodology/apr-2024",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/methodologies/building-approvals-australia-methodology/feb-2024",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/methodologies/building-approvals-australia-methodology/feb-2024",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/methodologies/building-approvals-australia-methodology/jan-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/methodologies/building-approvals-australia-methodology/jan-2025",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/methodologies/building-approvals-australia-methodology/jul-2024",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/methodologies/building-approvals-australia-methodology/jul-2024",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/methodologies/building-approvals-australia-methodology/jul-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/methodologies/building-approvals-australia-methodology/jul-2025",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/methodologies/building-approvals-australia-methodology/may-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/methodologies/building-approvals-australia-methodology/may-2025",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/methodologies/building-approvals-australia-methodology/nov-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/methodologies/building-approvals-australia-methodology/nov-2025",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/methodologies/building-approvals-australia-methodology/sep-2026",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/methodologies/building-approvals-australia-methodology/sep-2026",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/feb-2026",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/feb-2026",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jan-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jan-2025",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jun-2025",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S01"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S01"
+        },
+        {
+          "kind": "header",
+          "origin": "dev265_whitelist",
+          "slot": "S01"
+        },
+        {
+          "kind": "header",
+          "origin": "dev266_fetch",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jun-2025",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/oct-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S01"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/oct-2025",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s01"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/articles/2025-05/starlink-formally-warned-complaint-record-keeping-failures",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/articles/2025-05/starlink-formally-warned-complaint-record-keeping-failures",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/consumer-complaints-records-quarterly-reporting",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/consumer-complaints-records-quarterly-reporting",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/copyright-notice",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.acma.gov.au/copyright-notice",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/glossary-terms-telco-complaints-handling-rankings",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S07"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/glossary-terms-telco-complaints-handling-rankings",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/how-telcos-must-handle-complaints",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/how-telcos-must-handle-complaints",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/publications/2022-10/report/telco-complaints-handling-performance?rcCode=4597",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S07"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S07"
+        },
+        {
+          "kind": "header",
+          "origin": "dev265_whitelist",
+          "slot": "S07"
+        },
+        {
+          "kind": "header",
+          "origin": "dev266_fetch",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/publications/2022-10/report/telco-complaints-handling-performance?rcCode=4597",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/publications/2025-05/guide/guidance-telcos-complaints-monitoring-and-analysis",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/publications/2025-05/guide/guidance-telcos-complaints-monitoring-and-analysis",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/sites/default/files/2020-10/Telco%20consumer%20experience_Australian%20adults%20and%20households.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/sites/default/files/2020-10/Telco%20consumer%20experience_Australian%20adults%20and%20households.pdf#page=42",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/sites/default/files/2022-06/Audit%20of%20telco%20compliance%20with%20complaints-handling%20rules%20for%20small%20business%20customers.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/sites/default/files/2022-06/Audit%20of%20telco%20compliance%20with%20complaints-handling%20rules%20for%20small%20business%20customers.pdf#page=17",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/sites/default/files/2025-02/Telco%20complaints%20monitoring%20and%20analysis_audit%20report_0.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/sites/default/files/2025-02/Telco%20complaints%20monitoring%20and%20analysis_audit%20report_0.pdf#page=5",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/sites/default/files/2025-05/Guidance%20for%20telcos_Complaints%20monitoring%20and%20analysis_1.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/sites/default/files/2025-05/Guidance%20for%20telcos_Complaints%20monitoring%20and%20analysis_1.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/sites/default/files/2025-05/Guidance%20for%20telcos_Complaints%20monitoring%20and%20analysis_1.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/sites/default/files/2025-05/Guidance%20for%20telcos_Complaints%20monitoring%20and%20analysis_1.pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://acma.gov.au/sites/default/files/2025-07/consultation_paper_changing_the_complaints_record-keeping_rules.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S07"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.acma.gov.au/sites/default/files/2025-07/consultation_paper_changing_the_complaints_record-keeping_rules.pdf#page=6",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s07"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/about-our-data/our-data-collections/national-hospitals-data-collection",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/about-our-data/our-data-collections/national-hospitals-data-collection",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/copyright",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.aihw.gov.au/copyright",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/getcontentasset/47b1179f-c6fa-4747-a179-8fc72120ec0a/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/potentially-preventable-hospitalisations-in-australia-by-small-geographic-areas-2017-18-to-2023-24.pdf?inline=true&language=en-AU",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/getcontentasset/47b1179f-c6fa-4747-a179-8fc72120ec0a/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/potentially-preventable-hospitalisations-in-australia-by-small-geographic-areas-2017-18-to-2023-24.pdf?inline=true&language=en-AU#page=11",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/hospitals/dashboards/admitted-patient-care",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/hospitals/dashboards/admitted-patient-care",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/hospitals/topics/admitted-patient-care",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/hospitals/topics/admitted-patient-care",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/hospitals/topics/admitted-patient-care/hospitalisations-and-patient-days",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S02"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/hospitals/topics/admitted-patient-care/hospitalisations-and-patient-days",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/hospitals/topics/admitted-patient-care/length-of-stay",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/hospitals/topics/admitted-patient-care/length-of-stay",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/hospitals/topics/admitted-patient-care?page=1",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/hospitals/topics/admitted-patient-care?page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/mental-health/topic-areas/hospital-based-services/admitted-patients",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/mental-health/topic-areas/hospital-based-services/admitted-patients",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/mental-health/topic-areas/hospital-based-services/admitted-patients/state-territory-admitted-patient?page=3",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/mental-health/topic-areas/hospital-based-services/admitted-patients/state-territory-admitted-patient?page=3",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://aihw.gov.au/mental-health/topic-areas/hospital-based-services/admitted-patients?page=9",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S02"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.aihw.gov.au/mental-health/topic-areas/hospital-based-services/admitted-patients?page=9",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s02"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-17",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-17",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-37",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-37",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-41-october-2026",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-41-october-2026",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-42-december-2026",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-42-december-2026",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S05"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics/how-to-interpret-asics-corporate-insolvency-statistics",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S05"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics/how-to-interpret-asics-corporate-insolvency-statistics",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/about-asic/dealing-with-asic/copyright-and-linking-to-our-websites",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.asic.gov.au/about-asic/dealing-with-asic/copyright-and-linking-to-our-websites",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-144mr-asic-review-provides-insights-into-voluntary-administration-and-deed-of-company-arrangement-outcomes",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-144mr-asic-review-provides-insights-into-voluntary-administration-and-deed-of-company-arrangement-outcomes",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/regulatory-resources/insolvency/insolvency-information-for-creditors/independence-of-external-administrators-a-guide-for-creditors",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/regulatory-resources/insolvency/insolvency-information-for-creditors/independence-of-external-administrators-a-guide-for-creditors",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://asic.gov.au/regulatory-resources/insolvency/other-insolvency-information-and-processes/insolvency-a-glossary-of-terms",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S05"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.asic.gov.au/regulatory-resources/insolvency/other-insolvency-information-and-processes/insolvency-a-glossary-of-terms",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s05"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/publications/2025/australian-infrastructure-and-transport-statistics-yearbook-2025/aviation",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/publications/2025/australian-infrastructure-and-transport-statistics-yearbook-2025/aviation",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/publications/2026",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/publications/2026",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/publications/ongoing",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/publications/ongoing",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/resource/aviation/australian-aircraft-activity-0",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/resource/aviation/australian-aircraft-activity-0",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-annual-publications",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S03"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-annual-publications",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-monthly-publications",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-monthly-publications",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-time-series",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-time-series",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/resource/aviation/aviation",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/resource/aviation/aviation",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/resource/aviation/domestic-aviation-activity",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/resource/aviation/domestic-aviation-activity",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/resource/aviation/domestic-aviation-activity-cities-and-regions",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/resource/aviation/domestic-aviation-activity-cities-and-regions",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2024-25.pdf",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S03"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2024-25.pdf#page=8",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2025.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2025.pdf#page=30",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2025.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2025.pdf#page=8",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/sites/default/files/documents/domestic-aviation-activity-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/sites/default/files/documents/domestic-aviation-activity-2024.pdf#page=8",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/sites/default/files/documents/domestic-aviation-activity-publication-december-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/sites/default/files/documents/domestic-aviation-activity-publication-december-2024.pdf#page=9",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/sites/default/files/documents/domestic-aviation-activity-publication-november-2025.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/sites/default/files/documents/domestic-aviation-activity-publication-november-2025.pdf#page=9",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://bitre.gov.au/statistics/aviation",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S03"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.bitre.gov.au/statistics/aviation",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s03"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://dia.govt.nz/Annual-Report-2025-2026---2",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.dia.govt.nz/Annual-Report-2025-2026---2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s13"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://dia.govt.nz/Citizenship-Grants",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s13"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S13"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S13"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.dia.govt.nz/Citizenship-Grants",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s13"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://dia.govt.nz/Legal-Copyright-Index",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S13"
+        },
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S13"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.dia.govt.nz/Legal-Copyright-Index",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://dia.govt.nz/Regulatory-Stewardship---Citizenship",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.dia.govt.nz/Regulatory-Stewardship---Citizenship",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s13"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://dia.govt.nz/Terms-of-use",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S13"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.dia.govt.nz/Terms-of-use",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://fwc.gov.au/about-us/news-and-media/media-enquiries-and-access",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.fwc.gov.au/about-us/news-and-media/media-enquiries-and-access",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://fwc.gov.au/about-us/strategy-and-research/research/australian-workplace-relations-study",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.fwc.gov.au/about-us/strategy-and-research/research/australian-workplace-relations-study",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://fwc.gov.au/documents/reporting/corporate-plan-2024-25.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.fwc.gov.au/documents/reporting/corporate-plan-2024-25.pdf#page=27",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://fwc.gov.au/documents/reporting/quarterly-report-fwo-1st-qtr-fyr-24-25.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.fwc.gov.au/documents/reporting/quarterly-report-fwo-1st-qtr-fyr-24-25.pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://fwc.gov.au/documents/reporting/quarterly-report-fwo-3rd-qtr-fyr-23-24.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.fwc.gov.au/documents/reporting/quarterly-report-fwo-3rd-qtr-fyr-23-24.pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://fwc.gov.au/documents/reporting/quarterly-report-minister-3rd-quarter-24-25.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.fwc.gov.au/documents/reporting/quarterly-report-minister-3rd-quarter-24-25.pdf#page=8",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://fwc.gov.au/hearings-and-conferences",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.fwc.gov.au/hearings-and-conferences",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://fwc.gov.au/hearings-decisions/major-cases/annual-wage-reviews/annual-wage-review-2026/research-annual-wage",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S08"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.fwc.gov.au/hearings-decisions/major-cases/annual-wage-reviews/annual-wage-review-2026/research-annual-wage",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s08"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/_layouts/15/FIXUPREDIRECT.ASPX?TermId=99dda825-ebd9-438a-84e5-df66c1c9e8be&TermSetId=f8e5d72d-750a-4274-8b42-2c1fc70fdd2d&WebId=f6759357-0a26-47ba-8f59-82ffc6d9c269",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.homeaffairs.gov.au/_layouts/15/FIXUPREDIRECT.ASPX?WebId=f6759357-0a26-47ba-8f59-82ffc6d9c269&TermSetId=f8e5d72d-750a-4274-8b42-2c1fc70fdd2d&TermId=99dda825-ebd9-438a-84e5-df66c1c9e8be",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/access-and-accountability/using-our-website/copyright-and-disclaimer",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.homeaffairs.gov.au/access-and-accountability/using-our-website/copyright-and-disclaimer",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S04"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study?TermId=5c108524-0082-47ae-8819-3f327161ed30&TermSetId=f8e5d72d-750a-4274-8b42-2c1fc70fdd2d&TermStoreId=1cafda66-8aac-4a45-95fa-3e03872913b6",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study?TermId=5c108524-0082-47ae-8819-3f327161ed30&TermSetId=f8e5d72d-750a-4274-8b42-2c1fc70fdd2d&TermStoreId=1cafda66-8aac-4a45-95fa-3e03872913b6",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-stats/files/migration-trends-2024-25.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-stats/files/migration-trends-2024-25.pdf#page=25",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2024.pdf#page=10",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2024.pdf#page=11",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2024.pdf#page=28",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2024.pdf#page=4",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2024.pdf#page=4",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2025.pdf",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S04"
+        },
+        {
+          "kind": "header",
+          "origin": "dev265_whitelist",
+          "slot": "S04"
+        },
+        {
+          "kind": "header",
+          "origin": "dev266_fetch",
+          "slot": "S04"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2025.pdf",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s04"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/about-us/about-this-site/copyright",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S14"
+        },
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.immigration.govt.nz/about-us/about-this-site/copyright/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/about-us/about-this-site/using-our-website-and-online-tools/terms-of-use-of-our-online-systems",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.immigration.govt.nz/about-us/about-this-site/using-our-website-and-online-tools/terms-of-use-of-our-online-systems/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/about-us/news-centre/immigration-new-zealand-successes-in-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/about-us/news-centre/immigration-new-zealand-successes-in-2025/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/about-us/research-and-statistics/immigration-statistics/statistics",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S14"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/about-us/research-and-statistics/immigration-statistics/statistics/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/assets/inz/documents/statistics/statistics-limited-purpose-applications-by-financial-year.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/assets/inz/documents/statistics/statistics-limited-purpose-applications-by-financial-year.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/assets/inz/documents/statistics/statistics-residence-applications-on-hand-by-month.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/assets/inz/documents/statistics/statistics-residence-applications-on-hand-by-month.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/assets/inz/documents/statistics/statistics-residents-decisions-financial-year.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/assets/inz/documents/statistics/statistics-residents-decisions-financial-year.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/assets/inz/documents/statistics/statistics-visitor-applications-decided.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/assets/inz/documents/statistics/statistics-visitor-applications-decided.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/assets/inz/documents/statistics/statistics-visitor-applications-decided.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/assets/inz/documents/statistics/statistics-visitor-applications-decided.pdf#page=42",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/assets/inz/documents/statistics/statistics-visitor-applications-decided.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/assets/inz/documents/statistics/statistics-visitor-applications-decided.pdf#page=8",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://immigration.govt.nz/study/for-education-providers/data-and-processing-times-for-international-student-visas/offshore-student-visa-application-decision-data/overseas-student-visa-application-decisions-for-2024",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S14"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.immigration.govt.nz/study/for-education-providers/data-and-processing-times-for-international-student-visas/offshore-student-visa-application-decision-data/overseas-student-visa-application-decisions-for-2024/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s14"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/about-this-site/copyright",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_bounded_reference",
+          "slot": "S12"
+        },
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.justice.govt.nz/about-this-site/copyright/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/about/news-and-media/media-centre/media-information/media-guide-for-reporting-the-courts-and-tribunals-edition-4-1/access-to-court-information/court-v-moj-information",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/about/news-and-media/media-centre/media-information/media-guide-for-reporting-the-courts-and-tribunals-edition-4-1/access-to-court-information/court-v-moj-information/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/about/news-and-media/media-releases/latest-justice-statistics-released-march-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/about/news-and-media/media-releases/latest-justice-statistics-released-march-2025/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/about/news-and-media/media-releases/latest-justice-statistics-released-sep-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/about/news-and-media/media-releases/latest-justice-statistics-released-sep-2025/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/about/official-information-act-requests/helpful-information",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/about/official-information-act-requests/helpful-information/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/about/official-information-act-requests/helpful-information/information-held-by-the-ministry-of-justice",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/about/official-information-act-requests/helpful-information/information-held-by-the-ministry-of-justice/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/10hJFJr_Harmful-digital-communications_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/10hJFJr_Harmful-digital-communications_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/11mHjhM_Homicide-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/11mHjhM_Homicide-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/12eD8eX_Sexual-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/12eD8eX_Sexual-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/13E2290_Family-Court-applications_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/13E2290_Family-Court-applications_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/14ICrzs_Name-suppression_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/14ICrzs_Name-suppression_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/15Fopwh_Three-strikes-warnings_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/15Fopwh_Three-strikes-warnings_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/16OLI1v_Legal-aid_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/16OLI1v_Legal-aid_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/16WNMgg_Collections-closing-outstanding-balance_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/16WNMgg_Collections-closing-outstanding-balance_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/18VKaRl_Serious-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/18VKaRl_Serious-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/18d2Ztm_Violent-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/18d2Ztm_Violent-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/1Xobiy_Family-violence-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/1Xobiy_Family-violence-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/1q28ZV_Family-violence-programmes_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/1q28ZV_Family-violence-programmes_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/1yqBbc_Protection-order-applications_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/1yqBbc_Protection-order-applications_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/200U01d_Firearm-related-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/200U01d_Firearm-related-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/21DAum4_Gangs-Act-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/21DAum4_Gangs-Act-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/22g9I5a_Strangulation-suffocation-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/22g9I5a_Strangulation-suffocation-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/2J4Ro9_Driving-under-the-influence-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/2J4Ro9_Driving-under-the-influence-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/3J0ix8_All-finalised-charges-and-convicted-charges_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/3J0ix8_All-finalised-charges-and-convicted-charges_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/3d494P_People-with-finalised-charges-including-convicted-charges_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/3d494P_People-with-finalised-charges-including-convicted-charges_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/487Lyf_Cannabis-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/487Lyf_Cannabis-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/4Dii3D_Methamphetamine-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/4Dii3D_Methamphetamine-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/4U12Uh_Drug-offences_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/4U12Uh_Drug-offences_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/55Qg1l_Discharge-without-conviction_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/55Qg1l_Discharge-without-conviction_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/6fAbXV_People-remanded-and-offending-on-bail_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/6fAbXV_People-remanded-and-offending-on-bail_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/7j1iXh_Children-adopted_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/7j1iXh_Children-adopted_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/85gyXM_Outcomes-for-mentally-impaired-persons_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/85gyXM_Outcomes-for-mentally-impaired-persons_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/9U3DBH_Children-and-young-people-with-charges-finalised-in-any-court_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/9U3DBH_Children-and-young-people-with-charges-finalised-in-any-court_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/assets/Documents/Publications/9YOv8r_Children-and-young-people-with-charges-finalised-in-the-Youth-Court_June-2026_v1.0.xlsx",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/assets/Documents/Publications/9YOv8r_Children-and-young-people-with-charges-finalised-in-the-Youth-Court_June-2026_v1.0.xlsx",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/justice-sector-policy/research-data",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/justice-sector-policy/research-data/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/justice-sector-policy/research-data/justice-statistics/adults-with-finalised-charges-in-court",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/justice-sector-policy/research-data/justice-statistics/adults-with-finalised-charges-in-court/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/justice-sector-policy/research-data/justice-statistics/data-tables",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S12"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S12"
+        },
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/justice-sector-policy/research-data/justice-statistics/data-tables/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/justice-sector-policy/research-data/nzcvs/nzcass/technical-information/how-to-interpret/comparing-nzcass-with-police-statistics",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/justice-sector-policy/research-data/nzcvs/nzcass/technical-information/how-to-interpret/comparing-nzcass-with-police-statistics/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/licences-certificates",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/licences-certificates/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/tribunals/copyright",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": true,
+      "raw": "https://www.justice.govt.nz/tribunals/copyright/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://justice.govt.nz/tribunals/licences-certificates",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "explicit_link",
+          "origin": "dev264_fetch_related",
+          "slot": "S12"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.justice.govt.nz/tribunals/licences-certificates/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s12"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/about/news/tenancy-services-launches-expanded-digital-bond-services",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/about/news/tenancy-services-launches-expanded-digital-bond-services",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/about/who-we-are/corporate-publications/annual-reports/annual-report-2025-2026/organisational-health-and-capability",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/about/who-we-are/corporate-publications/annual-reports/annual-report-2025-2026/organisational-health-and-capability",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/about/who-we-are/corporate-publications/annual-reports/annual-report-2025-2026/progressing-mbies-strategic-intentions/outcome-3-competitive-markets-with-informed-consumers-and-businesses",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/about/who-we-are/corporate-publications/annual-reports/annual-report-2025-2026/progressing-mbies-strategic-intentions/outcome-3-competitive-markets-with-informed-consumers-and-businesses",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/about/who-we-are/our-projects/tenancy-bond-programme",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/about/who-we-are/our-projects/tenancy-bond-programme",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/assets/a7453ea27d/housing-affordability-new-zealand-methodology.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/assets/a7453ea27d/housing-affordability-new-zealand-methodology.pdf#page=24",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/dmsdocument/1092-housing-markets-and-immigration-evidence-from-nz-pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/dmsdocument/1092-housing-markets-and-immigration-evidence-from-nz-pdf#page=12",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/dmsdocument/2988-housing-affordability-new-zealand-methodology-pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/dmsdocument/2988-housing-affordability-new-zealand-methodology-pdf#page=22",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/dmsdocument/31538-auckland-portfolio-fortnightly-reports-and-event-briefings-august-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/dmsdocument/31538-auckland-portfolio-fortnightly-reports-and-event-briefings-august-2025#page=44",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/dmsdocument/31539-auckland-portfolio-fortnightly-reports-september-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/dmsdocument/31539-auckland-portfolio-fortnightly-reports-september-2025#page=50",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/dmsdocument/6803-housing-markets-and-migration-evidence-from-new-zealand",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/dmsdocument/6803-housing-markets-and-migration-evidence-from-new-zealand#page=11",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://mbie.govt.nz/position-descriptions/building-and-tenancy/senior-business-systems-data-analyst",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S10"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.mbie.govt.nz/position-descriptions/building-and-tenancy/senior-business-systems-data-analyst",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s10"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzqa.govt.nz/framework/explore/domain-full.do?frameworkId=76270",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzqa.govt.nz/framework/explore/domain-full.do?frameworkId=76270",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzqa.govt.nz/nqfdocs/ncea-resource/reports/2024/91584-report-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/reports/2024/91584-report-2024.pdf#page=4",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzqa.govt.nz/nqfdocs/ncea-resource/reports/2024/93201-report-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/reports/2024/93201-report-2024.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzqa.govt.nz/nqfdocs/ncea-resource/reports/2024/93201-report-2024.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/reports/2024/93201-report-2024.pdf#page=2",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzta.govt.nz/assets/About-us/docs/oia-2026/oia-20751-attachment-2.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzta.govt.nz/assets/About-us/docs/oia-2026/oia-20751-attachment-2.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzta.govt.nz/assets/About-us/docs/oia-2026/oia-20751-response-letter.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzta.govt.nz/assets/About-us/docs/oia-2026/oia-20751-response-letter.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics",
+      "family_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S11"
+        },
+        {
+          "kind": "header",
+          "origin": "dev263_selection",
+          "slot": "S11"
+        },
+        {
+          "kind": "header",
+          "origin": "dev264_fetch",
+          "slot": "S11"
+        },
+        {
+          "kind": "header",
+          "origin": "dev265_whitelist",
+          "slot": "S11"
+        },
+        {
+          "kind": "header",
+          "origin": "dev266_fetch",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzta.govt.nz/resources/new-zealand-vehicle-fleet-raw-open-data-for-specialist-use",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzta.govt.nz/resources/new-zealand-vehicle-fleet-raw-open-data-for-specialist-use/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://nzta.govt.nz/vehicles/how-the-motor-vehicle-register-affects-you/motor-vehicle-registrations-dashboard-and-open-data",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S11"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.nzta.govt.nz/vehicles/how-the-motor-vehicle-register-affects-you/motor-vehicle-registrations-dashboard-and-open-data/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s11"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://stats.govt.nz/assets/Reports/Administrative-sources-for-census-housing-information-An-overview/download-data/Administrative-sources-for-census-housing-information-An-overview.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/assets/Reports/Administrative-sources-for-census-housing-information-An-overview/download-data/Administrative-sources-for-census-housing-information-An-overview.pdf#page=20",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://stats.govt.nz/assets/Reports/Building-plans-put-to-work/building-plans-put-to-work.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/assets/Reports/Building-plans-put-to-work/building-plans-put-to-work.pdf#page=3",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://stats.govt.nz/information-releases/building-consents-issued-June-2026",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/information-releases/building-consents-issued-June-2026/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://stats.govt.nz/information-releases/building-consents-issued-October-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/information-releases/building-consents-issued-October-2025/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://stats.govt.nz/information-releases/building-consents-issued-december-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/information-releases/building-consents-issued-december-2025/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://stats.govt.nz/information-releases/building-consents-issued-july-2025",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/information-releases/building-consents-issued-july-2025/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": true,
+      "ambiguous_path": "https://stats.govt.nz/information-releases/wellbeing-statistics-2023",
+      "canonical": null,
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "inline",
+          "origin": "dev262_search",
+          "slot": "S13"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/information-releases/wellbeing-statistics-2023/.",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": []
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://stats.govt.nz/insights?dateFiltersID=11&filters=Information+releases%2CBuilding+consents+issued&sort=4&start=24",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/insights/?dateFiltersID=11&filters=Information+releases%2CBuilding+consents+issued&sort=4&start=24",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://stats.govt.nz/search?Search=%22building+consents+issued%22&sort=4&start=30",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S09"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www.stats.govt.nz/search/?Search=%22building+consents+issued%22&sort=4&start=30",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s09"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/about-us/news/ncea-ue-and-nz-scholarship-data-and-statistics-from-2024",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/about-us/news/ncea-ue-and-nz-scholarship-data-and-statistics-from-2024/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/about-us/news/understanding-the-new-zealand-qualifications-and-credentials-framework",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/about-us/news/understanding-the-new-zealand-qualifications-and-credentials-framework/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/about-us/privacy/nsn",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/about-us/privacy/nsn/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/about-us/publications/newsletters-circulars/emaillink/2025-1",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/about-us/publications/newsletters-circulars/emaillink/2025-1/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/about-us/rules-fees-policies/qualification-recognition",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/about-us/rules-fees-policies/qualification-recognition/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/assets/NCEA/Secondary-school-and-NCEA/Annual-Reports-NCEA-Scholarship-Data/2023-Annual-Report-NCEA-UE-and-NZ-Scholarship-Data-and-Statistics.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/assets/NCEA/Secondary-school-and-NCEA/Annual-Reports-NCEA-Scholarship-Data/2023-Annual-Report-NCEA-UE-and-NZ-Scholarship-Data-and-Statistics.pdf#page=13",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/assets/NCEA/Secondary-school-and-NCEA/Annual-Reports-NCEA-Scholarship-Data/2025-Annual-Report-on-NCEA-UE-and-NZ-Scholarship-Data-and-Statistics.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/assets/NCEA/Secondary-school-and-NCEA/Annual-Reports-NCEA-Scholarship-Data/2025-Annual-Report-on-NCEA-UE-and-NZ-Scholarship-Data-and-Statistics.pdf#page=113",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/assets/NCEA/Secondary-school-and-NCEA/Enrolment-based-measure-of-NCEA-attainment/stats-faqs.pdf",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/assets/NCEA/Secondary-school-and-NCEA/Enrolment-based-measure-of-NCEA-attainment/stats-faqs.pdf#page=1",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/ncea/understanding-secondary-quals/secondary-school-stats",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/ncea/understanding-secondary-quals/secondary-school-stats/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    },
+    {
+      "ambiguous": false,
+      "ambiguous_path": null,
+      "canonical": "https://www2.nzqa.govt.nz/tertiary/quality-assurance/guidelines-learning-for-credit",
+      "family_roots": [],
+      "occurrences": [
+        {
+          "kind": "header",
+          "origin": "dev262_search",
+          "slot": "S15"
+        }
+      ],
+      "policy_only": false,
+      "raw": "https://www2.nzqa.govt.nz/tertiary/quality-assurance/guidelines-learning-for-credit/",
+      "raw_sha256": null,
+      "redacted": false,
+      "redacted_host_path": null,
+      "source_roots": [
+        "dev261_anz_statistics_slot_s15"
+      ]
+    }
+  ],
+  "schema": "v37_dev267_anz_statistics_exposure_reservations",
+  "scientific_actual_n": 0,
+  "scope": "Append-only method-first search/source exposure, no empirical family identity or independence. Only selected method/series and explicitly linked series receive family precaution. Policy links separate. Analytics or sensitive tokens only SHA and safe path. Ambiguous inline punctuation is reserved by normalized exact path, not host-wide exclusion."
+}
