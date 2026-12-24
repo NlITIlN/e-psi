@@ -1,0 +1,167 @@
+{
+  "calibration_access": false,
+  "candidate_dispatch_authorized": false,
+  "challenge_count": 16,
+  "exact_constructive_witnesses": {
+    "fda_child_union_witnesses": [
+      314,
+      137
+    ],
+    "fda_full_period_union_upper_identified": false,
+    "fda_stock_union_witnesses": [
+      1480,
+      16223
+    ],
+    "ftc_FY2025_exact_adjusted_rates": [
+      "5/486",
+      "7/648"
+    ],
+    "ftc_actual_derivation_identified": false,
+    "ftc_round_to_nearest": [
+      "1/100",
+      "1/100"
+    ],
+    "ftc_truncation": [
+      "1/100",
+      "1/100"
+    ],
+    "nara_actual_denominator_identified": false,
+    "nara_common_denominator_hypothetical": [
+      "16/3",
+      "4800/899"
+    ],
+    "usgs_actual_rounded_convention_identified": false,
+    "usgs_hypothetical_unrounded_values": [
+      239999,
+      240001
+    ]
+  },
+  "historical_labels_unchanged": true,
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "independent_semantic_review": false,
+  "legal_clearance": false,
+  "model_training": false,
+  "new_model_calls": 0,
+  "parent_draft_pins": {
+    "evidence/v36_dev130_fda_source_candidate.json": "718dad3d98245c165982ff6f34f8ec9128795bdf13956705f8b370008b93a434",
+    "evidence/v36_dev133_ftc_source_candidate.json": "ada66c3c33838b59ce24df30e768515e418651fcb19c5254d4b94c1046d7b38f",
+    "evidence/v36_dev138_reference_challenges_draft.json": "2c46022373e23a7cd7d00bab7a7d5cce08cc72622198a47f3c1d084aceef16c6",
+    "evidence/v36_dev138_reference_draft.json": "481123f4b54f2711cb7d88da9c7cbe034cc5a55eccf5d561396176c4c68bbd1a"
+  },
+  "prospective_changes": [
+    {
+      "id": "FDA_stock_vs_annual_unique",
+      "proposed": "If designing a bound, specify whether target is union of observed snapshots or all applications present at any time."
+    },
+    {
+      "id": "FTC_dictionary_denominator_conflict",
+      "proposed": "In a new prospective variant, replace 'always truncates exact adjusted-transaction rates' with 'generated the FY2025 displayed fractions by truncating the exact adjusted-transaction rates to two decimals.' Preserve original label and draft."
+    }
+  ],
+  "reviewed_by_author_again": true,
+  "reviews": [
+    {
+      "id": "EIA_capacity_rounding",
+      "prospective_change": null,
+      "reported_vs_computed": "Reported total 1230416, computed displayed sum 1230417.",
+      "unsupported_reason": "Rounding worlds in prior receipt show that arithmetic alone does not establish a metering fault; hidden causal mechanism not identified."
+    },
+    {
+      "id": "EIA_residual_not_loss",
+      "prospective_change": null,
+      "reported_vs_computed": "Computed residual is not a reported transmission-loss measure.",
+      "unsupported_reason": "Two hypothetical decompositions of residual into a loss and other residual term yield same displayed quantities."
+    },
+    {
+      "id": "LOC_qualifier_edition",
+      "prospective_change": null,
+      "reported_vs_computed": "Edition attribution and directional qualifier must be preserved; source is not harmonized.",
+      "unsupported_reason": "Integer circulation 24500001 or 24500002 both satisfy English more-than statement; exact value not identified."
+    },
+    {
+      "id": "LOC_edition_semantic_disagreement",
+      "prospective_change": null,
+      "reported_vs_computed": "FY2023 is a reference period rather than publication date; registrations and applications not treated as identical.",
+      "unsupported_reason": "Equal and unequal publication dates are compatible with the supplied reference-period statements."
+    },
+    {
+      "id": "NARA_cross_unit_sum",
+      "prospective_change": null,
+      "reported_vs_computed": "Computed numeric equality does not establish page/object conversion or exhaustive decomposition.",
+      "unsupported_reason": "Digital object may represent multiple or partial pages; selected dossier does not define conversion; cannot infer one-to-one."
+    },
+    {
+      "id": "NARA_percentage_denominator",
+      "prospective_change": null,
+      "reported_vs_computed": "90\u221285 yields positive five percentage points, not percent relative growth.",
+      "unsupported_reason": "Even if the numerator and percentage referred to a common denominator, multiple latent denominators produce the same rounded display; actual association and convention not established."
+    },
+    {
+      "id": "USGS_withheld_not_zero",
+      "prospective_change": null,
+      "reported_vs_computed": "Reported W is an explicit withheld marker, not a reported zero; underlying value not identified.",
+      "unsupported_reason": "No exact production value is supplied; imports/exports alone and unspecified stock adjustments cannot identify production."
+    },
+    {
+      "id": "USGS_estimate_excludes_US",
+      "prospective_change": null,
+      "reported_vs_computed": "A rounded estimated total excludes US production by footnote; estimate and scope preserved.",
+      "unsupported_reason": "Exact 239999 is not established by the displayed 240000; hypothetical neighboring amounts may round to same display under a stated convention."
+    },
+    {
+      "id": "TREASURY_rounding_aggregation",
+      "prospective_change": null,
+      "reported_vs_computed": "Displayed monthly sum 726039 versus displayed YTD 726040, with rounding note rather than inferred error.",
+      "unsupported_reason": "Both illustrative 0.3 and 0.4 rounding offsets from source receipt reproduce totals; actual October offset unknown."
+    },
+    {
+      "id": "TREASURY_signed_surplus",
+      "prospective_change": null,
+      "reported_vs_computed": "Displayed negative deficit equals positive surplus; USD millions preserved.",
+      "unsupported_reason": "Exact April amount not established by displayed integer. Several exact values can hypothetically round to 215024."
+    },
+    {
+      "id": "NLM_conditional_denominator",
+      "prospective_change": null,
+      "reported_vs_computed": "Two quotients can be computed exactly, but the all-record quotient is not an identified all-record author average.",
+      "unsupported_reason": "Missing author information does not identify actual authors of any missing-information record."
+    },
+    {
+      "id": "NLM_snapshot_vs_publication_bins",
+      "prospective_change": null,
+      "reported_vs_computed": "Database snapshot date and publication-date bins are separate; current data not supplied.",
+      "unsupported_reason": "No constraints establish a 2026 count; candidate would need distinct dated retrieval and linkage review."
+    },
+    {
+      "id": "FDA_nested_parent_counts",
+      "prospective_change": null,
+      "reported_vs_computed": "Summing nested children with their parent duplicates included metrics; reported parent 689.",
+      "unsupported_reason": "Three child sets can be mutually disjoint or overlap while their respective sizes and parent count stay the same."
+    },
+    {
+      "id": "FDA_stock_vs_annual_unique",
+      "prospective_change": "If designing a bound, specify whether target is union of observed snapshots or all applications present at any time.",
+      "reported_vs_computed": "Monthly stocks sum to 16223; annual unique count unavailable. The observed-snapshot union is not the full-period union.",
+      "unsupported_reason": "Disjoint snapshots can have union 16223; shared entities yield smaller union; transient entities may appear between snapshots. A numerical equality is possible but not identified."
+    },
+    {
+      "id": "FTC_vintage_disagreement",
+      "prospective_change": null,
+      "reported_vs_computed": "111 and 113 are displayed in different vintages; sum 45+68=113 is a computation, not an unexplained correction.",
+      "unsupported_reason": "No source evidence establishes deliberate duplication or an internal cause of discrepancy."
+    },
+    {
+      "id": "FTC_dictionary_denominator_conflict",
+      "prospective_change": "In a new prospective variant, replace 'always truncates exact adjusted-transaction rates' with 'generated the FY2025 displayed fractions by truncating the exact adjusted-transaction rates to two decimals.' Preserve original label and draft.",
+      "reported_vs_computed": "FY2025 displayed fractions .01/.01 differ from calculated shares of total 41; older report denominator is not proof of CSV derivation.",
+      "unsupported_reason": "The closed dossier has only FY2025 percentage cells; it cannot establish a global always-truncates claim. Full preserved CSV includes other rows that could contradict a global literal statement, so avoid scope leakage."
+    }
+  ],
+  "schema": "v36_dev143_author_semantic_second_pass_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "second_pass_sha256": "8e949ff913ad8e45a1c075f93a63a3c30ac2aaf1c0f2713a716420f5410395d8",
+  "statement_count": 48
+}
