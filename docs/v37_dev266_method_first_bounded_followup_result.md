@@ -1,0 +1,3 @@
+# Dev266 — Final bounded candidate preflight
+
+**Method-development/evaluation partition.** Four fixed follow-ups in original order, one each. S01 identical HTTP503 response, S07 timeout, S11 HTTP200 but unusable HTML; no retries or alternatives. S04 exact official June 2025 PDF retrieved, 88 pages, 4,765,309 bytes, raw SHA256 `00ad3bd4a84b8bfe105b2021c4d6a2f7375551ca455c565d11028a58b1e4f6ac`. Front matter reconfirms several departmental systems, transmission delay and FY provisional; separate item-specific licence/coverage/no-imputation certainty not established. No field value selected. No scientific n, admission, training, external source dispatch or pilot launch. Final source exposure ledger and composed screen next, followed by wave closeout.

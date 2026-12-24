@@ -1,0 +1,86 @@
+{
+  "schema": "v37_dev266_method_first_bounded_followup_result",
+  "partition": "method-development/evaluation",
+  "followup_sha256": "b78463f9ccb956e0a31dcd16d688af38b9cded6e272041d588124f6234c5b036",
+  "scope": "Four previously locked follow-ups executed once in original slot order; no alternate query, source or data value. Metadata only. Error/body hashes are not identity of unavailable publications.",
+  "rows": [
+    {
+      "slot": "S01",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jun-2025",
+      "result": "closed_access_failure",
+      "finding": "Exact release still HTTP503, identical error-response bytes to Dev264; same-edition linked method and annual actual count not verified.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S04",
+      "url": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2025.pdf",
+      "result": "closed_provisional_coverage_and_rights_unresolved",
+      "finding": "Exact directly retrieved official PDF, 4,765,309 bytes, 88 pages, SHA256 pinned, date 2025-12-03 metadata modification not independent evidence of finality. Front matter confirms several departmental systems and transmission delay, current FY provisional; grant-versus-person distinction remains. Site licence conditional; no item-specific reuse exception verified, but no unambiguous no-estimation/suppression or complete fiscal count evidence. No table-value selection or final population claim.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S07",
+      "url": "https://www.acma.gov.au/publications/2022-10/report/telco-complaints-handling-performance?rcCode=4597",
+      "result": "closed_access_failure",
+      "finding": "Exact index read timeout again, hosted previously indicated accessible CSV title but no direct file URL or file rights established. No CSV or XLSX fetched; no manual sum of provider quarters.",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "S11",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics",
+      "result": "closed_access_failure",
+      "finding": "Clean index returned HTTP200 but only 948-byte HTML, no title, main or relevant href; response bytes are not usable official content. No analytics variants opened.",
+      "method_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "direct_fetches": [
+    {
+      "slot": "S01",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jun-2025",
+      "http": 503,
+      "bytes": 40409,
+      "response_sha256": "1940283a0c49d5565cb0ebf8031d9f6745ee4c78315daf0c1501707ee77151fc",
+      "type": "text/html"
+    },
+    {
+      "slot": "S04",
+      "url": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2025.pdf",
+      "http": 200,
+      "response_sha256": "00ad3bd4a84b8bfe105b2021c4d6a2f7375551ca455c565d11028a58b1e4f6ac",
+      "bytes": 4765309,
+      "type": "application/pdf",
+      "final_url": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2025.pdf",
+      "pages": 88,
+      "pdf_meta": {
+        "title": "BR0097 Student Visa Program Report 2024-25 to 2025-06-30",
+        "author": "Department of Home Affairs",
+        "creationDate": "",
+        "modDate": "D:20251203160625+11'00'"
+      }
+    },
+    {
+      "slot": "S07",
+      "url": "https://www.acma.gov.au/publications/2022-10/report/telco-complaints-handling-performance?rcCode=4597",
+      "error": "ReadTimeout"
+    },
+    {
+      "slot": "S11",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics",
+      "http": 200,
+      "bytes": 948,
+      "response_sha256": "9e2c0c189494c99f037d9a54d0d6a309d81dbea38a926f972d309135948766d2",
+      "type": "text/html",
+      "title": null,
+      "main_sha256": null,
+      "links": []
+    }
+  ],
+  "eligible_field_count": 0,
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
