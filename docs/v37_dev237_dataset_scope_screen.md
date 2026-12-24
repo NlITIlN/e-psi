@@ -1,0 +1,10 @@
+# Dev237 — bounded second-stage dataset scope screen
+
+**Method-development/evaluation partition.** All eleven preliminary publisher-policy slots searched once; the original seven blocked slots remain excluded. Of eleven, nine have no identified eligible 2024 structured municipal aggregate dataset in the returned material or do not fit its period/genre; two unresolved metadata leads. Zero eligible datasets established. This is bounded discovery, not evidence that no such dataset exists.
+
+Only three returned URLs opened to determine title/genre/period/linkage: Calgary visualization metadata unavailable (one line), Hamilton ArcGIS dashboard inaccessible to text renderer, Toronto municipal report index readable. Toronto index currently contains 2025 tables and comparison with 2024, not a directly linked 2024 structured data resource. No data downloads or quantitative values recorded or tested. General report site does not necessarily inherit open-data portal terms. Winnipeg 2024 landfill and waste management strategy document leads are recorded but report genre is not the fixed dataset genre; possible shared operator/measure flow, no confirmed independent family or rights.
+
+Collection-zone/day/route geospatial layers in Kingston/Kitchener/Montréal/Vancouver are not annual measured aggregates. Other search results include research, general catalogues, planning documents, other years or nonmunicipal operators.
+
+Do not reopen old slots, substitute or query again to reach target. Rights-first approach improved preliminary publisher-policy availability, not actual target-data yield. Next preserve the complete exposure ledger across Dev232–237 (redact/hash the two previously expired signed public URL tokens, flag ambiguous strings; no secret propagation). Decision packet should contrast a separate broadened official report/structured-table exploratory wave against a bounded synthetic technical pilot with predeclared exact oracle and a documented scientific-data limitation. No actual source-specific model calls, scientific n/admission, human reference, Calibration/Holdout, or training. No claims of availability or independence beyond evidence.
+

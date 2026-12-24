@@ -1,0 +1,122 @@
+{
+  "schema": "e-psi-v37-dev237_dataset_scope_screen",
+  "partition": "method-development/evaluation",
+  "discovery_sha256": "7ce6bdad558974455b79ce4b422584af869e0dde8d2adfe0ae0c15ba21beae9e",
+  "metadata_opened": [
+    "https://data.calgary.ca/w/3fy4-eztt/6wv6-hjhs?cur=T2_I97kYpV0",
+    "https://city-dashboard-spatialsolutions.hub.arcgis.com/pages/garbage-recycling",
+    "https://www.toronto.ca/services-payments/recycling-organics-garbage/solid-waste-reports/"
+  ],
+  "rows": [
+    {
+      "slot": "R01",
+      "status": "unresolved_metadata",
+      "reason": "Official portal unlabeled visualization URL returned one line only; no verified target dataset/title/period/license.",
+      "opened_url": "https://data.calgary.ca/w/3fy4-eztt/6wv6-hjhs?cur=T2_I97kYpV0",
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R04",
+      "status": "unresolved_publisher_and_genre",
+      "reason": "Inline ArcGIS dashboard URL inaccessible to text renderer; cannot establish city authority, dataset or period. Collection day layer is schedule, not aggregate.",
+      "opened_url": "https://city-dashboard-spatialsolutions.hub.arcgis.com/pages/garbage-recycling",
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R05",
+      "status": "no_target_dataset",
+      "reason": "Collection areas and calendar are geospatial/schedule data; biosolids study and budget are not fixed annual waste dataset.",
+      "opened_url": null,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R06",
+      "status": "no_target_dataset",
+      "reason": "Leaf/drop sites and collection areas are geospatial, Cambridge garbage cans outside jurisdiction; catalogue not identified target dataset.",
+      "opened_url": null,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R07",
+      "status": "no_target_dataset",
+      "reason": "Generic data catalog and city 2024 wrapped publication, no identified annual structured waste aggregate dataset; no broadened genre.",
+      "opened_url": null,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R09",
+      "status": "no_target_dataset",
+      "reason": "Official Info-collections sectors listed, collection route/zone resources not annual operational aggregate; third-party Collecte MTL not municipal authority.",
+      "opened_url": null,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R10",
+      "status": "no_target_dataset",
+      "reason": "Generic portal, older independent waste review, master plan/engagement/policy; no identified 2024 operational aggregate dataset.",
+      "opened_url": null,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R12",
+      "status": "no_target_dataset",
+      "reason": "Waste plan 2023 and update, general environmental catalog, budget; no identified official 2024 aggregate dataset.",
+      "opened_url": null,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R15",
+      "status": "out_of_period_genre",
+      "reason": "Official report/rate index currently shows 2025 tables and a comparison with 2024; no directly linked structured 2024 dataset. Distinct from city data portal license; no values extracted.",
+      "opened_url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/solid-waste-reports/",
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R16",
+      "status": "no_target_dataset",
+      "reason": "2024 regional Metro Vancouver composition study not confirmed city operator; city collection schedule zone layer not annual aggregates; no verified local dataset.",
+      "opened_url": null,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "R18",
+      "status": "out_of_genre_reports_only",
+      "reason": "Two official 2024 report families appear in search results (landfill and management strategy); no identified exact machine-readable dataset. Their potential upstream overlap and report rights unresolved; don't broaden locked data genre.",
+      "opened_url": null,
+      "dataset_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "counts": {
+    "original_policy_slots": 18,
+    "preliminary_policy_slots": 11,
+    "unresolved_metadata": 2,
+    "no_identified_eligible_dataset": 9,
+    "actual_eligible_datasets": 0
+  },
+  "scientific_n": 0,
+  "scientific_admission": false,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
