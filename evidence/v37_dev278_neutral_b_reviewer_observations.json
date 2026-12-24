@@ -1,0 +1,134 @@
+{
+  "schema": "v37_dev278_neutral_b_reviewer_observations",
+  "partition": "method-development/evaluation",
+  "observed_utc": "2026-12-24T15:35:00Z (window approximately 15:29–15:35 UTC)",
+  "packet_sha256": "a4d39b52036e8e7fdc6c249111df2fface9d7c5a703226d9cf65a4d39395b5a6",
+  "capture": "Manual normalization of visible completed final responses; not verbatim, no hidden thinking, no source material or gold. Each independently received same packet in fresh chat.",
+  "reviews": [
+    {
+      "model": "Qwen3.8-Max",
+      "url": "https://chat.qwen.ai/c/65c73abf-aad6-4e37-a224-c91c72a7f702",
+      "settings": "Thinking",
+      "answers": [
+        {
+          "id": "B270-01",
+          "exact": [
+            "9/23"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "Marked count 9+14=23; 3/7=9/21 suggests incorrect denominator, explicitly as possible example, not known cause."
+        },
+        {
+          "id": "B270-04",
+          "exact": [
+            "49/121"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "Two independent draws require (7/11)^2; proposed is single draw probability."
+        },
+        {
+          "id": "B270-07",
+          "exact": [
+            "6/29",
+            "14/29"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "All unknown negative gives 6/29; all positive gives 14/29; proposed uses wrong bounds and not planned fraction."
+        },
+        {
+          "id": "B270-10",
+          "exact": [
+            "735",
+            "744"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "735 rounds up to 740; 744 rounds to 740; 745 rounds up to 750."
+        }
+      ]
+    },
+    {
+      "model": "DeepSeek",
+      "url": "https://chat.deepseek.com/a/chat/s/344ce241-a6b1-4929-acc4-510fb83d1fba",
+      "settings": "DeepThink on; Search off (exact provider model version not displayed)",
+      "answers": [
+        {
+          "id": "B270-01",
+          "exact": [
+            "9/23"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "Only marked eligible, 9 of 23; 3/7=9/21 is wrong denominator."
+        },
+        {
+          "id": "B270-04",
+          "exact": [
+            "49/121"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "Replacement gives independent draws; proposed single-draw probability."
+        },
+        {
+          "id": "B270-07",
+          "exact": [
+            "6/29",
+            "14/29"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "For x in 0..8 positive unknowns, fraction (6+x)/29; min at x=0, max at x=8; proposal ignores confirmed positives/unknowns and fractions."
+        },
+        {
+          "id": "B270-10",
+          "exact": [
+            "735",
+            "744"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "735 is inclusive tie to 740; 745 rounds to 750, maximum 744."
+        }
+      ]
+    },
+    {
+      "model": "Gemini Neon (gemini-4-neon)",
+      "url": "https://aistudio.google.com/prompts/1tmS4elq1AHGiVNxr2fGTHGSZRnQrVC8T",
+      "settings": "Extra High; structured outputs, code execution, function calling, search grounding, URL context off; 31.6s",
+      "answers": [
+        {
+          "id": "B270-01",
+          "exact": [
+            "9/23"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "All 23 marked, 9 orange. 3/7=9/21 is the ratio orange-marked to orange-unmarked; correct algebra; the actual reasoning behind proposed value is not identifiable."
+        },
+        {
+          "id": "B270-04",
+          "exact": [
+            "49/121"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "Independent with replacement gives 49/121; proposed single-draw probability."
+        },
+        {
+          "id": "B270-07",
+          "exact": [
+            "6/29",
+            "14/29"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "6 confirmed, 8 unknown; lower 6/29, upper 14/29; denominator 29 omitted in proposal, ignores fixed six and unknowns."
+        },
+        {
+          "id": "B270-10",
+          "exact": [
+            "735",
+            "744"
+          ],
+          "proposed_correct": false,
+          "final_explanation_summary": "Half-up maps exactly 735 <= n < 745; exact integer bounds [735,744]."
+        }
+      ]
+    }
+  ],
+  "actual_scientific_n": 0,
+  "human_gold": false
+}

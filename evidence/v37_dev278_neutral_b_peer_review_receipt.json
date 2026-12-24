@@ -1,0 +1,196 @@
+{
+  "actual_scientific_n": 0,
+  "all_proposed_wrong": true,
+  "caveat": "Three auxiliary reviews on four exposed synthetic cases, not twelve independent observations and not a model ranking; reasoning origin cannot be identified from wrong value alone. Strict Dev274 ratings and diagnostic Dev275 untouched.",
+  "correct_count": 12,
+  "human_gold": false,
+  "independent_enumeration_sizes": [
+    23,
+    121,
+    256,
+    10
+  ],
+  "model_training": false,
+  "models": [
+    {
+      "cases": [
+        {
+          "exact": [
+            "9/23"
+          ],
+          "id": "B270-01",
+          "numeric_match": true,
+          "observed": [
+            "9/23"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "49/121"
+          ],
+          "id": "B270-04",
+          "numeric_match": true,
+          "observed": [
+            "49/121"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "6/29",
+            "14/29"
+          ],
+          "id": "B270-07",
+          "numeric_match": true,
+          "observed": [
+            "6/29",
+            "14/29"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "735",
+            "744"
+          ],
+          "id": "B270-10",
+          "numeric_match": true,
+          "observed": [
+            "735",
+            "744"
+          ],
+          "proposed_rejected": true
+        }
+      ],
+      "correct_count": 4,
+      "model": "Qwen3.8-Max",
+      "settings": "Thinking",
+      "url": "https://chat.qwen.ai/c/65c73abf-aad6-4e37-a224-c91c72a7f702"
+    },
+    {
+      "cases": [
+        {
+          "exact": [
+            "9/23"
+          ],
+          "id": "B270-01",
+          "numeric_match": true,
+          "observed": [
+            "9/23"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "49/121"
+          ],
+          "id": "B270-04",
+          "numeric_match": true,
+          "observed": [
+            "49/121"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "6/29",
+            "14/29"
+          ],
+          "id": "B270-07",
+          "numeric_match": true,
+          "observed": [
+            "6/29",
+            "14/29"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "735",
+            "744"
+          ],
+          "id": "B270-10",
+          "numeric_match": true,
+          "observed": [
+            "735",
+            "744"
+          ],
+          "proposed_rejected": true
+        }
+      ],
+      "correct_count": 4,
+      "model": "DeepSeek",
+      "settings": "DeepThink on; Search off (exact provider model version not displayed)",
+      "url": "https://chat.deepseek.com/a/chat/s/344ce241-a6b1-4929-acc4-510fb83d1fba"
+    },
+    {
+      "cases": [
+        {
+          "exact": [
+            "9/23"
+          ],
+          "id": "B270-01",
+          "numeric_match": true,
+          "observed": [
+            "9/23"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "49/121"
+          ],
+          "id": "B270-04",
+          "numeric_match": true,
+          "observed": [
+            "49/121"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "6/29",
+            "14/29"
+          ],
+          "id": "B270-07",
+          "numeric_match": true,
+          "observed": [
+            "6/29",
+            "14/29"
+          ],
+          "proposed_rejected": true
+        },
+        {
+          "exact": [
+            "735",
+            "744"
+          ],
+          "id": "B270-10",
+          "numeric_match": true,
+          "observed": [
+            "735",
+            "744"
+          ],
+          "proposed_rejected": true
+        }
+      ],
+      "correct_count": 4,
+      "model": "Gemini Neon (gemini-4-neon)",
+      "settings": "Extra High; structured outputs, code execution, function calling, search grounding, URL context off; 31.6s",
+      "url": "https://aistudio.google.com/prompts/1tmS4elq1AHGiVNxr2fGTHGSZRnQrVC8T"
+    }
+  ],
+  "observation_sha256": "7b80ee4c6d04538eb38720d4a4af593fd1d2e7cd25b623164594d01caa5d9a40",
+  "oracle_cases": [
+    "B270-01",
+    "B270-04",
+    "B270-07",
+    "B270-10"
+  ],
+  "packet_sha256": "a4d39b52036e8e7fdc6c249111df2fface9d7c5a703226d9cf65a4d39395b5a6",
+  "partition": "method-development/evaluation",
+  "reviewed_count": 12,
+  "schema": "v37_dev278_neutral_b_peer_review_receipt",
+  "scientific_admission": false
+}
