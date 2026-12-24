@@ -1,0 +1,50 @@
+{
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false,
+  "new_model_calls": 0,
+  "pins": {
+    "b_runner_dev01.py": "61f5b24e433af8f33b99bc5867329f4b886bc15dfa06a36a7b4a18173c9b7282",
+    "episode_card_dev27.py": "59eda630d4e30877f64741824dbfa6d7a183a4a3012823aeb5a69aca773a8c12",
+    "episode_card_dev51.py": "9156e64c21c178404c2e2f4571f5ff9b43f7f3d73d2924836aa305bc525b201c",
+    "episode_projection_dev216.py": "73fea52dce3e2e9cece7852f92e8a36782508ab4e8c46c3fe551820c2ccc766e",
+    "episode_projection_reference_dev217.py": "a4ddb785eccf93aa769a26cdc92f8dde8ec8739f41e2103c7050d8212989182f",
+    "evidence/v37_dev216_episode_projection.json": "9e4e560b23f119cf169fa771891ce428ef6cd6acc91ac330de393368ee5c17e8",
+    "packet_partial_dev34.py": "ebafc592dc7df003d2f63d1a7f8071a3590302c6765353f712227082a31c0003",
+    "static_adapter_dev207.py": "3e92cb4759025a4ab884c3b0c39cb29ea2192700366711ce045c0ded3cf075d0"
+  },
+  "result": {
+    "cases": 5619,
+    "full_final_with_error_cases": 243,
+    "full_partial_cases": 480,
+    "historical_ids_closed": 0,
+    "observed_receipt_with_zero_recognized_cases": 936,
+    "scientific_actual_n": 0,
+    "suites": [
+      {
+        "labeled_fixtures": 289,
+        "planned_slots": [
+          1,
+          1
+        ]
+      },
+      {
+        "labeled_fixtures": 1105,
+        "planned_slots": [
+          1,
+          2
+        ]
+      },
+      {
+        "labeled_fixtures": 4225,
+        "planned_slots": [
+          2,
+          2
+        ]
+      }
+    ],
+    "zero_recognized_cases": 75
+  },
+  "schema": "dev217_fictional_episode_projection_reference_v1",
+  "scientific_admission": false
+}
