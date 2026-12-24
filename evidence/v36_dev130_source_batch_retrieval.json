@@ -1,0 +1,36 @@
+{
+  "fda_fy2025_monthly_activity_candidate_20261224.html": {
+    "bytes": 77658,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://www.fda.gov/drugs/abbreviated-new-drug-application-anda/generic-drugs-program-activities-report-fy-2025-monthly-performance",
+    "http_status": 200,
+    "last_modified": "Wed, 23 Dec 2026 22:12:22 GMT",
+    "local_basename": "fda_fy2025_monthly_activity_candidate_20261224.html",
+    "requested_url": "https://www.fda.gov/drugs/abbreviated-new-drug-application-anda/generic-drugs-program-activities-report-fy-2025-monthly-performance",
+    "retrieved_utc": "2026-12-24T00:27:29.307447+00:00",
+    "sha256": "d1dcfe558706e4b2150eb7c4629d3514e97b25798d23b28e9266921f8b374406"
+  },
+  "fda_website_policy_20261224.html": {
+    "bytes": 45464,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "http_status": 200,
+    "last_modified": "Wed, 23 Dec 2026 12:32:46 GMT",
+    "local_basename": "fda_website_policy_20261224.html",
+    "requested_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+    "retrieved_utc": "2026-12-24T00:27:29.151064+00:00",
+    "sha256": "9ae65b51fa772da449e1f22c62ab199cc048bcd4e854a1bb4c2f86e1fac5cfa4"
+  },
+  "ftc_hsr_fy_candidate_20261224.csv": {
+    "error": "<HTTPError 404: 'Not Found'>",
+    "requested_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv"
+  },
+  "ftc_hsr_fy_dictionary_20261224.csv": {
+    "error": "<HTTPError 404: 'Not Found'>",
+    "requested_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv"
+  },
+  "ftc_website_policy_20261224.html": {
+    "error": "<HTTPError 404: 'Not Found'>",
+    "requested_url": "https://www.ftc.gov/policy-notices/website-policy"
+  }
+}
