@@ -1,0 +1,209 @@
+{
+  "actual_uncached_treasury_exact_match": true,
+  "actual_uncached_treasury_sha256": "dd25e1424b3a3c8fbe51fa9673150c52eb34c9c2602086afa2001d9a66227d26",
+  "admitted": false,
+  "calibration_access": false,
+  "failed_closed_invalid": true,
+  "holdout_access": false,
+  "independence_verified": false,
+  "model_training": false,
+  "schema": "v36_dev123_current_batch_audit_v1",
+  "scientific_acceptance": false,
+  "scope": "isolated same-process cache, immutable validators only; no persistent cache or scientific independence",
+  "worker": {
+    "admitted": false,
+    "after": {
+      "external": {
+        "eia_us_electricity_profile_2024_candidate_20261223.html": "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f",
+        "eia_us_electricity_profile_2024_candidate_20261223.meta.json": "c420df42b57782d9d6cb042bdbae04bed2018c09a6c1783958715c462e1d77d8",
+        "loc_general_info_candidate_20261223.html": "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+        "loc_informacion_general_candidate_20261223.html": "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3",
+        "nara_fy2024_performance_candidate_20261223.pdf": "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b",
+        "nara_privacy_use_policy_20261223.html": "fd049b283a3314cf464bea2ffb57520ed9d2c8164fef903d4a638e5bc04a50d2",
+        "treasury_mts_nov2026_candidate_20261224.meta.json": "40535e7bd070b1472846eb7622703a9f63dc3e703816b184eb6bdf319fc84ccc",
+        "treasury_mts_nov2026_candidate_20261224.pdf": "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5",
+        "treasury_mts_nov2026_candidate_table1_page.png": "65d43f6011226685253925cbb07e81d5e2f9a863aa1182c4a770d0e60ff0fca0",
+        "usgs_mcs2025_lithium_candidate.pdf": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b"
+      },
+      "tracked": {
+        "external_source_sha256": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b",
+        "head": "ec831afbd6a791b0d885975b072968939acce2df",
+        "tracked_count": 1398,
+        "worktree_sha256": "7af32928cee1a6efbdd0dd3d12967d98a179ac120e9be0e49dd19337fbbd1af9"
+      }
+    },
+    "before": {
+      "external": {
+        "eia_us_electricity_profile_2024_candidate_20261223.html": "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f",
+        "eia_us_electricity_profile_2024_candidate_20261223.meta.json": "c420df42b57782d9d6cb042bdbae04bed2018c09a6c1783958715c462e1d77d8",
+        "loc_general_info_candidate_20261223.html": "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+        "loc_informacion_general_candidate_20261223.html": "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3",
+        "nara_fy2024_performance_candidate_20261223.pdf": "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b",
+        "nara_privacy_use_policy_20261223.html": "fd049b283a3314cf464bea2ffb57520ed9d2c8164fef903d4a638e5bc04a50d2",
+        "treasury_mts_nov2026_candidate_20261224.meta.json": "40535e7bd070b1472846eb7622703a9f63dc3e703816b184eb6bdf319fc84ccc",
+        "treasury_mts_nov2026_candidate_20261224.pdf": "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5",
+        "treasury_mts_nov2026_candidate_table1_page.png": "65d43f6011226685253925cbb07e81d5e2f9a863aa1182c4a770d0e60ff0fca0",
+        "usgs_mcs2025_lithium_candidate.pdf": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b"
+      },
+      "tracked": {
+        "external_source_sha256": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b",
+        "head": "ec831afbd6a791b0d885975b072968939acce2df",
+        "tracked_count": 1398,
+        "worktree_sha256": "7af32928cee1a6efbdd0dd3d12967d98a179ac120e9be0e49dd19337fbbd1af9"
+      }
+    },
+    "independence_verified": false,
+    "results": [
+      {
+        "name": "treasury_before",
+        "result": {
+          "admitted": false,
+          "direct_collisions": [],
+          "excluded": false,
+          "independence_verified": false,
+          "linked_collisions": []
+        },
+        "stage": "pre_reservation"
+      },
+      {
+        "name": "treasury_after",
+        "result": {
+          "admitted": false,
+          "direct_collisions": [
+            "treasury_mts_nov2026_fy2027_series"
+          ],
+          "excluded": true,
+          "independence_verified": false,
+          "linked_collisions": []
+        },
+        "stage": "current"
+      },
+      {
+        "name": "nara_known",
+        "result": {
+          "admitted": false,
+          "direct_collisions": [
+            "nara_fy2024_annual_performance_catalog_digitization"
+          ],
+          "excluded": true,
+          "independence_verified": false,
+          "linked_collisions": []
+        },
+        "stage": "current"
+      },
+      {
+        "name": "c46_known",
+        "result": {
+          "admitted": false,
+          "direct_collisions": [
+            "fictional_filter_crack_c46"
+          ],
+          "excluded": true,
+          "independence_verified": false,
+          "linked_collisions": []
+        },
+        "stage": "current"
+      },
+      {
+        "name": "unknown",
+        "result": {
+          "admitted": false,
+          "direct_collisions": [],
+          "excluded": false,
+          "independence_verified": false,
+          "linked_collisions": []
+        },
+        "stage": "current"
+      }
+    ],
+    "schema": "v36_dev123_current_batch_worker_v1",
+    "seconds": 15.69,
+    "stats": {
+      "a011_local_plan.load": {
+        "computed": 1,
+        "hits": 0
+      },
+      "a011_seen_prompt_delta.verify": {
+        "computed": 1,
+        "hits": 23
+      },
+      "a011_source_snapshot.verify": {
+        "computed": 1,
+        "hits": 1
+      },
+      "a012_atomic_prereg.verify": {
+        "computed": 1,
+        "hits": 24
+      },
+      "a012_atomic_prereg.verify_candidate": {
+        "computed": 1,
+        "hits": 0
+      },
+      "a013_bts_source_intake.verify": {
+        "computed": 1,
+        "hits": 24
+      },
+      "a013_local_plan.load": {
+        "computed": 1,
+        "hits": 0
+      },
+      "a013_local_plan.seen_verify": {
+        "computed": 1,
+        "hits": 23
+      },
+      "a014_bea_source_intake.verify": {
+        "computed": 1,
+        "hits": 22
+      },
+      "a014_local_plan.load": {
+        "computed": 1,
+        "hits": 0
+      },
+      "a014_local_plan.seen_verify": {
+        "computed": 1,
+        "hits": 22
+      },
+      "a015_gap_atomic_candidate.verify": {
+        "computed": 1,
+        "hits": 20
+      },
+      "a016_witness_atomic_candidate.verify": {
+        "computed": 1,
+        "hits": 19
+      },
+      "b_factor_dev42_plan.load": {
+        "computed": 1,
+        "hits": 20
+      },
+      "b_seed_covariance_dev39_plan.load": {
+        "computed": 1,
+        "hits": 0
+      },
+      "c44_live_plan.load": {
+        "computed": 1,
+        "hits": 17
+      },
+      "c45_scope_atomic_plan.seen": {
+        "computed": 1,
+        "hits": 6
+      },
+      "c46_scope_context_plan.seen": {
+        "computed": 1,
+        "hits": 4
+      },
+      "eval_exclusion_extension_dev06.verify": {
+        "computed": 1,
+        "hits": 49
+      },
+      "seen_content_delta_dev07.verify": {
+        "computed": 1,
+        "hits": 49
+      },
+      "seen_content_delta_dev11.verify": {
+        "computed": 1,
+        "hits": 50
+      }
+    },
+    "worker_sha256": "78bbea5c0ded9424578627d896ea1c3079e75323ab4cf3413b251442afaf4505"
+  }
+}

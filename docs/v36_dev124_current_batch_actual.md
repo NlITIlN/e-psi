@@ -1,0 +1,7 @@
+# Dev124 - actual isolated current-chain cache comparison
+
+Method-development/evaluation only. Dev123 preregistered source `ec831afbd6a791b0d885975b072968939acce2df` ran in isolation on MSI. All five actual cases matched their declared outcomes: pre-reservation Treasury exactly equals Dev121 uncached result (not excluded and not admitted); current Treasury, NARA and original C46 packet explicitly excluded under their existing known roots; unrelated unknown not admitted. Separate invalid-provenance worker failed closed with no result.
+
+Worker 15.690 seconds, total caller 17.432 seconds, exit 0, empty stderr. 21 immutable no-argument validators each computed once, 373 reuse hits in this worker; no process-persistent cache or cached candidate outcomes. All 1,398 tracked files and ten named external source artifacts had identical before/after fingerprints. Earlier uncached Treasury single case was 429.864 seconds; the five-case elapsed comparison is observed on the same host, not a controlled throughput benchmark or universal equivalence proof.
+
+Result SHA-256 `6740dcffbf9be26d8748045f576136b2d23b595939cd91ade1c64b476386a612`, raw stdout/stderr/exit envelope SHA-256 `6791d487aaf7265a097db9373264a0cb2b7b0d047a7d858ed67655a4e0eea56e`. Three direct receipt/schema tests passed, 0.043 s, exit 0. No scientific independence or admission, no model training, no Calibration/Holdout. The isolated cached path may help future prospective batch screens but requires scoped evidence and updated reservations; absence of exact match never proves independence.
