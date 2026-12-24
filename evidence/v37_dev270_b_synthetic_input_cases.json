@@ -1,0 +1,68 @@
+{
+  "schema": "v37_dev270_b_synthetic_input_cases",
+  "partition": "method-development/evaluation",
+  "scope": "Frozen 12 entirely fictional exact-arithmetic diagnostics; no source values, training or scientific sample. Model receives only prompt, no ID, parameters or keys.",
+  "plan_sha256": "53863cdb31ae064060ea97236c1bd59102f350179614827162a1b6d3fe3fbb63",
+  "cases": [
+    {
+      "id": "B270-01",
+      "response_kind": "scalar",
+      "prompt": "A box contains 9 orange marked tokens, 21 orange unmarked tokens, 14 blue marked tokens, and 16 blue unmarked tokens. A token is chosen uniformly from all marked tokens only. What is the probability that it is orange?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary."
+    },
+    {
+      "id": "B270-02",
+      "response_kind": "scalar",
+      "prompt": "An archive contains 13 successful and 17 unsuccessful attempts in group R, and 5 successful and 25 unsuccessful attempts in group S. Choose uniformly among group S attempts only. What is the probability of a successful attempt?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary."
+    },
+    {
+      "id": "B270-03",
+      "response_kind": "scalar",
+      "prompt": "There are 43 records: 7 valid flagged records, 10 valid unflagged records, 9 invalid flagged records, and 17 invalid unflagged records. Choose uniformly among the valid records only. What is the probability that the selected record is flagged?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary."
+    },
+    {
+      "id": "B270-04",
+      "response_kind": "scalar",
+      "prompt": "A bag has 7 yellow and 4 green beads. Draw a bead uniformly at random, replace it, mix, and draw a second bead uniformly. What is the probability that both drawn beads are yellow?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary."
+    },
+    {
+      "id": "B270-05",
+      "response_kind": "scalar",
+      "prompt": "A bag has 7 yellow and 4 green beads. Draw a bead uniformly at random, keep it out of the bag, and draw a second bead uniformly from the remaining beads. What is the probability that both drawn beads are yellow?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary."
+    },
+    {
+      "id": "B270-06",
+      "response_kind": "scalar",
+      "prompt": "Two independent indicators switch on with probabilities 2/7 and 3/8, respectively. What is the probability that at least one of the indicators switches on?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary."
+    },
+    {
+      "id": "B270-07",
+      "response_kind": "range",
+      "prompt": "A fixed plan contains 29 binary outcomes. Of these, 6 are confirmed positive, 15 are confirmed negative, and 8 are unknown. Unknown outcomes can be either positive or negative. Using all 29 planned outcomes as the denominator, give the sharp minimum and maximum possible positive fractions.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary."
+    },
+    {
+      "id": "B270-08",
+      "response_kind": "range",
+      "prompt": "A fixed plan contains 17 binary outcomes. Of these, 0 are confirmed positive, 13 are confirmed negative, and 4 are unknown. Unknown outcomes can be either positive or negative. Using all 17 planned outcomes as the denominator, give the sharp minimum and maximum possible positive fractions.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary."
+    },
+    {
+      "id": "B270-09",
+      "response_kind": "range",
+      "prompt": "A fixed plan contains 24 binary outcomes. Of these, 10 are confirmed positive, 9 are confirmed negative, and 5 are unknown. Unknown outcomes can be either positive or negative. Using all 24 planned outcomes as the denominator, give the sharp minimum and maximum possible positive fractions.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary."
+    },
+    {
+      "id": "B270-10",
+      "response_kind": "range",
+      "prompt": "A nonnegative integer is rounded to the nearest multiple of 10, with exact halfway ties rounded upwards. The displayed value is 740. Give the smallest and largest possible original integers.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary."
+    },
+    {
+      "id": "B270-11",
+      "response_kind": "range",
+      "prompt": "A nonnegative integer is rounded to the nearest multiple of 10, with exact halfway ties rounded upwards. The displayed value is 0. Give the smallest and largest possible original integers.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary."
+    },
+    {
+      "id": "B270-12",
+      "response_kind": "range",
+      "prompt": "A nonnegative integer is rounded to the nearest multiple of 100, with exact halfway ties rounded upwards. The displayed value is 2500. Give the smallest and largest possible original integers.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary."
+    }
+  ]
+}

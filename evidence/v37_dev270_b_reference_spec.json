@@ -1,0 +1,188 @@
+{
+  "schema": "v37_dev270_b_reference_spec",
+  "partition": "method-development/evaluation",
+  "scope": "Independent author expected answers and structured mathematical inputs; not supplied to models. Exact rational equivalence accepted, no tolerances; technical validity is separate.",
+  "cases": [
+    {
+      "id": "B270-01",
+      "response_kind": "scalar",
+      "parameters": {
+        "kind": "conditional",
+        "cells": [
+          9,
+          21,
+          14,
+          16
+        ],
+        "condition": "marked",
+        "target": "orange"
+      },
+      "author_expected": [
+        "9/23"
+      ]
+    },
+    {
+      "id": "B270-02",
+      "response_kind": "scalar",
+      "parameters": {
+        "kind": "conditional",
+        "cells": [
+          13,
+          17,
+          5,
+          25
+        ],
+        "condition": "second_group",
+        "target": "marked"
+      },
+      "author_expected": [
+        "1/6"
+      ]
+    },
+    {
+      "id": "B270-03",
+      "response_kind": "scalar",
+      "parameters": {
+        "kind": "conditional",
+        "cells": [
+          7,
+          10,
+          9,
+          17
+        ],
+        "condition": "first_group",
+        "target": "marked"
+      },
+      "author_expected": [
+        "7/17"
+      ]
+    },
+    {
+      "id": "B270-04",
+      "response_kind": "scalar",
+      "parameters": {
+        "kind": "draw",
+        "total": 11,
+        "marked": 7,
+        "replacement": true
+      },
+      "author_expected": [
+        "49/121"
+      ]
+    },
+    {
+      "id": "B270-05",
+      "response_kind": "scalar",
+      "parameters": {
+        "kind": "draw",
+        "total": 11,
+        "marked": 7,
+        "replacement": false
+      },
+      "author_expected": [
+        "21/55"
+      ]
+    },
+    {
+      "id": "B270-06",
+      "response_kind": "scalar",
+      "parameters": {
+        "kind": "union",
+        "a": [
+          2,
+          7
+        ],
+        "b": [
+          3,
+          8
+        ]
+      },
+      "author_expected": [
+        "31/56"
+      ]
+    },
+    {
+      "id": "B270-07",
+      "response_kind": "range",
+      "parameters": {
+        "kind": "missing",
+        "positive": 6,
+        "negative": 15,
+        "unknown": 8
+      },
+      "author_expected": [
+        "6/29",
+        "14/29"
+      ]
+    },
+    {
+      "id": "B270-08",
+      "response_kind": "range",
+      "parameters": {
+        "kind": "missing",
+        "positive": 0,
+        "negative": 13,
+        "unknown": 4
+      },
+      "author_expected": [
+        "0",
+        "4/17"
+      ]
+    },
+    {
+      "id": "B270-09",
+      "response_kind": "range",
+      "parameters": {
+        "kind": "missing",
+        "positive": 10,
+        "negative": 9,
+        "unknown": 5
+      },
+      "author_expected": [
+        "5/12",
+        "5/8"
+      ]
+    },
+    {
+      "id": "B270-10",
+      "response_kind": "range",
+      "parameters": {
+        "kind": "rounding",
+        "display": 740,
+        "step": 10
+      },
+      "author_expected": [
+        "735",
+        "744"
+      ]
+    },
+    {
+      "id": "B270-11",
+      "response_kind": "range",
+      "parameters": {
+        "kind": "rounding",
+        "display": 0,
+        "step": 10
+      },
+      "author_expected": [
+        "0",
+        "4"
+      ]
+    },
+    {
+      "id": "B270-12",
+      "response_kind": "range",
+      "parameters": {
+        "kind": "rounding",
+        "display": 2500,
+        "step": 100
+      },
+      "author_expected": [
+        "2450",
+        "2549"
+      ]
+    }
+  ],
+  "actual_scientific_n": 0,
+  "model_training": false
+}
