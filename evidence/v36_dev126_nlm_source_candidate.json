@@ -1,0 +1,167 @@
+{
+  "calibration_access": false,
+  "candidate": {
+    "aliases": [
+      "NLM number of authors per MEDLINE PubMed citation 2023 baseline",
+      "NLM personal author aggregate statistics"
+    ],
+    "lineage_reviewed": true,
+    "root": "nlm_pubmed_2023_baseline_personal_author_counts",
+    "source_snapshot_sha256": "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598",
+    "source_text": "Source: National Library of Medicine. Own factual summary of 2023 MEDLINE/PubMed baseline statistics webpage, personal author count table; completed records at the end of NLM 2022 production year. All publication bins: available records 34960700, records with personal author information 34218945, personal author occurrences 150368250, displayed mean 4.39/max 5154. The 2020-2023 publication-date group: 4581533,4537573,28972185,6.38,2959. The 2015-2019 group: 5734130,5659731,33319720,5.89,5154. The three numerical means match dividing occurrences by records with personal author information, not by all records. Publication bins and baseline edition are different dimensions. No NLM endorsement or current PubMed total claim.",
+    "source_urls": [
+      "https://www.nlm.nih.gov/bsd/authors1.html"
+    ],
+    "template_ids": [
+      "nlm_personal_author_denominator_dev126"
+    ],
+    "template_skeleton": "personal author occurrences divided by records with author information or total records; baseline edition and publication bins distinct"
+  },
+  "diagnostic_scope": {
+    "locator": "Personal Author Counts table, All; 2020-2023; 2015-2019 rows, source note",
+    "registry_sha256": "ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff",
+    "related_roots": [],
+    "root": "nlm_pubmed_2023_baseline_personal_author_counts",
+    "schema": "v36_dev105_prospective_synthetic_source_v1",
+    "source_sha256": "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598",
+    "synthetic": true,
+    "urls": [
+      "https://nlm.nih.gov/bsd/authors1.html"
+    ],
+    "version": "2023 statistical reports on MEDLINE/PubMed baseline; page describes completed records end of NLM 2022 production year"
+  },
+  "diagnostic_screen": {
+    "calibration_access": false,
+    "claims_authenticated": false,
+    "collision_reasons": {
+      "declared_relation": [],
+      "root": [],
+      "source_sha256": [],
+      "url": []
+    },
+    "failed": [],
+    "holdout_access": false,
+    "human_reference": false,
+    "independence_verified": false,
+    "independent_unit_id": null,
+    "known_collision": false,
+    "legal_clearance": false,
+    "model_training": false,
+    "nominal_n": null,
+    "policy_exposure": {
+      "hash": false,
+      "urls": []
+    },
+    "scientific_acceptance": false,
+    "scientific_admission": false,
+    "scope_sha256": "c5c8093178790a23a3103e48ffc5d35978f0259ef532ea3bbeaa72567b2503ae",
+    "status": "unverified",
+    "unverified": [
+      "material_specific_rights",
+      "lineage_review",
+      "independent_sampling_design",
+      "human_reference_protocol",
+      "method_preregistration",
+      "partition_frozen_before_variants",
+      "calibration_protocol_fixed",
+      "authenticated_external_review_and_real_design_absent"
+    ]
+  },
+  "exclude_future_calibration_holdout": true,
+  "full_historical_screen": "pending",
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "local_factual_summary": "Source: National Library of Medicine. Own factual summary of 2023 MEDLINE/PubMed baseline statistics webpage, personal author count table; completed records at the end of NLM 2022 production year. All publication bins: available records 34960700, records with personal author information 34218945, personal author occurrences 150368250, displayed mean 4.39/max 5154. The 2020-2023 publication-date group: 4581533,4537573,28972185,6.38,2959. The 2015-2019 group: 5734130,5659731,33319720,5.89,5154. The three numerical means match dividing occurrences by records with personal author information, not by all records. Publication bins and baseline edition are different dimensions. No NLM endorsement or current PubMed total claim.",
+  "model_dispatch": false,
+  "model_training": false,
+  "reference": {
+    "actual_mean_rounding_rule_identified": false,
+    "all_records_denominator_matches_none": true,
+    "conditional_denominator_matches_all_three": true,
+    "near_6_385_midpoint_margin": "43721/907514600",
+    "publication_bins_independent": false,
+    "rows": {
+      "2015-2019": {
+        "all_records_exact": "3331972/573413",
+        "all_records_rounded": "581/100",
+        "conditional_exact": "4759960/808533",
+        "conditional_rounded": "589/100",
+        "displayed_average": "589/100",
+        "maximum": 5154,
+        "personal_author_occurrences": 33319720,
+        "records_with_personal_author_information": 5659731,
+        "total_records": 5734130,
+        "without_personal_author_information": 74399
+      },
+      "2020-2023*": {
+        "all_records_exact": "2633835/416503",
+        "all_records_rounded": "158/25",
+        "conditional_exact": "28972185/4537573",
+        "conditional_rounded": "319/50",
+        "displayed_average": "319/50",
+        "maximum": 2959,
+        "personal_author_occurrences": 28972185,
+        "records_with_personal_author_information": 4537573,
+        "total_records": 4581533,
+        "without_personal_author_information": 43960
+      },
+      "All": {
+        "all_records_exact": "3007365/699214",
+        "all_records_rounded": "43/10",
+        "conditional_exact": "10024550/2281263",
+        "conditional_rounded": "439/100",
+        "displayed_average": "439/100",
+        "maximum": 5154,
+        "personal_author_occurrences": 150368250,
+        "records_with_personal_author_information": 34218945,
+        "total_records": 34960700,
+        "without_personal_author_information": 741755
+      }
+    }
+  },
+  "related_series": "NLM annual MEDLINE/PubMed baseline citation statistics, PubMed yearly records and related data snapshots may share upstream citation records; do not make new family per publication date bin or edition. Host agency not proof of independence.",
+  "rights_observation": "NLM website policy permits reproduction of US-government-authored information in US with credit, distinguishes third-party works and non-US restrictions. Use local aggregate institutional numeric facts in own words only, Source: National Library of Medicine, no implication of endorsement, no names/abstracts/publication texts, no bulk citation download, no outside disclosure or full HTML republication. Not blanket legal clearance.",
+  "schema": "v36_dev126_nlm_source_candidate_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "seen": true,
+  "source_evidence": {
+    "policy": {
+      "bytes": 43526,
+      "content_type": "text/html",
+      "final_url": "https://www.nlm.nih.gov/web_policies.html",
+      "http_status": 200,
+      "last_modified": "Wed, 07 Oct 2026 12:49:33 GMT",
+      "local_basename": "nlm_web_policies_current_20261224.html",
+      "requested_url": "https://www.nlm.nih.gov/web_policies.html",
+      "retrieved_utc": "2026-12-24T00:19:44.092809+00:00",
+      "sha256": "c8b7026b5c3fcfd1b0cb88755077f6a99a5f2159eecd42b0e7d1a5ad9b30ec55"
+    },
+    "redirect": {
+      "bytes": 17164,
+      "content_type": "text/html",
+      "final_url": "https://www.nlm.nih.gov/copyright.html",
+      "http_status": 200,
+      "last_modified": "Mon, 24 Aug 2026 03:31:41 GMT",
+      "local_basename": "nlm_web_copyright_policy_20261224.html",
+      "requested_url": "https://www.nlm.nih.gov/copyright.html",
+      "retrieved_utc": "2026-12-24T00:19:03.158037+00:00",
+      "sha256": "e1541618507e6b71430670b999e49039a6397a3860bdb741a83ce43a8723311e"
+    },
+    "source": {
+      "bytes": 39206,
+      "content_type": "text/html",
+      "final_url": "https://www.nlm.nih.gov/bsd/authors1.html",
+      "http_status": 200,
+      "last_modified": "Wed, 07 Oct 2026 12:43:15 GMT",
+      "local_basename": "nlm_authors_baseline2023_candidate_20261224.html",
+      "requested_url": "https://www.nlm.nih.gov/bsd/authors1.html",
+      "retrieved_utc": "2026-12-24T00:19:02.390550+00:00",
+      "sha256": "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598"
+    }
+  },
+  "source_only_prereg_sha256": "bab04c8c136b1b0cb15581b5a9afe70664a9cc0411cdf24c9a425c2161ec388a",
+  "source_type": "aggregate statistics HTML, no citation records, names, abstracts or bulk data"
+}
