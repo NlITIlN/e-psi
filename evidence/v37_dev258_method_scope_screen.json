@@ -1,0 +1,271 @@
+{
+  "schema": "e-psi-v37-dev258_method_scope_screen",
+  "partition": "method-development/evaluation",
+  "title_screen_sha256": "7669762f5c75ec535033f35059c0f95cd6682cd4f5f37e187635b60c56cb5970",
+  "scope": "Seven fixed primary documents plus three directly linked Acas method/policy pages, no substitute metric or new selection; 10 direct retrievals 200. Direct-byte fingerprints supplement hosted web passages; byte equivalence between hosted and local not claimed. Related links narrowly captured; not crawled.",
+  "rows": [
+    {
+      "slot": "G01",
+      "selected_method_url": "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025",
+      "source_date": "FY2024–25 index; Q4 bulletin 2025-07-04; quality 2024-12-20; copyright reviewed 2022-09-21",
+      "rights": "Acas own copyright notice has OGL except exclusions and expressly allows accurate research reproduction with attribution; third party exclusions remain. Conditional only.",
+      "locator": "Index Apr–Jun note; Q4 bulletin §§1,2,5,6; quality §§Introduction, Accuracy and reliability.",
+      "finding": "Glossary defines event as answered incoming calls, not people. Q4 bulletin gives four rounded quarter volumes for the full fiscal year. Quality report distinguishes automatically recorded calls from manually recorded topics; about 95% calls have DCS records. No exact crosswalk with corporate annual count; source discrepancy exceeds nearest rounding tolerance.",
+      "method_scope": "event_definition_supported_exact_count_unreconciled",
+      "method_verified": false,
+      "quarter_check": {
+        "rounded_quarters": [
+          130100,
+          144800,
+          158700,
+          165100
+        ],
+        "rounded_sum": 598700,
+        "annual_report_count": 594110,
+        "difference": 4590,
+        "nearest_rounding_total_abs_bound": 200,
+        "min_gap_if_same_population_and_nearest_rounding": 4390,
+        "assumptions": "Four disjoint fiscal quarters, same event definition/population, nearest hundred rounding; not established. No exact annual reconciliation, cause unknown."
+      },
+      "auxiliary_urls": [
+        "https://www.acas.org.uk/copyright",
+        "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025/january-to-march-2025",
+        "https://www.acas.org.uk/about-us/service-statistics/helpline/data-quality-report"
+      ],
+      "scientific_admission": false
+    },
+    {
+      "slot": "G03",
+      "selected_method_url": null,
+      "rights": "Not assessed for new method document.",
+      "locator": null,
+      "finding": "No predefined relevant method title; no replacement.",
+      "method_scope": "no_method_title",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G07",
+      "selected_method_url": "https://www.gov.uk/government/publications/forestry-commission-enforcement-policy/forestry-commission-enforcement-policy-guidance-notes",
+      "source_date": "Updated 2024-01-17",
+      "rights": "Publication-specific Crown OGL3 conditional; third-party caveat.",
+      "locator": "§1 and §5 Section 17(A).",
+      "finding": "Forestry Commission serves restocking notices after unauthorised felling; distinguish subsequent enforcement notice, court order, compliance and environmental outcomes. Explicit cross-agency collaboration including Defra/Natural England/Environment Agency. No count rule or exact FY reconciliation.",
+      "method_scope": "event_role_only",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G10",
+      "selected_method_url": "https://www.gov.uk/government/statistics/facts-and-figures-patents-trade-marks-designs-and-hearings-2024/facts-and-figures-patents-trade-marks-designs-and-hearings-2024",
+      "source_date": "Published 2025-06-26; calendar 2024",
+      "rights": "Publication-specific Crown OGL3 conditional; third-party caveat.",
+      "locator": "§§2 Hearings, 4 Hearings, 5 Data source, 6 IP timelines.",
+      "finding": "Calendar-year administrative release receives hearing activity from relevant IPO teams; discontinued some data items. Hearings/oppositions and final decisions are distinct; official statistics explicitly warn against comparing applications and grants as a cohort success rate. No fiscal tribunal decisions crosswalk.",
+      "method_scope": "different_period_and_units",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G11",
+      "selected_method_url": "https://www.gov.uk/government/groups/insolvency-service-criminal-enforcement-team",
+      "source_date": "Undated page, team marked closed/replaced",
+      "rights": "General GOV.UK footer OGL3 except otherwise; no specific publication licence; conditional only.",
+      "locator": "Opening paragraphs and replacement notice.",
+      "finding": "Historical team role involved criminal investigations, referral, lawyer assessment and cases brought to court. Group is closed/replaced; no FY prosecution count or partner-specific accounting method.",
+      "method_scope": "obsolete_role_context_only",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G13",
+      "selected_method_url": "https://www.gov.uk/government/publications/natural-england-key-performance-indicator-information/natural-england-key-performance-indicator-information-2024-to-2025",
+      "source_date": "Updated 2026-04-28, FY2024–25",
+      "rights": "Publication-specific Crown OGL3 conditional; third-party caveat.",
+      "locator": "Performance analysis KPI A #3; framework introduction and KPI A #6.",
+      "finding": "Same publisher explicitly repeats target 80 and 106 completed and published condition assessments; not an independent source. Framework aligns with Defra plan, separately identifies Forestry Commission ecologist resources for another KPI, does not establish MPA feature counting rule or partner lineage. Do not equate 106 assessments with unique MPA sites.",
+      "method_scope": "same_family_metric_corroborated_count_rule_unknown",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G14",
+      "selected_method_url": "https://www.gov.uk/government/statistics/state-funded-schools-inspections-and-outcomes-as-at-31-december-2024/methodology-state-funded-schools-inspections-and-outcomes-as-at-31-december-2024",
+      "source_date": "Published 2025-03-20, as at 2024-12-31",
+      "rights": "Publication-specific Crown OGL3 conditional; §Accessibility also OGL with logo exclusion.",
+      "locator": "Accuracy/reliability, Data obtained from other sources, Selection process, Methodology.",
+      "finding": "Official statistics use inspection administrative systems, DfE school register and academic-year published inspections with one-month publication cutoff; withheld/withdrawn reports excluded; schools selected by risk and intervals. These conditions concern separate statistical release, not verified corporate FY total or test visits. No crosswalk.",
+      "method_scope": "different_period_cutoff_and_upstream",
+      "method_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G16",
+      "selected_method_url": "https://www.gov.uk/government/organisations/rural-payments-agency/about/complaints-procedure",
+      "source_date": "Undated current procedure",
+      "rights": "General GOV.UK footer OGL3 except otherwise; conditional only.",
+      "locator": "Three-step procedure and Step 2 formal complaints.",
+      "finding": "Queries, formal complaints and appeals are separate stages with exceptions. Procedure describes investigation but not annual closure taxonomy or counting rule for withdrawn/cancelled/resolved.",
+      "method_scope": "current_process_only",
+      "method_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "direct_fetches": [
+    {
+      "url": "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025",
+      "http": 200,
+      "raw_sha256": "1a856bddb014c117b5b8e11a8e85d458f2b1dba0886318168a342ea91d007520",
+      "bytes": 36180,
+      "main_sha256": "f516ee29f7d9d74f29c71574ecef493e3afbaecc3dd90674e55ca9c7a143bfee",
+      "related_links": [
+        {
+          "label": "Bulletin: Acas helpline data (January to March 2025)",
+          "url": "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025/january-to-march-2025"
+        },
+        {
+          "label": "Tables: Acas helpline data January to March 2025 (OpenDocument Spreadsheet format, 13KB)",
+          "url": "https://www.acas.org.uk/sites/default/files/2025-07/tables-helpline-data-Jan-to-Mar-2025.xlsx"
+        },
+        {
+          "label": "Bulletin: Acas helpline data (October to December 2024)",
+          "url": "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025/october-to-december-2024"
+        },
+        {
+          "label": "Tables: Acas helpline data October to December 2024 (OpenDocument Spreadsheet format, 13KB)",
+          "url": "https://www.acas.org.uk/sites/default/files/2025-03/tables-helpline-data-october-to-december-2024.ods"
+        },
+        {
+          "label": "Bulletin: Acas helpline data (July to September 2024)",
+          "url": "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025/july-to-september-2024"
+        },
+        {
+          "label": "Tables: Acas helpline data July to September 2024 (OpenDocument Spreadsheet format, 38KB)",
+          "url": "https://www.acas.org.uk/sites/default/files/2024-12/tables-helpline-data-july-to-september-2024_0.xlsx"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/forestry-commission-enforcement-policy/forestry-commission-enforcement-policy-guidance-notes",
+      "http": 200,
+      "raw_sha256": "14eb4198064cb63944c9f78166c7d139a51d25544a64f1e73073c676e29e6557",
+      "bytes": 137670,
+      "main_sha256": "5d16625620ed46c5ee2f80914006fe3a029656051cd32d5826867d35efdd3b3d",
+      "related_links": []
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/facts-and-figures-patents-trade-marks-designs-and-hearings-2024/facts-and-figures-patents-trade-marks-designs-and-hearings-2024",
+      "http": 200,
+      "raw_sha256": "8c49995ff5ecb937949eabd70b54c34746c1383830a0d45d4ce82075309ebe25",
+      "bytes": 147649,
+      "main_sha256": "dd5fcfe0fcb2516cec6f5ceb7d20fa141db511d7131ed786a2c4e3af78f23667",
+      "related_links": [
+        {
+          "label": "data set",
+          "url": "https://assets.publishing.service.gov.uk/media/684aca4fa3c112ee2996ff41/IPO-Fact-Figures-Data-Download-2024.xlsx"
+        },
+        {
+          "label": "copyright",
+          "url": "https://www.gov.uk/topic/intellectual-property/copyright"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/groups/insolvency-service-criminal-enforcement-team",
+      "http": 200,
+      "raw_sha256": "05e661044836751ba4e85b96261f87a3ed1f29dbb89c31183b885a3fce5b4542",
+      "bytes": 68859,
+      "main_sha256": "28749d09d682b2c940d9d62f5865c6a2b14e84a3870320f35d29d01f78b89e54",
+      "related_links": [
+        {
+          "label": "Insolvency Service Legal Services Directorate and Insolvency Service Criminal Investigations Team",
+          "url": "https://www.gov.uk/government/groups/insolvency-service-legal-services-directorate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/natural-england-key-performance-indicator-information/natural-england-key-performance-indicator-information-2024-to-2025",
+      "http": 200,
+      "raw_sha256": "be23b30eee7baff6359b8ae8849789a65d20f77a85098340a628e3f71cb94a6d",
+      "bytes": 120047,
+      "main_sha256": "483cbf1ab293791b066222c3b5bdfe1f0b33b2d875fc82cc774733ae4c74c9fd",
+      "related_links": []
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/state-funded-schools-inspections-and-outcomes-as-at-31-december-2024/methodology-state-funded-schools-inspections-and-outcomes-as-at-31-december-2024",
+      "http": 200,
+      "raw_sha256": "b41f0eff3d818595e56550cb1c5f3fb64fc3c942cf1efcc128e3cf3cdc7b8c0c",
+      "bytes": 137552,
+      "main_sha256": "dcc4d761d7b95a66cbcc2bc2404999be58b147c2a8e3fb0c3a4b3e4f8638032f",
+      "related_links": [
+        {
+          "label": "Get Information about Schools",
+          "url": "https://get-information-schools.service.gov.uk/"
+        },
+        {
+          "label": "management information",
+          "url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes"
+        },
+        {
+          "label": "Open Government Licence",
+          "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/"
+        },
+        {
+          "label": "statistical glossary",
+          "url": "https://www.gov.uk/guidance/glossary-of-terms-ofsted-statistics#Schoolsglossary"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/organisations/rural-payments-agency/about/complaints-procedure",
+      "http": 200,
+      "raw_sha256": "8de80b6d9f0889b41ad3fb26b27e2a6d545db8784a6d7a91c0d1fe55137282e6",
+      "bytes": 106132,
+      "main_sha256": "08671ed5ccfbcfb1fc5a4e28c2bdde0226bb214e8f9c12f359a26144908bdd8c",
+      "related_links": []
+    },
+    {
+      "url": "https://www.acas.org.uk/copyright",
+      "http": 200,
+      "raw_sha256": "6b716f49cc765363156e2faa18ce262db0fab52e05cfd6cf00521037fdd5b160",
+      "bytes": 32156,
+      "main_sha256": "600987cb5a1bc2fd3d6b62e0971832d1d5342bcb9585e9cd0ad588cfeb89e545",
+      "related_links": [
+        {
+          "label": "View the Open Government Licence",
+          "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.acas.org.uk/about-us/service-statistics/helpline/2024-to-2025/january-to-march-2025",
+      "http": 200,
+      "raw_sha256": "193cd2ecdfb4a5b018b46a63eef7819a8cb30245e45324f7fa6c83e6e11ca1c7",
+      "bytes": 64390,
+      "main_sha256": "154b8e4cc74ae7fb730a252270ed5ed698bc1a58a765ab9c8050925261b4f065",
+      "related_links": [
+        {
+          "label": "background quality report",
+          "url": "https://www.acas.org.uk/about-us/service-statistics/helpline/data-quality-report"
+        }
+      ]
+    },
+    {
+      "url": "https://www.acas.org.uk/about-us/service-statistics/helpline/data-quality-report",
+      "http": 200,
+      "raw_sha256": "adcd215ad2fcc6559581b67d3bb55698580df3ddd767b3be4961388696eb76ec",
+      "bytes": 47625,
+      "main_sha256": "dd8115c3e420f414e239bac4a6b21366f0b5042f1ada03bf0ff5c3c7a62d839a",
+      "related_links": [
+        {
+          "label": "early conciliation and employment tribunal statistical bulletin",
+          "url": "https://www.acas.org.uk/about-us/service-statistics/early-conciliation"
+        }
+      ]
+    }
+  ],
+  "method_verified_count": 0,
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
