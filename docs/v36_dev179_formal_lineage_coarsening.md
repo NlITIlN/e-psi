@@ -1,0 +1,5 @@
+# Dev179 — formal label/component coarsening
+
+Method-development/evaluation only. Six new standalone Lean 4.36 named theorems actually kernel-checked: distinct labels cannot outnumber records; composition with a coarsening map cannot increase label count; equal fine labels remain equal under coarsening; unequal fine labels can be collapsed; two three-record examples with one and three classes. These mathematical properties apply once a well-defined fine-to-coarse label map has been established. They do not prove empirical dependence or independence, source lineage, suitability of any grouping, or the complete graph implementation. In particular, disconnected observed graph components are not necessarily independent.
+
+Actual positive run exit 0, standard axioms only or none; false claim that three records mapped to the same constant have three distinct labels rejected by Lean exit 1. Exact source and stdout/stderr archived. Four receipt checks passed. Receipt SHA-256 89ac0d620641fd6eec9b39ce2254ede45b1d6b2dc00640bc30574eef150374eb. No integrated build, source dispatch, scientific admission, weight training, Calibration or Holdout.

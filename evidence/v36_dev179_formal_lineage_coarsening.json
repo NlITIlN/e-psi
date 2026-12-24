@@ -1,0 +1,91 @@
+{
+  "actual_independence_proven": false,
+  "axioms_by_new_theorem": {
+    "coarsened_labels_le_fine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "distinct_labels_le_records": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "equal_coarse_not_fine": [],
+    "equal_labels_preserved": [],
+    "three_records_one_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "three_records_three_classes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "calibration_access": false,
+  "final_exit": 0,
+  "holdout_access": false,
+  "lean_revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_version": "4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "negative": {
+    "end": "2026-12-24T02:38:02.3274182Z",
+    "exit": 1,
+    "start": "2026-12-24T02:37:58.3671208Z"
+  },
+  "negative_exit": 1,
+  "new_theorem_count": 6,
+  "new_theorems": [
+    "distinct_labels_le_records",
+    "coarsened_labels_le_fine",
+    "equal_labels_preserved",
+    "equal_coarse_not_fine",
+    "three_records_one_class",
+    "three_records_three_classes"
+  ],
+  "parent": "676f55e5856e24c97d3bb40f9809e0bc8388352f",
+  "positive": {
+    "end": "2026-12-24T02:37:53.0708628Z",
+    "exit": 0,
+    "start": "2026-12-24T02:37:48.8327556Z"
+  },
+  "raw_files": {
+    "EPsiLineageCoarsening.lean": {
+      "base64": "aW1wb3J0IE1hdGhsaWIuRGF0YS5GaW5zZXQuQ2FyZAoKbmFtZXNwYWNlIEVQc2lMaW5lYWdlQ29hcnNlbmluZwpvcGVuIEZpbnNldAoKLS0gQSBjb21tb24gaW1hZ2UgcmVwcmVzZW50cyB0aGUgZGlzdGluY3QgZXF1aXZhbGVuY2UgY2xhc3MgbGFiZWxzIG9mIHNlbGVjdGVkIHJlY29yZHMuCnRoZW9yZW0gZGlzdGluY3RfbGFiZWxzX2xlX3JlY29yZHMge86xIM6yIDogVHlwZSp9IFtEZWNpZGFibGVFcSDOsl0KICAgIChzIDogRmluc2V0IM6xKSAoZiA6IM6xIOKGkiDOsikgOiAocy5pbWFnZSBmKS5jYXJkIOKJpCBzLmNhcmQgOj0gY2FyZF9pbWFnZV9sZQoKLS0gQ29hcnNlbmluZyBmaW5lIGNsYXNzZXMgdmlhIGEgdG90YWwgbWFwIGNhbm5vdCBpbmNyZWFzZSB0aGUgY29tcG9uZW50IGNvdW50Lgp0aGVvcmVtIGNvYXJzZW5lZF9sYWJlbHNfbGVfZmluZSB7zrEgzrIgzrMgOiBUeXBlKn0gW0RlY2lkYWJsZUVxIM6yXSBbRGVjaWRhYmxlRXEgzrNdCiAgICAocyA6IEZpbnNldCDOsSkgKGYgOiDOsSDihpIgzrIpIChnIDogzrIg4oaSIM6zKSA6CiAgICAocy5pbWFnZSAoZyDiiJggZikpLmNhcmQg4omkIChzLmltYWdlIGYpLmNhcmQgOj0gYnkKICBydyBb4oaQIGltYWdlX2ltYWdlXQogIGV4YWN0IGNhcmRfaW1hZ2VfbGUKCi0tIElmIHR3byByZWNvcmRzIGhhdmUgdGhlIHNhbWUgZmluZSBsYWJlbCwgdGhlaXIgY29hcnNlbmVkIGxhYmVscyByZW1haW4gZXF1YWwuCnRoZW9yZW0gZXF1YWxfbGFiZWxzX3ByZXNlcnZlZCB7zrEgzrIgzrMgOiBUeXBlKn0gKGYgOiDOsSDihpIgzrIpIChnIDogzrIg4oaSIM6zKQogICAgKGEgYiA6IM6xKSAoaCA6IGYgYSA9IGYgYikgOiAoZyDiiJggZikgYSA9IChnIOKImCBmKSBiIDo9IGJ5CiAgZXhhY3QgY29uZ3JBcmcgZyBoCgotLSBBIGNvYXJzZSBjb21wb25lbnQgbGFiZWwgZG9lcyBub3QgZGV0ZXJtaW5lIHRoZSBvcmlnaW5hbCBmaW5lIGNvbXBvbmVudC4KdGhlb3JlbSBlcXVhbF9jb2Fyc2Vfbm90X2ZpbmUgOgogICAg4oiDIChmIGcgOiBOYXQg4oaSIE5hdCkgKGEgYiA6IE5hdCksIGYgYSDiiaAgZiBiIOKIpyAoZyDiiJggZikgYSA9IChnIOKImCBmKSBiIDo9IGJ5CiAgZXhhY3Qg4p+oaWQsIGZ1biBfID0+IDAsIDAsIDEsIGJ5IGRlY2lkZSwgcmZs4p+pCgotLSBBIHNldCBvZiByZXBlYXRlZCBjb21wYXJpc29ucyBtYXkgYmUgY29hcnNlciB0aGFuIGl0cyBudW1iZXIgb2YgcmVjb3Jkcy4KdGhlb3JlbSB0aHJlZV9yZWNvcmRzX29uZV9jbGFzcyA6ICgoezAsMSwyfSA6IEZpbnNldCBOYXQpLmltYWdlIChmdW4gXyA9PiAwKSkuY2FyZCA9IDEgOj0gYnkgZGVjaWRlCgp0aGVvcmVtIHRocmVlX3JlY29yZHNfdGhyZWVfY2xhc3NlcyA6ICgoezAsMSwyfSA6IEZpbnNldCBOYXQpLmltYWdlIGlkKS5jYXJkID0gMyA6PSBieSBkZWNpZGUKZW5kIEVQc2lMaW5lYWdlQ29hcnNlbmluZwoKI3ByaW50IGF4aW9tcyBFUHNpTGluZWFnZUNvYXJzZW5pbmcuZGlzdGluY3RfbGFiZWxzX2xlX3JlY29yZHMKI3ByaW50IGF4aW9tcyBFUHNpTGluZWFnZUNvYXJzZW5pbmcuY29hcnNlbmVkX2xhYmVsc19sZV9maW5lCiNwcmludCBheGlvbXMgRVBzaUxpbmVhZ2VDb2Fyc2VuaW5nLmVxdWFsX2xhYmVsc19wcmVzZXJ2ZWQKI3ByaW50IGF4aW9tcyBFUHNpTGluZWFnZUNvYXJzZW5pbmcuZXF1YWxfY29hcnNlX25vdF9maW5lCiNwcmludCBheGlvbXMgRVBzaUxpbmVhZ2VDb2Fyc2VuaW5nLnRocmVlX3JlY29yZHNfb25lX2NsYXNzCiNwcmludCBheGlvbXMgRVBzaUxpbmVhZ2VDb2Fyc2VuaW5nLnRocmVlX3JlY29yZHNfdGhyZWVfY2xhc3Nlcwo=",
+      "bytes": 1802,
+      "sha256": "34e19f7873dbcb1994accf8419f8a75557e5b0b61c1a4549a2c4ab6d965dcb0f"
+    },
+    "RejectLineageCoarsening.lean": {
+      "base64": "aW1wb3J0IE1hdGhsaWIuRGF0YS5GaW5zZXQuQ2FyZAp0aGVvcmVtIGZhbHNlX2NvbXBvbmVudF9jb3VudCA6ICgoezAsMSwyfSA6IEZpbnNldCBOYXQpLmltYWdlIChmdW4gXyA9PiAwKSkuY2FyZCA9IDMgOj0gYnkgZGVjaWRlCg==",
+      "bytes": 130,
+      "sha256": "12872bff2c563d1cfb28c03cc381acf3495a7975f63a9df394e0bbaf160a521e"
+    },
+    "negative.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "negative.stdout": {
+      "base64": "UmVqZWN0TGluZWFnZUNvYXJzZW5pbmcubGVhbjoyOjkxOiBlcnJvcjogVGFjdGljIGBkZWNpZGVgIHByb3ZlZCB0aGF0IHRoZSBwcm9wb3NpdGlvbgogIChGaW5zZXQuaW1hZ2UgKGZ1biB4ID0+IDApIHswLCAxLCAyfSkuY2FyZCA9IDMKaXMgZmFsc2UK",
+      "bytes": 144,
+      "sha256": "62fec1ca32fee6acc6f48a85d38b6d56d5357633603c00b8ee913ec5858e81d6"
+    },
+    "positive.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "positive.stdout": {
+      "base64": "J0VQc2lMaW5lYWdlQ29hcnNlbmluZy5kaXN0aW5jdF9sYWJlbHNfbGVfcmVjb3JkcycgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBDbGFzc2ljYWwuY2hvaWNlLCBRdW90LnNvdW5kXQonRVBzaUxpbmVhZ2VDb2Fyc2VuaW5nLmNvYXJzZW5lZF9sYWJlbHNfbGVfZmluZScgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBDbGFzc2ljYWwuY2hvaWNlLCBRdW90LnNvdW5kXQonRVBzaUxpbmVhZ2VDb2Fyc2VuaW5nLmVxdWFsX2xhYmVsc19wcmVzZXJ2ZWQnIGRvZXMgbm90IGRlcGVuZCBvbiBhbnkgYXhpb21zCidFUHNpTGluZWFnZUNvYXJzZW5pbmcuZXF1YWxfY29hcnNlX25vdF9maW5lJyBkb2VzIG5vdCBkZXBlbmQgb24gYW55IGF4aW9tcwonRVBzaUxpbmVhZ2VDb2Fyc2VuaW5nLnRocmVlX3JlY29yZHNfb25lX2NsYXNzJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIENsYXNzaWNhbC5jaG9pY2UsIFF1b3Quc291bmRdCidFUHNpTGluZWFnZUNvYXJzZW5pbmcudGhyZWVfcmVjb3Jkc190aHJlZV9jbGFzc2VzJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIENsYXNzaWNhbC5jaG9pY2UsIFF1b3Quc291bmRdCg==",
+      "bytes": 589,
+      "sha256": "62b67646654c97e465e7227b5ca90896bf98bce332a5c60a5636249f8df231b3"
+    }
+  },
+  "schema": "v36_dev179_formal_lineage_coarsening_v1",
+  "scientific_admission": false,
+  "scope": "standalone kernel proof of label count coarsening; not a proof of empirical independence or the entire lineage algorithm",
+  "source_dispatch": false,
+  "weight_training": false
+}
