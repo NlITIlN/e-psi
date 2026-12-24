@@ -1,0 +1,40 @@
+{
+  "actual_frame": [],
+  "calibration_access": false,
+  "external_dispatch": false,
+  "historical_ids_closed": 0,
+  "holdout_access": false,
+  "model_training": false,
+  "original_runner_recovered": false,
+  "owner_decision_status": "pending",
+  "pins": {
+    "docs/v36_dev110_fixed_power_plan.md": "4dbf1715ff49fc0a053ea1ef5d4519fcf624999a85b00c14c46c7b4793d141d6",
+    "docs/v36_dev111_macro_ba_reference.md": "ce703c741044174774b1334e646e93e62fb29aa693a8e30ccf825325db953ec0",
+    "docs/v36_dev98_friction_protocol_candidate.md": "064ec636aff3053aa7618e0a5d66279e66c02aa480741a16cd5cec9a4e1fe6bb",
+    "docs/v37_dev222_owner_decision_packet_ru.md": "d7d0926a977387dd6d7b57d6fdb18f520bcf6b4d4a48ce6e342f8c24315ce9ea",
+    "evidence/v37_dev198_fictional_reference_protocol.json": "ec46841187cceaf604363c361f79f08defe9a6b9381a24bd6a93bd0cb6d28f41",
+    "evidence/v37_dev218_actual_cli_receipt.json": "1d3cc2bc42b3cd93470b03e98e616e1aa872c2bea8c36477c49f9bc1bc6d0047",
+    "evidence/v37_dev219_integrated_regression.json": "8d30b19ff8edca6a6d7b5b95fea04e3a8a40cc87cce13a31dc86f1f79051ece6",
+    "evidence/v37_dev220_requirement_inventory.json": "72179cec987830ba670c6d677d76f33a1f95cd11a96da95d27a5e0339760f206",
+    "evidence/v37_dev221_measure_provenance.json": "6f2e4f381a3a676ef11a59d011988e40bc64f143445078df3da3da570f518bdf"
+  },
+  "recommendations": {
+    "B": "independent_exact_arithmetic",
+    "R10": "fixed_prescheduled_content_usefulness",
+    "elapsed_cutoff": null,
+    "goal_candidate_families": [
+      12,
+      15
+    ],
+    "pilot": "descriptive_preparation_only",
+    "proposed_horizon": 3,
+    "reference": "two_independent_humans_plus_distinct_adjudicator_deferred",
+    "technical_baseline": "Dev218_named_candidate_not_successor_adoption"
+  },
+  "schema": "dev222_owner_decision_draft_v1",
+  "scientific_actual_n": 0,
+  "scientific_admission": false,
+  "scope": "method-development/evaluation",
+  "source_equivalence_reviewed": false,
+  "successor_adopted": false
+}
