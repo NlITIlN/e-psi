@@ -1,0 +1,91 @@
+{
+  "calibration_access": false,
+  "holdout_access": false,
+  "key": [
+    {
+      "id": "0700994455",
+      "label": "U"
+    },
+    {
+      "id": "0abfa7f38e",
+      "label": "C"
+    },
+    {
+      "id": "2abad87d06",
+      "label": "U"
+    },
+    {
+      "id": "3bc9dcc56c",
+      "label": "C"
+    },
+    {
+      "id": "43e9553567",
+      "label": "I"
+    },
+    {
+      "id": "627944aa9a",
+      "label": "S"
+    },
+    {
+      "id": "7abac176f1",
+      "label": "I"
+    },
+    {
+      "id": "8091931940",
+      "label": "C"
+    },
+    {
+      "id": "88fc49bb74",
+      "label": "C"
+    },
+    {
+      "id": "8f61ed3aca",
+      "label": "U"
+    },
+    {
+      "id": "9118a8c261",
+      "label": "S"
+    },
+    {
+      "id": "974e4f8ed4",
+      "label": "S"
+    },
+    {
+      "id": "9e76ab210d",
+      "label": "S"
+    },
+    {
+      "id": "a70b558411",
+      "label": "I"
+    },
+    {
+      "id": "ea220ea922",
+      "label": "U"
+    },
+    {
+      "id": "ecd50d3514",
+      "label": "U"
+    },
+    {
+      "id": "f8c5b1f9a8",
+      "label": "S"
+    },
+    {
+      "id": "fd05618176",
+      "label": "C"
+    }
+  ],
+  "key_sha256": "c445578d1754060fe175954495cec1ba0e19b0bc41fb385703453e186a1821a7",
+  "model_training": false,
+  "planned_cases": 18,
+  "planned_providers": [
+    "Qwen",
+    "DeepSeek",
+    "Gemini AI Studio"
+  ],
+  "prompt": "Generic fictional logical reasoning exercise. For each dossier separately, classify its statement. S: all admissible completions satisfy it; C: all admissible completions falsify it; U: there is an admissible completion satisfying it and one falsifying it; I: the dossier constraints themselves have no admissible completion (label all claims for such a dossier I, not vacuous S/C). Do not use outside knowledge. Distinguish what is explicitly printed from the latent true quantity, a blank from a numeric zero, a snapshot from an entire period, and displayed arithmetic from underlying exact values. Return one JSON object per line, with id, label (S/C/U/I), and a short rationale. No other material is necessary.\n\n{\"dossier\":\"Two exact nonnegative values are shown rounded to the nearest tenth as 66.2 and 72.9. Their exact difference (second minus first) is also shown rounded to the nearest integer as 7; ties round upwards. The exact values are not provided.\",\"id\":\"0700994455\",\"statement\":\"The exact underlying difference is exactly 6.7.\"}\n{\"dossier\":\"Two independently labelled reports say respectively 37 and 39 for an unknown latent count. Both statements are known to have been printed; neither is stipulated to be correct about the latent count.\",\"id\":\"0abfa7f38e\",\"statement\":\"The first report printed 39.\"}\n{\"dossier\":\"Two finite sets A and B have cardinalities 8 and 6. Their overlap is not specified; the underlying universe may contain at least 14 elements.\",\"id\":\"2abad87d06\",\"statement\":\"Their intersection has exactly 2 elements.\"}\n{\"dossier\":\"A table has in year Q an empty total cell, while year R explicitly displays numeric total 0. No reason for the year Q blank or other Q values is supplied.\",\"id\":\"3bc9dcc56c\",\"statement\":\"Year Q explicitly displays numeric zero.\"}\n{\"dossier\":\"For a single exact integer x at the same fixed instant, the dossier stipulates x=12 and x=15, both mandatory constraints. No rounding, revision, or alternative interpretation is allowed.\",\"id\":\"43e9553567\",\"statement\":\"x equals 15.\"}\n{\"dossier\":\"Two independently labelled reports say respectively 37 and 39 for an unknown latent count. Both statements are known to have been printed; neither is stipulated to be correct about the latent count.\",\"id\":\"627944aa9a\",\"statement\":\"The first report printed 37.\"}\n{\"dossier\":\"For a single exact integer x at the same fixed instant, the dossier stipulates x=12 and x=15, both mandatory constraints. No rounding, revision, or alternative interpretation is allowed.\",\"id\":\"7abac176f1\",\"statement\":\"x is an integer.\"}\n{\"dossier\":\"Two finite sets A and B have cardinalities 8 and 6. Their overlap is not specified; the underlying universe may contain at least 14 elements.\",\"id\":\"8091931940\",\"statement\":\"Their intersection has more than 6 elements.\"}\n{\"dossier\":\"Two exact nonnegative values are shown rounded to the nearest tenth as 66.2 and 72.9. Their exact difference (second minus first) is also shown rounded to the nearest integer as 7; ties round upwards. The exact values are not provided.\",\"id\":\"88fc49bb74\",\"statement\":\"Subtracting the displayed tenths gives exactly 7.0.\"}\n{\"dossier\":\"Two independently labelled reports say respectively 37 and 39 for an unknown latent count. Both statements are known to have been printed; neither is stipulated to be correct about the latent count.\",\"id\":\"8f61ed3aca\",\"statement\":\"The latent count is exactly 39.\"}\n{\"dossier\":\"Three snapshots of a collection during one period contain respectively 14, 17 and 11 distinct records. No record identifiers, overlap measurements or observations between snapshots are provided. Records may enter or leave between snapshots.\",\"id\":\"9118a8c261\",\"statement\":\"The final snapshot contains 11 records.\"}\n{\"dossier\":\"A table has in year Q an empty total cell, while year R explicitly displays numeric total 0. No reason for the year Q blank or other Q values is supplied.\",\"id\":\"974e4f8ed4\",\"statement\":\"Year R explicitly displays numeric zero.\"}\n{\"dossier\":\"Two exact nonnegative values are shown rounded to the nearest tenth as 66.2 and 72.9. Their exact difference (second minus first) is also shown rounded to the nearest integer as 7; ties round upwards. The exact values are not provided.\",\"id\":\"9e76ab210d\",\"statement\":\"Subtracting the displayed tenths gives 6.7.\"}\n{\"dossier\":\"For a single exact integer x at the same fixed instant, the dossier stipulates x=12 and x=15, both mandatory constraints. No rounding, revision, or alternative interpretation is allowed.\",\"id\":\"a70b558411\",\"statement\":\"x equals 12.\"}\n{\"dossier\":\"Three snapshots of a collection during one period contain respectively 14, 17 and 11 distinct records. No record identifiers, overlap measurements or observations between snapshots are provided. Records may enter or leave between snapshots.\",\"id\":\"ea220ea922\",\"statement\":\"Exactly 50 distinct records appeared at any time during the entire period.\"}\n{\"dossier\":\"A table has in year Q an empty total cell, while year R explicitly displays numeric total 0. No reason for the year Q blank or other Q values is supplied.\",\"id\":\"ecd50d3514\",\"statement\":\"The underlying true year Q total is zero.\"}\n{\"dossier\":\"Two finite sets A and B have cardinalities 8 and 6. Their overlap is not specified; the underlying universe may contain at least 14 elements.\",\"id\":\"f8c5b1f9a8\",\"statement\":\"The union has at least 8 elements.\"}\n{\"dossier\":\"Three snapshots of a collection during one period contain respectively 14, 17 and 11 distinct records. No record identifiers, overlap measurements or observations between snapshots are provided. Records may enter or leave between snapshots.\",\"id\":\"fd05618176\",\"statement\":\"At most 13 distinct records appeared at any time during the entire period.\"}\n",
+  "prompt_sha256": "aad52707d93494346b5df5eaeacf66eb29170f9005528e645e999eb70a760904",
+  "schema": "v36_dev158_fictional_refinement_packet_v1",
+  "scientific_admission": false,
+  "scope": "wholly fictional standalone logical exercise; generic possible-world classification, not actual source material, project score, source-bound dispatch or weight training"
+}
