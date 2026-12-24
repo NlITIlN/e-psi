@@ -1,0 +1,314 @@
+{
+  "after": {
+    "external": {
+      "blm_digital_rights_policy_20261224.html": "724cd2844494bd3f49f4a90d2357528aeedbdad1fcd30ff1f5affa36c5eff822",
+      "blm_wild_horse_burro_candidate_20261224.html": "4dee92c55eb5a8e169b39b12be6242af844edb626f7fc9b27b2dc3b54d70d393",
+      "dev130_source_batch_retrieval_20261224.meta.json": "c53de12e29f2918d862d4aeeeda122128e44b7ef18b9e1cae0bc4a7cb2f2168b",
+      "dev133_ftc_cloud_retrieval.json": "3cc83dfc14c9feb77f13da2134282a25b3bfa51bb10616f5c5013b53220716e5",
+      "dev152_source_retrieval_20261224.meta.json": "325274fb3f38865f157cd18fc3ddc372462d9d6f7ccb0f07355048244090e0c2",
+      "dev161_source_retrieval_20261224.meta.json": "046f7a371629c41201602a7c1e81fbec6c53f83f313bf14629117dac7ef382c7",
+      "dev163_source_retrieval_20261224.meta.json": "a15e9898ec6a175e0ea986535da5405c9d3238da36abf9a67e55c47a3cbf4f81",
+      "dft_road_traffic_2025_candidate_20261224.html": "82471d5dc1a76c29400bb942cc348d3c09d906ff3de079feced52c9e7e05f441",
+      "eia_us_electricity_profile_2024_candidate_20261223.html": "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f",
+      "eia_us_electricity_profile_2024_candidate_20261223.meta.json": "c420df42b57782d9d6cb042bdbae04bed2018c09a6c1783958715c462e1d77d8",
+      "eurostat_copyright_policy_20261224.html": "5ef5d583d8dba794e6cda68ec6a26676b8b056a725a0fc1cbe9ebe99414324c2",
+      "eurostat_municipal_waste_2024_candidate_20261224.html": "22f597f26635d9399080d5b6fb617f197bbf5e9091eaee58d72ee1712c47db5a",
+      "fda_fy2025_monthly_activity_candidate_20261224.html": "d1dcfe558706e4b2150eb7c4629d3514e97b25798d23b28e9266921f8b374406",
+      "fda_website_policy_20261224.html": "9ae65b51fa772da449e1f22c62ab199cc048bcd4e854a1bb4c2f86e1fac5cfa4",
+      "ftc_hsr_fy_candidate_20261224.csv": "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d",
+      "ftc_hsr_fy_dictionary_20261224.csv": "5090f91c8fc25f72384c66c059e902204658242bf76445a49e4c0cd743788788",
+      "ftc_website_policy_20261224.html": "42c74c142bc7758567b61f5211c661d4d2a2d695ef7fb1c1810e08dfaf1f01f9",
+      "loc_general_info_candidate_20261223.html": "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+      "loc_informacion_general_candidate_20261223.html": "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3",
+      "nara_fy2024_performance_candidate_20261223.pdf": "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b",
+      "nara_privacy_use_policy_20261223.html": "fd049b283a3314cf464bea2ffb57520ed9d2c8164fef903d4a638e5bc04a50d2",
+      "ncua_public_data_policy_20261224.html": "f500fbfacb800ae499bc644627cd93a9d24fe949944bf79548c554cb529ae500",
+      "ncua_q4_2025_release_candidate_20261224.html": "a8ffebf713e705fc9b977da87b9bea6a62a55636d073d4ed67963935d85126de",
+      "ncua_q4_2025_summary_candidate_20261224.pdf": "ee252de3a728a92948aa8887a778f67c57fe17b01eef1d8b943a6131358e3498",
+      "ncua_q4_2025_summary_p12_text.txt": "0eac4a2f90b697e22eb3dc50b934a7700d925cd1d8181fc37713b71633538571",
+      "ncua_q4_2025_summary_p12_visual.png": "ef2c500ae3a08f3b6b18180ad0f8e0ab03159867b6e0d708964c713fd75d2288",
+      "ncua_q4_2025_summary_p2_text.txt": "c6a752347a383554ebc6f22341c819e204f3904155863861ba77b1df3f71381d",
+      "ncua_q4_2025_summary_p2_visual.png": "88d044d41e1ee99e8ea9342c47d120f7dc21fbc6d034cf877d149d1d0b5d52a4",
+      "nlm_authors_baseline2023_candidate_20261224.html": "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598",
+      "nlm_authors_baseline2023_candidate_20261224.meta.json": "5bb24b35381316c6beb3ce4b68dbeee8359530e34bc2791f771621f3f244dcec",
+      "nlm_web_copyright_policy_20261224.html": "e1541618507e6b71430670b999e49039a6397a3860bdb741a83ce43a8723311e",
+      "nlm_web_policies_current_20261224.html": "c8b7026b5c3fcfd1b0cb88755077f6a99a5f2159eecd42b0e7d1a5ad9b30ec55",
+      "nlm_web_policies_current_20261224.meta.json": "94d104fac7486ae5dbb196f87510a154f28f53b99870987c26cb8634a872e705",
+      "treasury_mts_nov2026_candidate_20261224.meta.json": "40535e7bd070b1472846eb7622703a9f63dc3e703816b184eb6bdf319fc84ccc",
+      "treasury_mts_nov2026_candidate_20261224.pdf": "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5",
+      "treasury_mts_nov2026_candidate_table1_page.png": "65d43f6011226685253925cbb07e81d5e2f9a863aa1182c4a770d0e60ff0fca0",
+      "usgs_mcs2025_lithium_candidate.pdf": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b"
+    },
+    "tracked": {
+      "external_source_sha256": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b",
+      "head": "a9384a893055657a7b898d87e38dff0ac6917209",
+      "tracked_count": 1584,
+      "worktree_sha256": "a090da0dd4257917a47ded9a79cb0b78be2396e00c3b09ef94c7957fe3cbe00d"
+    }
+  },
+  "before": {
+    "external": {
+      "blm_digital_rights_policy_20261224.html": "724cd2844494bd3f49f4a90d2357528aeedbdad1fcd30ff1f5affa36c5eff822",
+      "blm_wild_horse_burro_candidate_20261224.html": "4dee92c55eb5a8e169b39b12be6242af844edb626f7fc9b27b2dc3b54d70d393",
+      "dev130_source_batch_retrieval_20261224.meta.json": "c53de12e29f2918d862d4aeeeda122128e44b7ef18b9e1cae0bc4a7cb2f2168b",
+      "dev133_ftc_cloud_retrieval.json": "3cc83dfc14c9feb77f13da2134282a25b3bfa51bb10616f5c5013b53220716e5",
+      "dev152_source_retrieval_20261224.meta.json": "325274fb3f38865f157cd18fc3ddc372462d9d6f7ccb0f07355048244090e0c2",
+      "dev161_source_retrieval_20261224.meta.json": "046f7a371629c41201602a7c1e81fbec6c53f83f313bf14629117dac7ef382c7",
+      "dev163_source_retrieval_20261224.meta.json": "a15e9898ec6a175e0ea986535da5405c9d3238da36abf9a67e55c47a3cbf4f81",
+      "dft_road_traffic_2025_candidate_20261224.html": "82471d5dc1a76c29400bb942cc348d3c09d906ff3de079feced52c9e7e05f441",
+      "eia_us_electricity_profile_2024_candidate_20261223.html": "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f",
+      "eia_us_electricity_profile_2024_candidate_20261223.meta.json": "c420df42b57782d9d6cb042bdbae04bed2018c09a6c1783958715c462e1d77d8",
+      "eurostat_copyright_policy_20261224.html": "5ef5d583d8dba794e6cda68ec6a26676b8b056a725a0fc1cbe9ebe99414324c2",
+      "eurostat_municipal_waste_2024_candidate_20261224.html": "22f597f26635d9399080d5b6fb617f197bbf5e9091eaee58d72ee1712c47db5a",
+      "fda_fy2025_monthly_activity_candidate_20261224.html": "d1dcfe558706e4b2150eb7c4629d3514e97b25798d23b28e9266921f8b374406",
+      "fda_website_policy_20261224.html": "9ae65b51fa772da449e1f22c62ab199cc048bcd4e854a1bb4c2f86e1fac5cfa4",
+      "ftc_hsr_fy_candidate_20261224.csv": "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d",
+      "ftc_hsr_fy_dictionary_20261224.csv": "5090f91c8fc25f72384c66c059e902204658242bf76445a49e4c0cd743788788",
+      "ftc_website_policy_20261224.html": "42c74c142bc7758567b61f5211c661d4d2a2d695ef7fb1c1810e08dfaf1f01f9",
+      "loc_general_info_candidate_20261223.html": "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+      "loc_informacion_general_candidate_20261223.html": "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3",
+      "nara_fy2024_performance_candidate_20261223.pdf": "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b",
+      "nara_privacy_use_policy_20261223.html": "fd049b283a3314cf464bea2ffb57520ed9d2c8164fef903d4a638e5bc04a50d2",
+      "ncua_public_data_policy_20261224.html": "f500fbfacb800ae499bc644627cd93a9d24fe949944bf79548c554cb529ae500",
+      "ncua_q4_2025_release_candidate_20261224.html": "a8ffebf713e705fc9b977da87b9bea6a62a55636d073d4ed67963935d85126de",
+      "ncua_q4_2025_summary_candidate_20261224.pdf": "ee252de3a728a92948aa8887a778f67c57fe17b01eef1d8b943a6131358e3498",
+      "ncua_q4_2025_summary_p12_text.txt": "0eac4a2f90b697e22eb3dc50b934a7700d925cd1d8181fc37713b71633538571",
+      "ncua_q4_2025_summary_p12_visual.png": "ef2c500ae3a08f3b6b18180ad0f8e0ab03159867b6e0d708964c713fd75d2288",
+      "ncua_q4_2025_summary_p2_text.txt": "c6a752347a383554ebc6f22341c819e204f3904155863861ba77b1df3f71381d",
+      "ncua_q4_2025_summary_p2_visual.png": "88d044d41e1ee99e8ea9342c47d120f7dc21fbc6d034cf877d149d1d0b5d52a4",
+      "nlm_authors_baseline2023_candidate_20261224.html": "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598",
+      "nlm_authors_baseline2023_candidate_20261224.meta.json": "5bb24b35381316c6beb3ce4b68dbeee8359530e34bc2791f771621f3f244dcec",
+      "nlm_web_copyright_policy_20261224.html": "e1541618507e6b71430670b999e49039a6397a3860bdb741a83ce43a8723311e",
+      "nlm_web_policies_current_20261224.html": "c8b7026b5c3fcfd1b0cb88755077f6a99a5f2159eecd42b0e7d1a5ad9b30ec55",
+      "nlm_web_policies_current_20261224.meta.json": "94d104fac7486ae5dbb196f87510a154f28f53b99870987c26cb8634a872e705",
+      "treasury_mts_nov2026_candidate_20261224.meta.json": "40535e7bd070b1472846eb7622703a9f63dc3e703816b184eb6bdf319fc84ccc",
+      "treasury_mts_nov2026_candidate_20261224.pdf": "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5",
+      "treasury_mts_nov2026_candidate_table1_page.png": "65d43f6011226685253925cbb07e81d5e2f9a863aa1182c4a770d0e60ff0fca0",
+      "usgs_mcs2025_lithium_candidate.pdf": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b"
+    },
+    "tracked": {
+      "external_source_sha256": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b",
+      "head": "a9384a893055657a7b898d87e38dff0ac6917209",
+      "tracked_count": 1584,
+      "worktree_sha256": "a090da0dd4257917a47ded9a79cb0b78be2396e00c3b09ef94c7957fe3cbe00d"
+    }
+  },
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false,
+  "new_screen_sha256": "7cd6d01207bb9ff783d0b21335d6ec381e18570fe397cad044bd127088782b08",
+  "results": [
+    {
+      "name": "dft_exact",
+      "new": {
+        "admitted": false,
+        "direct_collisions": [
+          "uk_dft_gb_road_traffic_estimates_series"
+        ],
+        "excluded": true,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "old": {
+        "admitted": false,
+        "direct_collisions": [
+          "uk_dft_gb_road_traffic_estimates_series"
+        ],
+        "excluded": true,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "url": "https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025"
+    },
+    {
+      "name": "dft_structural",
+      "new": {
+        "admitted": false,
+        "direct_collisions": [],
+        "excluded": true,
+        "independence_verified": false,
+        "linked_collisions": [
+          "uk_dft_gb_road_traffic_estimates_series"
+        ]
+      },
+      "old": {
+        "admitted": false,
+        "direct_collisions": [],
+        "excluded": false,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "url": "https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2099"
+    },
+    {
+      "name": "eurostat_structural",
+      "new": {
+        "admitted": false,
+        "direct_collisions": [],
+        "excluded": true,
+        "independence_verified": false,
+        "linked_collisions": [
+          "eurostat_env_wasmun_municipal_waste_series"
+        ]
+      },
+      "old": {
+        "admitted": false,
+        "direct_collisions": [],
+        "excluded": false,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/ENV_WASMUN__custom_999999999/default/table?lang=fr"
+    },
+    {
+      "name": "eurostat_exact",
+      "new": {
+        "admitted": false,
+        "direct_collisions": [
+          "eurostat_env_wasmun_municipal_waste_series"
+        ],
+        "excluded": true,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "old": {
+        "admitted": false,
+        "direct_collisions": [
+          "eurostat_env_wasmun_municipal_waste_series"
+        ],
+        "excluded": true,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "url": "https://doi.org/10.2908/env_wasmun"
+    },
+    {
+      "name": "unrelated",
+      "new": {
+        "admitted": false,
+        "direct_collisions": [],
+        "excluded": false,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "old": {
+        "admitted": false,
+        "direct_collisions": [],
+        "excluded": false,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "url": "https://example.invalid/eurostat/databrowser/view/env_wasmun"
+    },
+    {
+      "name": "policy",
+      "new": {
+        "admitted": false,
+        "direct_collisions": [],
+        "excluded": false,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "old": {
+        "admitted": false,
+        "direct_collisions": [],
+        "excluded": false,
+        "independence_verified": false,
+        "linked_collisions": []
+      },
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice"
+    }
+  ],
+  "runner_sha256": "36ca1c6a3a5b587fdbbf9bf9c94f5e4344d153ef0bd9e0cc9b1fb8e02032fa3e",
+  "schema": "v36_dev176_structural_lineage_actual_v1",
+  "scientific_admission": false,
+  "scope": "actual composed exclusion screen on synthetic URL strings only; no source access or independent admission",
+  "seconds": 39.227,
+  "source_dispatch": false,
+  "stats": {
+    "a011_local_plan.load": {
+      "computed": 1,
+      "hits": 0
+    },
+    "a011_seen_prompt_delta.verify": {
+      "computed": 1,
+      "hits": 37
+    },
+    "a011_source_snapshot.verify": {
+      "computed": 1,
+      "hits": 1
+    },
+    "a012_atomic_prereg.verify": {
+      "computed": 1,
+      "hits": 38
+    },
+    "a012_atomic_prereg.verify_candidate": {
+      "computed": 1,
+      "hits": 0
+    },
+    "a013_bts_source_intake.verify": {
+      "computed": 1,
+      "hits": 38
+    },
+    "a013_local_plan.load": {
+      "computed": 1,
+      "hits": 0
+    },
+    "a013_local_plan.seen_verify": {
+      "computed": 1,
+      "hits": 37
+    },
+    "a014_bea_source_intake.verify": {
+      "computed": 1,
+      "hits": 36
+    },
+    "a014_local_plan.load": {
+      "computed": 1,
+      "hits": 0
+    },
+    "a014_local_plan.seen_verify": {
+      "computed": 1,
+      "hits": 36
+    },
+    "a015_gap_atomic_candidate.verify": {
+      "computed": 1,
+      "hits": 34
+    },
+    "a016_witness_atomic_candidate.verify": {
+      "computed": 1,
+      "hits": 33
+    },
+    "b_factor_dev42_plan.load": {
+      "computed": 1,
+      "hits": 34
+    },
+    "b_seed_covariance_dev39_plan.load": {
+      "computed": 1,
+      "hits": 0
+    },
+    "c44_live_plan.load": {
+      "computed": 1,
+      "hits": 31
+    },
+    "c45_scope_atomic_plan.seen": {
+      "computed": 1,
+      "hits": 13
+    },
+    "c46_scope_context_plan.seen": {
+      "computed": 1,
+      "hits": 11
+    },
+    "eval_exclusion_extension_dev06.verify": {
+      "computed": 1,
+      "hits": 77
+    },
+    "seen_content_delta_dev07.verify": {
+      "computed": 1,
+      "hits": 77
+    },
+    "seen_content_delta_dev11.verify": {
+      "computed": 1,
+      "hits": 78
+    }
+  }
+}

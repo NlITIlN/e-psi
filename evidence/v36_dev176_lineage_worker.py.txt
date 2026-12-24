@@ -1,0 +1,28 @@
+import sys,json,time,hashlib
+from pathlib import Path
+D=Path(__file__).resolve().parent;R=D.parent/'e-psi';sys.path.insert(0,str(R))
+from seen_cache_batch_dev164 import fingerprint
+from seen_cache_dev55 import cached_validators,unknown
+from source_screen_dev165 import screen as prior_screen
+from source_screen_dev175 import screen as current_screen,DFT,EU
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def candidate(url):
+    c=unknown();c['source_urls']=[url];return c
+cases=[('dft_exact','https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2025',DFT,'direct'),('dft_structural','https://www.gov.uk/government/statistics/road-traffic-estimates-in-great-britain-2099',DFT,'linked'),('eurostat_structural','https://ec.europa.eu/eurostat/databrowser/view/ENV_WASMUN__custom_999999999/default/table?lang=fr',EU,'linked'),('eurostat_exact','https://doi.org/10.2908/env_wasmun',EU,'direct'),('unrelated','https://example.invalid/eurostat/databrowser/view/env_wasmun',None,None),('policy','https://ec.europa.eu/eurostat/help/copyright-notice',None,None)]
+before=fingerprint();assert before['tracked']['head']=='a9384a893055657a7b898d87e38dff0ac6917209'
+t=time.monotonic();rows=[]
+with cached_validators() as stats:
+    for name,url,root,kind in cases:
+        c=candidate(url);old=prior_screen(c);new=current_screen(c)
+        assert not new['admitted'] and not new['independence_verified']
+        if root:
+            assert root in new[kind+'_collisions'] and new['excluded']
+            if kind=='linked':assert root not in old['direct_collisions']+old['linked_collisions']
+            else:assert root in old['direct_collisions']
+        else:assert old==new and not new['excluded']
+        rows.append(dict(name=name,url=url,old=old,new=new))
+after=fingerprint();assert before==after
+assert all(x['computed']==1 for x in stats.values())
+out=dict(schema='v36_dev176_structural_lineage_actual_v1',scope='actual composed exclusion screen on synthetic URL strings only; no source access or independent admission',before=before,after=after,runner_sha256=sha(Path(__file__)),new_screen_sha256=sha(R/'source_screen_dev175.py'),results=rows,stats=stats,seconds=round(time.monotonic()-t,3),source_dispatch=False,scientific_admission=False,model_training=False,calibration_access=False,holdout_access=False)
+(D/'receipt.json').write_bytes((json.dumps(out,sort_keys=True,indent=2,ensure_ascii=True)+'\n').encode())
+print(json.dumps(dict(seconds=out['seconds'],results=rows),sort_keys=True))
