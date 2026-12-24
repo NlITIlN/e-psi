@@ -1,0 +1,61 @@
+{
+  "calibration_access": false,
+  "external_dispatch": false,
+  "formal_legal_clearance": false,
+  "historical_ids_closed": 0,
+  "holdout_access": false,
+  "independence_verified": false,
+  "model_training": false,
+  "no_new_slots": true,
+  "pins": {
+    "docs/v37_dev221_measure_provenance.md": "96b5e3cd9388f918ef92fac85dab51b5bb4a7375726c710cfed8c3db5f1c9edf",
+    "evidence/v37_dev202_scope_screen.json": "90694f87df49cc226d7e5e0bb9b349adeb3874571a93f078f929d9b5ea20f19e",
+    "evidence/v37_dev203_source_policy_screen.json": "473286a9d2e83babf50ec7ff60d59d0c1ba22e204db304b38c9205b15f9bf190",
+    "evidence/v37_dev204_transient_pdf_fingerprints.json": "6e510babc283f2e983ef813423db929fc25cba4524420078236d8b8ae8ba981c",
+    "evidence/v37_dev206_actual_composed_source_screen.json": "1ec9a4d0342729d73aca8f8b69f0b2068e6fec826a7d9f18b08eb63cecf7240d"
+  },
+  "raw_persisted": false,
+  "rows": [
+    {
+      "fiscal_year": 2024,
+      "hash_reverified": false,
+      "meaning": "future avoided cost attributed to FY2024 actions; not realized expenditure or revenue",
+      "measure": "PI 1.1.1(a)",
+      "pdf_page": 8,
+      "printed_page": 7,
+      "prior_hash": "244c4165dc34c34ce392a4cf9a759bbc14e9c9fdb5db6425cd61a2771fb64be5",
+      "report_level_attributed_fact_basis": "conditional",
+      "responsible_office": "PBS",
+      "result_display": "1.860",
+      "slot": "S01",
+      "target_display": "1.324",
+      "unit": "USD billions",
+      "upstream_independent": false
+    },
+    {
+      "fiscal_year": 2024,
+      "hash_reverified": true,
+      "meaning": "loan approvals; not disbursement or expenditure",
+      "measure": "7(a) loan dollar approvals",
+      "pdf_created_date": "2025-01-14",
+      "pdf_modified_date": "2025-01-23",
+      "pdf_page": 14,
+      "portal_effective_date": "2025-01-16",
+      "prior_hash": "9c77f8b5315542ffee8886741ea6edf49f2074953c0186f8ff1f3dc87d20ff85",
+      "publication_chronology_verified": false,
+      "report_level_attributed_fact_basis": "conditional",
+      "responsible_office": "agency report portal OCFO",
+      "result_display": "31.1",
+      "slot": "S02",
+      "target_display": "28.0",
+      "unit": "USD billions",
+      "upstream_independent": false,
+      "variance_display_percent": "11",
+      "variance_exact_from_display": "31/280"
+    }
+  ],
+  "schema": "dev221_seen_measure_provenance_v1",
+  "scientific_actual_n": 0,
+  "scope": "method-development/evaluation",
+  "source_use_adopted": false
+}
