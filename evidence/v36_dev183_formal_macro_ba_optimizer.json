@@ -1,0 +1,105 @@
+{
+  "actual_independence_proven": false,
+  "attempts": [
+    {
+      "end": "2026-12-24T02:55:31.4791398Z",
+      "exit": 1,
+      "reason": "unknown sum_div lemma; failed Lean elaboration produced sorryAx diagnostic, not accepted",
+      "start": "2026-12-24T02:55:25.8896873Z"
+    },
+    {
+      "end": "2026-12-24T02:55:44.7748470Z",
+      "exit": 0,
+      "start": "2026-12-24T02:55:39.1088180Z"
+    }
+  ],
+  "axioms_by_new_theorem": {
+    "capped_log_score_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "capped_product_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "capped_product_optimal_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "single_term_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "calibration_access": false,
+  "final_exit": 0,
+  "holdout_access": false,
+  "lean_revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_version": "4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "negative": {
+    "end": "2026-12-24T02:55:57.2549786Z",
+    "exit": 1,
+    "start": "2026-12-24T02:55:51.5955605Z"
+  },
+  "negative_exit": 1,
+  "new_theorem_count": 4,
+  "new_theorems": [
+    "single_term_bound",
+    "capped_log_score_optimal",
+    "capped_product_optimal_positive",
+    "capped_product_optimal"
+  ],
+  "parent": "5617aa1e693ba4486f23647c5331ad1a27c8bc08",
+  "raw_files": {
+    "EPsiMacroBAOptimizer.lean": {
+      "base64": "aW1wb3J0IE1hdGhsaWIuQW5hbHlzaXMuU3BlY2lhbEZ1bmN0aW9ucy5Mb2cuRGVyaXYKaW1wb3J0IE1hdGhsaWIuVGFjdGljLkxpbmFyaXRoCmltcG9ydCBNYXRobGliLlRhY3RpYy5SaW5nCmltcG9ydCBNYXRobGliLlRhY3RpYy5GaWVsZFNpbXAKaW1wb3J0IE1hdGhsaWIuVGFjdGljLlBvc2l0aXZpdHkKCm5hbWVzcGFjZSBFUHNpTWFjcm9CQU9wdGltaXplcgpvcGVuIEZpbnNldApvcGVuIHNjb3BlZCBCaWdPcGVyYXRvcnMKCnRoZW9yZW0gc2luZ2xlX3Rlcm1fYm91bmQgKHAgcSB3IGwgOiDihJ0pCiAgICAoaHAgOiAwIDwgcCkgKGhwMSA6IHAg4omkIDEpIChocSA6IDAgPCBxKQogICAgKGh3IDogMCDiiaQgdykgKGhsIDogMCA8IGwpCiAgICAoaGNhcCA6IHEgPSB3Kmwg4oioIChxID0gMSDiiKcgMSDiiaQgdypsKSkgOgogICAgdyooUmVhbC5sb2cgcCAtIFJlYWwubG9nIHEpIOKJpCAocC1xKS9sIDo9IGJ5CiAgaGF2ZSBobG9nIDo9IFJlYWwubG9nX2xlX3N1Yl9vbmVfb2ZfcG9zIChkaXZfcG9zIGhwIGhxKQogIHJ3IFtSZWFsLmxvZ19kaXYgaHAubmUnIGhxLm5lJ10gYXQgaGxvZwogIGhhdmUgaCA6PSBtdWxfbGVfbXVsX29mX25vbm5lZ19sZWZ0IGhsb2cgaHcKICBhcHBseSBoLnRyYW5zCiAgcmNhc2VzIGhjYXAgd2l0aCBoZSB8IOKfqGhlLGhj4p+pCiAgwrcgaGF2ZSBlcSA6IHcqKHAvcS0xKSA9IChwLXEpL2wgOj0gYnkKICAgICAgZmllbGRfc2ltcCBbaHEubmUnLGhsLm5lJ10KICAgICAgcncgW2hlXQogICAgICByaW5nCiAgICBleGFjdCBsZV9vZl9lcSBlcQogIMK3IHN1YnN0IHEKICAgIHNpbXAgb25seSBbZGl2X29uZV0KICAgIGhhdmUgaHcnIDogMS9sIOKJpCB3IDo9IChkaXZfbGVfaWZm4oKAIGhsKS4yIChieSBzaW1wYSB1c2luZyBoYykKICAgIGhhdmUgaG5lZyA6IHAtMSDiiaQgMCA6PSBieSBsaW5hcml0aAogICAgY2FsYwogICAgICB3KihwLTEpIOKJpCAoMS9sKSoocC0xKSA6PSBtdWxfbGVfbXVsX29mX25vbnBvc19yaWdodCBodycgaG5lZwogICAgICBfID0gKHAtMSkvbCA6PSBieSByaW5nCgp0aGVvcmVtIGNhcHBlZF9sb2dfc2NvcmVfb3B0aW1hbCB7zrEgOiBUeXBlKn0gKHMgOiBGaW5zZXQgzrEpCiAgICAocCBxIHcgOiDOsSDihpIg4oSdKSAobCA6IOKEnSkKICAgIChobCA6IDAgPCBsKQogICAgKGhwIDog4oiAIGkg4oiIIHMsIDAgPCBwIGkpCiAgICAoaHAxIDog4oiAIGkg4oiIIHMsIHAgaSDiiaQgMSkKICAgIChocSA6IOKIgCBpIOKIiCBzLCAwIDwgcSBpKQogICAgKGh3IDog4oiAIGkg4oiIIHMsIDAg4omkIHcgaSkKICAgIChoY2FwIDog4oiAIGkg4oiIIHMsIHEgaSA9IHcgaSpsIOKIqCAocSBpID0gMSDiiKcgMSDiiaQgdyBpKmwpKQogICAgKGhidWRnZXQgOiAo4oiRIGkg4oiIIHMsIHAgaSkg4omkIOKIkSBpIOKIiCBzLCBxIGkpIDoKICAgICjiiJEgaSDiiIggcywgdyBpKlJlYWwubG9nIChwIGkpKSDiiaQg4oiRIGkg4oiIIHMsIHcgaSpSZWFsLmxvZyAocSBpKSA6PSBieQogIGhhdmUgaHN1bSA6ICjiiJEgaSDiiIggcywgdyBpKihSZWFsLmxvZyAocCBpKS1SZWFsLmxvZyAocSBpKSkpIOKJpAogICAgICDiiJEgaSDiiIggcywgKHAgaS1xIGkpL2wgOj0gYnkKICAgIGV4YWN0IHN1bV9sZV9zdW0gKGZ1biBpIGhpID0+IHNpbmdsZV90ZXJtX2JvdW5kIChwIGkpIChxIGkpICh3IGkpIGwgKGhwIGkgaGkpIChocDEgaSBoaSkgKGhxIGkgaGkpIChodyBpIGhpKSBobCAoaGNhcCBpIGhpKSkKICBzaW1wX3J3IFttdWxfc3ViXSBhdCBoc3VtCiAgcncgW3N1bV9zdWJfZGlzdHJpYl0gYXQgaHN1bQogIHNpbXBfcncgW2Rpdl9lcV9tdWxfaW52XSBhdCBoc3VtCiAgcncgW+KGkCBzdW1fbXVsLCBzdW1fc3ViX2Rpc3RyaWJdIGF0IGhzdW0KICBoYXZlIGhyaWdodCA6ICgo4oiRIGkg4oiIIHMsIHAgaSkgLSDiiJEgaSDiiIggcywgcSBpKS9sIOKJpCAwIDo9CiAgICBkaXZfbm9ucG9zX29mX25vbnBvc19vZl9ub25uZWcgKHN1Yl9ub25wb3MubXByIGhidWRnZXQpIGhsLmxlCiAgZXhhY3Qgc3ViX25vbnBvcy5tcCAoaHN1bS50cmFucyAoYnkgc2ltcGEgW2Rpdl9lcV9tdWxfaW52XSB1c2luZyBocmlnaHQpKQoKdGhlb3JlbSBjYXBwZWRfcHJvZHVjdF9vcHRpbWFsX3Bvc2l0aXZlIHvOsSA6IFR5cGUqfSAocyA6IEZpbnNldCDOsSkKICAgIChwIHEgOiDOsSDihpIg4oSdKSAobiA6IM6xIOKGkiBOYXQpIChsIDog4oSdKQogICAgKGhsIDogMCA8IGwpCiAgICAoaHAgOiDiiIAgaSDiiIggcywgMCA8IHAgaSkgKGhwMSA6IOKIgCBpIOKIiCBzLCBwIGkg4omkIDEpCiAgICAoaHEgOiDiiIAgaSDiiIggcywgMCA8IHEgaSkKICAgIChoY2FwIDog4oiAIGkg4oiIIHMsIHEgaSA9IChuIGkgOiDihJ0pKmwg4oioIChxIGkgPSAxIOKIpyAxIOKJpCAobiBpIDog4oSdKSpsKSkKICAgIChoYnVkZ2V0IDogKOKIkSBpIOKIiCBzLCBwIGkpIOKJpCDiiJEgaSDiiIggcywgcSBpKSA6CiAgICAo4oiPIGkg4oiIIHMsIHAgaSBeIG4gaSkg4omkIOKIjyBpIOKIiCBzLCBxIGkgXiBuIGkgOj0gYnkKICBoYXZlIHBwIDogMCA8IOKIjyBpIOKIiCBzLCBwIGkgXiBuIGkgOj0gcHJvZF9wb3MgKGZ1biBpIGhpID0+IHBvd19wb3MgKGhwIGkgaGkpIF8pCiAgaGF2ZSBwcSA6IDAgPCDiiI8gaSDiiIggcywgcSBpIF4gbiBpIDo9IHByb2RfcG9zIChmdW4gaSBoaSA9PiBwb3dfcG9zIChocSBpIGhpKSBfKQogIGFwcGx5IChSZWFsLmxvZ19sZV9sb2dfaWZmIHBwIHBxKS5tcAogIHJ3IFtSZWFsLmxvZ19wcm9kIChmdW4gaSBoaSA9PiAocG93X3BvcyAoaHAgaSBoaSkgKG4gaSkpLm5lJyksCiAgICAgIFJlYWwubG9nX3Byb2QgKGZ1biBpIGhpID0+IChwb3dfcG9zIChocSBpIGhpKSAobiBpKSkubmUnKV0KICBzaW1wX3J3IFtSZWFsLmxvZ19wb3ddCiAgZXhhY3QgY2FwcGVkX2xvZ19zY29yZV9vcHRpbWFsIHMgcCBxIChmdW4gaSA9PiAobiBpIDog4oSdKSkgbCBobCBocCBocDEgaHEKICAgICAgKGZ1biBpIF8gPT4gTmF0LmNhc3Rfbm9ubmVnIChuIGkpKSBoY2FwIGhidWRnZXQKCnRoZW9yZW0gY2FwcGVkX3Byb2R1Y3Rfb3B0aW1hbCB7zrEgOiBUeXBlKn0gKHMgOiBGaW5zZXQgzrEpCiAgICAocCBxIDogzrEg4oaSIOKEnSkgKG4gOiDOsSDihpIgTmF0KSAobCA6IOKEnSkKICAgIChobCA6IDAgPCBsKQogICAgKGhwIDog4oiAIGkg4oiIIHMsIDAg4omkIHAgaSkgKGhwMSA6IOKIgCBpIOKIiCBzLCBwIGkg4omkIDEpCiAgICAoaHEgOiDiiIAgaSDiiIggcywgMCA8IHEgaSkgKGhuIDog4oiAIGkg4oiIIHMsIDAgPCBuIGkpCiAgICAoaGNhcCA6IOKIgCBpIOKIiCBzLCBxIGkgPSAobiBpIDog4oSdKSpsIOKIqCAocSBpID0gMSDiiKcgMSDiiaQgKG4gaSA6IOKEnSkqbCkpCiAgICAoaGJ1ZGdldCA6ICjiiJEgaSDiiIggcywgcCBpKSDiiaQg4oiRIGkg4oiIIHMsIHEgaSkgOgogICAgKOKIjyBpIOKIiCBzLCBwIGkgXiBuIGkpIOKJpCDiiI8gaSDiiIggcywgcSBpIF4gbiBpIDo9IGJ5CiAgY2xhc3NpY2FsCiAgYnlfY2FzZXMgaCA6IOKIgyBpIOKIiCBzLCBwIGkgPSAwCiAgwrcgb2J0YWluIOKfqGksaGksaGXin6kgOj0gaAogICAgaGF2ZSBoeiA6IHAgaSBeIG4gaSA9IDAgOj0gYnkgcncgW2hlLHplcm9fcG93IChobiBpIGhpKS5uZSddCiAgICBydyBbcHJvZF9lcV96ZXJvIGhpIGh6XQogICAgZXhhY3QgcHJvZF9ub25uZWcgKGZ1biBqIGhqID0+IChwb3dfcG9zIChocSBqIGhqKSAobiBqKSkubGUpCiAgwrcgYXBwbHkgY2FwcGVkX3Byb2R1Y3Rfb3B0aW1hbF9wb3NpdGl2ZSBzIHAgcSBuIGwgaGwgXyBocDEgaHEgaGNhcCBoYnVkZ2V0CiAgICBpbnRybyBpIGhpCiAgICBleGFjdCBsdF9vZl9sZV9vZl9uZSAoaHAgaSBoaSkgKGZ1biBoZSA9PiBoIOKfqGksaGksaGUuc3ltbeKfqSkKCmVuZCBFUHNpTWFjcm9CQU9wdGltaXplcgojcHJpbnQgYXhpb21zIEVQc2lNYWNyb0JBT3B0aW1pemVyLnNpbmdsZV90ZXJtX2JvdW5kCiNwcmludCBheGlvbXMgRVBzaU1hY3JvQkFPcHRpbWl6ZXIuY2FwcGVkX2xvZ19zY29yZV9vcHRpbWFsCiNwcmludCBheGlvbXMgRVBzaU1hY3JvQkFPcHRpbWl6ZXIuY2FwcGVkX3Byb2R1Y3Rfb3B0aW1hbF9wb3NpdGl2ZQojcHJpbnQgYXhpb21zIEVQc2lNYWNyb0JBT3B0aW1pemVyLmNhcHBlZF9wcm9kdWN0X29wdGltYWwK",
+      "bytes": 4122,
+      "sha256": "5ff608a213a9afd8513c843d760208e55a70317db32f7e4aa5a79a21a0b19921"
+    },
+    "RejectMacroBAOptimizer.lean": {
+      "base64": "aW1wb3J0IE1hdGhsaWIuQW5hbHlzaXMuU3BlY2lhbEZ1bmN0aW9ucy5Mb2cuRGVyaXYKaW1wb3J0IE1hdGhsaWIuVGFjdGljLk5vcm1OdW0KdGhlb3JlbSBmYWxzZV9lcXVhbF9wcm9iYWJpbGl0aWVzX21heGltaXplX3VuZXF1YWxfY291bnRzIDoKICAgICgxLzQgOiDihJ0pKigzLzQpXjMg4omkICgxLzIpXjQgOj0gYnkgbm9ybV9udW0K",
+      "bytes": 192,
+      "sha256": "6f47a757726543dedd36274aa0bb488c2194ebce11b99e0c587265e9fac615a8"
+    },
+    "attempt1.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "attempt1.stdout": {
+      "base64": "RVBzaU1hY3JvQkFPcHRpbWl6ZXIubGVhbjo0ODoyNTogZXJyb3IobGVhbi51bmtub3duSWRlbnRpZmllcik6IFVua25vd24gaWRlbnRpZmllciBgc3VtX2RpdmAKRVBzaU1hY3JvQkFPcHRpbWl6ZXIubGVhbjo0Mzo2NzogZXJyb3I6IHVuc29sdmVkIGdvYWxzCs6xIDogVHlwZSB1XzEKcyA6IEZpbnNldCDOsQpwIHEgdyA6IM6xIOKGkiDihJ0KbCA6IOKEnQpobCA6IDAgPCBsCmhwIDog4oiAIGkg4oiIIHMsIDAgPCBwIGkKaHAxIDog4oiAIGkg4oiIIHMsIHAgaSDiiaQgMQpocSA6IOKIgCBpIOKIiCBzLCAwIDwgcSBpCmh3IDog4oiAIGkg4oiIIHMsIDAg4omkIHcgaQpoY2FwIDog4oiAIGkg4oiIIHMsIHEgaSA9IHcgaSAqIGwg4oioIHEgaSA9IDEg4oinIDEg4omkIHcgaSAqIGwKaGJ1ZGdldCA6IOKIkSBpIOKIiCBzLCBwIGkg4omkIOKIkSBpIOKIiCBzLCBxIGkKaHN1bSA6IOKIkSB4IOKIiCBzLCB3IHggKiBSZWFsLmxvZyAocCB4KSAtIOKIkSB4IOKIiCBzLCB3IHggKiBSZWFsLmxvZyAocSB4KSDiiaQg4oiRIGkg4oiIIHMsIChwIGkgLSBxIGkpIC8gbAriiqIg4oiRIGkg4oiIIHMsIHcgaSAqIFJlYWwubG9nIChwIGkpIOKJpCDiiJEgaSDiiIggcywgdyBpICogUmVhbC5sb2cgKHEgaSkKJ0VQc2lNYWNyb0JBT3B0aW1pemVyLnNpbmdsZV90ZXJtX2JvdW5kJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIENsYXNzaWNhbC5jaG9pY2UsIFF1b3Quc291bmRdCidFUHNpTWFjcm9CQU9wdGltaXplci5jYXBwZWRfbG9nX3Njb3JlX29wdGltYWwnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgc29ycnlBeCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0KJ0VQc2lNYWNyb0JBT3B0aW1pemVyLmNhcHBlZF9wcm9kdWN0X29wdGltYWxfcG9zaXRpdmUnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwKIHNvcnJ5QXgsCiBDbGFzc2ljYWwuY2hvaWNlLAogUXVvdC5zb3VuZF0KJ0VQc2lNYWNyb0JBT3B0aW1pemVyLmNhcHBlZF9wcm9kdWN0X29wdGltYWwnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgc29ycnlBeCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0K",
+      "bytes": 1077,
+      "sha256": "c98d42d6ca5f688d5fba7b524968c6012da729c6ae150fef88d62512d23cf06b"
+    },
+    "attempt2.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "attempt2.stdout": {
+      "base64": "J0VQc2lNYWNyb0JBT3B0aW1pemVyLnNpbmdsZV90ZXJtX2JvdW5kJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIENsYXNzaWNhbC5jaG9pY2UsIFF1b3Quc291bmRdCidFUHNpTWFjcm9CQU9wdGltaXplci5jYXBwZWRfbG9nX3Njb3JlX29wdGltYWwnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0KJ0VQc2lNYWNyb0JBT3B0aW1pemVyLmNhcHBlZF9wcm9kdWN0X29wdGltYWxfcG9zaXRpdmUnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0KJ0VQc2lNYWNyb0JBT3B0aW1pemVyLmNhcHBlZF9wcm9kdWN0X29wdGltYWwnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0K",
+      "bytes": 426,
+      "sha256": "a497497c0d4999d564d98852b2ccff8116d257d3979011e5cdb6e96af707cbb2"
+    },
+    "negative.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "negative.stdout": {
+      "base64": "UmVqZWN0TWFjcm9CQU9wdGltaXplci5sZWFuOjQ6MzU6IGVycm9yOiB1bnNvbHZlZCBnb2FscwriiqIgRmFsc2UK",
+      "bytes": 66,
+      "sha256": "dea374ffb22ec0feecfdfacad5cef7599f432f2b60b8f4445c89d7cc9a2606d7"
+    }
+  },
+  "schema": "v36_dev183_formal_macro_ba_optimizer_v1",
+  "scientific_admission": false,
+  "scope": "standalone kernel proof conditional on candidate capped proportional vector and correct finite budget; independent sampling, optimizer construction witness and actual acceptance not proven",
+  "source_dispatch": false,
+  "weight_training": false
+}
