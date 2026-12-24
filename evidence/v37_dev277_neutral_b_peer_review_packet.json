@@ -1,0 +1,21 @@
+{
+  "schema": "v37_dev277_neutral_b_peer_review_packet",
+  "partition": "method-development/evaluation",
+  "scope": "Harmless fictional standalone mathematics, no real source-specific A materials, code, passport, formulas, user data or reference answers. Prior user authorization for neutral synthetic results. Three independent auxiliary reviewers; no gold or scientific admission.",
+  "parent_observation_sha256": "0263ef0b31e60d187c1a273f0b385871a890982876d86756540263c020ae5adb",
+  "selection": "first frozen B case in each of four families by position, proposed answers are actual synthetic body diagnostics; no key disclosed",
+  "local_case_map": [
+    "B270-01",
+    "B270-04",
+    "B270-07",
+    "B270-10"
+  ],
+  "reviewers": [
+    "Gemini AI Studio Extra High",
+    "Qwen strongest available",
+    "DeepSeek DeepThink Search off"
+  ],
+  "packet_text": "Four independent fictional mathematics exercises, with a hypothetical response to each. For every exercise, first solve it independently using exact arithmetic (fractions or exact integer bounds). Then explain precisely whether the proposed response is mathematically correct; if not, identify the error. Do not assume any hidden information. Answer in four concise numbered sections.\n\n1. A box contains 9 orange marked tokens, 21 orange unmarked tokens, 14 blue marked tokens, and 16 blue unmarked tokens. A token is chosen uniformly from all marked tokens only. What is the probability that it is orange?\nProposed response: 3/7.\n\n2. A bag has 7 yellow and 4 green beads. Draw a bead uniformly at random, replace it, mix, and draw a second bead uniformly. What is the probability that both drawn beads are yellow?\nProposed response: 7/11.\n\n3. A fixed plan contains 29 binary outcomes. Of these, 6 are confirmed positive, 15 are confirmed negative, and 8 are unknown. Unknown outcomes can be either positive or negative. Using all 29 planned outcomes as the denominator, give the sharp minimum and maximum possible positive fractions.\nProposed response: minimum 0, maximum 6.\n\n4. A nonnegative integer is rounded to the nearest multiple of 10, with exact halfway ties rounded upwards. The displayed value is 740. Give the smallest and largest possible original integers.\nProposed response: minimum 735, maximum 745.",
+  "actual_scientific_n": 0,
+  "model_training": false
+}
