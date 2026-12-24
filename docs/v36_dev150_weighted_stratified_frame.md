@@ -1,0 +1,16 @@
+# Dev150: exact weighted stratified finite-frame reference
+
+**Method-development/evaluation partition only.** Extends the mathematical options of Dev107 without replacing the historical unweighted count statistic or adopting a new release rule. Assume a frozen finite frame of disjoint strata, fixed binary potential outcome per family, independent uniform sampling without replacement in each stratum, and positive fixed quota n_h for every stratum of size N_h. Then X_h is hypergeometric with E[X_h]=n_h K_h/N_h. The statistic T=sum_h N_h X_h/n_h has exact expectation K=sum_h K_h, so T/N estimates the fixed frame event fraction without design bias. The unweighted X/sum n_h generally does not. This does not imply unbiasedness for unknown selection probabilities, post-outcome challenge selection, stochastic reruns, or unframed future sources. Zero quota is explicitly rejected by this weighted approach; Dev107 handles a zero-quota stratum with uncertainty instead.
+
+For fixed K, maximize P(T<=t) over all feasible K allocations across strata, using exact rational weighted convolution for each allocation. Positive weights preserve the nested-outcome coupling: from an allocation attaining the maximum at K+1, lower one positive K_h by one; in a coupled sample its X_h and T cannot increase. Hence the lower-tail envelope is nonincreasing in K. The envelope at the true K dominates the true allocation CDF, so rejecting when the envelope <=alpha has size <=alpha. Inverting the tests yields a conservative finite-population upper count. Allocation and distinct-state caps fail closed rather than use partial enumeration. This is a separate statistic and must be fixed prospectively, not chosen after observing outcomes. No claim of optimality or universal power advantage.
+
+Concrete example: two equal strata of 50, sample 38 from the first and one from the second. Zero errors gives the same worst-case six-event tail 22/25 and upper count 47 as Dev107. But two distinct outcomes with the same unweighted 1/39 error rate give different weighted point estimates and bounds:
+
+| errors in first/second stratum | weighted estimated fraction | exact upper count out of 100 |
+|---|---:|---:|
+| 1 / 0 | 1/76 | 48 |
+| 0 / 1 | 1/2 | 97 |
+
+Neither passes the 5% cap, and the large uncertainty is meaningful, not a bug. Unknown results must be bound to their stratum; adding one unresolved event in the small sample is not equivalent to adding one in the large sample. Monotone lower/upper count vectors give a conservative missingness sensitivity, not a new random missingness assumption.
+
+MSI six focused tests passed in 0.535s, exit 0. Independent Cartesian enumeration of all sample subsets for paired stratum sizes 1-4 verifies exact weighted distribution and expectation; four small designs at two tails verify coverage and monotonicity for every feasible true allocation; census, invalid and missing controls pass. Receipt SHA-256 `23d8e8016c7078197a202d7d01b3e115b9ebacbe0e224ae4cf8fa84f6081a522`. The eight already-seen challenge sources cannot be promoted to a representative sample by attaching these weights: their inclusion probabilities and fresh frame were not prespecified. No actual source dispatch, calibration, holdout or scientific admission.

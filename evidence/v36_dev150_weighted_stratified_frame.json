@@ -1,0 +1,73 @@
+{
+  "calibration_access": false,
+  "cases": [
+    {
+      "allocations": 7,
+      "passes_5percent": false,
+      "unweighted_sample_rate": "0",
+      "upper_count": 47,
+      "weighted_rate": "0",
+      "weighted_total": "0",
+      "witness": [
+        0,
+        6
+      ],
+      "worst_K6_tail": "22/25",
+      "x": [
+        0,
+        0
+      ]
+    },
+    {
+      "allocations": 7,
+      "passes_5percent": false,
+      "unweighted_sample_rate": "1/39",
+      "upper_count": 48,
+      "weighted_rate": "1/76",
+      "weighted_total": "25/19",
+      "witness": [
+        1,
+        5
+      ],
+      "worst_K6_tail": "9/10",
+      "x": [
+        1,
+        0
+      ]
+    },
+    {
+      "allocations": 7,
+      "passes_5percent": false,
+      "unweighted_sample_rate": "1/39",
+      "upper_count": 97,
+      "weighted_rate": "1/2",
+      "weighted_total": "50",
+      "witness": [
+        0,
+        6
+      ],
+      "worst_K6_tail": "1",
+      "x": [
+        0,
+        1
+      ]
+    }
+  ],
+  "holdout_access": false,
+  "model_training": false,
+  "schema": "v36_dev150_weighted_stratified_frame_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "scope": "hypothetical fixed finite frame, positive known inclusion probabilities, independent SRSWOR strata; exact worst nuisance allocation over fixed binary outcomes",
+  "strata": [
+    [
+      50,
+      38
+    ],
+    [
+      50,
+      1
+    ]
+  ],
+  "zero_quota_rejected": true
+}
