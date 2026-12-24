@@ -1,0 +1,90 @@
+{
+  "schema": "v37_dev204_transient_pdf_fingerprints_v1",
+  "observed_date": "2026-12-24",
+  "scope_sha256": "90694f87df49cc226d7e5e0bb9b349adeb3874571a93f078f929d9b5ea20f19e",
+  "policy_sha256": "473286a9d2e83babf50ec7ff60d59d0c1ba22e204db304b38c9205b15f9bf190",
+  "pymupdf_version": "2.3",
+  "rows": [
+    {
+      "slot": "S01",
+      "alias": "gsa_a",
+      "requested_url": "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+      "attempted_utc": "2026-12-24T08:45:37.246103+00:00",
+      "raw_persisted": false,
+      "source_use_adopted": false,
+      "status": "transient_pdf_bytes",
+      "http_status": 200,
+      "final_url": "https://www.gsa.gov/system/files?file=GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1689603,
+      "sha256": "244c4165dc34c34ce392a4cf9a759bbc14e9c9fdb5db6425cd61a2771fb64be5",
+      "page_count": 29,
+      "credit_signal_pages": {
+        "third_party": [
+          16,
+          19
+        ]
+      },
+      "text_scan": "complete_text_layer_only",
+      "image_rights_verified": false
+    },
+    {
+      "slot": "S01",
+      "alias": "gsa_b",
+      "requested_url": "https://www.gsa.gov/system/files/GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+      "attempted_utc": "2026-12-24T08:45:39.511056+00:00",
+      "raw_persisted": false,
+      "source_use_adopted": false,
+      "status": "transient_pdf_bytes",
+      "http_status": 200,
+      "final_url": "https://www.gsa.gov/system/files/GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1689603,
+      "sha256": "244c4165dc34c34ce392a4cf9a759bbc14e9c9fdb5db6425cd61a2771fb64be5",
+      "page_count": 29,
+      "credit_signal_pages": {
+        "third_party": [
+          16,
+          19
+        ]
+      },
+      "text_scan": "complete_text_layer_only",
+      "image_rights_verified": false
+    },
+    {
+      "slot": "S02",
+      "alias": "sba_apr",
+      "requested_url": "https://cdn.www.sba.gov/app/uploads/2025/02/23230711/FY24%20SBA%20APR-2025-0123-508.pdf?download=1",
+      "attempted_utc": "2026-12-24T08:45:41.261105+00:00",
+      "raw_persisted": false,
+      "source_use_adopted": false,
+      "status": "transient_pdf_bytes",
+      "http_status": 200,
+      "final_url": "https://cdn.www.sba.gov/app/uploads/2025/02/23230711/FY24%20SBA%20APR-2025-0123-508.pdf?download=1",
+      "content_type": "application/pdf",
+      "bytes": 1778785,
+      "sha256": "9c77f8b5315542ffee8886741ea6edf49f2074953c0186f8ff1f3dc87d20ff85",
+      "page_count": 101,
+      "credit_signal_pages": {
+        "licensed": [
+          25,
+          26,
+          27
+        ],
+        "third_party": [
+          82
+        ]
+      },
+      "text_scan": "complete_text_layer_only",
+      "image_rights_verified": false
+    }
+  ],
+  "gsa_alias_exact_byte_equal": true,
+  "notes": "In-memory byte fingerprint and text-layer keyword scan only. Absence of signal not proof of no copyright, image credits not covered. No raw persistence, no excerpt/fact extraction, no model dispatch, no rights or scientific admission. No alternative route or retry; second alias only if first successful.",
+  "raw_persisted": false,
+  "rights_verified": false,
+  "scientific_actual_n": 0,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
