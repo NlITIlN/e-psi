@@ -1,0 +1,576 @@
+{
+  "schema": "v37_dev264_method_first_scope_preflight",
+  "partition": "method-development/evaluation",
+  "title_sha256": "c8aacd4137b1135bf624886a817a536224fa3af3cf4dbd482564a98959517988",
+  "scope": "Selected source metadata and bounded directly linked rights/method pages; no table value used or retained, no downloads of row-level personal data. Direct fetch body hashes for failed/blocked HTTP responses are response hashes only, not source identity. Hosted texts may differ from local fetch. Direct linked metadata URLs preserved, labels where URL unavailable are not invented.",
+  "rows": [
+    {
+      "slot": "S01",
+      "selected_urls": [
+        "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jun-2025"
+      ],
+      "status": "period_endpoint_candidate_method_link_unverified",
+      "reason": "June 2025 release exact fiscal endpoint, monthly title; no June method title returned. Check directly linked exact release methodology and annual table metadata.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "temporary_access_failure",
+      "rights": "Unverified",
+      "method": "Hosted June monthly release accessible initially; direct 503 and later hosted find/open failed. Seasonally adjusted series exists; exact unadjusted annual table and same-edition linked method not verified. Retry exact source once on next cadence only."
+    },
+    {
+      "slot": "S02",
+      "selected_urls": [
+        "https://meteor.aihw.gov.au/content/775630?operationalSpecification=True",
+        "https://www.aihw.gov.au/hospitals/topics/admitted-patient-care/hospitalisations-and-patient-days"
+      ],
+      "status": "exact_period_definition_living_data_unverified",
+      "reason": "Exact FY2024–25 statistical minimum data set specification and precise measure topic. Current topic page edition/year unknown, no exact data release title; no personal records.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "coverage_blocked",
+      "rights": "AIHW site CC BY 4.0 with exclusions and superseding item notice; specification separate host direct 400; aggregate file not inspected.",
+      "method": "Exact FY NMDS covers admitted episodes, not unique patients. Current topic explicitly says ACT private hospital data absent in FY2024–25; national private counts understate total. Same-page aggregate XLSX link for activity exists but not inspected.",
+      "refs": [
+        "https://www.aihw.gov.au/copyright"
+      ],
+      "link_labels": [
+        "Admitted patient care 2024–25: How much activity was there? [XLSX 122kB]"
+      ]
+    },
+    {
+      "slot": "S03",
+      "selected_urls": [
+        "https://www.bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2024-25.pdf#page=8",
+        "https://www.bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-annual-publications"
+      ],
+      "status": "exact_period_structured_release_method_unverified",
+      "reason": "Exact FY filename and annual aviation statistics index; inspect licence and methods only before any table, confirm completed-flight event.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "estimates_and_coverage_blocked",
+      "rights": "Hosted PDF copyright page conditional CC BY 3.0 Australia, excludes photographs/graphics etc; direct PDF timed out.",
+      "method": "Airline-supplied statistics; flight stages (return counts twice), some charter movement estimates, estimates included for missing data, revisions and rounding caveat. Not verified exact unestimated complete domestic flight event total. Annual index confirms FY PDF and June 2025 XLSX, neither XLSX data nor alternative values inspected.",
+      "link_labels": [
+        "Domestic aviation activity annual 2024-25 PDF",
+        "Domestic airlines year ending June 2025 XLSX"
+      ]
+    },
+    {
+      "slot": "S04",
+      "selected_urls": [
+        "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study"
+      ],
+      "status": "index_only_exact_period_unverified",
+      "reason": "Official student visa statistics index; selected Dec 2024 report is incomplete FY, not used. Check exact FY report metadata on current index.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "bounded_exact_release_candidate",
+      "rights": "Home Affairs site CC BY 3.0 Australia with exceptions, third-party caveat; report-specific copyright text not found, exact file rights still conditional.",
+      "method": "Index explicitly links exact June 30 2025 program statistical report; PDF cover, definition and data source notes identify visa grants including primary and review grants, onshore/offshore where relevant, several Departmental systems, delay in global transmission and FY current provisional. Exact fiscal report edition observed hosted, raw bytes and count-reconciliation not verified. No values read for selection; retain as provisional snapshot candidate only.",
+      "refs": [
+        "https://www.homeaffairs.gov.au/access-and-accountability/using-our-website/copyright-and-disclaimer",
+        "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2025.pdf",
+        "https://data.gov.au/dataset/ds-dga-324aa4f7-46bb-4d56-bc2d-772333a2317e/details"
+      ],
+      "followup": "Verify exact PDF byte identity and specific rights/no suppression or estimation, scope/grant definitions and provisional cutoff; if uncertainty stays, no data field."
+    },
+    {
+      "slot": "S05",
+      "selected_urls": [
+        "https://www.asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics/how-to-interpret-asics-corporate-insolvency-statistics",
+        "https://www.asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics"
+      ],
+      "status": "method_and_index_living_period_unverified",
+      "reason": "Explicit interpretation methodology and official statistics index; exact FY edition/appointment counting population pending.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "rights_and_raw_personal_records_blocked",
+      "rights": "ASIC copyright limits CC BY 4.0 verbatim reproduction to ten enumerated classes, specifically short-selling data but not explicitly this insolvency workbook; no source-specific permission established. Do not fetch workbook.",
+      "method": "Explicit Series 1 first company entry vs Series 2 all appointments, including first/subsequent/transitional, excluding solvent liquidations. Data from administrator notifications, appointment date not lodgement date; provisional data revised, final data not revised for later changes/withdrawals. Current workbook includes record-level appointed person details and no separate exact FY aggregate file identified. Series 3 FY report is different metric. No workbook read.",
+      "refs": [
+        "https://www.asic.gov.au/about-asic/dealing-with-asic/copyright-and-linking-to-our-websites"
+      ],
+      "link_labels": [
+        "Download Series 1 and 2 Excel file (contains raw records; not fetched)"
+      ]
+    },
+    {
+      "slot": "S06",
+      "selected_urls": [
+        "https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data"
+      ],
+      "status": "index_only_exact_measure_period_unverified",
+      "reason": "Direct data index plausibly certificate events but large-scale scope alone cannot replace whole frozen certificate measure; exact FY and non-imputed registration counts not established. Do not select smaller subset unless original measure scope explicit.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "wrong_period_and_stock",
+      "rights": "CER site most content CC BY 4.0 conditional, attribution and third-party exclusions.",
+      "method": "Large-scale index current calendar 2026 and certificate holdings in registry indicate stock not issuance, separate scope and historical capacity; not exact FY all certificates registered. Do not substitute.",
+      "refs": [
+        "https://cer.gov.au/about-us/our-policies/copyright"
+      ]
+    },
+    {
+      "slot": "S07",
+      "selected_urls": [
+        "https://www.acma.gov.au/glossary-terms-telco-complaints-handling-rankings",
+        "https://www.acma.gov.au/publications/2022-10/report/telco-complaints-handling-performance?rcCode=4597"
+      ],
+      "status": "method_and_index_period_unverified",
+      "reason": "Official glossary and complaints performance index, exact FY not apparent, likely telecom provider upstream; cannot equate complaint handling with regulator service.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "bounded_exact_fy_series_candidate",
+      "rights": "ACMA site CC BY 4.0 with exception for third-party/excluded material, third-party provider attribution/rights on specific download unresolved; direct HTML timeouts.",
+      "method": "Glossary defines formal telco complaints and service-type quarterly count, distinguishes enquiries and referred complaints; aggregate sum of reported telco complaints for period. Performance index records provider-submitted series from Sept 2018, supports fiscal year views, corrections revise historical data. Explicit aggregate accessibility CSV/XLSX Sept2018–July2026 links observed but exact URLs/edition and rights not yet retrieved. Cannot treat as regulator-performed service, exact FY aggregate or no-imputation proven.",
+      "refs": [
+        "https://www.acma.gov.au/copyright-notice"
+      ],
+      "link_labels": [
+        "Accessibility file - Telco complaints-handling performance September 2018 to July 2026 [csv, 63.85 KB]",
+        "Accessibility file - Telco complaints-handling performance September 2018 to July 2026 [xlsx, 72.92 KB]"
+      ],
+      "followup": "Next cadence retry only exact performance index for link metadata, then prefreeze exact aggregate CSV or XLSX source before any value review, inspect file-specific rights and published FY total/coverage; no manual sum unless documented full disjoint coverage."
+    },
+    {
+      "slot": "S08",
+      "selected_urls": [],
+      "status": "no_exact_candidate_title",
+      "reason": "Partial quarterly reports and plan not FY structured finalised-case series; no exact methodology/annual statistic returned.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "no_exact_candidate_title",
+      "rights": "Not assessed",
+      "method": "No preselected source; no substitution."
+    },
+    {
+      "slot": "S09",
+      "selected_urls": [
+        "https://datainfoplus.stats.govt.nz/Item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/"
+      ],
+      "status": "method_metadata_only_exact_release_unverified",
+      "reason": "Official Building Consents Issued metadata; June 2025 exact release not in search metadata, July/other releases cannot substitute. Check directly linked relevant exact data if present.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "method_known_exact_release_unverified",
+      "rights": "No exact DataInfo+ item or June release rights notice verified.",
+      "method": "Current series official methodology territorial-authority consents, automated classification, count generally at first large stage rather than each staged consent, intention not completed building; actual unadjusted distinct from trend/seasonal estimates. June 2025 release/data and rights not directly linked in inspected series metadata, no substitute later monthly release."
+    },
+    {
+      "slot": "S10",
+      "selected_urls": [],
+      "status": "no_exact_candidate_title",
+      "reason": "Tenancy bond programme and affordability methods do not identify exact FY lodged-bond aggregate dataset; annual report wrong year/genre.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "no_exact_candidate_title",
+      "rights": "Not assessed",
+      "method": "No preselected source; no substitution."
+    },
+    {
+      "slot": "S11",
+      "selected_urls": [
+        "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics"
+      ],
+      "status": "index_only_exact_period_unverified",
+      "reason": "Official register statistics index without analytics query; precise FY new registration transaction series not established. Other analytics-bearing links stored historically as exposure; no opening, strip/hash analytics identifier in subsequent ledger.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "temporary_access_failure",
+      "rights": "Unverified",
+      "method": "Clean register index direct HTTP200 only 212-byte body with no title or main; hosted Internal Error. No content/metadata verified. Do not open analytics variants; next cadence one clean index retry."
+    },
+    {
+      "slot": "S12",
+      "selected_urls": [
+        "https://www.justice.govt.nz/justice-sector-policy/research-data/justice-statistics/data-tables/"
+      ],
+      "status": "index_only_exact_period_unverified",
+      "reason": "Official data tables index; no exact case-disposal fiscal method in title. Do not substitute charges/persons or access individual records.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "wrong_period_and_measure",
+      "rights": "MoJ site CC BY 4.0 conditional excluding third-party material, images, other rights.",
+      "method": "Index releases fiscal tables twice yearly (September FY, March calendar), current links June 2026, chiefly charges/people not court case disposals. Historical publication finder generic; no exact locked case disposal release or method. No personal data or alternate crime subset inspected.",
+      "refs": [
+        "https://www.justice.govt.nz/about-this-site/copyright/"
+      ]
+    },
+    {
+      "slot": "S13",
+      "selected_urls": [
+        "https://www.dia.govt.nz/Citizenship-Grants"
+      ],
+      "status": "measure_title_period_method_unverified",
+      "reason": "Official aggregate topic, date/structured series/method unknown; no personal data. Current annual report is wrong period and excluded.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "wrong_period",
+      "rights": "Site copyright link observed, no reuse policy assessment needed for blocked period.",
+      "method": "Metadata says calendar-year grouping according to decision date, manually compiled and error-possible; not exact July–June FY. No aggregation/substitution.",
+      "refs": [
+        "https://www.dia.govt.nz/Legal-Copyright-Index"
+      ]
+    },
+    {
+      "slot": "S14",
+      "selected_urls": [
+        "https://www.immigration.govt.nz/about-us/research-and-statistics/immigration-statistics/statistics/"
+      ],
+      "status": "index_only_exact_scope_unverified",
+      "reason": "Official immigration dataset index. Returned separate residence/visitor/limited-purpose series cannot replace frozen aggregate visa decision scope. MBIE upstream verify.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "random_rounding_blocked",
+      "rights": "INZ site CC BY 3.0 NZ Crown/Ministry attribution, third-party and logo exceptions, applies conditionally.",
+      "method": "Migration Data Explorer hosted by MBIE, replaces annual trends report; all explorer figures randomly rounded to base 3 to protect personal information. Exact event counts not verified by explorer, separate downloads cover specific categories and do not establish whole frozen visa decisions scope. No smaller visa type replacement. MBIE shared upstream precaution.",
+      "refs": [
+        "https://www.immigration.govt.nz/about-us/about-this-site/copyright/",
+        "https://mbienz.shinyapps.io/migration_data_explorer/"
+      ]
+    },
+    {
+      "slot": "S15",
+      "selected_urls": [],
+      "status": "no_exact_candidate_title",
+      "reason": "Calendar 2024/2025 exam and scholarship data, definitions of attainment, not specified fiscal qualifications awarded aggregate.",
+      "method_verified": false,
+      "scientific_admission": false,
+      "out": "no_exact_candidate_title",
+      "rights": "Not assessed",
+      "method": "No preselected source; no substitution."
+    }
+  ],
+  "direct_fetches": [
+    {
+      "slot": "S01",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jun-2025",
+      "http": 503,
+      "raw_sha256": "1940283a0c49d5565cb0ebf8031d9f6745ee4c78315daf0c1501707ee77151fc",
+      "bytes": 40409,
+      "type": "text/html",
+      "source_body_verified": false
+    },
+    {
+      "slot": "S02",
+      "url": "https://meteor.aihw.gov.au/content/775630?operationalSpecification=True",
+      "http": 400,
+      "raw_sha256": "c98cb70abd42aa4fdc17a9aa11dd491adf90d69e630965a5e67e4fba1a9c0d71",
+      "bytes": 2692,
+      "type": "text/html",
+      "source_body_verified": false
+    },
+    {
+      "slot": "S02",
+      "url": "https://www.aihw.gov.au/hospitals/topics/admitted-patient-care/hospitalisations-and-patient-days",
+      "http": 403,
+      "raw_sha256": "e1583df91d7c720d8a684737e6f8ebffdd26505ca54fb33206f7355b997a56f6",
+      "bytes": 5275,
+      "type": "text/html; charset=UTF-8",
+      "source_body_verified": false
+    },
+    {
+      "slot": "S03",
+      "url": "https://www.bitre.gov.au/resource/aviation/australian-domestic-aviation-activity-annual-publications",
+      "error": "ReadTimeout",
+      "source_body_verified": false
+    },
+    {
+      "slot": "S04",
+      "url": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/visa-statistics/study",
+      "http": 200,
+      "raw_sha256": "28df88756722c7268bb891cf3460d4958a5faf7f93abb840df3a69b4d9228595",
+      "bytes": 1402891,
+      "type": "text/html; charset=utf-8",
+      "title": "Study visa statistics",
+      "main_sha256": "447cbb28d1903695f513a39c731ee1bf57a00f78b90ffad39ef3b64b7651fde7",
+      "links": [
+        {
+          "label": "Copyright and disclaimer",
+          "url": "https://www.homeaffairs.gov.au/_layouts/15/FIXUPREDIRECT.ASPX?WebId=f6759357-0a26-47ba-8f59-82ffc6d9c269&TermSetId=f8e5d72d-750a-4274-8b42-2c1fc70fdd2d&TermId=99dda825-ebd9-438a-84e5-df66c1c9e8be"
+        }
+      ],
+      "source_body_verified": true
+    },
+    {
+      "slot": "S05",
+      "url": "https://www.asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics/how-to-interpret-asics-corporate-insolvency-statistics",
+      "http": 403,
+      "raw_sha256": "794c5b21531d7419780a7cf3aefe02b02da2cb0e7b7521916510c4b560b7846c",
+      "bytes": 4547,
+      "type": "text/html; charset=UTF-8",
+      "source_body_verified": false
+    },
+    {
+      "slot": "S05",
+      "url": "https://www.asic.gov.au/about-asic/corporate-publications/statistics/insolvency-statistics",
+      "http": 403,
+      "raw_sha256": "278121aad82a2b072f39855f28de33eeb6e167650e8d3d7d0f50f08226ee882b",
+      "bytes": 4547,
+      "type": "text/html; charset=UTF-8",
+      "source_body_verified": false
+    },
+    {
+      "slot": "S06",
+      "url": "https://cer.gov.au/markets/reports-and-data/large-scale-renewable-energy-data",
+      "http": 200,
+      "raw_sha256": "f98196e481480dcdde7d5f46311e6a4fb5ac1ebdf0627f94f5879d124bf403c3",
+      "bytes": 454238,
+      "type": "text/html; charset=utf-8",
+      "title": "Large-scale renewable energy data | Clean Energy Regulator",
+      "main_sha256": "4742846f49148f371bec5c6f4027c16f91868ab9d508fe10a3a56b28c2148730",
+      "links": [
+        {
+          "label": "Copyright",
+          "url": "https://cer.gov.au/about-us/our-policies/copyright"
+        }
+      ],
+      "source_body_verified": true
+    },
+    {
+      "slot": "S07",
+      "url": "https://www.acma.gov.au/glossary-terms-telco-complaints-handling-rankings",
+      "error": "ReadTimeout",
+      "source_body_verified": false
+    },
+    {
+      "slot": "S07",
+      "url": "https://www.acma.gov.au/publications/2022-10/report/telco-complaints-handling-performance?rcCode=4597",
+      "error": "ReadTimeout",
+      "source_body_verified": false
+    },
+    {
+      "slot": "S09",
+      "url": "https://datainfoplus.stats.govt.nz/Item/nz.govt.stats/ee083b32-8c10-4ccf-b1ee-a4990b27273c/",
+      "http": 200,
+      "raw_sha256": "6d281425d7dcdec22da70ade82d498cd33ea32f780ead380991d6c5f6c4539a8",
+      "bytes": 85072,
+      "type": "text/html; charset=utf-8",
+      "title": "- Stats NZ DataInfo+",
+      "main_sha256": "25377334361273355c775d99f0f49462d7509959bb3db8b2722c192ca2ded541",
+      "links": [],
+      "source_body_verified": true
+    },
+    {
+      "slot": "S11",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics",
+      "http": 200,
+      "raw_sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "bytes": 212,
+      "type": "text/html",
+      "title": null,
+      "links": [],
+      "source_body_verified": false
+    },
+    {
+      "slot": "S12",
+      "url": "https://www.justice.govt.nz/justice-sector-policy/research-data/justice-statistics/data-tables/",
+      "http": 200,
+      "raw_sha256": "a5e2c194ec94a658c6239bd783b80c9a7c496bce7b6e66ed747fce219c74cc97",
+      "bytes": 76750,
+      "type": "text/html; charset=utf-8",
+      "title": "Data tables | New Zealand Ministry of Justice",
+      "links": [
+        {
+          "label": "Licences & certificates",
+          "url": "https://www.justice.govt.nz/licences-certificates/"
+        },
+        {
+          "label": "Licences & certificates",
+          "url": "https://www.justice.govt.nz/tribunals/licences-certificates/"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://www.justice.govt.nz/tribunals/copyright/"
+        },
+        {
+          "label": "Data tables",
+          "url": "https://www.justice.govt.nz/justice-sector-policy/research-data/justice-statistics/data-tables/"
+        },
+        {
+          "label": "View or download the charge and conviction data tables [XLSX, 286 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/3J0ix8_All-finalised-charges-and-convicted-charges_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the people charged and convicted data tables [XLSX, 267 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/3d494P_People-with-finalised-charges-including-convicted-charges_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the children and young people in court data tables [XLSX, 334 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/9U3DBH_Children-and-young-people-with-charges-finalised-in-any-court_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the children and young people in Youth Court data tables [XLSX, 320 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/9YOv8r_Children-and-young-people-with-charges-finalised-in-the-Youth-Court_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the homicide offences data tables [XLSX, 116 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/11mHjhM_Homicide-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the sexual offences data tables [XLSX, 322 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/12eD8eX_Sexual-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the family violence offences data tables [XLSX, 245 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/1Xobiy_Family-violence-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the strangulation/suffocation offences data tables [XLSX, 180 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/22g9I5a_Strangulation-suffocation-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the driving under the influence data tables [XLSX, 241 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/2J4Ro9_Driving-under-the-influence-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the drug offences data tables [XLSX, 262 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/4U12Uh_Drug-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the cannabis offences data tables [XLSX, 216 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/487Lyf_Cannabis-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the methamphetamine offences data tables [XLSX, 206 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/4Dii3D_Methamphetamine-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the harmful digital communications data tables [XLSX, 183 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/10hJFJr_Harmful-digital-communications_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the violent offences data tables [XLSX, 192 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/18d2Ztm_Violent-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the serious offences data tables [XLSX, 183 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/18VKaRl_Serious-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the firearm-related offences data tables [XLSX, 316 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/200U01d_Firearm-related-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the Gangs Act offences data tables [XLSX, 82 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/21DAum4_Gangs-Act-offences_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the Three Strikes offences data tables [XLSX, 90 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/15Fopwh_Three-strikes-warnings_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the discharge without conviction data tables [XLSX, 87 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/55Qg1l_Discharge-without-conviction_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the outcomes for mentally impaired persons data tables [XLSX, 102 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/85gyXM_Outcomes-for-mentally-impaired-persons_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the remand and offending on bail data tables [XLSX, 105 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/6fAbXV_People-remanded-and-offending-on-bail_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the name suppression data tables [XLSX, 136 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/14ICrzs_Name-suppression_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the family court applications data tables [XLSX, 175 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/13E2290_Family-Court-applications_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the protection order applications data tables [XLSX, 281 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/1yqBbc_Protection-order-applications_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the children adopted data tables [XLSX, 80 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/7j1iXh_Children-adopted_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the collections data tables [XLSX, 49 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/16WNMgg_Collections-closing-outstanding-balance_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the legal aid data tables [XLSX, 75 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/16OLI1v_Legal-aid_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "View or download the family violence programmes data tables [XLSX, 68 KB]",
+          "url": "https://www.justice.govt.nz/assets/Documents/Publications/1q28ZV_Family-violence-programmes_June-2026_v1.0.xlsx"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://www.justice.govt.nz/about-this-site/copyright/"
+        }
+      ],
+      "source_body_verified": true
+    },
+    {
+      "slot": "S13",
+      "url": "https://www.dia.govt.nz/Citizenship-Grants",
+      "http": 200,
+      "raw_sha256": "5af17f52465661a3701c428ea0bed8b17a9e309f2821ae15783f058600fde151",
+      "bytes": 71182,
+      "type": "text/html",
+      "title": "Citizenship Grants - dia.govt.nz",
+      "links": [
+        {
+          "label": "Terms of use",
+          "url": "https://www.dia.govt.nz/Terms-of-use"
+        },
+        {
+          "label": "Crown Copyright © 2026",
+          "url": "https://www.dia.govt.nz/Legal-Copyright-Index"
+        }
+      ],
+      "source_body_verified": true
+    },
+    {
+      "slot": "S14",
+      "url": "https://www.immigration.govt.nz/about-us/research-and-statistics/immigration-statistics/statistics/",
+      "http": 200,
+      "raw_sha256": "922cda0cd51eb68f9ef1c5fef77cb7f0ddff22c72879d0551e84ed46e40fbab9",
+      "bytes": 700013,
+      "type": "text/html; charset=utf-8",
+      "title": "Immigration datasets and Migration Data Explorer :: Immigration New Zealand",
+      "main_sha256": "50d317f6ca56b85d6a991112bfd0b4909f03282438663ebd77a075bc22b621f6",
+      "links": [
+        {
+          "label": "Migration Data Explorer — Ministry of Business, Innovation & Employment",
+          "url": "https://mbienz.shinyapps.io/migration_data_explorer/"
+        },
+        {
+          "label": "Terms of use",
+          "url": "https://www.immigration.govt.nz/about-us/about-this-site/using-our-website-and-online-tools/terms-of-use-of-our-online-systems/"
+        },
+        {
+          "label": "Copyright",
+          "url": "https://www.immigration.govt.nz/about-us/about-this-site/copyright/"
+        }
+      ],
+      "source_body_verified": true
+    },
+    {
+      "slot": "S03",
+      "url": "https://www.bitre.gov.au/sites/default/files/documents/Domestic-Aviation-Activity-2024-25.pdf#page=8",
+      "error": "TimeoutError"
+    }
+  ],
+  "direct_http_counts": {
+    "selected": 16,
+    "http_200": 7,
+    "non_200": 5,
+    "timeout": 4,
+    "verified_html": 6
+  },
+  "bounded_followup": [
+    "S01",
+    "S04",
+    "S07",
+    "S11"
+  ],
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
