@@ -1,0 +1,10 @@
+# Dev246 — Operational-field screen G05–G08
+
+**Method-development/evaluation partition.** Three exact PDF hashes matched. Forestry Commission HTML raw-response hash differed while its normalized main DOM text hash matched; explicitly recorded as retrieval variation, not exact identity.
+
+- Environment Agency: **blocked** before operational-field extraction. The selected complete report carries a Crown/OGL v3 notice on zero-based PDF page 2 and a separate publisher all-rights-reserved/prior-permission statement on page 3. Exact pinned PDF corroborates the latter. The earlier conditional notice finding remains true, but the conflicting notice must be resolved rather than assuming either overrides the other. No values used. Defra relation and edition chronology also unresolved.
+- Food Standards Agency: no qualifying annual actual service-output table detected in performance overview/analysis; risks, objectives, quarterly applications chart, survey rates. No narrative or different edition substitution; PDF visual completeness pending.
+- Forestry Commission: provisional 49 issued restocking notices for FY2024–25, in the first eligible detected operational table (alleged illegal felling, in-house investigations). Incoming alleged reports excluded, not a measure of delivered service. Publisher says this table is tracked annual case information, not a KPI; actual notice count is distinct from target. Source system, reissue/duplicate rules and lineage remain unresolved. Retrieval variation must also be reconciled.
+- HSE: no qualifying detected annual actual agency-owned discrete service-output table in performance section. Target marked met is not exact output count; external partner programme and PHSO third-party data cannot substitute. PDF visual completeness pending.
+
+No raw bodies retained, no source-specific dispatch. Cumulative 8/18 screened: three provisional, four no qualifying detected table, one rights blocked. Actual scientific n=0. Next G09–G12 from frozen roster, then remaining batches; later independent visual/provenance audit and append-only exposure ledger.
