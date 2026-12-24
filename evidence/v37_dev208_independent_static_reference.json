@@ -1,0 +1,27 @@
+{
+  "schema": "v37_dev208_independent_static_reference_v1",
+  "pins": {
+    "static_adapter_dev207.py": "3e92cb4759025a4ab884c3b0c39cb29ea2192700366711ce045c0ded3cf075d0",
+    "static_mixture_dev26.py": "e61f3ff66fcba2be95cf1850c56ec38fddffa70625864cee250074f2fcc14eb5",
+    "static_adapter_reference_dev208.py": "9025048e59cff036cd7028f550de779025b51bbc0ed990f3ea9ade5db4c8de79",
+    "evidence/v37_dev207_static_adapter.json": "c5f42f71efdb739a5604dd1be990f8f06467480ab5c59359b3f466bf20d745e5"
+  },
+  "result": {
+    "sympy": "1.14.0",
+    "exact_matrix_cases": 181,
+    "negative_projection_cases": 15,
+    "clipping_would_change_alpha_cases": 4,
+    "degenerate_basis_cases": 1,
+    "mixture_cases": 147,
+    "complete": 51,
+    "masked": 96,
+    "zero_weight_cases": 98,
+    "scientific_actual_n": 0,
+    "historical_ids_closed": 0
+  },
+  "seconds": 0.409,
+  "scientific_admission": false,
+  "model_training": false,
+  "calibration_access": false,
+  "holdout_access": false
+}
