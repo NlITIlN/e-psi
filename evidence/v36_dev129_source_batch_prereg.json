@@ -1,0 +1,48 @@
+{
+  "schema": "v36_dev129_source_batch_prereg_v1",
+  "scope": "method-development/evaluation partition only; source-only; no model training, no evaluation admission",
+  "parent": "ea65895455e55c26bc8236b4950f19de7246fef8",
+  "candidates": [
+    {
+      "root": "fda_gdufa_fy2025_monthly_activity_series",
+      "source_url": "https://www.fda.gov/drugs/abbreviated-new-drug-application-anda/generic-drugs-program-activities-report-fy-2025-monthly-performance",
+      "policy_url": "https://www.fda.gov/about-fda/about-website/website-policies",
+      "version": "FY2025 monthly performance, Oct 2024 through Sep 2025, current at posting; not Congressional reporting",
+      "locator": "Actions by Month, Submissions by Month and Approval Times by Quarter; selected aggregate counts and notes",
+      "questions": ["Nested metrics must not be added to parents; retain hierarchy and duplicate labels.", "Monthly point-in-time stocks cannot be summed into annual unique counts.", "Quarterly mean times in months cannot form an annual mean absent a valid denominator."],
+      "rights_observation": "FDA public website policy permits reuse of its own information unless otherwise specified; dated source attribution, agency aggregate numeric facts only, no medical advice, drug names, individual applications, graphics, raw HTML republication or external disclosure. No blanket legal grant.",
+      "lineage": "All GDUFA monthly, performance and annual related editions may share tracking systems; do not make a new family per month, metric, publication or report. NIH/NLM aggregate citation corpus is different declared series, not proof of independence.",
+      "discovery": "Official rendered table and notes already observed; not blind; raw local capture pending."
+    },
+    {
+      "root": "ftc_hsr_transactions_filings_second_requests_fy_series",
+      "source_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv",
+      "dictionary_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv",
+      "catalog_url": "https://www.ftc.gov/policy-notices/open-government/data-sets",
+      "policy_url": "https://www.ftc.gov/policy-notices/website-policy",
+      "version": "catalog states FY1990 through FY2025; verify actual file dates and dictionary",
+      "locator": "Selected annual aggregate rows and dictionary-defined fields; avoid candidate selection based on model performance",
+      "questions": ["Do transaction and filing columns use distinct counting units?", "Are the FTC and DOJ second-request counts additive, and what denominator does the dictionary specify?", "Distinguish structurally unavailable values from zero."],
+      "rights_observation": "FTC website policy says most agency-authored material is US government public-domain work, distinguishing potentially copyrighted third-party material. Dated own-word aggregate administrative numbers only, no individual merger records, legal advice, creative works or outside disclosure; raw local evidence only. No blanket legal grant.",
+      "lineage": "HSR annual and monthly filings, transactions, second requests, associated annual reports and related agency aggregates may derive from shared records; do not treat as separate families absent evidence. Dictionary is metadata, not an independent trial.",
+      "discovery": "Official catalog observed; CSV/dictionary not accessible in web preview; local bytes pending. Do not invent values."
+    }
+  ],
+  "discovery_only_exclusions": [
+    {
+      "root": "usps_fy2025_2026_reporting_vintages",
+      "source_urls": ["https://about.usps.com/newsroom/national-releases/2025/1114-usps-reports-fiscal-year-2025-results.htm", "https://about.usps.com/newsroom/national-releases/2026/1110-usps-reports-fiscal-year-2026-results.htm"],
+      "policy_url": "https://about.usps.com/termsofuse.htm",
+      "reason": "Potential historical volume revision was exposed in web search, but site terms explicitly limit downloads to personal noncommercial home use, expressly permitted material or written permission. No download or candidate packet; reserve as discovery exposure rather than verified source record. No request for permission or outside communication."
+    }
+  ],
+  "raw_captured": false,
+  "candidate_dispatch_authorized": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "human_reference": false,
+  "scientific_admission": false,
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false
+}
