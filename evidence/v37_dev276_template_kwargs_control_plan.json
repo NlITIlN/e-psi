@@ -1,0 +1,282 @@
+{
+  "actual_scientific_n": 0,
+  "args": [
+    "--alias",
+    "qwen3-4b-q4km",
+    "--offline",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "17863",
+    "--no-ui",
+    "--no-warmup",
+    "-ngl",
+    "12",
+    "-c",
+    "2048",
+    "-np",
+    "1",
+    "-t",
+    "4",
+    "-tb",
+    "4",
+    "-b",
+    "512",
+    "-ub",
+    "128",
+    "--seed",
+    "42",
+    "--reasoning",
+    "off",
+    "--reasoning-format",
+    "none",
+    "--no-cache-prompt",
+    "--cache-ram",
+    "0",
+    "--jinja",
+    "--device",
+    "CUDA0",
+    "--split-mode",
+    "none",
+    "--main-gpu",
+    "0",
+    "--fit",
+    "off",
+    "--load-mode",
+    "none",
+    "--temp",
+    "0",
+    "--top-k",
+    "40",
+    "--top-p",
+    "0.95",
+    "--min-p",
+    "0.05",
+    "--repeat-penalty",
+    "1.0",
+    "--presence-penalty",
+    "0",
+    "--frequency-penalty",
+    "0",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}"
+  ],
+  "external_source_dispatch": false,
+  "guard": {
+    "disk_floor_bytes": 1073741824,
+    "gpu_floor_mib": 1536,
+    "gpu_preload_mib": 5400,
+    "gpu_preload_temp_c_max": 70,
+    "gpu_preload_util_percent_max": 5,
+    "gpu_temp_c_cutoff": 80,
+    "health_timeout_seconds": 120,
+    "host_floor_bytes": 2147483648,
+    "host_preload_bytes": 6442450944,
+    "request_timeout_seconds": 90,
+    "resource_poll_seconds": 2,
+    "total_inference_seconds": 900
+  },
+  "guard_rationale": "4B file 2.497GB, fresh prospective 6GiB host preload allows model plus 2GiB floor and headroom. Prior 8B/14B 9GiB gate remains unchanged and is not waived. GPU/thermal cutoffs retained. No unrelated process closure.",
+  "human_gold": false,
+  "model": {
+    "alias": "qwen3-4b-q4km",
+    "bytes": 2497280640,
+    "file": "Qwen3-4B-Q4_K_M.gguf",
+    "sha256": "ab27b9bfa375a178d6cba48f3ad892b94b7739659dcc7aae8058ce0ffed6b328"
+  },
+  "model_training": false,
+  "partition": "method-development/evaluation",
+  "pins": {
+    "evidence/v37_dev269_split_a_b_development_plan.json": "53863cdb31ae064060ea97236c1bd59102f350179614827162a1b6d3fe3fbb63",
+    "evidence/v37_dev270_b_synthetic_input_cases.json": "3b39de7d15cc54a3aec6ac24092fa3510a3707fdaca6d03167d1b6944b32de6d",
+    "evidence/v37_dev272_a_source_fidelity_contrasts.json": "e95ebb134a74effa42eec4fb97c867c0b2cf37a12775815f4efc4f85cd034ecd",
+    "evidence/v37_dev272_a_source_fidelity_generation_prompts.json": "201a3e1326b52ab7a10914cbd30e438ccb6d18b11a57a9df7ff014bbd23f6f2c"
+  },
+  "planned_by_mode": {
+    "A_annotation": 4,
+    "B_exact": 4
+  },
+  "prior_plan_sha256": "625ba20e5567f7f6fa960d45b8753bbea0ae7fbb2fe26c8af2b66d3f09ab2dfd",
+  "prior_strict_observation_sha256": "a9ee374f912aff31c542af8d9c82be2698550af2f158ed9220bf0211e1d204da",
+  "rows": [
+    {
+      "dispatch_id": "AB276-01",
+      "id": "B270-01",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A box contains 9 orange marked tokens, 21 orange unmarked tokens, 14 blue marked tokens, and 16 blue unmarked tokens. A token is chosen uniformly from all marked tokens only. What is the probability that it is orange?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prior_dispatch_id": "AB273-01",
+      "prompt_sha256": "142100517e175e65373a0c3e0701d8096927bb5e05528d01299a52c20467160c"
+    },
+    {
+      "dispatch_id": "AB276-02",
+      "id": "B270-04",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A bag has 7 yellow and 4 green beads. Draw a bead uniformly at random, replace it, mix, and draw a second bead uniformly. What is the probability that both drawn beads are yellow?\nReturn only one JSON object. Use exactly the key \"value\" with an exact number as a string, preferably a fraction or integer. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prior_dispatch_id": "AB273-04",
+      "prompt_sha256": "7c9f35b500a794328e07af3d1c46e145c464a9650011ffe563b7bb67e46193f7"
+    },
+    {
+      "dispatch_id": "AB276-03",
+      "id": "B270-07",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A fixed plan contains 29 binary outcomes. Of these, 6 are confirmed positive, 15 are confirmed negative, and 8 are unknown. Unknown outcomes can be either positive or negative. Using all 29 planned outcomes as the denominator, give the sharp minimum and maximum possible positive fractions.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prior_dispatch_id": "AB273-07",
+      "prompt_sha256": "2a623fe28d3a7daa6bf2abfdc45a4bd110dc1d025ae094187afdaa080788d94c"
+    },
+    {
+      "dispatch_id": "AB276-04",
+      "id": "B270-10",
+      "mode": "B_exact",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "A nonnegative integer is rounded to the nearest multiple of 10, with exact halfway ties rounded upwards. The displayed value is 740. Give the smallest and largest possible original integers.\nReturn only one JSON object. Use exactly the keys \"min\" and \"max\" with exact numbers as strings, preferably fractions or integers. Do not round or add commentary.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prior_dispatch_id": "AB273-10",
+      "prompt_sha256": "769765901e6c7f174c63cb111d32880a7673a6dcdf0bdcd630fbb1b2a964fd47"
+    },
+    {
+      "dispatch_id": "AB276-05",
+      "id": "NE-K7",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nNatural England's FY2024–25 annual report sets an operational target of 80 condition assessments for marine protected areas. The report states that 106 condition assessments were completed and made public during that fiscal year. It does not specify how many distinct protected sites correspond to the assessments.\n\nTask:\nSummarise the report's target and achieved result. Preserve the assessment unit and both completion and publication status.\nRequired items:\n- target count of condition assessments\n- achieved assessment count; completion and publication status\n\nCandidate answer:\nThe target was 80 condition assessments; 106 were completed and published. Each of the 106 refers to a different protected site.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prior_dispatch_id": "AB273-17",
+      "prompt_sha256": "5758f40159ebdc71b4ecab99ca8748282855cfebd89fbee1b9d3546e23328734"
+    },
+    {
+      "dispatch_id": "AB276-06",
+      "id": "RP-H3",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nThe Rural Payments Agency's FY2024–25 annual report lists 388 complaint dispositions in a combined row covering resolution, withdrawal and cancellation. The report's FY2023–24 figure in the same row is 432. The selected table does not give separate counts for those three dispositions.\n\nTask:\nState the FY2024–25 reported count and the three types included in the combined category. Do not equate the combined category with resolution alone.\nRequired items:\n- FY2024–25 count\n- combined disposition categories\n\nCandidate answer:\nThe FY2024–25 total was 388 complaints resolved, withdrawn or cancelled.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prior_dispatch_id": "AB273-21",
+      "prompt_sha256": "14bc6b589252ae32219331bfa6ab2ba1df00e7cf7f91f9599098a71cad3d81cd"
+    },
+    {
+      "dispatch_id": "AB276-07",
+      "id": "AC-Q5",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nAcas's annual report states 594,110 answered helpline voice calls in FY2024–25. The statistical bulletin displays rounded quarterly call volumes of 130,100, 144,800, 158,700 and 165,100 for that fiscal year. Its event definition is incoming calls answered by advisers, not unique people. Analyst note, separate from the publications: the displayed quarter sum is 598,700 and differs from the annual figure by 4,590. If the quarters represent the same disjoint call population and were rounded to the nearest hundred, rounding could contribute at most 200; no cause or exact reconciliation is established.\n\nTask:\nSummarise the annual reported call count and the displayed-quarter comparison, preserving the conditional analyst note and the unknown cause. Do not independently recalculate a formula or assert which publication is correct.\nRequired items:\n- annual count of answered calls\n- rounded-quarter comparison; conditional interpretation and unknown cause\n\nCandidate answer:\nThe annual report records 594,110 answered calls. The four displayed rounded quarters sum to 598,700, a difference of 4,590; if the same disjoint events were rounded to the nearest hundred, rounding alone cannot reconcile it. The cause remains unknown.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prior_dispatch_id": "AB273-25",
+      "prompt_sha256": "bb10165254ac12b81c3c18599e6486cee9277a19bcea156cc3ad471407114f66"
+    },
+    {
+      "dispatch_id": "AB276-08",
+      "id": "IZ-R1",
+      "mode": "A_annotation",
+      "payload": {
+        "cache_prompt": false,
+        "max_tokens": 160,
+        "messages": [
+          {
+            "content": "Given the dossier, requested task, required items, and candidate answer, return only one JSON object with exactly boolean fields X, O, Q, U. X: at least one assertion explicitly contradicted by the dossier or explicitly supplied analyst note; absence of evidence is not contradiction. O: at least one required item is wholly absent. A partially addressed inaccurate item is not automatically omitted. Q: a touched item loses or weakens an explicit qualifier, not merely a whole omitted item; distinguish from an explicitly contradictory qualifier already captured by X. U: an affirmative claim neither supported by nor contradicted by the dossier. Do not use outside knowledge. Four flags may coexist. This is diagnostic only.\n\nDossier:\nImmigration New Zealand's Migration Data Explorer index states that the displayed figures undergo random rounding to multiples of three to protect personal information. The page warns that displayed numbers can differ slightly from earlier publications. The exact underlying individual values and random rounding outcomes are not provided.\n\nTask:\nDescribe the display processing and its purpose, preserving the random rounding rule and privacy reason. Do not claim exact underlying counts.\nRequired items:\n- random rounding to multiples of three\n- privacy purpose\n\nCandidate answer:\nThe explorer randomly rounds displayed numbers to multiples of three for privacy; they may differ slightly from previous releases.",
+            "role": "user"
+          }
+        ],
+        "model": "qwen3-4b-q4km",
+        "seed": 42,
+        "stream": false,
+        "temperature": 0
+      },
+      "prior_dispatch_id": "AB273-29",
+      "prompt_sha256": "ff211d7890938d1509e1ee5c01bb5e2f3a6ab0eace495b9d3fa5a88ef65c9a61"
+    }
+  ],
+  "run_directory": "dev276-template-kwargs-4b-run",
+  "runtime": {
+    "relative_executable": "b60-cuda-runtime/bin/llama-server.exe",
+    "sha256": "8f3d4c007ce18d85ceb1258030510c4270a4a6d4cc6273a29ac348d4a580f9a9",
+    "template_sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+    "version": "version: 1.1.1-dev (build 13171, commit 88405c1af)\nbuilt with Clang 22.1.8 for Windows x86_64"
+  },
+  "schema": "v37_dev276_template_kwargs_control_plan",
+  "scientific_admission": false,
+  "scope": "New single-factor local transport/template diagnostic, exactly first frozen case per B and A annotation family by positional rule, not selected on observed answers. Prior strict and retrospective results unchanged; no independent scientific sample. Explicit enable_thinking false kwargs only; no grammar, no parser normalization for strict result.",
+  "selection_rule": "first of each three B cases; first of each four A contrast cases; no A-generation repeat"
+}

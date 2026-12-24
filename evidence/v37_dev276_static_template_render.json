@@ -1,0 +1,27 @@
+{
+  "actual_scientific_n": 0,
+  "jinja2_version": "3.1.6",
+  "model_calls": 0,
+  "neutral_prompt": "Return the integer result of 2 + 3.",
+  "partition": "method-development/evaluation",
+  "rows": [
+    {
+      "arm": "default",
+      "empty_envelope_at_end": false,
+      "rendered_sha256": "efe2fec5116db6f833c3ce3a8f5c81b801f9ef912bf97efc40f8b2467641bc77"
+    },
+    {
+      "arm": "false",
+      "empty_envelope_at_end": true,
+      "rendered_sha256": "1d32d343b576671eeb4f982e3336319a601550d9ac8d1184b29142317e62c289"
+    },
+    {
+      "arm": "true",
+      "empty_envelope_at_end": false,
+      "rendered_sha256": "efe2fec5116db6f833c3ce3a8f5c81b801f9ef912bf97efc40f8b2467641bc77"
+    }
+  ],
+  "schema": "v37_dev276_static_template_render",
+  "scope": "offline Python Jinja2 render, not llama-server runtime generation or proof of injection cause",
+  "template_sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5"
+}
