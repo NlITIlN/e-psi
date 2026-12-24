@@ -1,0 +1,5 @@
+# Dev177 — US statistical series structural lineage
+
+Method-development/evaluation only. The existing pinned URLs anchor six additional precautionary source families: USGS lithium commodity profile, NARA annual performance report, Treasury monthly statement, FDA generic-drugs monthly activity, NCUA quarterly system reporting, and discovery-only SSA monthly snapshot. Seven anchored official-host/path rules recognize potential variant linkage, with month/quarter and USGS matching-year guards. This is not a claim that the invented future URLs exist, that any report is the same exact observation, or that NARA would necessarily reproduce the same catalog figures. The conservative result is potential linked exclusion pending lineage review, never direct access evidence or independence.
+
+Four focused tests passed: positive synthetic year/month/quarter changes, unrelated commodities and paths, wrong month/quarter, host lookalikes and ports, policy URL, preserved direct/linked exclusion, unknown remains unadmitted. No HTTP access, actual source dispatch or calibration/Holdout. Full old/new composed comparison is the next check.
