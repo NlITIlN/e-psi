@@ -1,0 +1,6 @@
+# Dev239 — actual composed Canadian exposure screen
+
+**Method-development/evaluation partition.** Executed the actual historical and local-library predecessor (Dev230 composed screen) then Dev238 extension, on pinned Dev238 commit `15dc1793a9226ed47b6ee4efedceb1b2346198a7`. Nine metadata-only representative probes: Calgary and Toronto exact candidate exposures, general federal method reference, malformed inline Quebec portal exact-host precaution, redacted public expired-token safe path precaution, Toronto policy-only, old Indianapolis and GSA controls, and unrelated negative. Prior collisions preserved, no new source clearance; policy-only remains separate from source collisions.
+
+Real run 31.473 s, 21 immutable validators computed once each, 509 hits; before/after tracked/external fingerprints exact. The redacted probe is the safe host/path only, never the signed token or query. No actual network access to candidates, source content or quantitative case construction. Nine probes are not nine scientific families; no actual scientific n, admission, independent reference, Calibration/Holdout or training. Receipt SHA-256 `dc8d3cfb5ca5a46ef15ede480e5449fd298f3cd4ec52c715daab909979a259cd`. Await owner choice before expanding prospective source scope or starting a new synthetic pilot; the unsuccessful exploratory wave and all exposures remain documented.
+
