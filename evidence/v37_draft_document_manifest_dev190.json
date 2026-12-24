@@ -1,0 +1,219 @@
+{
+  "status": "draft_not_adopted",
+  "base_commit": "c8bbf528503c109edc24bba2b9cc1312da1bda0f",
+  "scope": "method-development/evaluation only",
+  "scientific_admitted_n": 0,
+  "requirement_ids": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+  ],
+  "documents": [
+    {
+      "path": "docs/E_Psi_Passport_v3_6_RC1_RU.md",
+      "sha256": "1e35d48450d15c4b059d2ed5e0d3c53bb880da33537168cb6134761d41507091",
+      "bytes": 21056
+    },
+    {
+      "path": "docs/E_Psi_Passport_v3_7_DRAFT_RU.md",
+      "sha256": "07e004c3addec1b820ee8058ab6b78d0947464b8d2ccf2aea753fa1fa18486a7",
+      "bytes": 17556
+    },
+    {
+      "path": "docs/E_Psi_Spec_v3_6_RC1_RU.md",
+      "sha256": "43dbf5a82fa17ef0dfe4ab111a9dc652fd906379a8ee129bc556a41797eeaf39",
+      "bytes": 59502
+    },
+    {
+      "path": "docs/v36_dev106_finite_frame_reference.md",
+      "sha256": "affdd3cfede18516b47e71a028a9ee120ae5a6fc99ac7e0165ea162d076fb6c7",
+      "bytes": 5125
+    },
+    {
+      "path": "docs/v36_dev107_stratified_frame_reference.md",
+      "sha256": "a3032bad96c653943261adc3af175b09ae4e3199bd92b0edd73a342b0b52fb6c",
+      "bytes": 4018
+    },
+    {
+      "path": "docs/v36_dev109_expected_risk_reference.md",
+      "sha256": "9c47cd082b59cae4a2ac6cedc95eb36413aa570ddfd0b04b83ce0e3767ffed29",
+      "bytes": 5027
+    },
+    {
+      "path": "docs/v36_dev110_fixed_power_plan.md",
+      "sha256": "4dbf1715ff49fc0a053ea1ef5d4519fcf624999a85b00c14c46c7b4793d141d6",
+      "bytes": 8317
+    },
+    {
+      "path": "docs/v36_dev111_macro_ba_reference.md",
+      "sha256": "ce703c741044174774b1334e646e93e62fb29aa693a8e30ccf825325db953ec0",
+      "bytes": 4584
+    },
+    {
+      "path": "docs/v36_dev114_prospective_trace.md",
+      "sha256": "f3ec8239be59dc630c81445ad8d14f7707ccd772d9cf588c9b08ad7ba8563437",
+      "bytes": 6715
+    },
+    {
+      "path": "docs/v36_dev115_readiness_decision.md",
+      "sha256": "09417e222ad3d0a3776f55ef919bcedfc343952ef15dfc37238389dee8864a74",
+      "bytes": 6320
+    },
+    {
+      "path": "docs/v36_dev116_offline_successor_replay.md",
+      "sha256": "ac882ae8e065096ca4ec76b6a5a0f548e0e38b6449ccf93a3557ff827ab3aa4f",
+      "bytes": 3223
+    },
+    {
+      "path": "docs/v36_dev117_isolated_replay.md",
+      "sha256": "aa2eeb2b8ffa13e2bc76c876e077ac0397eb9474d2f066e2c33cec70b14dd12e",
+      "bytes": 1690
+    },
+    {
+      "path": "docs/v36_dev144_formal_snapshot_scope.md",
+      "sha256": "d81ce260db299d2021153c006ad2ffecdd3d63c616960638e8e8d36fba9caff1",
+      "bytes": 2060
+    },
+    {
+      "path": "docs/v36_dev146_formal_source_semantics.md",
+      "sha256": "e9ebe527336d6fa2fdf3f7959f81c5940e4248fe9903154f3f7c18e33072dcd3",
+      "bytes": 2190
+    },
+    {
+      "path": "docs/v36_dev148_formal_evidence_refinement.md",
+      "sha256": "5020ed4e9c65c27520c9774bc440d2310e64427590527ab3cd232d19146b1661",
+      "bytes": 1708
+    },
+    {
+      "path": "docs/v36_dev149_evidence_refinement_bridge.md",
+      "sha256": "3d365c798eecab19d74c2574ae93f6088ba7a873a73dd43d0ad08bd2176b9bee",
+      "bytes": 943
+    },
+    {
+      "path": "docs/v36_dev150_weighted_stratified_frame.md",
+      "sha256": "7753ace4a23704c55c4c1a4cdb8f447bd258bf8f235a3d3b4d8c4cfb3f889ec1",
+      "bytes": 3260
+    },
+    {
+      "path": "docs/v36_dev166_development_inventory.md",
+      "sha256": "5f6633374f50bd83e14567b5f6db8364a8c90b8b281ad1dc3e902514d273d492",
+      "bytes": 1067
+    },
+    {
+      "path": "docs/v36_dev169_formal_aggregate_rounding.md",
+      "sha256": "0b4c56c079f5970111bfb32d7e8f7513b06ea9242d6bafada2b749111c6a0b44",
+      "bytes": 1241
+    },
+    {
+      "path": "docs/v36_dev171_development_handoff_matrix.md",
+      "sha256": "e686a440b0528d70957d38596621bcc45ebbed055291e0e4e13cb07179d019a4",
+      "bytes": 902
+    },
+    {
+      "path": "docs/v36_dev173_review_terms_screen.md",
+      "sha256": "5ac30df99ca55c49c3b6d654b296a9479da8d30810489fdc960804d973120adb",
+      "bytes": 4215
+    },
+    {
+      "path": "docs/v36_dev174_actual_readiness.md",
+      "sha256": "e82802674e82594aa00e4c27a361bc564816fcda75fa5917670ede9634f0f796",
+      "bytes": 1806
+    },
+    {
+      "path": "docs/v36_dev176_structural_lineage_actual.md",
+      "sha256": "b31683c5276817846d406bfca560e9fc0c759c81fec9d0c2a5d91588c7bbcdc9",
+      "bytes": 1097
+    },
+    {
+      "path": "docs/v36_dev178_us_structural_lineage_actual.md",
+      "sha256": "fa709d129f09a62da0ea9ae944fcd03632be74f75fce7aa84a717d85f62b8d48",
+      "bytes": 1125
+    },
+    {
+      "path": "docs/v36_dev180_graph_coarsening_reference.md",
+      "sha256": "27717e6b6f1c861b833cbd7cb7196ba378064ae24a4acb460d566ed25c923a34",
+      "bytes": 1110
+    },
+    {
+      "path": "docs/v36_dev181_macro_ba_all_correct_reference.md",
+      "sha256": "e9701efe6bab11b30c4ef98ced1bd1b205c3f9b23409e4d5a190b956d37ef0c7",
+      "bytes": 2767
+    },
+    {
+      "path": "docs/v36_dev182_formal_macro_ba_all_correct.md",
+      "sha256": "99059cfaa09dcaf551461a77039dfffdbf30d57ad90bb20d7c76f621b76d3aed",
+      "bytes": 1413
+    },
+    {
+      "path": "docs/v36_dev183_formal_macro_ba_optimizer.md",
+      "sha256": "949050a7068eff8d4aab32376510b1e56986723743058f0c686b71e6d49a9c61",
+      "bytes": 1738
+    },
+    {
+      "path": "docs/v36_dev185_integrated_regression.md",
+      "sha256": "9fb2aa93b9e02c8258c3791114f8d64cad83dc0d0e42a7b106bf87bb18ca2bc5",
+      "bytes": 957
+    },
+    {
+      "path": "docs/v36_dev186_fictional_generic_review.md",
+      "sha256": "9c6939632e5d4da14148946c45aef9141982d2fa6bb49ba2396f66037f1881e2",
+      "bytes": 2243
+    },
+    {
+      "path": "docs/v36_dev187_macro_ba_dependence_envelope.md",
+      "sha256": "39d95d2d984cd8133adf714b1cb69ce5ee993dfdd6819896bef77949370066da",
+      "bytes": 2444
+    },
+    {
+      "path": "docs/v36_dev188_formal_dependence_envelope.md",
+      "sha256": "d4c6b0a3d5bb1539cdd95de15242cb0f6bce8d9a0e2680253b6cc366520085e2",
+      "bytes": 1238
+    },
+    {
+      "path": "docs/v36_dev189_review_and_v37_gate.md",
+      "sha256": "8b1a3b60e4c8bd36f1dced367d6b7b23e3d3e07b6e7c5d183a3245376823c79c",
+      "bytes": 5319
+    },
+    {
+      "path": "docs/v36_dev93_formal_checkpoint.md",
+      "sha256": "ee2ebbc48686b7b0ee5053d0240cba337667546197e0d7b8128b715ce39a62bf",
+      "bytes": 8021
+    },
+    {
+      "path": "docs/v36_dev95_statistical_applicability.md",
+      "sha256": "71bad0170c1e575462cbe63f10fa193e67996d76cf46b4ffb1da46eccd5a342e",
+      "bytes": 2985
+    },
+    {
+      "path": "docs/v36_dev98_friction_protocol_candidate.md",
+      "sha256": "064ec636aff3053aa7618e0a5d66279e66c02aa480741a16cd5cec9a4e1fe6bb",
+      "bytes": 4488
+    },
+    {
+      "path": "docs/v36_dev99_joint_friction_candidate.md",
+      "sha256": "4815e197f47f0b4f291c151f78a6abeef53b6b52df27b87c74d674b1263b4746",
+      "bytes": 4211
+    },
+    {
+      "path": "docs/v36_passport_supplement_2026-12-23_1848.md",
+      "sha256": "65737d2259ae3df305a20765d5948b175f79efc71d953867c01736c758584534",
+      "bytes": 6550
+    },
+    {
+      "path": "docs/v37_draft_change_ledger.md",
+      "sha256": "ab1ef18176fd6a2117d2b7d66795c78b58b5c2075dd4c1e19fe8b23fcf3a2505",
+      "bytes": 8909
+    }
+  ]
+}
