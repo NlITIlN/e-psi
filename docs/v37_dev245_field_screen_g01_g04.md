@@ -1,0 +1,10 @@
+# Dev245 — Operational-field screen G01–G04 (first batch)
+
+**Method-development/evaluation partition.** Frozen Dev244 table-order rule applied without replacement. Exact four selected report hashes matched again; all three HTML main DOM hashes matched. Two provisional annual service-output counts and two reports with no qualifying table detected; **no source is scientifically admitted**.
+
+- Acas: 594,110 helpline voice calls answered (PDF pp45/55 printed; zero-based 47/57). Inbound requests are workload, not delivered services; earlier tables had rates, targets, partial-year or approximate/multi-year indicators. Table ordering remains provisional pending independent visual check; counting system not verified. Incidental within-report numerical differences in separate metrics are recorded as unresolved, not as proven errors. The source notes case-management counting changes, which cannot explain specific differences without evidence.
+- APHA: quarterly performance indicators and sustainability tables, no full-year agency service-output count found in the eligible table section. Do not aggregate quarters or use a narrative count instead.
+- Charity Commission: 4,233 charities removed from the register in the annual table; income, applications received and register stock are excluded. Need actual removal rule/provenance; not a count of approved applications.
+- Companies House: targets/actual rates, qualitative achievement, duration and financial/internal operations tables. Narrative counts may be useful for other designs but cannot substitute for the locked table rule.
+
+No personal fields or raw document contents retained. Early broad DOM diagnostic went beyond relevant headings; subsequent bounded inspection stopped at the first financial/legal/accountability section and output only table metadata and plausible count rows. All these reports already marked exposed, no new candidate sources. No dispatch, real pilot, human gold, calibration or holdout, training. Actual scientific n=0. Next G05–G08 in fixed order; verify first field definitions and parent/upstream provenance separately.
