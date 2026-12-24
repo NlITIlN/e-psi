@@ -1,0 +1,78 @@
+{
+  "breakpoint_tie_cases": 1919,
+  "by_class_count": {
+    "2": 96,
+    "3": 384,
+    "4": 1536,
+    "5": 6144,
+    "6": 24576
+  },
+  "calibration_access": false,
+  "capped_cases": 14130,
+  "checked_vectors": 32736,
+  "counts_range": [
+    1,
+    4
+  ],
+  "examples": {
+    "balanced_16": {
+      "at_breakpoint": 0,
+      "capped": 0,
+      "lambda_": "1/5",
+      "p": [
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "value": "4294967296/152587890625"
+    },
+    "exact_breakpoint": {
+      "at_breakpoint": 1,
+      "capped": 1,
+      "lambda_": "1/3",
+      "p": [
+        "1/3",
+        "1"
+      ],
+      "value": "1/3"
+    },
+    "high_target": {
+      "at_breakpoint": 0,
+      "capped": 3,
+      "lambda_": "24/25",
+      "p": [
+        "24/25",
+        "1",
+        "1",
+        "1"
+      ],
+      "value": "24/25"
+    },
+    "imbalanced_16": {
+      "at_breakpoint": 0,
+      "capped": 1,
+      "lambda_": "11/15",
+      "p": [
+        "11/15",
+        "11/15",
+        "11/15",
+        "1"
+      ],
+      "value": "1331/3375"
+    }
+  },
+  "holdout_access": false,
+  "model_training": false,
+  "schema": "v36_dev184_macro_ba_optimizer_certificate_v1",
+  "scientific_admission": false,
+  "scope": "exact independent breakpoint constructor cross-check and per-case Dev183 complementarity certificate; no empirical independence or adopted criterion",
+  "targets": [
+    "1/100",
+    "1/4",
+    "1/2",
+    "2/3",
+    "4/5",
+    "99/100"
+  ]
+}
