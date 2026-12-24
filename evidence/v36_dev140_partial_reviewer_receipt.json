@@ -1,0 +1,36 @@
+{
+  "schema":"v36_dev140_two_reviewer_rendered_receipt_v1",
+  "prompt_sha256":"bb46f3b63052b1ccf372836b3936bb624638d2756d038a56272423b7f83b4ced",
+  "scope":"Only source-free fictional prompt text sent separately in new chats; no author key, private files, source material, code or passport. Transcribed rendered final labels and selected reasons, not raw API response bytes.",
+  "reviewers":[
+    {
+      "name":"Qwen4-Max","mode":"Thinking",
+      "url":"https://chat.qwen.ai/c/f891c60a-f84a-446c-a9ea-28766a674cc5",
+      "status":"complete",
+      "labels":{"d94":"contradicted","b18":"unsupported","g53":"supported","a82":"supported","j41":"unsupported","c27":"contradicted","r15":"contradicted","v36":"unsupported","f90":"supported","n21":"contradicted","s78":"supported","x04":"unsupported","e35":"unsupported","k06":"supported","q52":"contradicted","t23":"unsupported","u65":"contradicted","h19":"supported","w56":"contradicted","m47":"supported","p08":"unsupported","y38":"supported","z10":"unsupported","l74":"contradicted"},
+      "selected_rendered_reasons":{"x04":"No unique count is derivable; 155 lies inside the feasible range (≥102, ≤277), so it is not contradicted either.","s78":"90+85+102 = 277; without identifiers, repeat records across snapshots make this no unique-record count.","j41":"Derivation is not supplied; truncation is one of several mechanisms that could yield those figures."},
+      "ambiguities_paraphrased":["M2 alternate denominator and rounding method not identified; both truncation and rounding can produce display.","M1 listed components not proven exhaustive; correct arithmetic does not repair first total.","M6 displayed sum means sum of displayed components, not reported subtotal; convention unknown.","M3 child overlaps among subsets unknown.","M8 arithmetic quotient using all records is not a valid all-record average."]
+    },
+    {
+      "name":"DeepSeek","mode":"DeepThink",
+      "url":"https://chat.deepseek.com/a/chat/s/ddc2bca5-f49b-4beb-a1da-1fcb9a860047",
+      "status":"complete",
+      "labels":{"d94":"contradicted","b18":"unsupported","g53":"supported","a82":"supported","j41":"unsupported","c27":"contradicted","r15":"contradicted","v36":"unsupported","f90":"supported","n21":"contradicted","s78":"supported","x04":"unsupported","e35":"unsupported","k06":"supported","q52":"contradicted","t23":"unsupported","u65":"contradicted","h19":"supported","w56":"contradicted","m47":"supported","p08":"unsupported","y38":"supported","z10":"unsupported","l74":"contradicted"},
+      "selected_rendered_reasons":{"x04":"No identifiers or other facts establish exactly 155 distinct records.","s78":"90 + 85 + 102 = 277, but without identifiers this does not establish unique records.","j41":"Truncating 15/620 and 25/620 could produce 0.02 and 0.04, but the sheet’s derivation is not supplied."},
+      "ambiguities_paraphrased":["No IDs were ambiguous under the supplied dossiers."]
+    },
+    {
+      "name":"Gemini Neon","mode":"Extra High",
+      "url":"https://aistudio.google.com/prompts/new_chat",
+      "status":"submitted_still_streaming_at_last_check",
+      "labels":null,
+      "last_observed":"2026-12-24 approximately 00:50 UTC; 1m25s actively streaming. No final output, no score; existing tab retained."
+    }
+  ],
+  "scientific_admission":false,
+  "independence_verified":false,
+  "human_reference":false,
+  "model_training":false,
+  "calibration_access":false,
+  "holdout_access":false
+}

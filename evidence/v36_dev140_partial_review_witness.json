@@ -1,0 +1,44 @@
+{
+  "calibration_access": false,
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "label_changes": 0,
+  "model_training": false,
+  "observed_judgments": 48,
+  "planned_judgments": 72,
+  "prompt_sha256": "bb46f3b63052b1ccf372836b3936bb624638d2756d038a56272423b7f83b4ced",
+  "reason_issue": "Qwen x04 upper bound refers only to the union of observed snapshots, not the full-period union. s78 must not assert overlap is known.",
+  "receipt_sha256": "50e4c39adde69f7c1a5f209ee8a9e6230cff8149ee72d673c8f69528fda3cdd3",
+  "reviewer_label_agreement": {
+    "DeepSeek": 24,
+    "Qwen4-Max": 24
+  },
+  "schema": "v36_dev140_partial_review_and_snapshot_witness_v1",
+  "scientific_admission": false,
+  "snapshot_witness": {
+    "attainable_snapshot_unions": [
+      102,
+      155,
+      277
+    ],
+    "exactly_155_eligible": true,
+    "observed_snapshots": [
+      90,
+      85,
+      102
+    ],
+    "observed_sum_identifies_unique": false,
+    "overlap_forced": false,
+    "period_union_finite_upper_identified": false,
+    "period_union_lower": 102,
+    "period_union_size_with_1000_transients": 1277,
+    "period_union_upper": null,
+    "proof": "For any integer m>=0, take disjoint snapshot sets and m distinct transient records that appear and leave between observation instants. All snapshot counts unchanged; full-period union size 277+m. No finite data-derived upper bound without extra constraint.",
+    "snapshot_union_bounds": [
+      102,
+      277
+    ]
+  },
+  "unresolved_reviewer": "Gemini Neon"
+}
