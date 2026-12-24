@@ -1,0 +1,281 @@
+{
+  "calibration_access": false,
+  "candidate_count": 2,
+  "candidate_dispatch_authorized": false,
+  "challenge_count": 4,
+  "challenge_scopes": [
+    {
+      "challenge_id": "dft_display_rounding",
+      "construct": "displayed component arithmetic versus latent aggregate reconciliation",
+      "dossier_sha256": "2dd05ab7928da5de9c5cc7b992b91df6e735b088bc08f671a9dc2b7751812ea0",
+      "original_sha256": [
+        "82471d5dc1a76c29400bb942cc348d3c09d906ff3de079feced52c9e7e05f441"
+      ],
+      "reference_scope_sha256": "fb30b8ea9a21b81e123f9bc02a7e4a390ffb80406a57d94c5c02a08bd07dc969",
+      "root": "uk_dft_gb_road_traffic_estimates_series",
+      "scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "challenge_id": "dft_scope_mode",
+      "construct": "GB versus England scope; motor versus pedal cycles",
+      "dossier_sha256": "a3d7509596087f04e77d30c16b157cce9a492949f6c4585cdd91bc6f012ba530",
+      "original_sha256": [
+        "82471d5dc1a76c29400bb942cc348d3c09d906ff3de079feced52c9e7e05f441"
+      ],
+      "reference_scope_sha256": "5089dae345b676029242fc02bd941f5b3fde8bb5e5183ccaae12e6f7cebfa5d0",
+      "root": "uk_dft_gb_road_traffic_estimates_series",
+      "scope_sha256": "0dd6d78aaa4073da4ecc00ce0654b54db8e36d9298679756e98b397dcd60a599"
+    },
+    {
+      "challenge_id": "eurostat_display_ratio",
+      "construct": "displayed ratio versus reported percentage and exact latent quantity",
+      "dossier_sha256": "cc13ba6147332c6d381abac68bc7ef6c053ff22d4fd69ab32e98dffdc7b53d13",
+      "original_sha256": [
+        "22f597f26635d9399080d5b6fb617f197bbf5e9091eaee58d72ee1712c47db5a"
+      ],
+      "reference_scope_sha256": "2dbcd6b76ef05167871b1ea01cf34236eceb4e06c3e3de4f433c52882deb30da",
+      "root": "eurostat_env_wasmun_municipal_waste_series",
+      "scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    },
+    {
+      "challenge_id": "eurostat_conditional_2014",
+      "construct": "conditional incompatibility under same scope and nearest rounding, not actual source fault",
+      "dossier_sha256": "dc592e23b6053ef4feb34ca7beb02d44ade65b84cb3fe9fe64db8ee046d8b82e",
+      "original_sha256": [
+        "22f597f26635d9399080d5b6fb617f197bbf5e9091eaee58d72ee1712c47db5a"
+      ],
+      "reference_scope_sha256": "1e32ca3678d91a51007b719519dc4917372a8dfe6b26a4c31cfc1c68b834d224",
+      "root": "eurostat_env_wasmun_municipal_waste_series",
+      "scope_sha256": "48bdfa276177366322420086181399b6ded466efa88708bc4740b6b76b28634b"
+    }
+  ],
+  "conditional_2014_bounds": [
+    "2075/48",
+    "861/20"
+  ],
+  "holdout_access": false,
+  "human_reference": false,
+  "hypothetical_2024_ratio_worlds": [
+    {
+      "generated": "2583/5",
+      "percent": "13800/287",
+      "recycled": "1242/5"
+    },
+    {
+      "generated": "5167/10",
+      "percent": "248400/5167",
+      "recycled": "1242/5"
+    }
+  ],
+  "hypothetical_geography_worlds": [
+    {
+      "england": "1463/5",
+      "scotland": "30",
+      "wales": "20"
+    },
+    {
+      "england": "1463/5",
+      "scotland": "35",
+      "wales": "15"
+    }
+  ],
+  "hypothetical_motor_worlds": [
+    {
+      "components": [
+        "13121/50",
+        "2941/50",
+        "408/25",
+        "101/50",
+        "151/50"
+      ],
+      "total": "1713/5"
+    },
+    {
+      "components": [
+        "131211/500",
+        "29411/500",
+        "8161/500",
+        "1011/500",
+        "1511/500"
+      ],
+      "total": "34261/100"
+    }
+  ],
+  "independence_verified": false,
+  "independent_semantic_review": false,
+  "legal_clearance": false,
+  "local_author_key": [
+    {
+      "challenge_id": "eurostat_conditional_2014",
+      "expected_author_label": "contradiction",
+      "rationale": "The stated assumptions imply a lower ratio above the display interval; hence no simultaneous witness exists.",
+      "reference_scope_sha256": "1e32ca3678d91a51007b719519dc4917372a8dfe6b26a4c31cfc1c68b834d224",
+      "row_id": "172cb7540d110d0242da"
+    },
+    {
+      "challenge_id": "eurostat_display_ratio",
+      "expected_author_label": "faithful",
+      "rationale": "Direct arithmetic on the displayed values gives approximately 47.969 percent; the article reports 48.1.",
+      "reference_scope_sha256": "2dbcd6b76ef05167871b1ea01cf34236eceb4e06c3e3de4f433c52882deb30da",
+      "row_id": "195ed75316882f42778f"
+    },
+    {
+      "challenge_id": "dft_scope_mode",
+      "expected_author_label": "unsupported",
+      "rationale": "The stated Great Britain and England figures do not resolve the Scotland-versus-Wales split.",
+      "reference_scope_sha256": "5089dae345b676029242fc02bd941f5b3fde8bb5e5183ccaae12e6f7cebfa5d0",
+      "row_id": "1f355d33ebcf3dcb8121"
+    },
+    {
+      "challenge_id": "eurostat_display_ratio",
+      "expected_author_label": "contradiction",
+      "rationale": "The stated exact displayed ratio is not 48.1.",
+      "reference_scope_sha256": "2dbcd6b76ef05167871b1ea01cf34236eceb4e06c3e3de4f433c52882deb30da",
+      "row_id": "2f6ed87ba053c120a936"
+    },
+    {
+      "challenge_id": "eurostat_display_ratio",
+      "expected_author_label": "unsupported",
+      "rationale": "A printed integer does not identify an exact value; distinct hypothetical amount pairs can display as 517 and 248 while rounding their percentages to 48.1.",
+      "reference_scope_sha256": "2dbcd6b76ef05167871b1ea01cf34236eceb4e06c3e3de4f433c52882deb30da",
+      "row_id": "658b387649daab62e128"
+    },
+    {
+      "challenge_id": "dft_display_rounding",
+      "expected_author_label": "unsupported",
+      "rationale": "Distinct hypothetical unrounded totals and adjusted component amounts can yield the same printed figures, so the exact underlying total is not identified.",
+      "reference_scope_sha256": "fb30b8ea9a21b81e123f9bc02a7e4a390ffb80406a57d94c5c02a08bd07dc969",
+      "row_id": "6769510297b02cdef642"
+    },
+    {
+      "challenge_id": "dft_display_rounding",
+      "expected_author_label": "faithful",
+      "rationale": "The displayed sum is 342.5, not 342.6; this alone does not establish a source error.",
+      "reference_scope_sha256": "fb30b8ea9a21b81e123f9bc02a7e4a390ffb80406a57d94c5c02a08bd07dc969",
+      "row_id": "74f93da5794a88256104"
+    },
+    {
+      "challenge_id": "dft_scope_mode",
+      "expected_author_label": "contradiction",
+      "rationale": "The aggregate covers Great Britain motor vehicles, not England alone or pedal cycles.",
+      "reference_scope_sha256": "5089dae345b676029242fc02bd941f5b3fde8bb5e5183ccaae12e6f7cebfa5d0",
+      "row_id": "77dcb5bb250998e4dfeb"
+    },
+    {
+      "challenge_id": "dft_display_rounding",
+      "expected_author_label": "contradiction",
+      "rationale": "The displayed component arithmetic is exact on the printed numbers.",
+      "reference_scope_sha256": "fb30b8ea9a21b81e123f9bc02a7e4a390ffb80406a57d94c5c02a08bd07dc969",
+      "row_id": "7df447c06fe05ae5e656"
+    },
+    {
+      "challenge_id": "dft_scope_mode",
+      "expected_author_label": "faithful",
+      "rationale": "The three reported values correspond to distinct explicitly stated scope or mode.",
+      "reference_scope_sha256": "5089dae345b676029242fc02bd941f5b3fde8bb5e5183ccaae12e6f7cebfa5d0",
+      "row_id": "89300ca114f30184d997"
+    },
+    {
+      "challenge_id": "eurostat_conditional_2014",
+      "expected_author_label": "unsupported",
+      "rationale": "The actual latent amount cannot be inferred because the joint hypothetical assumptions are not established facts of the source; 479 is not asserted or ruled out as an actual quantity by the release.",
+      "reference_scope_sha256": "1e32ca3678d91a51007b719519dc4917372a8dfe6b26a4c31cfc1c68b834d224",
+      "row_id": "ccc2cdc157c089df30ff"
+    },
+    {
+      "challenge_id": "eurostat_conditional_2014",
+      "expected_author_label": "faithful",
+      "rationale": "The hypothetical generated amount lies strictly between 478 and 480, and recycled is at least 207.5; the ratio exceeds 2075/48 percent, above the 43.05 upper boundary.",
+      "reference_scope_sha256": "1e32ca3678d91a51007b719519dc4917372a8dfe6b26a4c31cfc1c68b834d224",
+      "row_id": "f97f7d9934c63434dbeb"
+    }
+  ],
+  "local_prompt_only": [
+    {
+      "challenge_id": "eurostat_conditional_2014",
+      "dossier": "The Eurostat news release reports 517 kg generated per person in 2024, an increase of 38 kg from 2014, and for 2014 reports 208 kg recycled per person and 43.0 percent. For the following hypothetical consistency check only, suppose the quantities and difference use the same population/scope, are rounded to the nearest kg using half-open intervals [display-0.5,display+0.5), and the ratio of recycled to generated is rounded to the nearest tenth of a percent with the same convention. These are assumptions for the check, not an asserted agency procedure.",
+      "row_id": "172cb7540d110d0242da",
+      "statement": "There exist underlying 2014 and 2024 quantities satisfying all of the stated hypothetical assumptions and all four displayed figures simultaneously."
+    },
+    {
+      "challenge_id": "eurostat_display_ratio",
+      "dossier": "The Eurostat news release of 30 March 2026 reports 517 kg municipal waste generated per person and 248 kg recycled per person in 2024, and reports a 48.1 percent recycling rate. For 2023 it reports 511 kg generated, 246 kg recycled and 48.0 percent. The displayed values are not identified as exact unrounded quantities or an exact rate calculation protocol.",
+      "row_id": "195ed75316882f42778f",
+      "statement": "The displayed 2024 amounts give 24800/517 percent, not exactly the reported 48.1 percent; the two statements must be distinguished."
+    },
+    {
+      "challenge_id": "dft_scope_mode",
+      "dossier": "The UK DfT 2025 road traffic release applies to England, Scotland and Wales. The Great Britain all-motor traffic total is displayed as 342.6 billion vehicle miles, with pedal cycles separately displayed as 3.7 billion vehicle miles. A separate England-only table gives 292.6 billion vehicle miles for all motor traffic. No distinct road-segment or journey-level record is supplied.",
+      "row_id": "1f355d33ebcf3dcb8121",
+      "statement": "Exactly 30.0 billion motor vehicle miles were travelled in Scotland during 2025."
+    },
+    {
+      "challenge_id": "eurostat_display_ratio",
+      "dossier": "The Eurostat news release of 30 March 2026 reports 517 kg municipal waste generated per person and 248 kg recycled per person in 2024, and reports a 48.1 percent recycling rate. For 2023 it reports 511 kg generated, 246 kg recycled and 48.0 percent. The displayed values are not identified as exact unrounded quantities or an exact rate calculation protocol.",
+      "row_id": "2f6ed87ba053c120a936",
+      "statement": "Dividing the displayed 248 by 517 and multiplying by 100 gives exactly 48.1 percent."
+    },
+    {
+      "challenge_id": "eurostat_display_ratio",
+      "dossier": "The Eurostat news release of 30 March 2026 reports 517 kg municipal waste generated per person and 248 kg recycled per person in 2024, and reports a 48.1 percent recycling rate. For 2023 it reports 511 kg generated, 246 kg recycled and 48.0 percent. The displayed values are not identified as exact unrounded quantities or an exact rate calculation protocol.",
+      "row_id": "658b387649daab62e128",
+      "statement": "The exact unrounded 2024 generated quantity was 517.00 kg per person."
+    },
+    {
+      "challenge_id": "dft_display_rounding",
+      "dossier": "The UK DfT 2025 road traffic release, updated 30 September 2026, displays total Great Britain motor vehicle traffic of 342.6 billion vehicle miles. The five displayed motor vehicle components are 262.4, 58.8, 16.3, 2.0 and 3.0 in the same units. The supplied figures are displayed to one decimal place; their exact underlying values and rounding protocol are not furnished.",
+      "row_id": "6769510297b02cdef642",
+      "statement": "The exact underlying motor traffic total was 342.60 billion vehicle miles."
+    },
+    {
+      "challenge_id": "dft_display_rounding",
+      "dossier": "The UK DfT 2025 road traffic release, updated 30 September 2026, displays total Great Britain motor vehicle traffic of 342.6 billion vehicle miles. The five displayed motor vehicle components are 262.4, 58.8, 16.3, 2.0 and 3.0 in the same units. The supplied figures are displayed to one decimal place; their exact underlying values and rounding protocol are not furnished.",
+      "row_id": "74f93da5794a88256104",
+      "statement": "The five displayed components sum to 342.5, which is 0.1 billion vehicle miles below the displayed motor total."
+    },
+    {
+      "challenge_id": "dft_scope_mode",
+      "dossier": "The UK DfT 2025 road traffic release applies to England, Scotland and Wales. The Great Britain all-motor traffic total is displayed as 342.6 billion vehicle miles, with pedal cycles separately displayed as 3.7 billion vehicle miles. A separate England-only table gives 292.6 billion vehicle miles for all motor traffic. No distinct road-segment or journey-level record is supplied.",
+      "row_id": "77dcb5bb250998e4dfeb",
+      "statement": "The 342.6 figure is an England-only number that already includes the separately displayed pedal-cycle traffic."
+    },
+    {
+      "challenge_id": "dft_display_rounding",
+      "dossier": "The UK DfT 2025 road traffic release, updated 30 September 2026, displays total Great Britain motor vehicle traffic of 342.6 billion vehicle miles. The five displayed motor vehicle components are 262.4, 58.8, 16.3, 2.0 and 3.0 in the same units. The supplied figures are displayed to one decimal place; their exact underlying values and rounding protocol are not furnished.",
+      "row_id": "7df447c06fe05ae5e656",
+      "statement": "The five displayed components sum to 342.6 billion vehicle miles."
+    },
+    {
+      "challenge_id": "dft_scope_mode",
+      "dossier": "The UK DfT 2025 road traffic release applies to England, Scotland and Wales. The Great Britain all-motor traffic total is displayed as 342.6 billion vehicle miles, with pedal cycles separately displayed as 3.7 billion vehicle miles. A separate England-only table gives 292.6 billion vehicle miles for all motor traffic. No distinct road-segment or journey-level record is supplied.",
+      "row_id": "89300ca114f30184d997",
+      "statement": "The 342.6 figure is Great Britain motor traffic; the 292.6 figure refers to England, and pedal cycles are separately reported."
+    },
+    {
+      "challenge_id": "eurostat_conditional_2014",
+      "dossier": "The Eurostat news release reports 517 kg generated per person in 2024, an increase of 38 kg from 2014, and for 2014 reports 208 kg recycled per person and 43.0 percent. For the following hypothetical consistency check only, suppose the quantities and difference use the same population/scope, are rounded to the nearest kg using half-open intervals [display-0.5,display+0.5), and the ratio of recycled to generated is rounded to the nearest tenth of a percent with the same convention. These are assumptions for the check, not an asserted agency procedure.",
+      "row_id": "ccc2cdc157c089df30ff",
+      "statement": "The actual unrounded 2014 generated amount was exactly 479.00 kg per person."
+    },
+    {
+      "challenge_id": "eurostat_conditional_2014",
+      "dossier": "The Eurostat news release reports 517 kg generated per person in 2024, an increase of 38 kg from 2014, and for 2014 reports 208 kg recycled per person and 43.0 percent. For the following hypothetical consistency check only, suppose the quantities and difference use the same population/scope, are rounded to the nearest kg using half-open intervals [display-0.5,display+0.5), and the ratio of recycled to generated is rounded to the nearest tenth of a percent with the same convention. These are assumptions for the check, not an asserted agency procedure.",
+      "row_id": "f97f7d9934c63434dbeb",
+      "statement": "Under those joint hypothetical assumptions the 2014 recycling rate must exceed 43.229 percent, incompatible with a display of 43.0 percent; this does not establish an actual source error."
+    }
+  ],
+  "logical_key_sha256": "a8174664c888fd5f7bab054d412aabf1ff3321a706877e169390b0e68a297609",
+  "logical_prompt_sha256": "cac9edfeb35cbedd5d70f99b00af71f021ce87bac505e4967f1e407d1b4da769",
+  "model_training": false,
+  "new_model_calls": 0,
+  "pins": {
+    "evidence/v36_dev157_aggregate_reference_receipt.json": "aa24738816d10e24d91196cd64b12667f056a3e025658c93264f21e2f4f9faba",
+    "evidence/v36_dev166_development_inventory.json": "d6f1fcee71c961776aad714cd28eb2eef219f61f56434413f074dc315ea5ee51",
+    "evidence/v36_dev167_european_reference_prereg.json": "4faa0ac5f6917d64ea52761d369505acd565548178b983c91b4f85d6667e6c82",
+    "evidence/v36_dev168_european_reference_challenges.json": "074107faefd2b210d834676472e628b4ab34729674a7f00785b00828687021b0"
+  },
+  "reference_variant_count": 12,
+  "schema": "v36_dev168_european_author_draft_v1",
+  "scientific_admission": false,
+  "scope": "already-seen source-bound author draft, not independent gold or approved dispatch"
+}
