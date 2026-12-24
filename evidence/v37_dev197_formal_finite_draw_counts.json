@@ -1,0 +1,79 @@
+{
+  "actual_source_use": false,
+  "base_commit": "9ec0edccc4e8f1fb8c555f1c0c07a7cf158f7687",
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false,
+  "negative_command": [
+    "lake",
+    "-f",
+    "v37_lakefile.toml",
+    "lean",
+    "RejectFiniteDrawCounts.lean"
+  ],
+  "negative_exit": 1,
+  "negative_seconds": 4.6413604999979725,
+  "positive_command": [
+    "lake",
+    "-f",
+    "v37_lakefile.toml",
+    "lean",
+    "EPsiFiniteDrawCounts.lean"
+  ],
+  "positive_exit": 0,
+  "positive_seconds": 5.155779099994106,
+  "randomness_verified": false,
+  "raw_files": {
+    "dev197-lean-initial.exit": {
+      "base64": "MA==",
+      "bytes": 1,
+      "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+    },
+    "dev197-lean-initial.stderr": {
+      "base64": "4pqgIFsxNjkyLzE2OTJdIFJhbiBwcmVwYXJlIGxlYW4gRVBzaUZpbml0ZURyYXdDb3VudHMubGVhbgp3YXJuaW5nOiBFUHNpRmluaXRlRHJhd0NvdW50cy5sZWFuOiBpbXBvcnRzIGBNYXRobGliLlRhY3RpYy5SaW5nYCBmcm9tIHBhY2thZ2UgYG1hdGhsaWJgLCB3aGljaCBpcyBkZXNpZ25lZCBmb3IgdXNlIHdpdGggdGhlIG1vZHVsZSBzeXN0ZW07IGNvbnNpZGVyIGFkZGluZyBgbW9kdWxlYCB0byB0aGUgc3RhcnQgb2YgdGhpcyBmaWxlCndhcm5pbmc6IEVQc2lGaW5pdGVEcmF3Q291bnRzLmxlYW46IGltcG9ydHMgYE1hdGhsaWIuVGFjdGljLk5vcm1OdW1gIGZyb20gcGFja2FnZSBgbWF0aGxpYmAsIHdoaWNoIGlzIGRlc2lnbmVkIGZvciB1c2Ugd2l0aCB0aGUgbW9kdWxlIHN5c3RlbTsgY29uc2lkZXIgYWRkaW5nIGBtb2R1bGVgIHRvIHRoZSBzdGFydCBvZiB0aGlzIGZpbGUK",
+      "bytes": 444,
+      "sha256": "cecb62b7fdd2a63060cc360f81d80fd23625f9bfb2da977eb3fa9e94a286b477"
+    },
+    "dev197-lean-initial.stdout": {
+      "base64": "J0VQc2lGaW5pdGVEcmF3Q291bnRzLnJhbmtDb3VudF90b3RhbCcgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0XQonRVBzaUZpbml0ZURyYXdDb3VudHMucG9zaXRpdmVfcmFua0NvdW50JyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHRdCidFUHNpRmluaXRlRHJhd0NvdW50cy5leGFjdF9jYXBwZWRfdGhyZWVfb2ZfZm91cicgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0XQonRVBzaUZpbml0ZURyYXdDb3VudHMuZXhhY3RfY2FwcGVkX3RocmVlX29mX2ZvdXJfYWJvcnQnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dF0KJ0VQc2lGaW5pdGVEcmF3Q291bnRzLmV4YWN0X2NhcHBlZF90aHJlZV9vZl9mb3VyX3RvdGFsJyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHRdCg==",
+      "bytes": 388,
+      "sha256": "3912609da3b63c8d3b3b88dc9f9b49cd1121d9d14d0d65c5d90c7d8be7e9b5b3"
+    },
+    "dev197-lean-negative.exit": {
+      "base64": "MQ==",
+      "bytes": 1,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    "dev197-lean-negative.stderr": {
+      "base64": "4pqgIFsxNjc0LzE2NzRdIFJhbiBwcmVwYXJlIGxlYW4gUmVqZWN0RmluaXRlRHJhd0NvdW50cy5sZWFuCndhcm5pbmc6IFJlamVjdEZpbml0ZURyYXdDb3VudHMubGVhbjogaW1wb3J0cyBgTWF0aGxpYi5UYWN0aWMuTm9ybU51bWAgZnJvbSBwYWNrYWdlIGBtYXRobGliYCwgd2hpY2ggaXMgZGVzaWduZWQgZm9yIHVzZSB3aXRoIHRoZSBtb2R1bGUgc3lzdGVtOyBjb25zaWRlciBhZGRpbmcgYG1vZHVsZWAgdG8gdGhlIHN0YXJ0IG9mIHRoaXMgZmlsZQo=",
+      "bytes": 257,
+      "sha256": "ec86ae8f2f0efbd8f9a62c88c2c8394e8c1cd1b5459be5d9f547cbac0ccb7b8f"
+    },
+    "dev197-lean-negative.stdout": {
+      "base64": "QzpcVXNlcnNcZHVyYmFcTGVhbjRcRVBzaVJlYWxDaGVja1xSZWplY3RGaW5pdGVEcmF3Q291bnRzLmxlYW46NzozMzogZXJyb3I6IHVuc29sdmVkIGdvYWxzCuKKoiBGYWxzZQo=",
+      "bytes": 101,
+      "sha256": "f92bcc2827849b3a93c75fc8655d1cc952f4c58a7009e900bae03524e3a7f5f6"
+    }
+  },
+  "scientific_admission": false,
+  "scope": "method-development/evaluation only; standalone finite transcript count arithmetic, not actual probability sampling or evidence of fair bits",
+  "source_manifest": [
+    {
+      "bytes": 1632,
+      "path": "formal_real/EPsiFiniteDrawCounts.lean",
+      "sha256": "eabdcc34be81c61d4a38d855d29a1f28b0aa9ad7f301c785ed76aab0da9b654c"
+    },
+    {
+      "bytes": 181,
+      "path": "formal_real/RejectFiniteDrawCounts.lean",
+      "sha256": "c438ceeb1cfe38dc503d9fc3fb58f8752e04ec1c5d4325a20c8b1cc5f2adc62f"
+    }
+  ],
+  "theorems": {
+    "EPsiFiniteDrawCounts.exact_capped_three_of_four": "propext",
+    "EPsiFiniteDrawCounts.exact_capped_three_of_four_abort": "propext",
+    "EPsiFiniteDrawCounts.exact_capped_three_of_four_total": "propext",
+    "EPsiFiniteDrawCounts.positive_rankCount": "propext",
+    "EPsiFiniteDrawCounts.rankCount_total": "propext"
+  }
+}
