@@ -1,0 +1,26 @@
+{
+  "complete_refinement_pairs": 46656,
+  "historical_rubric_changed": false,
+  "holdout_access": false,
+  "invalid_after_refinement": {
+    "contradicted": 665,
+    "inconsistent": 64,
+    "supported": 665,
+    "unsupported": 2702
+  },
+  "scientific_admission": false,
+  "scope": "Same declared finite universe and same proposition, exact subset refinement only",
+  "source_dispatch": false,
+  "transition_counts": {
+    "contradicted->contradicted": 3367,
+    "contradicted->inconsistent": 665,
+    "inconsistent->inconsistent": 64,
+    "supported->inconsistent": 665,
+    "supported->supported": 3367,
+    "unsupported->contradicted": 8162,
+    "unsupported->inconsistent": 2702,
+    "unsupported->supported": 8162,
+    "unsupported->unsupported": 19502
+  },
+  "universe_size": 6
+}
