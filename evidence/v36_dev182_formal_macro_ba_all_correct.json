@@ -1,0 +1,118 @@
+{
+  "actual_independence_proven": false,
+  "attempts": [
+    {
+      "end": "2026-12-24T02:46:48.1458105Z",
+      "exit": 1,
+      "reason": "missing Real.Basic olean; import changed only",
+      "start": "2026-12-24T02:46:45.5000729Z"
+    },
+    {
+      "end": "2026-12-24T02:47:00.6371003Z",
+      "exit": 0,
+      "start": "2026-12-24T02:46:54.4875631Z",
+      "warning": "unused explicit ht, implicit via linarith/nonnegative mean, kept unchanged"
+    }
+  ],
+  "axioms_by_new_theorem": {
+    "balanced_all_correct_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "four_mean_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pair_mean_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sixteen_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "twelve_not_enough": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unequal_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "calibration_access": false,
+  "final_exit": 0,
+  "holdout_access": false,
+  "lean_revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_version": "4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "negative": {
+    "end": "2026-12-24T02:47:10.4896289Z",
+    "exit": 1,
+    "start": "2026-12-24T02:47:05.1980749Z"
+  },
+  "negative_exit": 1,
+  "new_theorem_count": 6,
+  "new_theorems": [
+    "pair_mean_product",
+    "four_mean_product",
+    "balanced_all_correct_bound",
+    "twelve_not_enough",
+    "sixteen_sufficient",
+    "unequal_counterexample"
+  ],
+  "parent": "678859fe4d4c0e9b07c63db2d549b5bdf4a95c0a",
+  "raw_files": {
+    "EPsiMacroBAAllCorrect.lean": {
+      "base64": "aW1wb3J0IE1hdGhsaWIuQW5hbHlzaXMuU3BlY2lhbEZ1bmN0aW9ucy5Mb2cuRGVyaXYKaW1wb3J0IE1hdGhsaWIuVGFjdGljLkxpbmFyaXRoCmltcG9ydCBNYXRobGliLlRhY3RpYy5SaW5nCmltcG9ydCBNYXRobGliLlRhY3RpYy5Qb3NpdGl2aXR5CmltcG9ydCBNYXRobGliLlRhY3RpYy5Ob3JtTnVtCgpuYW1lc3BhY2UgRVBzaU1hY3JvQkFBbGxDb3JyZWN0Cgp0aGVvcmVtIHBhaXJfbWVhbl9wcm9kdWN0IChhIGIgOiDihJ0pIDogYSpiIOKJpCAoKGErYikvMileMiA6PSBieQogIG5saW5hcml0aCBbc3Ffbm9ubmVnIChhLWIpXQoKdGhlb3JlbSBmb3VyX21lYW5fcHJvZHVjdCAoYSBiIGMgZCB0IDog4oSdKQogICAgKGhhIDogMCDiiaQgYSkgKGhiIDogMCDiiaQgYikgKGhjIDogMCDiiaQgYykgKGhkIDogMCDiiaQgZCkKICAgIChodCA6IDAg4omkIHQpIChocyA6IGErYitjK2Qg4omkIDQqdCkgOiBhKmIqYypkIOKJpCB0XjQgOj0gYnkKICBsZXQgeCA6PSAoYStiKS8yCiAgbGV0IHkgOj0gKGMrZCkvMgogIGhhdmUgaHggOiAwIOKJpCB4IDo9IGJ5IGRzaW1wIFt4XTsgcG9zaXRpdml0eQogIGhhdmUgaHkgOiAwIOKJpCB5IDo9IGJ5IGRzaW1wIFt5XTsgcG9zaXRpdml0eQogIGhhdmUgaDEgOiBhKmIg4omkIHheMiA6PSBwYWlyX21lYW5fcHJvZHVjdCBhIGIKICBoYXZlIGgyIDogYypkIOKJpCB5XjIgOj0gcGFpcl9tZWFuX3Byb2R1Y3QgYyBkCiAgaGF2ZSBoeHkgOiB4Knkg4omkICgoeCt5KS8yKV4yIDo9IHBhaXJfbWVhbl9wcm9kdWN0IHggeQogIGhhdmUgaG1pZCA6IDAg4omkICh4K3kpLzIgOj0gYnkgcG9zaXRpdml0eQogIGhhdmUgaG10IDogKHgreSkvMiDiiaQgdCA6PSBieSBkc2ltcCBbeCx5XTsgbGluYXJpdGgKICBoYXZlIGhzcSA6ICgoeCt5KS8yKV4yIOKJpCB0XjIgOj0gYnkKICAgIGV4YWN0IHBvd19sZV9wb3dfbGVmdOKCgCBobWlkIGhtdCAyCiAgaGF2ZSBoeHkyIDogKHgqeSleMiDiiaQgKHReMileMiA6PQogICAgcG93X2xlX3Bvd19sZWZ04oKAIChtdWxfbm9ubmVnIGh4IGh5KSAoaHh5LnRyYW5zIGhzcSkgMgogIGNhbGMKICAgIGEqYipjKmQgPSAoYSpiKSooYypkKSA6PSBieSByaW5nCiAgICBfIOKJpCB4XjIqeV4yIDo9IG11bF9sZV9tdWwgaDEgaDIgKG11bF9ub25uZWcgaGMgaGQpIChzcV9ub25uZWcgeCkKICAgIF8gPSAoeCp5KV4yIDo9IGJ5IHJpbmcKICAgIF8g4omkICh0XjIpXjIgOj0gaHh5MgogICAgXyA9IHReNCA6PSBieSByaW5nCgp0aGVvcmVtIGJhbGFuY2VkX2FsbF9jb3JyZWN0X2JvdW5kIChhIGIgYyBkIHQgOiDihJ0pIChuIDogTmF0KQogICAgKGhhIDogMCDiiaQgYSkgKGhiIDogMCDiiaQgYikgKGhjIDogMCDiiaQgYykgKGhkIDogMCDiiaQgZCkKICAgIChodCA6IDAg4omkIHQpIChocyA6IGErYitjK2Qg4omkIDQqdCkgOgogICAgYV5uKmJebipjXm4qZF5uIOKJpCB0Xig0Km4pIDo9IGJ5CiAgaGF2ZSBoIDo9IGZvdXJfbWVhbl9wcm9kdWN0IGEgYiBjIGQgdCBoYSBoYiBoYyBoZCBodCBocwogIGhhdmUgaG4gOj0gcG93X2xlX3Bvd19sZWZ04oKAIChieSBwb3NpdGl2aXR5IDogMCDiiaQgYSpiKmMqZCkgaCBuCiAgcncgW+KGkCBwb3dfbXVsXSBhdCBobgogIHNpbXBhIG9ubHkgW211bF9wb3ddIHVzaW5nIGhuCgp0aGVvcmVtIHR3ZWx2ZV9ub3RfZW5vdWdoIDogKDEvMjAgOiDihJ0pIDwgKDQvNSleMTIgOj0gYnkgbm9ybV9udW0KdGhlb3JlbSBzaXh0ZWVuX3N1ZmZpY2llbnQgOiAoNC81IDog4oSdKV4xNiDiiaQgMS8yMCA6PSBieSBub3JtX251bQp0aGVvcmVtIHVuZXF1YWxfY291bnRlcmV4YW1wbGUgOgogICAgKDErMTEvMTUrMTEvMTUrMTEvMTUgOiDihJ0pID0gNCooNC81KSDiiKcgKDExLzE1IDog4oSdKV4zID4gMS8yMCA6PSBieSBub3JtX251bQoKZW5kIEVQc2lNYWNyb0JBQWxsQ29ycmVjdAojcHJpbnQgYXhpb21zIEVQc2lNYWNyb0JBQWxsQ29ycmVjdC5wYWlyX21lYW5fcHJvZHVjdAojcHJpbnQgYXhpb21zIEVQc2lNYWNyb0JBQWxsQ29ycmVjdC5mb3VyX21lYW5fcHJvZHVjdAojcHJpbnQgYXhpb21zIEVQc2lNYWNyb0JBQWxsQ29ycmVjdC5iYWxhbmNlZF9hbGxfY29ycmVjdF9ib3VuZAojcHJpbnQgYXhpb21zIEVQc2lNYWNyb0JBQWxsQ29ycmVjdC50d2VsdmVfbm90X2Vub3VnaAojcHJpbnQgYXhpb21zIEVQc2lNYWNyb0JBQWxsQ29ycmVjdC5zaXh0ZWVuX3N1ZmZpY2llbnQKI3ByaW50IGF4aW9tcyBFUHNpTWFjcm9CQUFsbENvcnJlY3QudW5lcXVhbF9jb3VudGVyZXhhbXBsZQo=",
+      "bytes": 2246,
+      "sha256": "61040072cab37891ad41782a6298f27612bd1f09955e7455f90ab64c7d198b0f"
+    },
+    "RejectMacroBAAllCorrect.lean": {
+      "base64": "aW1wb3J0IE1hdGhsaWIuQW5hbHlzaXMuU3BlY2lhbEZ1bmN0aW9ucy5Mb2cuRGVyaXYKaW1wb3J0IE1hdGhsaWIuVGFjdGljLk5vcm1OdW0KdGhlb3JlbSBmYWxzZV90d2VsdmVfc3VmZmljZXMgOiAoNC81IDog4oSdKV4xMiDiiaQgMS8yMCA6PSBieSBub3JtX251bQo=",
+      "bytes": 152,
+      "sha256": "2ba600d6a3511da625bc3a0689fbf296dd8fcba71e5925c8a74303ac49d6ba81"
+    },
+    "attempt1.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "attempt1.stdout": {
+      "base64": "RVBzaU1hY3JvQkFBbGxDb3JyZWN0LmxlYW46MTowOiBlcnJvcjogb2JqZWN0IGZpbGUgJ0M6XFVzZXJzXGR1cmJhXExlYW40XEVQc2lSZWFsQ2hlY2tcLmxha2VccGFja2FnZXNcbWF0aGxpYlwubGFrZVxidWlsZFxsaWJcbGVhblxNYXRobGliXERhdGFcUmVhbFxCYXNpYy5vbGVhbicgb2YgbW9kdWxlIE1hdGhsaWIuRGF0YS5SZWFsLkJhc2ljIGRvZXMgbm90IGV4aXN0Cg==",
+      "bytes": 211,
+      "sha256": "79407c02d46ec23296bcd5e28e6339d33e798077d3f7c19cac66b2ce21a5a07d"
+    },
+    "attempt2.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "attempt2.stdout": {
+      "base64": "RVBzaU1hY3JvQkFBbGxDb3JyZWN0LmxlYW46MTQ6NTogd2FybmluZzogVmFyaWFibGUgbmFtZSBgaHRgIGlzIG5vdCBleHBsaWNpdGx5IHJlZmVyZW5jZWQuCgpIaW50OiBUaGUgYmluZGluZyBjYW4gYmUgcmVtb3ZlZCAoaWYgdW51c2VkKSBvciBuYW1lZCBgX2AgKGlmIHVzZWQgaW1wbGljaXRseSkuIEFsdGVybmF0aXZlbHksIHByZWZpeCB0aGUgbmFtZSB3aXRoIGBfYCB0byBzaWxlbmNlIHRoaXMgd2FybmluZzoKICBbYXBwbHldIF9odAoKTm90ZTogVGhpcyBsaW50ZXIgY2FuIGJlIGRpc2FibGVkIHdpdGggYHNldF9vcHRpb24gbGludGVyLnVudXNlZFZhcmlhYmxlcyBmYWxzZWAKJ0VQc2lNYWNyb0JBQWxsQ29ycmVjdC5wYWlyX21lYW5fcHJvZHVjdCcgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBDbGFzc2ljYWwuY2hvaWNlLCBRdW90LnNvdW5kXQonRVBzaU1hY3JvQkFBbGxDb3JyZWN0LmZvdXJfbWVhbl9wcm9kdWN0JyBkZXBlbmRzIG9uIGF4aW9tczogW3Byb3BleHQsIENsYXNzaWNhbC5jaG9pY2UsIFF1b3Quc291bmRdCidFUHNpTWFjcm9CQUFsbENvcnJlY3QuYmFsYW5jZWRfYWxsX2NvcnJlY3RfYm91bmQnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0KJ0VQc2lNYWNyb0JBQWxsQ29ycmVjdC50d2VsdmVfbm90X2Vub3VnaCcgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBDbGFzc2ljYWwuY2hvaWNlLCBRdW90LnNvdW5kXQonRVBzaU1hY3JvQkFBbGxDb3JyZWN0LnNpeHRlZW5fc3VmZmljaWVudCcgZGVwZW5kcyBvbiBheGlvbXM6IFtwcm9wZXh0LCBDbGFzc2ljYWwuY2hvaWNlLCBRdW90LnNvdW5kXQonRVBzaU1hY3JvQkFBbGxDb3JyZWN0LnVuZXF1YWxfY291bnRlcmV4YW1wbGUnIGRlcGVuZHMgb24gYXhpb21zOiBbcHJvcGV4dCwgQ2xhc3NpY2FsLmNob2ljZSwgUXVvdC5zb3VuZF0K",
+      "bytes": 954,
+      "sha256": "a1bfee80f41f971e8f4ccbfca0ccd3cdd0c92ee2cd5726992c0ed19b1ab22788"
+    },
+    "negative.stderr": {
+      "base64": "",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "negative.stdout": {
+      "base64": "UmVqZWN0TWFjcm9CQUFsbENvcnJlY3QubGVhbjozOjU1OiBlcnJvcjogdW5zb2x2ZWQgZ29hbHMK4oqiIEZhbHNlCg==",
+      "bytes": 67,
+      "sha256": "2f51dd99b8c441e7415b1dd6a17a33f08b0a836395057d9b274d199bcea67304"
+    }
+  },
+  "schema": "v36_dev182_formal_macro_ba_all_correct_v1",
+  "scientific_admission": false,
+  "scope": "standalone kernel proof of balanced equal-class all-correct probability bound and concrete unequal witness, not arbitrary unequal optimizer or actual independence",
+  "source_dispatch": false,
+  "weight_training": false
+}
