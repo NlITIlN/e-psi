@@ -1,0 +1,202 @@
+{
+  "calibration_access": false,
+  "candidate": {
+    "aliases": [
+      "FTC HSR Transactions Filings and Second Requests by Fiscal Year",
+      "FTC annual Hart-Scott-Rodino administrative aggregate table"
+    ],
+    "lineage_reviewed": true,
+    "root": "ftc_hsr_transactions_filings_second_requests_fy_series",
+    "source_snapshot_sha256": "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d",
+    "source_text": "Source: United States Federal Trade Commission, FY1990-2025 HSR aggregate CSV and dictionary, November 2026 file revision. FY1993 early termination total 1689; granted 1201 and not granted 448 sum to 1649, gap 40. FY1999 second-request total 111, FTC 45 and DOJ 68 sum to 113, gap 2; FY2001 report Appendix A repeats those observations while FY2006 Appendix A displays 113 with the same components. Do not silently replace values or infer a cause. FY2025 reports 2006 transactions, 3851 filings, 1944 adjusted transactions, 41 total second requests, FTC 20 and DOJ 21, percentage fields .01 and .01. Dictionary describes shares of total second requests, inconsistent with data values; FY2001 and FY2006 reports describe rates over adjusted transactions. The CSV rounding and derivation convention is not identifiable from those fields. FY2023 zero grants is a numeric zero, not missing. Published aggregate administrative figures only, no legal advice or individual cases.",
+    "source_urls": [
+      "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv",
+      "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv",
+      "https://www.ftc.gov/sites/default/files/documents/reports/annual-report-congress-regarding-operation-hart-scott-rodino-premerger-notification-program/hsrarfy2001.pdf",
+      "https://www.ftc.gov/sites/default/files/documents/reports_annual/29th-report-fy-2006/p110014hsrreport_0.pdf"
+    ],
+    "template_ids": [
+      "ftc_hsr_denominator_vintage_disagreement_dev133"
+    ],
+    "template_skeleton": "same-source counts and dictionary denominator conflict; later official report vintages; preserve raw sum discrepancy and distinguish missing from zero"
+  },
+  "diagnostic_scope": {
+    "locator": "Selected annual aggregate rows and dictionary-defined fields; avoid candidate selection based on model performance",
+    "registry_sha256": "ca5846ae58dd88ed4b3683fb7a3c4fe2a3a951ae91ad65d060617b0af5af8cff",
+    "related_roots": [],
+    "root": "ftc_hsr_transactions_filings_second_requests_fy_series",
+    "schema": "v36_dev105_prospective_synthetic_source_v1",
+    "source_sha256": "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d",
+    "synthetic": true,
+    "urls": [
+      "https://ftc.gov/sites/default/files/documents/reports/annual-report-congress-regarding-operation-hart-scott-rodino-premerger-notification-program/hsrarfy2001.pdf",
+      "https://ftc.gov/sites/default/files/documents/reports_annual/29th-report-fy-2006/p110014hsrreport_0.pdf",
+      "https://ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv",
+      "https://ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv"
+    ],
+    "version": "catalog states FY1990 through FY2025; verify actual file dates and dictionary"
+  },
+  "diagnostic_screen": {
+    "calibration_access": false,
+    "claims_authenticated": false,
+    "collision_reasons": {
+      "declared_relation": [],
+      "root": [],
+      "source_sha256": [],
+      "url": []
+    },
+    "failed": [],
+    "holdout_access": false,
+    "human_reference": false,
+    "independence_verified": false,
+    "independent_unit_id": null,
+    "known_collision": false,
+    "legal_clearance": false,
+    "model_training": false,
+    "nominal_n": null,
+    "policy_exposure": {
+      "hash": false,
+      "urls": []
+    },
+    "scientific_acceptance": false,
+    "scientific_admission": false,
+    "scope_sha256": "c8ae911b7ee0afedb1b29ca3933b024b6af3d508c3c5600a07a7f68aa93d8646",
+    "status": "unverified",
+    "unverified": [
+      "material_specific_rights",
+      "lineage_review",
+      "independent_sampling_design",
+      "human_reference_protocol",
+      "method_preregistration",
+      "partition_frozen_before_variants",
+      "calibration_protocol_fixed",
+      "authenticated_external_review_and_real_design_absent"
+    ]
+  },
+  "discovery_root_already_reserved": true,
+  "exclude_future_calibration_holdout": true,
+  "full_historical_screen": "pending",
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "local_factual_summary": "Source: United States Federal Trade Commission, FY1990-2025 HSR aggregate CSV and dictionary, November 2026 file revision. FY1993 early termination total 1689; granted 1201 and not granted 448 sum to 1649, gap 40. FY1999 second-request total 111, FTC 45 and DOJ 68 sum to 113, gap 2; FY2001 report Appendix A repeats those observations while FY2006 Appendix A displays 113 with the same components. Do not silently replace values or infer a cause. FY2025 reports 2006 transactions, 3851 filings, 1944 adjusted transactions, 41 total second requests, FTC 20 and DOJ 21, percentage fields .01 and .01. Dictionary describes shares of total second requests, inconsistent with data values; FY2001 and FY2006 reports describe rates over adjusted transactions. The CSV rounding and derivation convention is not identifiable from those fields. FY2023 zero grants is a numeric zero, not missing. Published aggregate administrative figures only, no legal advice or individual cases.",
+  "model_dispatch": false,
+  "model_training": false,
+  "provenance": "cloud HTTP 200 originals, exact hash verified after private transfer to MSI; previous MSI HTTP 404 preserved",
+  "reference": {
+    "FY2023_grants": 0,
+    "FY2025": {
+      "adjusted_rates": [
+        "5/486",
+        "7/648"
+      ],
+      "adjusted_transactions": 1944,
+      "agency_counts": [
+        20,
+        21
+      ],
+      "dictionary_shares": [
+        "20/41",
+        "21/41"
+      ],
+      "displayed_fractions": [
+        "0.01",
+        "0.01"
+      ],
+      "filings": 3851,
+      "reported_transactions": 2006,
+      "second_requests": 41
+    },
+    "additivity_checks": 72,
+    "cause_of_discrepancies_identified": false,
+    "corrected_values_asserted": false,
+    "derivation_denominator_identified_from_csv": false,
+    "literal_precision_nearest_interval_matches": {
+      "adjusted_transaction_rate": 42,
+      "dictionary_share": 0,
+      "reported_transaction_rate": 50
+    },
+    "missing_cells": 0,
+    "percentage_fields_checked": 72,
+    "rounding_convention_identified": false,
+    "sum_discrepancies": [
+      {
+        "component_sum": 1649,
+        "components": [
+          1201,
+          448
+        ],
+        "metric": "early_termination",
+        "reported_total": 1689,
+        "total_minus_sum": 40,
+        "year": 1993
+      },
+      {
+        "component_sum": 113,
+        "components": [
+          45,
+          68
+        ],
+        "metric": "second_request",
+        "reported_total": 111,
+        "total_minus_sum": -2,
+        "year": 1999
+      }
+    ],
+    "years": 36
+  },
+  "related_series": "HSR annual and monthly filings, transactions, second requests, associated annual reports and related agency aggregates may derive from shared records; do not treat as separate families absent evidence. Dictionary is metadata, not an independent trial.",
+  "rendered_public_crosschecks": [
+    {
+      "locator": "Appendix A and footnotes 4-5",
+      "observations": "1993 early termination 1689 / 1201 / 448 and 1999 second requests 111 / 45 / 68; adjusted transaction denominator",
+      "raw_pdf_captured": false,
+      "url": "https://www.ftc.gov/sites/default/files/documents/reports/annual-report-congress-regarding-operation-hart-scott-rodino-premerger-notification-program/hsrarfy2001.pdf"
+    },
+    {
+      "locator": "Appendix A and footnote 4",
+      "observations": "1999 second requests 113 / 45 / 68; adjusted transaction denominator",
+      "raw_pdf_captured": false,
+      "url": "https://www.ftc.gov/sites/default/files/documents/reports_annual/29th-report-fy-2006/p110014hsrreport_0.pdf"
+    }
+  ],
+  "rights_observation": "FTC website policy says most agency-authored material is US government public-domain work, distinguishing potentially copyrighted third-party material. Dated own-word aggregate administrative numbers only, no individual merger records, legal advice, creative works or outside disclosure; raw local evidence only. No blanket legal grant.",
+  "schema": "v36_dev133_ftc_source_candidate_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "seen": true,
+  "source_evidence": {
+    "ftc_hsr_fy_candidate_20261224.csv": {
+      "bytes": 2234,
+      "content_type": "text/csv; charset=UTF-8",
+      "final_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv",
+      "http_status": 200,
+      "last_modified": "Mon, 09 Nov 2026 17:58:57 GMT",
+      "requested_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv",
+      "retrieved_utc": "2026-12-24T00:35:37.745943+00:00",
+      "sha256": "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d"
+    },
+    "ftc_hsr_fy_dictionary_20261224.csv": {
+      "bytes": 1534,
+      "content_type": "text/csv; charset=UTF-8",
+      "final_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv",
+      "http_status": 200,
+      "last_modified": "Mon, 09 Nov 2026 17:58:00 GMT",
+      "requested_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv",
+      "retrieved_utc": "2026-12-24T00:35:37.776243+00:00",
+      "sha256": "5090f91c8fc25f72384c66c059e902204658242bf76445a49e4c0cd743788788"
+    },
+    "ftc_website_policy_20261224.html": {
+      "bytes": 992081,
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.ftc.gov/policy-notices/website-policy",
+      "http_status": 200,
+      "last_modified": "Thu, 24 Dec 2026 00:31:59 GMT",
+      "requested_url": "https://www.ftc.gov/policy-notices/website-policy",
+      "retrieved_utc": "2026-12-24T00:35:39.435940+00:00",
+      "sha256": "42c74c142bc7758567b61f5211c661d4d2a2d695ef7fb1c1810e08dfaf1f01f9"
+    }
+  },
+  "source_only_prereg_sha256": "a3e1133d364171fbf9a4ac7009f993c33d62dc1bdfb27321910eeabee8780213"
+}

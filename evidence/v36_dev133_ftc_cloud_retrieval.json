@@ -1,0 +1,32 @@
+{
+  "ftc_hsr_fy_candidate_20261224.csv": {
+    "bytes": 2234,
+    "content_type": "text/csv; charset=UTF-8",
+    "final_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv",
+    "http_status": 200,
+    "last_modified": "Mon, 09 Nov 2026 17:58:57 GMT",
+    "requested_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv",
+    "retrieved_utc": "2026-12-24T00:35:37.745943+00:00",
+    "sha256": "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d"
+  },
+  "ftc_hsr_fy_dictionary_20261224.csv": {
+    "bytes": 1534,
+    "content_type": "text/csv; charset=UTF-8",
+    "final_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv",
+    "http_status": 200,
+    "last_modified": "Mon, 09 Nov 2026 17:58:00 GMT",
+    "requested_url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv",
+    "retrieved_utc": "2026-12-24T00:35:37.776243+00:00",
+    "sha256": "5090f91c8fc25f72384c66c059e902204658242bf76445a49e4c0cd743788788"
+  },
+  "ftc_website_policy_20261224.html": {
+    "bytes": 992081,
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://www.ftc.gov/policy-notices/website-policy",
+    "http_status": 200,
+    "last_modified": "Thu, 24 Dec 2026 00:31:59 GMT",
+    "requested_url": "https://www.ftc.gov/policy-notices/website-policy",
+    "retrieved_utc": "2026-12-24T00:35:39.435940+00:00",
+    "sha256": "42c74c142bc7758567b61f5211c661d4d2a2d695ef7fb1c1810e08dfaf1f01f9"
+  }
+}
