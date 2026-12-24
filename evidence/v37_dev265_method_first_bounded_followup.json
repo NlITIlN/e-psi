@@ -1,0 +1,35 @@
+{
+  "schema": "v37_dev265_method_first_bounded_followup",
+  "partition": "method-development/evaluation",
+  "source_sha256": "a73391e71e2c5a8689f846638d802ed0d203f4d6dcfa051cfb4a5f0b0edf656d",
+  "scope": "Four existing slots only, no broad new discovery, no substitution, no data-value selection before full eligibility preflight. Existing blocked statuses preserved.",
+  "slots": [
+    {
+      "slot": "S01",
+      "action": "one retry of exact June release after transient failure, no query/alternate edition",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/jun-2025",
+      "acceptance": "Only if release accessible, directly linked June 2025 same-edition methodology and unadjusted annual event-count metadata, applicable rights, exact cutoff, no estimate/imputation or missing coverage. Reject seasonal-adjusted, trend, monthly-only, and unknown."
+    },
+    {
+      "slot": "S04",
+      "action": "fixed exact June 30 programme statistical report, front matter and report-specific rights/source version only; no alternate report or data.gov archived period",
+      "url": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-june-2025.pdf",
+      "acceptance": "Raw SHA and page metadata, licence applicability, explicit administrative grant event including review grants unless specified, FY coverage, provisional status and transmission delay. Do not equate grants with people or submissions; do not treat provisional snapshot as final population/gold. Field only if precise scope and no estimation/suppression proven; otherwise no count opened."
+    },
+    {
+      "slot": "S07",
+      "action": "one retry of exact performance page for accessible file URL metadata; choose CSV link explicitly labelled September 2018 to July 2026 before reading values; no dashboard/alternate XLSX if CSV inaccessible",
+      "url": "https://www.acma.gov.au/publications/2022-10/report/telco-complaints-handling-performance?rcCode=4597",
+      "acceptance": "Confirm precise provider count event and FY aggregate published, data file-specific rights and provider coverage, documented version/revision, no personal data, estimates or suppression; first inspect metadata only. If downloadable file contains only quarterly data with no published exact FY total, do not aggregate unless method explicitly establishes full disjoint coverage and sum rules; no rates or issue category substitutions."
+    },
+    {
+      "slot": "S11",
+      "action": "one retry clean exact NZTA index only, never analytics variants",
+      "url": "https://www.nzta.govt.nz/resources/new-zealand-motor-vehicle-register-statistics",
+      "acceptance": "Source content verified; directly linked exact FY new registration transaction series, explicit methodology and item rights, no fleet stock/other period/vehicle-specific microdata. If access remains blocked, stop."
+    }
+  ],
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
