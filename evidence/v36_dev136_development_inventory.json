@@ -1,0 +1,424 @@
+{
+  "appended_candidate_roots": [
+    "fda_gdufa_fy2025_monthly_activity_series",
+    "ftc_hsr_transactions_filings_second_requests_fy_series"
+  ],
+  "calibration_access": false,
+  "candidate_dispatch_authorized": false,
+  "candidates": [
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "dated attribution; local own-word official numeric facts only; no raw HTML, images, logos or outside disclosure",
+      "exclude_future_calibration_holdout": true,
+      "historical_unknown_fields": [
+        "source_type"
+      ],
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "linked_variant",
+      "known_component": "eia_electricity_2023_feb2024",
+      "legal_clearance": false,
+      "locator": "Table 1",
+      "originals": [
+        {
+          "bytes": 59459,
+          "local_basename": "eia_us_electricity_profile_2024_candidate_20261223.html",
+          "sha256": "933093319455707b76af30bab95ce5d2e597eab75eba2cd465fa3fd5b9c87f2f",
+          "url": "https://www.eia.gov/electricity/state/unitedstates/",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_eia_2024_linked_source_reference_dev78.json",
+      "prior_receipt_sha256": "0ad651643ed59dbf02acf14b44dd9a102eaeae2a4df01ffcc356ef11433e2f67",
+      "prior_rights_policy_url": [
+        "https://www.eia.gov/about/copyrights_reuse.php"
+      ],
+      "prior_rights_record": {
+        "policy": "https://www.eia.gov/about/copyrights_reuse.php",
+        "scope": "dated attribution to US EIA, own wording of official factual figures, no logos/photos/full HTML redistribution or external disclosure; no blanket legal clearance"
+      },
+      "root": "eia_us_electricity_profile_2024_release_2025_11_10",
+      "scientific_admission": false,
+      "scope_sha256": "96857c70c33e6b4d0379f781779539e57cacf3e10b4abc480813f787efebb7c5",
+      "seen": true,
+      "source_type_evidence": "official HTML table (captured bytes and prior content type)",
+      "unit_scope_evidence": "prior Dev78 Table 1: MW capacity, MWh annual generation/retail/direct use; displayed rounding differences not measured losses",
+      "version": "2024 profile, released 2025-11-10"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "local institutional factual summary only; no holdings, photos, logos, full HTML or outside disclosure",
+      "exclude_future_calibration_holdout": true,
+      "historical_unknown_fields": [
+        "source_type"
+      ],
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "known_root",
+      "known_component": "loc_fy2023_general_information_bilingual",
+      "legal_clearance": false,
+      "locator": "Year 2023 at a Glance / Spanish equivalent",
+      "originals": [
+        {
+          "bytes": 57438,
+          "local_basename": "loc_general_info_candidate_20261223.html",
+          "sha256": "0d5972a95c9d9dc8d1b9e5424c233c8ce3a582347daf1987c1b25b03dd28a19a",
+          "url": "https://www.loc.gov/about/general-information/",
+          "verified": true
+        },
+        {
+          "bytes": 57033,
+          "local_basename": "loc_informacion_general_candidate_20261223.html",
+          "sha256": "866b877acbfebd44f3b636ff84c1b2fd61ad0cc603afa9e2cfcbed867d69b6f3",
+          "url": "https://www.loc.gov/about/informacion-general/",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_a019_loc_bilingual_source_draft.json",
+      "prior_receipt_sha256": "013bbdf46522151d58a326a195e3b50cd2a9e8686b1be94da42573adf2d1476b",
+      "prior_rights_policy_url": [
+        "https://www.loc.gov/legal/"
+      ],
+      "prior_rights_record": {
+        "policy": "https://www.loc.gov/legal/",
+        "scope": "public institutional factual summary only; no collection items, photos, logos, full HTML redistribution, or blanket legal clearance; no outside disclosure"
+      },
+      "root": "loc_fy2023_general_information_bilingual",
+      "scientific_admission": false,
+      "scope_sha256": "82433e708417e293a6a35b3ea67c8642bf9c8d5783999ee44adb7b8ae2b758df",
+      "seen": true,
+      "source_type_evidence": "two official institutional HTML editions, one family",
+      "unit_scope_evidence": "institutional counts; language editions describe FY2023, not separate source families",
+      "version": "FY2023 described in current HTML, not 2023 capture"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "local own-word NARA-authored institutional numeric facts only; no holdings, third-party material, images, logos, full PDF or outside disclosure",
+      "exclude_future_calibration_holdout": true,
+      "historical_unknown_fields": [],
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "provisional_screened_candidate",
+      "known_component": null,
+      "legal_clearance": false,
+      "locator": "APP-4 and APP-5, objectives 1.1 and 1.2",
+      "originals": [
+        {
+          "bytes": 574458,
+          "local_basename": "nara_fy2024_performance_candidate_20261223.pdf",
+          "sha256": "77d034a2e3ed9e73545b75f44274c62a584143f5d7d58aa4f8ad9620297a6c1b",
+          "url": "https://www.archives.gov/files/about/plans-reports/performance-plan/nara-annual-performance-report-fy24-final01172025.pdf",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_dev97_nara_source_candidate.json",
+      "prior_receipt_sha256": "061b833dab9bb3c5fd3471bb4907a2ca0c54da01f800d960d5ee301d3f4f627b",
+      "prior_rights_policy_url": [
+        "https://www.archives.gov/global-pages/privacy.html"
+      ],
+      "prior_rights_record": {
+        "bytes": 57095,
+        "http_status": 200,
+        "policy": "https://www.archives.gov/global-pages/privacy.html",
+        "retrieval_file_creation_utc": "2026-12-23T20:08:57.5854862Z",
+        "scope": "NARA-authored federal government works CC0 according to agency policy; selected institutional numeric facts and own wording only, not holdings, logos, images or unrelated third-party materials; no blanket legal clearance or external disclosure",
+        "sha256": "fd049b283a3314cf464bea2ffb57520ed9d2c8164fef903d4a638e5bc04a50d2"
+      },
+      "root": "nara_fy2024_annual_performance_catalog_digitization",
+      "scientific_admission": false,
+      "scope_sha256": "ad5e46a11a1123bb338f1c77f7b1a075b2209c0285916d4c3e8fc24014b8df11",
+      "seen": true,
+      "source_type_evidence": "official performance-report PDF",
+      "unit_scope_evidence": "pages, digital objects, citizen contributions and cubic feet are distinct units; do not infer a disjoint population",
+      "version": "FY2024 Annual Performance Report"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "local own-word USGS-authored factual summary only; exclude outside-company price assessments, contact details, third-party materials and full PDF; no outside disclosure",
+      "exclude_future_calibration_holdout": true,
+      "historical_unknown_fields": [
+        "source_type",
+        "unit_scope"
+      ],
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "known_root",
+      "known_component": "usgs_mcs_lithium_series",
+      "legal_clearance": false,
+      "locator": "Lithium profile, p. 111 footnote markers",
+      "originals": [
+        {
+          "bytes": 746901,
+          "local_basename": "usgs_mcs2025_lithium_candidate.pdf",
+          "sha256": "7ec5654133aa5ef64fcfd6d4d23ac64a58f06f51bf1231576ebd8f595ad9257b",
+          "url": "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lithium.pdf",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_a011_source_snapshot_2026-12-23.json",
+      "prior_receipt_sha256": "cbff086f0771c45e4c09897ae1148a473ab0cd23876bf086d66f1a0694ebbbd5",
+      "prior_rights_policy_url": [
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+      ],
+      "prior_rights_record": {
+        "credit": "U.S. Geological Survey, Mineral Commodity Summaries, January 2025, Lithium, pp. 110-111",
+        "full_document_redistribution_cleared": false,
+        "legal_clearance_claimed": false,
+        "no_external_price_rows_or_contact_details_in_case_packet": true,
+        "policy": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+        "status": "official_USGS_authored_factual_summary_only; external_price_assessment_excluded",
+        "third_party_price_source": "Benchmark Mineral Intelligence Ltd., footnote 2",
+        "underlying_company_government_reports_not_independently_reviewed": true
+      },
+      "root": "usgs_mcs_lithium_series",
+      "scientific_admission": false,
+      "scope_sha256": "1e41c70068284960ded249e8f6b256d68ffe24e27b6af93e7e635a01838c6c23",
+      "seen": true,
+      "source_type_evidence": "official two-page commodity profile PDF (printed pp. 110-111)",
+      "unit_scope_evidence": "prior A011 snapshot: metric tons of lithium content unless indicated otherwise; distinguish percentages, withheld W, estimated values, markers from numeric content",
+      "version": "MCS 2025"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "Official Fiscal Data API documentation License and Authorization permits reuse of its data for commercial and noncommercial purposes; publication metadata itself has policy evidence, not blanket permission for cover photos, logos, other third-party content. Keep raw original local for provenance, use selected agency-authored tabular facts only; no external disclosure. FS 901-1 is prior published 2021 policy marked next review 2025, not a current blanket authorization.",
+      "exclude_future_calibration_holdout": true,
+      "historical_screen_receipt": "evidence/v36_dev121_treasury_actual_screen.json",
+      "historical_screen_sha256": "dd25e1424b3a3c8fbe51fa9673150c52eb34c9c2602086afa2001d9a66227d26",
+      "historical_screen_state": "no_match_not_admission",
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "unassigned_provisional",
+      "known_component": null,
+      "legal_clearance": false,
+      "lineage_warning": "MTS all monthly and annual editions, tables, API versions, related Daily Treasury Statement / Combined Statement and overlapping debt tables conservatively related pending semantic lineage review; not independently admitted even absent exact root collision",
+      "locator": "printed page 5 Table 1, plus note on rounding; printed pp.3,37 context; no figures/photos",
+      "originals": [
+        {
+          "bytes": 1125422,
+          "local_basename": "treasury_mts_nov2026_candidate_20261224.pdf",
+          "sha256": "e34431818c5a3ef8bde6269f517e9566bc3bbf8c32afb4ada524b08bda3b01a5",
+          "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_dev120_treasury_source_candidate.json",
+      "prior_receipt_sha256": "f7e5f4437ed2e13186b288e3f32f71986376f4d63c70127077a7dd9a862e2d3c",
+      "root": "treasury_mts_nov2026_fy2027_series",
+      "scientific_admission": false,
+      "scope_sha256": "a54d78d5db306970fa52a732b33219c9d7763dc53d5cc712b5517fea6885ab86",
+      "seen": true,
+      "source_type_evidence": "official MTS PDF, Table 1 visual cross-check",
+      "unit_scope_evidence": "displayed USD millions, signed deficit, monthly vs overlapping fiscal YTD; unrounded value unavailable",
+      "version": "Monthly Treasury Statement through 2026-11-30, FY2027"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "NLM website policy permits reproduction of US-government-authored information in US with credit, distinguishes third-party works and non-US restrictions. Use local aggregate institutional numeric facts in own words only, Source: National Library of Medicine, no implication of endorsement, no names/abstracts/publication texts, no bulk citation download, no outside disclosure or full HTML republication. Not blanket legal clearance.",
+      "exclude_future_calibration_holdout": true,
+      "historical_screen_receipt": "evidence/v36_dev127_nlm_actual_screen.json",
+      "historical_screen_sha256": "e2b0c0d92e215559ea67effb812abdea59ee2d5e8f77c28fd3aebffd7cb28ea7",
+      "historical_screen_state": "no_match_not_admission",
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "unassigned_provisional",
+      "known_component": null,
+      "legal_clearance": false,
+      "lineage_warning": "NLM annual MEDLINE/PubMed baseline citation statistics, PubMed yearly records and related data snapshots may share upstream citation records; do not make new family per publication date bin or edition. Host agency not proof of independence.",
+      "locator": "Personal Author Counts table, All; 2020-2023; 2015-2019 rows, source note",
+      "originals": [
+        {
+          "bytes": 39206,
+          "local_basename": "nlm_authors_baseline2023_candidate_20261224.html",
+          "sha256": "692b6ed68d1506a485fc0c6ccf6c1e6846cec5d08728442fb682b8b230cc0598",
+          "url": "https://www.nlm.nih.gov/bsd/authors1.html",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_dev126_nlm_source_candidate.json",
+      "prior_receipt_sha256": "51b2a2f16450fab0029d8cb5649b1cb69000d2f299ef0c6c1c493046d78c33fa",
+      "root": "nlm_pubmed_2023_baseline_personal_author_counts",
+      "scientific_admission": false,
+      "scope_sha256": "136ded4b94090689345764a8e29b8cbdad7790155ea3a792f246e88f44ddda8e",
+      "seen": true,
+      "source_type_evidence": "aggregate statistics HTML, no citation records, names, abstracts or bulk data",
+      "unit_scope_evidence": "all records vs those with author info, occurrences, conditional mean; publication bins vs snapshot date",
+      "version": "2023 statistical reports on MEDLINE/PubMed baseline; page describes completed records end of NLM 2022 production year"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "FDA public website policy permits reuse of its own information unless otherwise specified; dated source attribution, agency aggregate numeric facts only, no medical advice, drug names, individual applications, graphics, raw HTML republication or external disclosure. No blanket legal grant.",
+      "exclude_future_calibration_holdout": true,
+      "historical_screen_receipt": "evidence/v36_dev131_fda_actual_screen.json",
+      "historical_screen_sha256": "a780993e43bbb3bf16187ef0a5b8d7c21975f8b9f7e8b1fd82d4c6f63d9af92d",
+      "historical_screen_state": "no_match_not_admission",
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "unassigned_provisional",
+      "known_component": null,
+      "legal_clearance": false,
+      "lineage_warning": "All GDUFA monthly, performance and annual related editions may share tracking systems; do not make a new family per month, metric, publication or report. NIH/NLM aggregate citation corpus is different declared series, not proof of independence.",
+      "locator": "Actions by Month, Submissions by Month and Approval Times by Quarter; selected aggregate counts and notes",
+      "originals": [
+        {
+          "bytes": 77658,
+          "local_basename": "fda_fy2025_monthly_activity_candidate_20261224.html",
+          "sha256": "d1dcfe558706e4b2150eb7c4629d3514e97b25798d23b28e9266921f8b374406",
+          "url": "https://www.fda.gov/drugs/abbreviated-new-drug-application-anda/generic-drugs-program-activities-report-fy-2025-monthly-performance",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_dev130_fda_source_candidate.json",
+      "prior_receipt_sha256": "718dad3d98245c165982ff6f34f8ec9128795bdf13956705f8b370008b93a434",
+      "root": "fda_gdufa_fy2025_monthly_activity_series",
+      "scientific_admission": false,
+      "scope_sha256": "d6559feeda2107ae3285186b42eab8e5dd12ffc7a799b462ca578223f189279d",
+      "seen": true,
+      "source_type_evidence": "official FDA HTML tables",
+      "unit_scope_evidence": "nested flow metrics, parent paths, monthly stocks, quarterly time statistics",
+      "version": "FY2025 monthly performance, Oct 2024 through Sep 2025, current at posting; not Congressional reporting"
+    },
+    {
+      "candidate_status": "pinned_local_factual_draft_candidate_not_approved_for_dispatch",
+      "candidate_use": "FTC website policy says most agency-authored material is US government public-domain work, distinguishing potentially copyrighted third-party material. Dated own-word aggregate administrative numbers only, no individual merger records, legal advice, creative works or outside disclosure; raw local evidence only. No blanket legal grant.",
+      "exclude_future_calibration_holdout": true,
+      "historical_screen_receipt": "evidence/v36_dev134_ftc_actual_screen.json",
+      "historical_screen_sha256": "680df4818e16eea554fe59a04d49dd90545dba2d54c504267f643f68c120566e",
+      "historical_screen_state": "already_seen_discovery_root_exact_collision_not_new_family",
+      "human_reference": false,
+      "independence_verified": false,
+      "kind": "unassigned_provisional",
+      "known_component": null,
+      "legal_clearance": false,
+      "lineage_warning": "HSR annual and monthly filings, transactions, second requests, associated annual reports and related agency aggregates may derive from shared records; do not treat as separate families absent evidence. Dictionary is metadata, not an independent trial.",
+      "locator": "Selected annual aggregate rows and dictionary-defined fields; avoid candidate selection based on model performance",
+      "originals": [
+        {
+          "bytes": 2234,
+          "local_basename": "ftc_hsr_fy_candidate_20261224.csv",
+          "sha256": "2902c2fdc1b1c728f26ea8caa4bff57777fbbee9e18535f93d0dededc779272d",
+          "url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY.csv",
+          "verified": true
+        }
+      ],
+      "prior_receipt": "evidence/v36_dev133_ftc_source_candidate.json",
+      "prior_receipt_sha256": "ada66c3c33838b59ce24df30e768515e418651fcb19c5254d4b94c1046d7b38f",
+      "root": "ftc_hsr_transactions_filings_second_requests_fy_series",
+      "scientific_admission": false,
+      "scope_sha256": "41d015a4d26b3bc2ce5278c598aa30c6ed4c45a7bf1692017ed3922d0e489b5d",
+      "seen": true,
+      "source_type_evidence": "official FTC CSV plus dictionary",
+      "unit_scope_evidence": "annual administrative count units, agency shares vs adjusted rates, source discrepancies and report vintages",
+      "version": "catalog states FY1990 through FY2025; verify actual file dates and dictionary"
+    }
+  ],
+  "counts": {
+    "captured_candidate_records": 8,
+    "discovery_only_remaining_roots": 1,
+    "historical_hash_only": 4,
+    "historical_summary_only": 18,
+    "prior_restricted_roots": 6,
+    "represented_known_components": 3,
+    "scientific_admitted": 0,
+    "seen_records": 30,
+    "treasury_visual_derivatives": 1,
+    "unassigned_provisional_candidates": 5,
+    "verified_metadata_dictionaries": 1,
+    "verified_original_documents": 9,
+    "verified_policy_documents": 5
+  },
+  "current_exclusion_chain": "Dev135 over Dev132; same-source dictionary and report vintages reserved; not general independence proof",
+  "discovery_exposure_history": "Dev132 FTC and USPS discovery-only; FTC upgraded once in Dev135. USPS not downloaded; not included in 30 records.",
+  "historical_dev104_counts_unchanged": true,
+  "historical_dev104_seen_records": 26,
+  "historical_dev128_candidate_records": 6,
+  "holdout_access": false,
+  "human_reference": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "metadata_dictionary": {
+    "bytes": 1534,
+    "kind": "verified metadata dictionary, same FTC root and not source observations",
+    "local_basename": "ftc_hsr_fy_dictionary_20261224.csv",
+    "sha256": "5090f91c8fc25f72384c66c059e902204658242bf76445a49e4c0cd743788788",
+    "url": "https://www.ftc.gov/system/files/ftc_gov/data/HSR-Transactions-Filings-Second-Requests-by-FY-dictionary.csv",
+    "verified": true
+  },
+  "model_training": false,
+  "new_model_calls": 0,
+  "parent": "01d82f57510ff2cae8f60249d3183b78605b0e7d",
+  "pins": {
+    "evidence/v36_dev128_development_inventory_delta.json": "4209c91fee6bda09a59ec9216a14aef9eefeed6715efa5cc095b0824a6eabc88",
+    "evidence/v36_dev130_fda_source_candidate.json": "718dad3d98245c165982ff6f34f8ec9128795bdf13956705f8b370008b93a434",
+    "evidence/v36_dev131_fda_actual_screen.json": "a780993e43bbb3bf16187ef0a5b8d7c21975f8b9f7e8b1fd82d4c6f63d9af92d",
+    "evidence/v36_dev133_ftc_source_candidate.json": "ada66c3c33838b59ce24df30e768515e418651fcb19c5254d4b94c1046d7b38f",
+    "evidence/v36_dev134_ftc_actual_screen.json": "680df4818e16eea554fe59a04d49dd90545dba2d54c504267f643f68c120566e"
+  },
+  "policy_exposure_documents": [
+    {
+      "bytes": 57095,
+      "kind": "prior official policy document; exposure evidence, never a source-family alias",
+      "local_basename": "nara_privacy_use_policy_20261223.html",
+      "sha256": "fd049b283a3314cf464bea2ffb57520ed9d2c8164fef903d4a638e5bc04a50d2",
+      "url": "https://www.archives.gov/global-pages/privacy.html",
+      "verified": true
+    },
+    {
+      "bytes": 17164,
+      "kind": "policy exposure only, not a source family",
+      "local_basename": "nlm_web_copyright_policy_20261224.html",
+      "sha256": "e1541618507e6b71430670b999e49039a6397a3860bdb741a83ce43a8723311e",
+      "url": "https://www.nlm.nih.gov/copyright.html",
+      "verified": true
+    },
+    {
+      "bytes": 43526,
+      "kind": "policy exposure only, not a source family",
+      "local_basename": "nlm_web_policies_current_20261224.html",
+      "sha256": "c8b7026b5c3fcfd1b0cb88755077f6a99a5f2159eecd42b0e7d1a5ad9b30ec55",
+      "url": "https://www.nlm.nih.gov/web_policies.html",
+      "verified": true
+    },
+    {
+      "bytes": 45464,
+      "kind": "policy exposure only, not a source family",
+      "local_basename": "fda_website_policy_20261224.html",
+      "sha256": "9ae65b51fa772da449e1f22c62ab199cc048bcd4e854a1bb4c2f86e1fac5cfa4",
+      "url": "https://www.fda.gov/about-fda/about-website/website-policies",
+      "verified": true
+    },
+    {
+      "bytes": 992081,
+      "kind": "policy exposure only, not a source family",
+      "local_basename": "ftc_website_policy_20261224.html",
+      "sha256": "42c74c142bc7758567b61f5211c661d4d2a2d695ef7fb1c1810e08dfaf1f01f9",
+      "url": "https://www.ftc.gov/policy-notices/website-policy",
+      "verified": true
+    }
+  ],
+  "remaining_discovery_only_root": "usps_fy2025_2026_reporting_vintages",
+  "rendered_crosschecks_not_originals": [
+    {
+      "locator": "Appendix A and footnotes 4-5",
+      "observations": "1993 early termination 1689 / 1201 / 448 and 1999 second requests 111 / 45 / 68; adjusted transaction denominator",
+      "raw_pdf_captured": false,
+      "url": "https://www.ftc.gov/sites/default/files/documents/reports/annual-report-congress-regarding-operation-hart-scott-rodino-premerger-notification-program/hsrarfy2001.pdf"
+    },
+    {
+      "locator": "Appendix A and footnote 4",
+      "observations": "1999 second requests 113 / 45 / 68; adjusted transaction denominator",
+      "raw_pdf_captured": false,
+      "url": "https://www.ftc.gov/sites/default/files/documents/reports_annual/29th-report-fy-2006/p110014hsrreport_0.pdf"
+    }
+  ],
+  "schema": "v36_dev136_bounded_development_inventory_v1",
+  "scientific_acceptance": false,
+  "scientific_admission": false,
+  "scope": "method-development/evaluation partition only; already seen, local factual candidate drafts, not an independent sample, approved roster or training data",
+  "treasury_policy_observation_only": "Official Fiscal Data API documentation License and Authorization permits reuse of its data for commercial and noncommercial purposes; publication metadata itself has policy evidence, not blanket permission for cover photos, logos, other third-party content. Keep raw original local for provenance, use selected agency-authored tabular facts only; no external disclosure. FS 901-1 is prior published 2021 policy marked next review 2025, not a current blanket authorization.",
+  "treasury_visual_derivative": {
+    "local_basename": "treasury_mts_nov2026_candidate_table1_page.png",
+    "not_source_document": true,
+    "sha256": "65d43f6011226685253925cbb07e81d5e2f9a863aa1182c4a770d0e60ff0fca0",
+    "verified": true
+  }
+}
