@@ -1,0 +1,260 @@
+{
+  "correlated": {
+    "conditional_box_interval": [
+      "1/5",
+      "3/5"
+    ],
+    "conditional_width_within_limit": false,
+    "empirical_reliability": null,
+    "fictional_coverage": {
+      "coverage_scope": "fixed_fictional_truth_and_finite_law_only",
+      "joint_coverage": "19/20",
+      "marginal_coverage": {
+        "fictional-a": "19/20",
+        "fictional-b": "19/20"
+      },
+      "meets_fictional_target": true
+    },
+    "historical_ids_closed": 0,
+    "orientation": {
+      "fictional-a": "as_is",
+      "fictional-b": "reverse"
+    },
+    "oriented_intervals": {
+      "fictional-a": [
+        "3/5",
+        "4/5"
+      ],
+      "fictional-b": [
+        "7/10",
+        "9/10"
+      ]
+    },
+    "oriented_points": {
+      "fictional-a": "7/10",
+      "fictional-b": "4/5"
+    },
+    "plan_sha256": "1dbc41b9380926e82a1a63bfa3fe01abfe8d107090ea6452da5464327af3fafa",
+    "point": "2/5",
+    "practical_distinguishability_relation": "above",
+    "scientific_admission": false,
+    "synthetic_joint_demonstration": true,
+    "width": "2/5"
+  },
+  "correlated_law": {
+    "outcomes": [
+      {
+        "id": "fictional-00",
+        "intervals_raw": {
+          "fictional-a": [
+            "3/5",
+            "4/5"
+          ],
+          "fictional-b": [
+            "1/10",
+            "3/10"
+          ]
+        },
+        "mass": "19/20"
+      },
+      {
+        "id": "fictional-11",
+        "intervals_raw": {
+          "fictional-a": [
+            "0",
+            "1/2"
+          ],
+          "fictional-b": [
+            "1/2",
+            "1"
+          ]
+        },
+        "mass": "1/20"
+      }
+    ],
+    "plan_sha256": "1dbc41b9380926e82a1a63bfa3fe01abfe8d107090ea6452da5464327af3fafa",
+    "schema": "dev212_fictional_finite_law_v1",
+    "truth_raw": {
+      "fictional-a": "7/10",
+      "fictional-b": "1/5"
+    }
+  },
+  "correlated_law_sha256": "ff8712418620da84e0639fd96afe8070b1d93454c7ccfd5b287327fdadbc7f91",
+  "historical_ids_closed": 0,
+  "independent": {
+    "conditional_box_interval": [
+      "1/5",
+      "3/5"
+    ],
+    "conditional_width_within_limit": false,
+    "empirical_reliability": null,
+    "fictional_coverage": {
+      "coverage_scope": "fixed_fictional_truth_and_finite_law_only",
+      "joint_coverage": "361/400",
+      "marginal_coverage": {
+        "fictional-a": "19/20",
+        "fictional-b": "19/20"
+      },
+      "meets_fictional_target": false
+    },
+    "historical_ids_closed": 0,
+    "orientation": {
+      "fictional-a": "as_is",
+      "fictional-b": "reverse"
+    },
+    "oriented_intervals": {
+      "fictional-a": [
+        "3/5",
+        "4/5"
+      ],
+      "fictional-b": [
+        "7/10",
+        "9/10"
+      ]
+    },
+    "oriented_points": {
+      "fictional-a": "7/10",
+      "fictional-b": "4/5"
+    },
+    "plan_sha256": "1dbc41b9380926e82a1a63bfa3fe01abfe8d107090ea6452da5464327af3fafa",
+    "point": "2/5",
+    "practical_distinguishability_relation": "above",
+    "scientific_admission": false,
+    "synthetic_joint_demonstration": false,
+    "width": "2/5"
+  },
+  "independent_law": {
+    "outcomes": [
+      {
+        "id": "fictional-00",
+        "intervals_raw": {
+          "fictional-a": [
+            "3/5",
+            "4/5"
+          ],
+          "fictional-b": [
+            "1/10",
+            "3/10"
+          ]
+        },
+        "mass": "361/400"
+      },
+      {
+        "id": "fictional-01",
+        "intervals_raw": {
+          "fictional-a": [
+            "3/5",
+            "4/5"
+          ],
+          "fictional-b": [
+            "1/2",
+            "1"
+          ]
+        },
+        "mass": "19/400"
+      },
+      {
+        "id": "fictional-10",
+        "intervals_raw": {
+          "fictional-a": [
+            "0",
+            "1/2"
+          ],
+          "fictional-b": [
+            "1/10",
+            "3/10"
+          ]
+        },
+        "mass": "19/400"
+      },
+      {
+        "id": "fictional-11",
+        "intervals_raw": {
+          "fictional-a": [
+            "0",
+            "1/2"
+          ],
+          "fictional-b": [
+            "1/2",
+            "1"
+          ]
+        },
+        "mass": "1/400"
+      }
+    ],
+    "plan_sha256": "1dbc41b9380926e82a1a63bfa3fe01abfe8d107090ea6452da5464327af3fafa",
+    "schema": "dev212_fictional_finite_law_v1",
+    "truth_raw": {
+      "fictional-a": "7/10",
+      "fictional-b": "1/5"
+    }
+  },
+  "intervals": {
+    "fictional-a": [
+      "3/5",
+      "4/5"
+    ],
+    "fictional-b": [
+      "1/10",
+      "3/10"
+    ]
+  },
+  "law_sha256": "925c0227ddf6437db86b82f9ab6a34abb41d72b279179ad4ef1285aae94ea537",
+  "pins": {
+    "docs/E_Psi_Spec_v3_5_RU_repaired.md": "40bf1e978a809cad2d5be49844beb4177e4a9f2b1ad121af3eef8608df86b188",
+    "panel_guard_dev212.py": "c48d22e05ff272f63c17bfd5613c5814118888a91cab0462f29970b797805403",
+    "panel_identification_dev24.py": "0d0018e4de9aa4388856a127e3c506394ef4b886df04f8277ee481d8fdf78e3c",
+    "static_adapter_dev207.py": "3e92cb4759025a4ab884c3b0c39cb29ea2192700366711ce045c0ded3cf075d0"
+  },
+  "plan": {
+    "axes": {
+      "fictional-a": "as_is",
+      "fictional-b": "reverse"
+    },
+    "coverage_target": "19/20",
+    "max_width": "1/5",
+    "practical_epsilon": "1/5",
+    "schema": "dev212_fictional_panel_v1"
+  },
+  "plan_sha256": "1dbc41b9380926e82a1a63bfa3fe01abfe8d107090ea6452da5464327af3fafa",
+  "points": {
+    "fictional-a": "7/10",
+    "fictional-b": "1/5"
+  },
+  "schema": "dev212_fictional_panel_guard_receipt",
+  "scientific_actual_n": 0,
+  "without_evidence": {
+    "conditional_box_interval": [
+      "1/5",
+      "3/5"
+    ],
+    "conditional_width_within_limit": false,
+    "empirical_reliability": null,
+    "fictional_coverage": null,
+    "historical_ids_closed": 0,
+    "orientation": {
+      "fictional-a": "as_is",
+      "fictional-b": "reverse"
+    },
+    "oriented_intervals": {
+      "fictional-a": [
+        "3/5",
+        "4/5"
+      ],
+      "fictional-b": [
+        "7/10",
+        "9/10"
+      ]
+    },
+    "oriented_points": {
+      "fictional-a": "7/10",
+      "fictional-b": "4/5"
+    },
+    "plan_sha256": "1dbc41b9380926e82a1a63bfa3fe01abfe8d107090ea6452da5464327af3fafa",
+    "point": "2/5",
+    "practical_distinguishability_relation": "above",
+    "scientific_admission": false,
+    "synthetic_joint_demonstration": false,
+    "width": "2/5"
+  }
+}
