@@ -1,0 +1,23 @@
+{
+  "schema": "v36_dev125_nlm_source_prereg_v1",
+  "scope": "method-development/evaluation only; source-only candidate; no model training",
+  "root": "nlm_pubmed_2023_baseline_personal_author_counts",
+  "source_url": "https://www.nlm.nih.gov/bsd/authors1.html",
+  "policy_url": "https://www.nlm.nih.gov/copyright.html",
+  "related_catalog": "https://datadiscovery.nlm.nih.gov/Information-Management/PubMed-total-records-by-publication-year/eds5-ig9r/about_data",
+  "version": "2023 statistical reports on MEDLINE/PubMed baseline; page describes completed records end of NLM 2022 production year",
+  "locator": "Personal Author Counts table, All; 2020-2023; 2015-2019 rows, source note",
+  "unit_scope": "record count vs records with personal author information vs personal author occurrences vs average/max; conditional denominator; publication-date bins vs database-snapshot date",
+  "rights_observation": "NLM website policy permits reproduction of US-government-authored information in US with credit, distinguishes third-party works and non-US restrictions. Use local aggregate institutional numeric facts in own words only, Source: National Library of Medicine, no implication of endorsement, no names/abstracts/publication texts, no bulk citation download, no outside disclosure or full HTML republication. Not blanket legal clearance.",
+  "lineage": "NLM annual MEDLINE/PubMed baseline citation statistics, PubMed yearly records and related data snapshots may share upstream citation records; do not make new family per publication date bin or edition. Host agency not proof of independence.",
+  "discovery": "Official public rendered source already seen, including affected row counts; no model output or key. Cannot become blind.",
+  "raw_html_downloaded": false,
+  "independence_verified": false,
+  "legal_clearance": false,
+  "human_reference": false,
+  "scientific_admission": false,
+  "scientific_acceptance": false,
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false
+}
