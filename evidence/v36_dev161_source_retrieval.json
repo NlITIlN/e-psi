@@ -1,0 +1,52 @@
+[
+  {
+    "captured": false,
+    "error": "HTTP Error 403: Forbidden",
+    "file": "gao_performance_candidate_20261224.html",
+    "finished_utc": "2026-12-24T01:47:38.239300+00:00",
+    "max_bytes": 2000000,
+    "started_utc": "2026-12-24T01:47:37.450724+00:00",
+    "status": 403,
+    "url": "https://www.gao.gov/about/what-gao-does/performance"
+  },
+  {
+    "captured": false,
+    "error": "HTTP Error 403: Forbidden",
+    "file": "gao_copyright_policy_20261224.html",
+    "finished_utc": "2026-12-24T01:47:38.634053+00:00",
+    "max_bytes": 2000000,
+    "started_utc": "2026-12-24T01:47:38.240021+00:00",
+    "status": 403,
+    "url": "https://www.gao.gov/copyright"
+  },
+  {
+    "captured": false,
+    "error": "HTTP Error 403: Forbidden",
+    "file": "mint_circulating_production_candidate_20261224.csv",
+    "finished_utc": "2026-12-24T01:47:39.182081+00:00",
+    "max_bytes": 2000000,
+    "started_utc": "2026-12-24T01:47:38.634726+00:00",
+    "status": 403,
+    "url": "https://www.usmint.gov/content/dam/usmint/data/tidy/circulating-coins.csv"
+  },
+  {
+    "captured": false,
+    "error": "HTTP Error 403: Forbidden",
+    "file": "mint_data_policy_20261224.html",
+    "finished_utc": "2026-12-24T01:47:39.555098+00:00",
+    "max_bytes": 2000000,
+    "started_utc": "2026-12-24T01:47:39.182659+00:00",
+    "status": 403,
+    "url": "https://www.usmint.gov/data"
+  },
+  {
+    "captured": false,
+    "error": "HTTP Error 403: Forbidden",
+    "file": "mint_terms_policy_20261224.html",
+    "finished_utc": "2026-12-24T01:47:39.936088+00:00",
+    "max_bytes": 2000000,
+    "started_utc": "2026-12-24T01:47:39.555551+00:00",
+    "status": 403,
+    "url": "https://www.usmint.gov/resources/terms-of-use"
+  }
+]
