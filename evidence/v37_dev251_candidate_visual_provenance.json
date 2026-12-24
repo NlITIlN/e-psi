@@ -1,0 +1,205 @@
+{
+  "schema": "e-psi-v37-dev251_candidate_visual_provenance",
+  "partition": "method-development/evaluation",
+  "field_matrix_sha256": "db4ae728067bcd2073efc2462eaf7856c86b25a3a275eb57b8703b7096c6f04d",
+  "scope": "Four selected PDF candidate tables and preceding detected tables independently visually corroborated against hosted original URL renderer. Four HTML candidate section anchors and normalized main text rechecked directly; raw variations retained. No full independent visual coverage of all pages or exact hosted byte proof. No source body or screenshot retained.",
+  "rows": [
+    {
+      "slot": "G01",
+      "reported_count": 594110,
+      "visual_pages": [
+        17,
+        19,
+        20,
+        24,
+        32,
+        46,
+        47
+      ],
+      "visual_refs": [
+        "turn446974126view0",
+        "turn446974126view1",
+        "turn446974126view2",
+        "turn446974126view3",
+        "turn927805035view0",
+        "turn927805035view1",
+        "turn522160604view0"
+      ],
+      "visual_result": "selected row and first qualifying among detected earlier tables corroborated; no full page completeness claim",
+      "method_status": "report distinguishes voice calls answered from prerecorded advice and other contacts; no counting/dedup system definition; no direct links on relevant pages 17,47,57; same report calls agreement not independent",
+      "links": [],
+      "parent_or_shared": "DBT agreed key service metrics; not evidence selected count shares exact upstream",
+      "field_rights_verified": false,
+      "method_owner_fully_verified": false,
+      "full_visual_completeness_verified": false,
+      "upstream_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G03",
+      "reported_count": 4233,
+      "anchor": "the-charity-sector-regulated-by-us",
+      "new_raw_sha256": "892cad4503bf19f18a8808de72ecebb91afb52e5eb4639c7e73a2cee2c929cd1",
+      "main_match": true,
+      "method_status": "report describes quarterly register/casework reporting but no direct counting definition or source link in table section; removals may reflect different reasons; no independent source verified",
+      "links": [],
+      "parent_or_shared": "Charity Commission register/casework",
+      "field_rights_verified": false,
+      "method_owner_fully_verified": false,
+      "full_visual_completeness_verified": false,
+      "upstream_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G07",
+      "reported_count": 49,
+      "anchor": "alleged-illegal-felling",
+      "new_raw_sha256": "519b76c110bad03411c365569fc5d2051e845bf8692716c931b02e3b8422c62c",
+      "main_match": true,
+      "method_status": "in-house investigation table distinguishes notices from incoming reports and onward DCFIS referrals, no reissue/case-count method; direct table section no external link",
+      "links": [],
+      "parent_or_shared": "Forestry Commission/Defra; separate DCFIS referral categories not selected",
+      "field_rights_verified": false,
+      "method_owner_fully_verified": false,
+      "full_visual_completeness_verified": false,
+      "upstream_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G10",
+      "reported_count": 712,
+      "anchor": "tribunal-proceedings",
+      "new_raw_sha256": "ba1167fd48fb47ccaa999fcccc8285244d22bbf57234abef6fe9ac4ece622062",
+      "main_match": true,
+      "method_status": "tribunal decisions row explicitly reported; earlier input-snapshot footnotes do not establish output decision scope/method; direct section no external link",
+      "links": [],
+      "parent_or_shared": "IPO; EPO contracted patent cases mentioned elsewhere, not established for tribunal decisions",
+      "field_rights_verified": false,
+      "method_owner_fully_verified": false,
+      "full_visual_completeness_verified": false,
+      "upstream_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G11",
+      "reported_count": 169,
+      "visual_pages": [
+        11,
+        15,
+        16,
+        17
+      ],
+      "visual_refs": [
+        "turn731049385view0",
+        "turn731049385view1",
+        "turn927805035view2",
+        "turn522160604view1"
+      ],
+      "visual_result": "first detected count row and earlier objective/status tables corroborated; page15 expressly cases brought, not necessarily convictions; footnote updated data",
+      "method_status": "unit clarification cases brought not convictions; directly linked enforcement outcomes page updated 22 Dec 2026 covers director disqualifications and restrictions only, no prosecutions. Live admin-system description cannot be transplanted to prosecutions; own role, source, partner/dedup unresolved",
+      "links": [
+        {
+          "url": "https://www.gov.uk/government/publications/insolvency-service-enforcement-outcomes-management-information/insolvency-service-enforcement-outcomes-2024-25",
+          "status": "direct linked methodology checked; conditional OGL notice, different metrics, not independent evidence",
+          "ref": "turn410194112view0/turn410194112view1"
+        }
+      ],
+      "parent_or_shared": "DBT; preceding table explicitly collaborative Companies House/Police Scotland and intelligence reports",
+      "field_rights_verified": false,
+      "method_owner_fully_verified": false,
+      "full_visual_completeness_verified": false,
+      "upstream_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G13",
+      "reported_count": 106,
+      "visual_pages": [
+        13,
+        14
+      ],
+      "visual_refs": [
+        "turn927805035view3",
+        "turn522160604view2"
+      ],
+      "visual_result": "target 80 vs achieved 106, first two metrics hectares/proportion excluded",
+      "method_status": "direct Action Plan dated 29 July 2024 confirms target 80 only; no actual-count collection/dedup method validated. Report performance framework aligns Defra and partnership work; Forestry Commission ecologist contribution relates to different metric, not proven selected MPA assessment.",
+      "links": [
+        {
+          "url": "https://www.gov.uk/government/publications/natural-england-action-plan-2024-to-2025/natural-england-action-plan-2024-to-2025",
+          "status": "linked target source checked; report-specific conditional OGL; target not actual",
+          "ref": "turn192283435view1/turn410194112view2"
+        },
+        {
+          "url": "https://www.gov.uk/government/publications/department-for-environment-food-and-rural-affairs-outcome-delivery-plan",
+          "status": "direct report link observed twice, not opened; parent policy/provenance relationship"
+        }
+      ],
+      "parent_or_shared": "Defra sponsor, partner framework; no independence inference",
+      "field_rights_verified": false,
+      "method_owner_fully_verified": false,
+      "full_visual_completeness_verified": false,
+      "upstream_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G14",
+      "reported_count": 6471,
+      "visual_pages": [
+        13,
+        14,
+        20,
+        27
+      ],
+      "visual_refs": [
+        "turn731049385view2",
+        "turn731049385view3",
+        "turn731049385view4",
+        "turn522160604view3"
+      ],
+      "visual_result": "earlier remit stock and rounded notifications (potential multiple per event); 6471 actual vs 7001 plan first detected qualifying volume table",
+      "method_status": "test visits explicitly were not in targets; does not establish whether actual year-end table excludes all test visits. Count inspections not institutions; no direct link page27, no event dedup method",
+      "links": [],
+      "parent_or_shared": "Ofsted, DfE arrangements separate remit",
+      "field_rights_verified": false,
+      "method_owner_fully_verified": false,
+      "full_visual_completeness_verified": false,
+      "upstream_independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G16",
+      "reported_count": 388,
+      "anchor": "complaints",
+      "new_raw_sha256": "e12980eb28bdcb36e678e850ac317e94f507a27d28dff8bd11756c4d0ce40102",
+      "main_match": true,
+      "method_status": "composite outflow; adjacent actual stock-flow rows reconcile both years; no attribution of all dispositions to agency-resolved complaints, categories not separately reported. No direct table section external link.",
+      "flow_checks": [
+        {
+          "period": "FY2024–25",
+          "opening": 46,
+          "incoming": 391,
+          "composite_outflow": 388,
+          "closing": 49
+        },
+        {
+          "period": "FY2023–24",
+          "opening": 42,
+          "incoming": 436,
+          "composite_outflow": 432,
+          "closing": 46
+        }
+      ],
+      "links": [],
+      "parent_or_shared": "Defra RPA, Countryside Stewardship; independent appeal panel/minister separate process",
+      "field_rights_verified": false,
+      "method_owner_fully_verified": false,
+      "full_visual_completeness_verified": false,
+      "upstream_independence_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
