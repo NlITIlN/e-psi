@@ -1,0 +1,70 @@
+{
+  "schema": "e-psi-v37-dev253_bounded_link_reconciliation",
+  "partition": "method-development/evaluation",
+  "source_rights_receipt_sha256": "2163a7a9ef1ea741a0d0ddb8e2cf986d1a30a397c48c88a5eecfd7b5476acf19",
+  "scope": "Four previously seen landing/full-report pages checked for directly displayed alternate/related links, no new search. G03 parent not in discovery; direct link from full report verified before opening parent attachment metadata. G03 alternate PDF not opened; other related links not opened. No new candidate slots or data values.",
+  "rows": [
+    {
+      "slot": "G03",
+      "landing_url": "https://www.gov.uk/government/publications/charity-commission-annual-report-and-accounts-2024-to-2025/charity-commission-annual-report-and-accounts-2024-to-2025",
+      "links": [
+        {
+          "label": "Charity Commission annual report and accounts 2024 to 2025",
+          "url": "https://www.gov.uk/government/publications/charity-commission-annual-report-and-accounts-2024-to-2025"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "slot": "G08",
+      "landing_url": "https://www.gov.uk/government/publications/the-health-and-safety-executive-annual-report-and-accounts-2024-to-2025",
+      "links": [
+        {
+          "label": "Publication for Northern Ireland",
+          "url": "https://www.hseni.gov.uk/supplementary-information-hseni-annual-report-and-accounts"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "slot": "G09",
+      "landing_url": "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2024-to-2025",
+      "links": [
+        {
+          "label": "Cymraeg",
+          "url": "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2024-to-2025.cy"
+        }
+      ],
+      "status": 200
+    },
+    {
+      "slot": "G17",
+      "landing_url": "https://www.gov.uk/government/publications/slc-annual-report-and-accounts-2024-to-2025",
+      "links": [
+        {
+          "label": "Student Loans Company filing history",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/02401034/filing-history"
+        }
+      ],
+      "status": 200
+    }
+  ],
+  "charity_parent": {
+    "slot": "G03",
+    "parent_url": "https://www.gov.uk/government/publications/charity-commission-annual-report-and-accounts-2024-to-2025",
+    "http_status": 200,
+    "attachments": [
+      {
+        "label": "Charity Commission annual report and accounts 2024 to 2025",
+        "url": "https://www.gov.uk/government/publications/charity-commission-annual-report-and-accounts-2024-to-2025/charity-commission-annual-report-and-accounts-2024-to-2025"
+      },
+      {
+        "label": "Charity Commission annual report and accounts 2024 to 2025 (print version)",
+        "url": "https://assets.publishing.service.gov.uk/media/686bbf1781dd8f70f5de3be3/Annual_Report_2024-25.pdf"
+      }
+    ]
+  },
+  "actual_scientific_n": 0,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
