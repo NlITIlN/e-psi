@@ -1,0 +1,8 @@
+# Dev238 — Canadian rights-first exposure exclusion ledger
+
+**Method-development/evaluation partition.** Pinned Dev232–237 plus prior Dev230/231; reconstructs two locked search stages and bounded metadata opens, includes general ECCC method reference. 633 unique raw tokens/hashes across 743 occurrences: 597 source/metadata exposure tokens (581 canonicals), 33 explicit policy-only tokens (24 canonicals), one ambiguous inline token, two redacted public expired signed URL tokens. The latter store SHA-256 of original raw token and safe host/path only, no query, fragment or raw credential; future same path is a precautionary linked exclusion, not proof of actual byte identity. No re-fetch or disclosure. The malformed Quebec portal inline token remains raw and exact host precaution only, not a silently inferred canonical URL.
+
+Policy-only observations create no new direct source collision. One policy URL is on the separately unresolved Quebec portal host and therefore still triggers a linked precaution; the first focused test incorrectly expected total non-exclusion. Corrected the test expectation to distinguish independent host precaution from policy-source collision, not the exclusion code. Final 12/12 focused checks (six current and six Dev230) in 2.565 s. Prior collisions preserved. Roster slot labels and source-exposure labels do not establish true family identity, sample independence, or rights. No claims/answers retained or used from source results.
+
+Receipt SHA-256 `c4491db77666fd9972c8689a2562f97a3fb398f48f6187a0fd7df9b0ad2fd370`. Next bounded actual composition with historical predecessor to verify old/new/control conditions. No scientific n, admission, live pilot, human gold, external source dispatch, Calibration/Holdout or training.
+
