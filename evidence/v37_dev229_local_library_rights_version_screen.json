@@ -1,0 +1,168 @@
+{
+  "schema": "e-psi-v37-dev229-local-library-rights-version-screen",
+  "partition": "method-development/evaluation",
+  "scope_screen_sha256": "630eb82c4f61073748f3f77b2a7620041f0c97a6bd99985218251d50b230acef",
+  "scope": "Four previously identified slots only; two domain-restricted rights lookup queries, direct report index links; official web renderer exposed incidental figures, not retained as facts. All returned references plus requested/inline URLs retained as exposure; no source bytes persisted or fact extraction.",
+  "rights_queries": [
+    {
+      "slot": "L04",
+      "q": "site:denverlibrary.org copyright website terms use reuse Denver Public Library annual report copyright permission"
+    },
+    {
+      "slot": "L08",
+      "q": "site:indypl.org copyright website reuse content Indianapolis Public Library annual report permissions"
+    }
+  ],
+  "rows": [
+    {
+      "slot": "L02",
+      "source": "https://www.bklynlibrary.org/about/reports-publications",
+      "access": "web_render_unavailable (not proven HTTP denial)",
+      "period": "cached index explicitly 2024-25; exact 2024 label unresolved",
+      "genre": "index only",
+      "edition": "unresolved",
+      "rights": "not assessed beyond period gate",
+      "scientific_admission": false,
+      "independence_verified": false,
+      "rights_verified": false,
+      "status": "blocked_period"
+    },
+    {
+      "slot": "L04",
+      "source": "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf",
+      "access": "web render accessible, 24 pages, no local bytes saved",
+      "period": "publisher introductory letter explicitly calendar 2024",
+      "genre": "operator annual report, also includes Friends Foundation separate sections",
+      "edition": "visible report but publication/final revision not independently established",
+      "rights": "no applicable express permission confirmed; digital collection terms and image permissions concern distinct scopes; report includes foundation material; no assumed blanket municipal public domain",
+      "policy_evidence": [
+        "https://digital.denverlibrary.org/pages/terms",
+        "https://history.denverlibrary.org/about/conditions-and-image-permissions",
+        "https://www.denverlibrary.org/media"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false,
+      "rights_verified": false,
+      "status": "blocked_rights_and_lineage"
+    },
+    {
+      "slot": "L08",
+      "source": "https://www.indypl.org/plans-policies",
+      "access": "official index, HTML and PDF direct links resolved via listed links",
+      "period": "official index names 2024; exact report start/end not independently verified",
+      "genre": "operator and separate foundation annual reports co-presented; HTML/PDF alternatives linked from same index",
+      "edition": "no comparison of bytes or full publication history",
+      "report_urls": [
+        "https://www.indypl.org/plans-policies/2024-annual-reports",
+        "https://www.indypl.org/uploads/blog/pdfs/2024-Annual-Report-Readerspread-Optimized.pdf"
+      ],
+      "rights": "site copyright notice reserves rights and permits unmodified material for specified personal/educational/noncommercial uses with attribution and notices; other adaptation/distribution needs permission; no report-specific authority for planned evaluation transformations/retention or foundation scope; not a legal conclusion about individual facts",
+      "policy_evidence": [
+        "https://www.indypl.org/copyright-notice",
+        "https://www.indypl.org/plans-policies/web-content-policy"
+      ],
+      "scientific_admission": false,
+      "independence_verified": false,
+      "rights_verified": false,
+      "status": "blocked_rights_and_lineage"
+    },
+    {
+      "slot": "L12",
+      "source": "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf#page=40",
+      "access": "three distinct listed official PDF URLs unavailable to text renderer; not proof of HTTP denial",
+      "edition": "board agenda annex with stated review/ratification, final signed version unverified; amended and unamended alternate documents unresolved",
+      "period": "2024 annex in cached search only",
+      "roles": "potential common document family; not distinct independent units",
+      "alternate_urls": [
+        "https://www.mpl.org/content/pdfs/Board/Agenda_25Mar2025_.pdf#page=40",
+        "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf#page=40"
+      ],
+      "rights": "not assessed beyond version gate",
+      "scientific_admission": false,
+      "independence_verified": false,
+      "rights_verified": false,
+      "status": "blocked_edition"
+    }
+  ],
+  "observed_reference_batches": [
+    {
+      "batch": "dev229_metadata",
+      "header_urls": [
+        "https://www.indypl.org/plans-policies",
+        "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf#page=10"
+      ],
+      "inline_url_tokens": [
+        "https://www.bklynlibrary.org/about/reports-publications",
+        "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf",
+        "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf#page=40",
+        "https://city.milwaukee.gov/File-Library/Agendas/2025/March/MPL-Board-AGENDA---March-25-2025.pdf"
+      ]
+    },
+    {
+      "batch": "dev229_metadata2",
+      "header_urls": [
+        "https://www.indypl.org/plans-policies",
+        "https://www.denverlibrary.org/sites/dplorg/files/Accessible%20PDFs/Annual%20Reports/Accessible_Annual%20Report%20connect_9-23-25.pdf#page=10"
+      ],
+      "inline_url_tokens": [
+        "https://www.mpl.org/content/pdfs/Board/Agenda_25Mar2025_.pdf#page=40",
+        "https://www.mpl.org/content/pdfs/Board/Agenda_25Mar2025_.pdf"
+      ]
+    },
+    {
+      "batch": "dev229_indy",
+      "header_urls": [
+        "https://www.indypl.org/plans-policies/2024-annual-reports",
+        "https://www.indypl.org/uploads/blog/pdfs/2024-Annual-Report-Readerspread-Optimized.pdf",
+        "https://www.indypl.org/plans-policies/web-content-policy"
+      ],
+      "inline_url_tokens": []
+    },
+    {
+      "batch": "dev229_rights",
+      "header_urls": [
+        "https://www.indypl.org/copyright-notice",
+        "https://www.indypl.org/plans-policies/web-content-policy",
+        "https://www.indypl.org/plans-policies",
+        "https://digital.denverlibrary.org/pages/terms",
+        "https://spirit.indypl.org/boardMeetingAdminDev/files/December%2015%2C%202025%20Regular%20Board%20Meeting%20Documents-NEW_20251211101432.pdf#page=51",
+        "https://indypl.org/services/ask-a-librarian",
+        "https://www.indypl.org/plans-policies/acceptable-use-policy",
+        "https://www.indypl.org/contact",
+        "https://www.denverlibrary.org/ask",
+        "https://denverlibrary.org/content/library-use-policy",
+        "https://denverlibrary.org/computer-internet-policy",
+        "https://www.indypl.org/sitemap",
+        "https://history.denverlibrary.org/about/conditions-and-image-permissions",
+        "https://www.indypl.org/plans-policies/materials-selection-policy",
+        "https://weshare.indypl.org/wp-content/uploads/2023/04/2013_PhotoRelease_HalfSheet_20210804132535-English.pdf#page=1",
+        "https://www.denverlibrary.org/ask?ctx=1.3082.0.0.6",
+        "https://indypl.org/public-records-request-form",
+        "https://www.indypl.org/about-the-library/holiday-closings",
+        "https://indypl.org/plans-policies/library-circulation-policies",
+        "https://www.indypl.org/contact?choice=rent-a-space",
+        "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf#page=13",
+        "https://www.denverlibrary.org/media",
+        "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf#page=20",
+        "https://indypl.org/uploads/blog/pdfs/IMPL-ACFR-2025-FINAL.pdf#page=14",
+        "https://www.indypl.org/uploads/blog/pdfs/IMPL-Final-ACFR-2024.pdf#page=9"
+      ],
+      "inline_url_tokens": []
+    },
+    {
+      "batch": "dev229_rights2",
+      "header_urls": [
+        "https://www.indypl.org/copyright-notice"
+      ],
+      "inline_url_tokens": [
+        "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf#page=40",
+        "https://city.milwaukee.gov/File-Library/Agendas/2025/March/Amended-MPL-Board-3.25.25.pdf",
+        "https://digital.denverlibrary.org/pages/terms"
+      ]
+    }
+  ],
+  "scientific_n": 0,
+  "scientific_admission": false,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
