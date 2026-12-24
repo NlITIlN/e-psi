@@ -1,0 +1,43 @@
+name = "EPsiRealCheck"
+version = "0.1.0"
+defaultTargets = ["EPsiRealCheck", "EPsiIntervalBridge", "EPsiContrastBridge", "EPsiScaleBridge", "EPsiRangeBridge", "EPsiTailCoverage", "EPsiBetaMass", "EPsiNominal", "EPsiCalibrationBound", "EPsiSnapshotScope", "EPsiSourceSemantics", "EPsiEvidenceRefinementIntegrated", "EPsiAggregateRounding", "EPsiLineageCoarsening", "EPsiMacroBAAllCorrect", "EPsiMacroBAOptimizer", "EPsiDependenceEnvelope", "EPsiV37Audit"]
+[[lean_lib]]
+name = "EPsiRealCheck"
+[[lean_lib]]
+name = "EPsiIntervalBridge"
+[[lean_lib]]
+name = "EPsiContrastBridge"
+[[lean_lib]]
+name = "EPsiScaleBridge"
+[[lean_lib]]
+name = "EPsiRangeBridge"
+[[lean_lib]]
+name = "EPsiTailCoverage"
+[[lean_lib]]
+name = "EPsiBetaMass"
+[[lean_lib]]
+name = "EPsiNominal"
+[[lean_lib]]
+name = "EPsiCalibrationBound"
+[[lean_lib]]
+name = "EPsiSnapshotScope"
+[[lean_lib]]
+name = "EPsiSourceSemantics"
+[[lean_lib]]
+name = "EPsiEvidenceRefinementIntegrated"
+[[lean_lib]]
+name = "EPsiAggregateRounding"
+[[lean_lib]]
+name = "EPsiLineageCoarsening"
+[[lean_lib]]
+name = "EPsiMacroBAAllCorrect"
+[[lean_lib]]
+name = "EPsiMacroBAOptimizer"
+[[lean_lib]]
+name = "EPsiDependenceEnvelope"
+[[lean_lib]]
+name = "EPsiV37Audit"
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
