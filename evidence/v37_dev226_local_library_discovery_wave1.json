@@ -1,0 +1,115 @@
+{
+  "schema": "e-psi-v37-dev226-discovery-wave1",
+  "partition": "method-development/evaluation",
+  "roster_commit": "c3969f936c940036214b47bc0c42d9bc9cf4af7a",
+  "roster_sha256": "ac4eba90f0385a03d653e860026a7b2517d4ab33a0485c4ee141c1113e27013c",
+  "scope": "L01-L03 only; result URLs and inline URL references, no snippets or facts retained; source search responses may contain incidental content, reserve exposure",
+  "tool": "web public search, medium response length",
+  "rows": [
+    {
+      "slot": "L01",
+      "query_status": "response_captured",
+      "source_result_urls": [
+        "https://content.boston.gov/sites/default/files/file/2025/07/acfr-Final-Draft-12.31.2024.pdf#page=28",
+        "https://en.wikipedia.org/wiki/Boston_Public_Library",
+        "https://blc.org/about-boston-library-consortium",
+        "https://masslibsystem.org/wp-content/uploads/FY25-MLS-Annual-Report.pdf#page=19",
+        "https://centipedia.org/articles/boston-public-library",
+        "https://www.bpl.org/resource/",
+        "https://patronview.com/patrons/lia-and-william-poorvu",
+        "https://masslibsystem.org/wp-content/uploads/FY24-MLS-Annual-Report.pdf#page=3",
+        "https://neads.org/wp-content/uploads/2025/01/NEADS_AR24_web-1.pdf#page=21",
+        "https://en.wikipedia.org/wiki/List_of_largest_libraries",
+        "https://www.gflalliance.org/clientuploads/Annual%20Reports/GFLA_Annual_Report_2024-25_for_website.pdf#page=9",
+        "https://www.bpl.org/author/kreynolds/",
+        "https://www.tulips.tsukuba.ac.jp/lib/sites/default/files/attach/2024annualreport.pdf#page=23"
+      ],
+      "additional_urls": [],
+      "scientific_admission": false,
+      "rights_verified": false,
+      "independence_verified": false,
+      "query": "\"Boston Public Library\" \"Massachusetts\" \"2024\" \"annual report\"",
+      "reported_search_reference_count": 13,
+      "headers_complete": true,
+      "scope_screen": "pending"
+    },
+    {
+      "slot": "L02",
+      "query_status": "response_captured",
+      "source_result_urls": [
+        "https://www.bklynlibrary.org/about/reports-publications",
+        "https://comptroller.nyc.gov/reports/annual-summary-contracts-report-for-the-city-of-new-york-2025/",
+        "https://media.carnegie.org/filer_public/9b/9d/9b9dc337-4131-4dcf-85b6-2426e563fe3c/carnegie_ar_fy2023-24-fin.pdf#page=34",
+        "https://comptroller.nyc.gov/reports/annual-contracts-report/?source=email",
+        "https://www.bklynlibrary.org/blog/2024/12/03/11-holiday-gifts-for",
+        "https://patronview.com/patrons/andrea-bozzo-john-martinez",
+        "https://www.studypool.com/discuss/84246863/continuation-of-project-2",
+        "https://patronview.com/patrons/brian-p-kavanagh",
+        "https://fifthave.org/wp-content/uploads/2024/12/FAC-FY24-Annual-Report_Final-w.-signatures-.pdf#page=3",
+        "https://comptroller.nyc.gov/reports/annual-state-of-the-citys-economy-and-finances-2025/",
+        "https://findingaids.library.nyu.edu/cbh/arc_288/all/",
+        "https://patronview.com/patrons/betsy-weiner"
+      ],
+      "additional_urls": [
+        "https://council.nyc.gov/budget/wp-content/uploads/sites/54/2025/03/Libraries-1.pdf",
+        "https://www.york.cuny.edu/library/about/annual-reports"
+      ],
+      "scientific_admission": false,
+      "rights_verified": false,
+      "independence_verified": false,
+      "query": "\"Brooklyn Public Library\" \"New York\" \"2024\" \"annual report\"",
+      "reported_search_reference_count": 12,
+      "headers_complete": true,
+      "scope_screen": "pending"
+    },
+    {
+      "slot": "L03",
+      "query_status": "response_captured",
+      "source_result_urls": [
+        "https://empowereverychicagoan.org/",
+        "https://www.chipublib.org/fa-chicago-public-library-archives-branch-library-documents/",
+        "https://www.chipublib.org/news/board-of-directors-meeting-minutes-september-17-2024/",
+        "https://local-gov-matters.org/us/illinois/chicago/meetings/2026-11-06-committee-on-budget-and-government-operations-2027-budget-hearings-meeting/",
+        "https://0xsero.github.io/us-library-census-wiki/about.html",
+        "https://www.chipublib.org/fa-patrick-t-reardon-chicago-urban-affairs-research-files/",
+        "https://www.chipublib.org/news/board-of-directors-meeting-minutes-may-16-2023/",
+        "https://www.linkedin.com/in/lisa-cain-04b5253"
+      ],
+      "additional_urls": [
+        "https://www.flipsnack.com/68AF5699E8C/cpl-2023-annual-report/full-view.html",
+        "https://empowereverychicagoan.org",
+        "https://cplfoundation.org/awards"
+      ],
+      "scientific_admission": false,
+      "rights_verified": false,
+      "independence_verified": false,
+      "query": "\"Chicago Public Library\" \"Illinois\" \"2024\" \"annual report\"",
+      "reported_search_reference_count": 8,
+      "headers_complete": true,
+      "scope_screen": "pending"
+    }
+  ],
+  "remaining_slots": [
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10",
+    "L11",
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "L16",
+    "L17",
+    "L18",
+    "L19",
+    "L20"
+  ],
+  "actual_scientific_n": 0,
+  "scientific_admission": false,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
