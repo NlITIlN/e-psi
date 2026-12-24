@@ -1,0 +1,5 @@
+# Dev180 — exhaustive graph coarsening reference
+
+Method-development/evaluation only. Independent Boolean-matrix transitive closure compared to historical Dev07 DFS lineage component algorithm on all 1,024 undirected simple graphs on five labelled nodes. Exact labels matched in every graph. Every one-edge addition checked: 5,120 transitions, 1,500 joins of different components and 3,620 additions within existing components; each resulting partition coarsens the previous one, with a decrease of one or no change in count as appropriate. Histogram over component counts 1–5: 728, 230, 55, 10, 1.
+
+This finite enumeration supplements the abstract Lean label coarsening proof (Dev179), and does not establish a general proof of the graph implementation or empirical independence. Unobserved source links remain possible; graph connectivity is a precautionary grouping relation, not evidence of correlation. Four focused tests passed. Receipt SHA-256 49f12f9aa98bcfe72e7a67a618aa0ee8a5b71e8890ada6cade0895cba407f52e. No actual source dispatch, scientific admission, model training, calibration or holdout.

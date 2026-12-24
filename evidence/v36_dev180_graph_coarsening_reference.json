@@ -1,0 +1,30 @@
+{
+  "actual_independence_proven": false,
+  "calibration_access": false,
+  "component_count_histogram": {
+    "1": 728,
+    "2": 230,
+    "3": 55,
+    "4": 10,
+    "5": 1
+  },
+  "graphs": 1024,
+  "holdout_access": false,
+  "independent_reference": "Boolean matrix closure",
+  "merging_additions": 1500,
+  "model_training": false,
+  "nodes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "nonmerging_additions": 3620,
+  "one_edge_additions": 5120,
+  "possible_edges": 10,
+  "schema": "v36_dev180_graph_coarsening_reference_v1",
+  "scientific_admission": false,
+  "scope": "exhaustive five-node undirected graph diagnostic, not empirical independence",
+  "source_dispatch": false
+}
