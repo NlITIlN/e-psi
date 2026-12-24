@@ -1,0 +1,86 @@
+{
+  "calibration_access": false,
+  "holdout_access": false,
+  "model_training": false,
+  "original_key_changed": false,
+  "pins": {
+    "docs/v37_dev214_neutral_review_key.md": "d3965bc717a149c39e445fe28798c41c1e5c02aeefaf4aad1ee9099d99a55a97",
+    "docs/v37_dev214_neutral_review_prompt.txt": "3fa6fe6b11aec67c360d6ebc34f0a40da8743e6154f3bc0028f6a7d49e474a08",
+    "docs/v37_dev215_neutral_review_adjudication.md": "204f38fa299771ba88c321fe4a507af37ea1630f2bc262636b450ca85a0643a1",
+    "neutral_review_reference_dev215.py": "9d0e8e88ed6e04bc2ad42c63842df1bc41d8cdf8a34e24165387f44dbeefa22c"
+  },
+  "responders": 3,
+  "result": {
+    "box": [
+      "1/5",
+      "3/5"
+    ],
+    "box_coverage": "19/20",
+    "encoding": {
+      "centered": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          "0"
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          "2"
+        ]
+      ],
+      "one_hot": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          "0"
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          "1"
+        ]
+      ]
+    },
+    "fixed_truth_coverage": {
+      "(0, 0)": "19/20",
+      "(0, 1)": "0",
+      "(1, 0)": "0",
+      "(1, 1)": "1/20"
+    },
+    "historical_ids_closed": 0,
+    "image_coverage": "1",
+    "joint_coverage_endpoints": [
+      "9/10",
+      "19/20"
+    ],
+    "joint_grid_witnesses": 21,
+    "same_projection_narrow": [
+      "1/5",
+      "1/2"
+    ],
+    "same_projection_sharp": [
+      "1/5",
+      "3/5"
+    ],
+    "scientific_actual_n": 0,
+    "switch_counts": [
+      1,
+      1,
+      1,
+      3,
+      3,
+      3
+    ]
+  },
+  "schema": "dev215_neutral_review_checks_v1",
+  "scientific_admission": false
+}
