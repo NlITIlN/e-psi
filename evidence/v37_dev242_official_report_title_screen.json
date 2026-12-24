@@ -1,0 +1,210 @@
+{
+  "schema": "e-psi-v37-dev242_official_report_title_screen",
+  "partition": "method-development/evaluation",
+  "discovery_sha256": "9a8377d990013f1c10ee82b6118756faab99bcc33d2b3e0f6065d230f36c52a9",
+  "scope": "title/metadata only; one corporate report landing URL based on prior results, no new sources or facts",
+  "rows": [
+    {
+      "slot": "G01",
+      "candidate_url": "https://www.gov.uk/government/publications/acas-annual-report-and-accounts-2024-to-2025",
+      "reason": "Acas annual report and accounts",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G02",
+      "candidate_url": "https://www.gov.uk/government/publications/animal-and-plant-health-agency-annual-report-and-accounts-2024-to-2025",
+      "reason": "Animal and Plant Health Agency annual report and accounts",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G03",
+      "candidate_url": "https://www.gov.uk/government/publications/charity-commission-annual-report-and-accounts-2024-to-2025/charity-commission-annual-report-and-accounts-2024-to-2025",
+      "reason": "Charity Commission full HTML (publisher exact legal identity pending)",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G04",
+      "candidate_url": "https://www.gov.uk/government/publications/companies-house-annual-report-and-accounts-2024-to-2025",
+      "reason": "Companies House corporate report, not independent adjudicators report",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G05",
+      "candidate_url": "https://www.gov.uk/government/publications/environment-agency-annual-report-and-accounts-2024-to-2025",
+      "reason": "Environment Agency annual report and accounts",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G06",
+      "candidate_url": "https://www.gov.uk/government/publications/food-standards-agency-annual-report-and-accounts-202425",
+      "reason": "FSA corporate annual report, not incidents board report",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G07",
+      "candidate_url": "https://www.gov.uk/government/publications/forestry-commission-annual-report-and-accounts-2024-to-2025",
+      "reason": "Forestry Commission corporate report",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G08",
+      "candidate_url": "https://www.gov.uk/government/publications/the-health-and-safety-executive-annual-report-and-accounts-2024-to-2025",
+      "reason": "HSE annual report, not summary as independent source",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G09",
+      "candidate_url": "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2024-to-2025",
+      "reason": "HM Land Registry corporate report, subsections same document",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G10",
+      "candidate_url": "https://www.gov.uk/government/publications/the-patent-office-annual-report-and-accounts-2024-to-2025",
+      "reason": "Patent Office report; verify official IPO legal/operating identity",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G11",
+      "candidate_url": "https://www.gov.uk/government/publications/insolvency-service-annual-report-and-accounts-2024-2025",
+      "reason": "Insolvency Service corporate report",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G12",
+      "candidate_url": "https://www.gov.uk/government/publications/met-office-annual-report-and-accounts-2024-to-2025",
+      "reason": "Met Office annual report",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G13",
+      "candidate_url": "https://www.gov.uk/government/publications/natural-england-annual-report-and-accounts-2024-to-2025",
+      "reason": "Natural England annual report; period identified in PDF title, edition pending",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G14",
+      "candidate_url": "https://www.gov.uk/government/publications/ofsted-corporate-annual-report-and-accounts-2024-to-2025",
+      "reason": "Ofsted corporate report, not education-sector thematic report",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G15",
+      "candidate_url": "https://www.gov.uk/government/publications/planning-inspectorate-annual-report-and-accounts-202425",
+      "reason": "Planning Inspectorate annual report",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G16",
+      "candidate_url": "https://www.gov.uk/government/publications/rural-payments-agency-annual-report-and-accounts-2024-to-2025",
+      "reason": "Rural Payments Agency annual report",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G17",
+      "candidate_url": "https://www.gov.uk/government/publications/slc-annual-report-and-accounts-2024-to-2025",
+      "reason": "SLC corporate annual report; verify Student Loans Company identity",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    },
+    {
+      "slot": "G18",
+      "candidate_url": "https://www.gov.uk/government/publications/valuation-office-agency-annual-report-and-accounts-2024-to-2025",
+      "reason": "Valuation Office Agency report, not parent HMRC combined accounts",
+      "scope_status": "title_period_potential",
+      "official_publisher_verified": false,
+      "actual_operational_content_verified": false,
+      "report_rights_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false
+    }
+  ],
+  "actual_scientific_n": 0,
+  "scientific_admission": false,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
