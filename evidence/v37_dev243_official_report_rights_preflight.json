@@ -1,0 +1,670 @@
+{
+  "schema": "e-psi-v37-dev243_official_report_rights_preflight",
+  "partition": "method-development/evaluation",
+  "source_title_screen_sha256": "bf43d3bd1b2cd9d1ba2c65bbc55e58c40278132dfaf767c798efb56b04ce5d58",
+  "scope": "Bounded landing and report-level notice inspection; all linked format attachments resolved via direct public HTML requests; no operational measure chosen, no raw source files kept, no inference of independence or unrestricted rights. G18 local in-memory PDF rights fallback after web renderer failure.",
+  "rows": [
+    {
+      "slot": "G01",
+      "publisher": "Acas",
+      "landing_url": "https://www.gov.uk/government/publications/acas-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn776884572view0",
+      "published_portal": "2025-07-18",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 993; ISBN 978-1-5286-5767-9",
+      "attachments": [
+        {
+          "label": "Acas annual report and accounts, 2024 to 2025 (web-optimised PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/687807c60263c35f52e4dcc7/acas_annual_report_2024_to_2025_accessible.pdf"
+        },
+        {
+          "label": "Acas annual report and accounts, 2024 to 2025 (large print PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/687817c9f5eb08157f363859/acas_annual_report_2024_to_2025_large_print.pdf"
+        },
+        {
+          "label": "Acas annual report and accounts, 2024 to 2025 - cover (print-ready PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/687806b1f5eb08157f363858/acas_annual_report_2024_to_2025_cover.pdf"
+        },
+        {
+          "label": "Acas annual report and accounts, 2024 to 2025 (print-ready PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/6878cf04a52cca025ef5bdd2/acas_annual_report_2024_to_2025.pdf"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/687807c60263c35f52e4dcc7/acas_annual_report_2024_to_2025_accessible.pdf",
+      "report_web_ref": "turn670424048view0",
+      "notice_web_ref": "turn585563389view0",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 2 / lines 13–18",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Report-family aliases remain linked; measure provenance and exact edition pending."
+    },
+    {
+      "slot": "G02",
+      "publisher": "Animal and Plant Health Agency",
+      "landing_url": "https://www.gov.uk/government/publications/animal-and-plant-health-agency-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn776884572view1",
+      "published_portal": "2025-11-27",
+      "updated_portal": "2026-05-06",
+      "period_label": "FY2024–25",
+      "report_id": "HC 1466; ISBN 978-1-5286-6087-7 (landing PDF identity; HTML added 2026)",
+      "attachments": [
+        {
+          "label": "Animal and Plant Health Agency annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/69285893ce50d215cae96145/APHA-annual-report-and-accounts-2024-2025.pdf"
+        },
+        {
+          "label": "Animal and Plant Health Agency annual report and accounts 2024 to 2025 (HTML version)",
+          "url": "https://www.gov.uk/government/publications/animal-and-plant-health-agency-annual-report-and-accounts-2024-to-2025/animal-and-plant-health-agency-annual-report-and-accounts-2024-to-2025-html-version"
+        }
+      ],
+      "selected_url": "https://www.gov.uk/government/publications/animal-and-plant-health-agency-annual-report-and-accounts-2024-to-2025/animal-and-plant-health-agency-annual-report-and-accounts-2024-to-2025-html-version",
+      "report_web_ref": "turn670424048view1",
+      "notice_web_ref": "turn585563389view1",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "HTML lines 77–80",
+      "copyright_year": 2026,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "HTML added 2026-05-06, copyright 2026; PDF from 2025 is linked alternative. Do not equate exact versions."
+    },
+    {
+      "slot": "G03",
+      "publisher": "Charity Commission",
+      "landing_url": "https://www.gov.uk/government/publications/charity-commission-annual-report-and-accounts-2024-to-2025/charity-commission-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn776884572view2",
+      "published_portal": "2025-07-09",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1010; ISBN 978-1-5286-5701-3",
+      "attachments": [],
+      "selected_url": "https://www.gov.uk/government/publications/charity-commission-annual-report-and-accounts-2024-to-2025/charity-commission-annual-report-and-accounts-2024-to-2025",
+      "report_web_ref": "turn776884572view2",
+      "notice_web_ref": "turn585563389view2",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "HTML lines 76–79",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Already full HTML, not a landing list; separate format links not captured here; publisher self-identified in report, legal identity still for lineage."
+    },
+    {
+      "slot": "G04",
+      "publisher": "Companies House",
+      "landing_url": "https://www.gov.uk/government/publications/companies-house-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn776884572view3",
+      "published_portal": "2025-11-04",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1408; ISBN 978-1-5286-5565-1",
+      "attachments": [
+        {
+          "label": "Companies House annual report and accounts 2024 to 2025",
+          "url": "https://www.gov.uk/government/publications/companies-house-annual-report-and-accounts-2024-to-2025/companies-house-annual-report-and-accounts-2024-to-2025"
+        },
+        {
+          "label": "Companies House annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/690b47e99456634d9795fe08/HC1408-companies_house_annual_report_and_accounts_2024_to_2025-_accessible_standard.pdf"
+        },
+        {
+          "label": "Companies House annual report and accounts 2024 to 2025 (large print)",
+          "url": "https://assets.publishing.service.gov.uk/media/6909e5149456634d9795fd4f/HC1408-companies_house_annual_report_and_accounts_2024_to_2025__large_print_.pdf"
+        }
+      ],
+      "selected_url": "https://www.gov.uk/government/publications/companies-house-annual-report-and-accounts-2024-to-2025/companies-house-annual-report-and-accounts-2024-to-2025",
+      "report_web_ref": "turn670424048view2",
+      "notice_web_ref": "turn585563389view3",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "HTML lines 75–78",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Report-family aliases remain linked; measure provenance and exact edition pending."
+    },
+    {
+      "slot": "G05",
+      "publisher": "Environment Agency",
+      "landing_url": "https://www.gov.uk/government/publications/environment-agency-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn497699056view0",
+      "published_portal": "2025-10-30",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1358; ISBN 978-1-5286-6026-6",
+      "attachments": [
+        {
+          "label": "Environment Agency annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/6908c7955e080b1224898196/E03466580_Environment_Agency_ARA_2024-25_Accessible.pdf"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/6908c7955e080b1224898196/E03466580_Environment_Agency_ARA_2024-25_Accessible.pdf",
+      "report_web_ref": "turn845886725view0",
+      "notice_web_ref": "turn480083911view0",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 2 / lines 16–21",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Landing publication date 2025-10-30 precedes stated print order 2025-11-03; exact edition chronology unresolved."
+    },
+    {
+      "slot": "G06",
+      "publisher": "Food Standards Agency",
+      "landing_url": "https://www.gov.uk/government/publications/food-standards-agency-annual-report-and-accounts-202425",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn497699056view1",
+      "published_portal": "2025-12-09",
+      "updated_portal": "2025-12-09",
+      "period_label": "FY2024–25",
+      "report_id": "HC 1499; ISBN 978-1-5286-6098-3",
+      "attachments": [
+        {
+          "label": "Consolidated Food Standards Agency annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/69383df033c7ace9c4a41e7a/Consolidated_Annual_Report_and_Accounts_2024-25.pdf"
+        },
+        {
+          "label": "Westminster Food Standards Agency annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/69383df133c7ace9c4a41e7c/Westminster_Annual_Report_and_Accounts_2024-25.pdf"
+        },
+        {
+          "label": "Northern Ireland Food Standards Agency annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/69383df033c7ace9c4a41e7b/FSA_Northern_Ireland_Annual_Report_and_Accounts_2024-25.pdf"
+        },
+        {
+          "label": "Wales Food Standards Agency annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/69383df05cc812f50aa41e78/FSA_Wales_Annual_Report_and_Accounts_2024-25.pdf"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/69383df033c7ace9c4a41e7a/Consolidated_Annual_Report_and_Accounts_2024-25.pdf",
+      "report_web_ref": "turn845886725view1",
+      "notice_web_ref": "turn480083911view1",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 3 / lines 14–19",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Consolidated selection; country/Westminster variants overlap, not distinct independent units."
+    },
+    {
+      "slot": "G07",
+      "publisher": "Forestry Commission",
+      "landing_url": "https://www.gov.uk/government/publications/forestry-commission-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn497699056view2",
+      "published_portal": "2025-07-17",
+      "updated_portal": "2025-07-31",
+      "period_label": "FY2024–25",
+      "report_id": "HC 1050; ISBN 978-1-5286-5481-4 (landing PDF identity)",
+      "attachments": [
+        {
+          "label": "Forestry Commission annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/6877635bcfc3756455bb6aa0/E03303785_Forestry_Commission_ARA_2024-25_Accessible.pdf"
+        },
+        {
+          "label": "Forestry Commission annual report and accounts 2024 to 2025",
+          "url": "https://www.gov.uk/government/publications/forestry-commission-annual-report-and-accounts-2024-to-2025/forestry-commission-annual-report-and-accounts-2024-to-2025"
+        },
+        {
+          "label": "Forestry Commission annual report and accounts 2024 to 2025 (print version)",
+          "url": "https://assets.publishing.service.gov.uk/media/6876370b55c4bd0544dcae86/E03303785_Forestry_Commission_ARA_2024-25_ELAY.pdf"
+        },
+        {
+          "label": "Forestry Commission annual report and accounts 2024 to 2025 (large print version)",
+          "url": "https://assets.publishing.service.gov.uk/media/6878a740a52cca025ef5bd70/1428-HH-E03303785_-_Forestry_Commission_ARA_2024-25_-_20PT__Digital__ELAY.pdf"
+        }
+      ],
+      "selected_url": "https://www.gov.uk/government/publications/forestry-commission-annual-report-and-accounts-2024-to-2025/forestry-commission-annual-report-and-accounts-2024-to-2025",
+      "report_web_ref": "turn845886725view2",
+      "notice_web_ref": "turn480083911view2",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "HTML lines 78–81",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "HTML updated 2025-07-31; same report family as three PDFs."
+    },
+    {
+      "slot": "G08",
+      "publisher": "Health and Safety Executive",
+      "landing_url": "https://www.gov.uk/government/publications/the-health-and-safety-executive-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn497699056view3",
+      "published_portal": "2025-11-20",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1407; ISBN 978-1-5286-6022-8",
+      "attachments": [
+        {
+          "label": "HSE Annual Report and Accounts 2024 to 2025 (web-ready PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/691ee91cd3a80970b766f08e/Health_and_Safety_Executive_Annual_Report_and_Accounts_2024_to_2025.pdf"
+        },
+        {
+          "label": "HSE Annual Report and Acounts 2024 to 2025 (print-ready PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/691eec44c62d57eb3a7107ce/ARA_v16_print.pdf"
+        },
+        {
+          "label": "HSE Annual Report and Acounts 2024 to 2025 (large print, PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/691f0bfd3735e57039f98593/E03463760_HSE_ARA_24-25_20pt_LP_ELAY.pdf"
+        },
+        {
+          "label": "Executive summary: Health and Safety Executive Annual Report and Accounts 2024 to 2025",
+          "url": "https://www.gov.uk/government/publications/the-health-and-safety-executive-annual-report-and-accounts-2024-to-2025/executive-summary-health-and-safety-executive-annual-report-and-accounts-2024-to-2025"
+        },
+        {
+          "label": "Executive summary: Health and Safety Executive Annual Report and Accounts 2024 to 2025 (Welsh translation)",
+          "url": "https://www.gov.uk/government/publications/the-health-and-safety-executive-annual-report-and-accounts-2024-to-2025/executive-summary-health-and-safety-executive-annual-report-2024-to-2025-welsh-translation"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/691ee91cd3a80970b766f08e/Health_and_Safety_Executive_Annual_Report_and_Accounts_2024_to_2025.pdf",
+      "report_web_ref": "turn845886725view3",
+      "notice_web_ref": "turn480083911view3",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 3 / lines 12–17",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Summaries including Welsh translation are not complete independent corporate reports."
+    },
+    {
+      "slot": "G09",
+      "publisher": "HM Land Registry",
+      "landing_url": "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn614287149view0",
+      "published_portal": "2025-07-18",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1153; ISBN 978-1-5286-5874-4",
+      "attachments": [
+        {
+          "label": "Annual Report and Accounts 2024 to 2025 (web)",
+          "url": "https://assets.publishing.service.gov.uk/media/6878a831a52cca025ef5bd73/HMLR_ARAC_2025_WEB.pdf"
+        },
+        {
+          "label": "Annual Report and Accounts 2024 to 2025 (print)",
+          "url": "https://assets.publishing.service.gov.uk/media/6878a8482bad77c3dae4dce8/HMLR_ARAC_2025_PRINT.pdf"
+        },
+        {
+          "label": "Performance report",
+          "url": "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2024-to-2025/performance-report"
+        },
+        {
+          "label": "Accountability report",
+          "url": "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2024-to-2025/accountability-report"
+        },
+        {
+          "label": "Financial statements",
+          "url": "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2024-to-2025/financial-statements"
+        },
+        {
+          "label": "Appendices",
+          "url": "https://www.gov.uk/government/publications/hm-land-registry-annual-report-and-accounts-2024-to-2025/appendices"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/6878a831a52cca025ef5bd73/HMLR_ARAC_2025_WEB.pdf",
+      "report_web_ref": "turn485556874view0",
+      "notice_web_ref": "turn616643276view0",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 3 / lines 10–17",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Complete PDF preferred to split HTML sections; explicitly credited Shutterstock imagery excluded."
+    },
+    {
+      "slot": "G10",
+      "publisher": "Intellectual Property Office / Patent Office",
+      "landing_url": "https://www.gov.uk/government/publications/the-patent-office-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn614287149view1",
+      "published_portal": "2025-07-14",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1075; ISBN as printed 9781-5286-5753-2",
+      "attachments": [
+        {
+          "label": "The Patent Office Annual Report and Accounts 2024 to 2025",
+          "url": "https://www.gov.uk/government/publications/the-patent-office-annual-report-and-accounts-2024-to-2025/the-patent-office-annual-report-and-accounts-2024-to-2025"
+        },
+        {
+          "label": "The Patent Office Annual Report and Accounts 2024 to 2025 (Print-ready PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/68836bebbe2291b14d11af0e/The_Patent_Office_Annual_Report_and_Accounts_2024-25_-_Print_Version.pdf"
+        },
+        {
+          "label": "The Patent Office Annual Report and Accounts 2024 to 2025 (Web-optimised PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/68836c05ac2c821a74bbeb95/The_Patent_Office_Annual_Report_and_Accounts_2024-25__Web-optimised_PDF_.pdf"
+        }
+      ],
+      "selected_url": "https://www.gov.uk/government/publications/the-patent-office-annual-report-and-accounts-2024-to-2025/the-patent-office-annual-report-and-accounts-2024-to-2025",
+      "report_web_ref": "turn485556874view1",
+      "notice_web_ref": "turn616643276view1",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "HTML lines 76–79",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Patent Office statutory report, IPO operating identity confirmed by landing."
+    },
+    {
+      "slot": "G11",
+      "publisher": "The Insolvency Service",
+      "landing_url": "https://www.gov.uk/government/publications/insolvency-service-annual-report-and-accounts-2024-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn614287149view2",
+      "published_portal": "2025-07-22",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1066; ISBN 978-1-5286-5816-4",
+      "attachments": [
+        {
+          "label": "Insolvency Service Annual Report and Accounts 2024-2025",
+          "url": "https://www.gov.uk/government/publications/insolvency-service-annual-report-and-accounts-2024-2025/insolvency-service-annual-report-and-accounts-2024-2025"
+        },
+        {
+          "label": "Insolvency Service Accounts 2024-2025: primary statements and notes to accounts",
+          "url": "https://assets.publishing.service.gov.uk/media/6876447355c4bd0544dcae9d/2024-25_final_accounts_file_for_publishing_ODS_version.ods"
+        },
+        {
+          "label": "Insolvency Service Annual Report and Accounts 2024-2025 print version",
+          "url": "https://assets.publishing.service.gov.uk/media/6878c0c90263c35f52e4dd1b/2024-25_INSS_Annual_Report_and_Accounts_21July.pdf"
+        },
+        {
+          "label": "Insolvency Service Annual Report and Accounts 2024-2025 large print version",
+          "url": "https://assets.publishing.service.gov.uk/media/6878c0d9f5eb08157f3638a6/2024-25_INSS_Annual_Report_and_Accounts_-_large_print_-_21July.pdf"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/6878c0c90263c35f52e4dd1b/2024-25_INSS_Annual_Report_and_Accounts_21July.pdf",
+      "report_web_ref": "turn485556874view2",
+      "notice_web_ref": "turn616643276view2",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 3 / lines 9–14",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Separate ODS linked for primary statements; selected full print PDF, not HTML plus ODS."
+    },
+    {
+      "slot": "G12",
+      "publisher": "Met Office",
+      "landing_url": "https://www.gov.uk/government/publications/met-office-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn614287149view3",
+      "published_portal": "2025-07-17",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 976; ISBN 978-1-5286-5731-0",
+      "attachments": [
+        {
+          "label": "Met Office annual report and accounts 2024 to 2025 (web-optimised PDF)",
+          "url": "https://assets.publishing.service.gov.uk/media/68778df27ea20916863637ea/Met_Office_annual_report_and_accounts_2024_2025_WEB.pdf"
+        },
+        {
+          "label": "Annual Report and Accounts 2024 to 2025 (print-ready version)",
+          "url": "https://assets.publishing.service.gov.uk/media/6878becb2bad77c3dae4dd22/Met_Office_Annual_Report_and_Accounts_2024_to_2025_PRINT.pdf"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/68778df27ea20916863637ea/Met_Office_annual_report_and_accounts_2024_2025_WEB.pdf",
+      "report_web_ref": "turn485556874view3",
+      "notice_web_ref": "turn616643276view3",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 2 / lines 14–21",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Met Office registered trademark/logo excluded; web PDF has 64 pages vs print 128; same report family."
+    },
+    {
+      "slot": "G13",
+      "publisher": "Natural England",
+      "landing_url": "https://www.gov.uk/government/publications/natural-england-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn564439452view0",
+      "published_portal": "2026-04-20",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1792; ISBN 978-1-5286-5932-1",
+      "attachments": [
+        {
+          "label": "Natural England annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/69e259c2033af734c4e8443b/natural-england-annual-report-and-accounts-2024-2025.pdf"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/69e259c2033af734c4e8443b/natural-england-annual-report-and-accounts-2024-2025.pdf",
+      "report_web_ref": "turn718565001view0",
+      "notice_web_ref": "turn842726373view0",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 2 / lines 11–15",
+      "copyright_year": 2026,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Published 2026-04-20 after FY end; not a 2025 release."
+    },
+    {
+      "slot": "G14",
+      "publisher": "Ofsted",
+      "landing_url": "https://www.gov.uk/government/publications/ofsted-corporate-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn564439452view1",
+      "published_portal": "2025-07-21",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1158; ISBN 978-1-5286-5656-6",
+      "attachments": [
+        {
+          "label": "Office for Standards in Education, Children’s Services and Skills: Annual Report and Accounts 2024-25 (web version)",
+          "url": "https://assets.publishing.service.gov.uk/media/6877b94c760bf6cedaf5bd4a/32007_Ofsted_Annual_Report_and_Accounts_2024-25_Accessible.pdf"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/6877b94c760bf6cedaf5bd4a/32007_Ofsted_Annual_Report_and_Accounts_2024-25_Accessible.pdf",
+      "report_web_ref": "turn718565001view1",
+      "notice_web_ref": "turn842726373view1",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "PDF page index 3 / lines 11–16",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Report-family aliases remain linked; measure provenance and exact edition pending."
+    },
+    {
+      "slot": "G15",
+      "publisher": "Planning Inspectorate",
+      "landing_url": "https://www.gov.uk/government/publications/planning-inspectorate-annual-report-and-accounts-202425",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn564439452view2",
+      "published_portal": "2025-06-26",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "HC 1051; ISBN 978-1-5286-5598-9 (landing)",
+      "attachments": [
+        {
+          "label": "Planning Inspectorate Annual Report and Accounts  2024/25",
+          "url": "https://www.gov.uk/government/publications/planning-inspectorate-annual-report-and-accounts-202425/planning-inspectorate-annual-report-and-accounts-202425"
+        },
+        {
+          "label": "Planning Inspectorate Annual Report and Accounts 2024/25",
+          "url": "https://assets.publishing.service.gov.uk/media/685c0f8f0433072fce0e1038/Planning_Inspectorate_Annual_Report_and_Accounts_2024_25_CERTIFIED.pdf"
+        },
+        {
+          "label": "All graphs and table data",
+          "url": "https://assets.publishing.service.gov.uk/media/685c0fbe89ba18761d976133/ARA_2024.25_Data_Specs_for_publishing.xlsx"
+        }
+      ],
+      "selected_url": "https://www.gov.uk/government/publications/planning-inspectorate-annual-report-and-accounts-202425/planning-inspectorate-annual-report-and-accounts-202425",
+      "report_web_ref": "turn718565001view2",
+      "notice_web_ref": "turn842726373view2",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "HTML lines 94–97",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Spreadsheet of report graphs and tables is a supplement, not independent."
+    },
+    {
+      "slot": "G16",
+      "publisher": "Rural Payments Agency",
+      "landing_url": "https://www.gov.uk/government/publications/rural-payments-agency-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn564439452view3",
+      "published_portal": "2025-07-17",
+      "updated_portal": "2025-08-05",
+      "period_label": "FY2024–25",
+      "report_id": "HC 1121; ISBN 978-1-5286-5638-2",
+      "attachments": [
+        {
+          "label": "Rural Payments Agency annual report and accounts 2024-25",
+          "url": "https://assets.publishing.service.gov.uk/media/6878eb94760bf6cedaf5be34/RPA_Annual_Report_and_Accounts_2024-25_FINAL.pdf"
+        },
+        {
+          "label": "Rural Payments Agency annual report and accounts 2024-25",
+          "url": "https://www.gov.uk/government/publications/rural-payments-agency-annual-report-and-accounts-2024-to-2025/rural-payments-agency-annual-report-and-accounts-2024-25"
+        }
+      ],
+      "selected_url": "https://www.gov.uk/government/publications/rural-payments-agency-annual-report-and-accounts-2024-to-2025/rural-payments-agency-annual-report-and-accounts-2024-25",
+      "report_web_ref": "turn718565001view3",
+      "notice_web_ref": "turn842726373view3",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "HTML lines 73–76 and 88–92",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "HTML added 2025-08-05; explicit Defra parent."
+    },
+    {
+      "slot": "G17",
+      "publisher": "Student Loans Company",
+      "landing_url": "https://www.gov.uk/government/publications/slc-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn997389000view0",
+      "published_portal": "2025-07-31",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": null,
+      "attachments": [
+        {
+          "label": "SLC Annual Report and Accounts 2024 - 2025",
+          "url": "https://www.gov.uk/government/publications/slc-annual-report-and-accounts-2024-to-2025/slc-annual-report-and-accounts-2024-2025"
+        }
+      ],
+      "selected_url": "https://www.gov.uk/government/publications/slc-annual-report-and-accounts-2024-to-2025/slc-annual-report-and-accounts-2024-2025",
+      "report_web_ref": "turn461482530view0",
+      "notice_web_ref": "turn614319054view0",
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional",
+      "notice_locator": "HTML lines 71–74",
+      "copyright_year": 2025,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": false,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Filed Companies House 2025-07-24, portal 2025-07-31; filing is potential duplicate, not independent."
+    },
+    {
+      "slot": "G18",
+      "publisher": "Valuation Office Agency",
+      "landing_url": "https://www.gov.uk/government/publications/valuation-office-agency-annual-report-and-accounts-2024-to-2025",
+      "landing_http_status": 200,
+      "landing_web_ref": "turn997389000view1",
+      "published_portal": "2025-07-17",
+      "updated_portal": null,
+      "period_label": "FY2024–25",
+      "report_id": "ISBN 978-1-5286-5850-8",
+      "attachments": [
+        {
+          "label": "Valuation Office Agency annual report and accounts 2024 to 2025",
+          "url": "https://assets.publishing.service.gov.uk/media/6878f3f42bad77c3dae4dd91/Annual_Report___Accounts_2024-25.pdf"
+        }
+      ],
+      "selected_url": "https://assets.publishing.service.gov.uk/media/6878f3f42bad77c3dae4dd91/Annual_Report___Accounts_2024-25.pdf",
+      "report_web_ref": "turn461482530view1",
+      "notice_web_ref": null,
+      "report_ogl3_notice_status": "confirmed_report_specific_conditional_local_pdf",
+      "notice_locator": "Original public PDF, zero-based page 3; in-memory parse",
+      "copyright_year": null,
+      "third_party_permission_required": true,
+      "attribution_required": true,
+      "edition_byte_pin_verified": true,
+      "operational_metric_verified": false,
+      "independence_verified": false,
+      "scientific_admission": false,
+      "notes": "Web click and direct open both failed. Exact official landing attachment fetched locally in memory; header PDF; report-specific OGL v3, Crown, exception and third-party notice verified at page index 3; no raw PDF kept. Crown year not extracted.",
+      "sha256": "39cae579b67d09d6f8187e0325a129390c488d2e128bdeb9573ee60d5f4bf7e0",
+      "byte_count": 10888149,
+      "page_count": 144
+    }
+  ],
+  "actual_scientific_n": 0,
+  "scientific_admission": false,
+  "external_source_dispatch": false,
+  "weight_training": false
+}
