@@ -1,0 +1,330 @@
+{
+  "actual_scientific_n": 0,
+  "human_gold": false,
+  "model_training": false,
+  "old_diagnostic_sha256": "0263ef0b31e60d187c1a273f0b385871a890982876d86756540263c020ae5adb",
+  "old_strict_sha256": "a9ee374f912aff31c542af8d9c82be2698550af2f158ed9220bf0211e1d204da",
+  "pairs": [
+    {
+      "dispatch_id": "AB276-01",
+      "id": "B270-01",
+      "mode": "B_exact",
+      "old_raw_sha256": "e8b2b06daee6322cd38eb3c7505493f6e0939dc39a49c8aa99debe9f88238cc2",
+      "prior": {
+        "body": {
+          "exact": false,
+          "full": null,
+          "observed": [
+            "3/7"
+          ],
+          "valid": true,
+          "xo": null
+        },
+        "comparable": {
+          "exact": false,
+          "full": null,
+          "observed": [
+            "3/7"
+          ],
+          "valid": true,
+          "xo": null
+        },
+        "envelope": true,
+        "origin": "exact_empty_prefix_diagnostic",
+        "strict": {
+          "exact": null,
+          "full": null,
+          "observed": null,
+          "valid": false,
+          "xo": null
+        }
+      },
+      "prior_dispatch_id": "AB273-01"
+    },
+    {
+      "dispatch_id": "AB276-02",
+      "id": "B270-04",
+      "mode": "B_exact",
+      "old_raw_sha256": "4fa7be31593b8a7475eddadbb46d893871199185f44fb2fd0fdfffa592c089c5",
+      "prior": {
+        "body": {
+          "exact": false,
+          "full": null,
+          "observed": [
+            "7/11"
+          ],
+          "valid": true,
+          "xo": null
+        },
+        "comparable": {
+          "exact": false,
+          "full": null,
+          "observed": [
+            "7/11"
+          ],
+          "valid": true,
+          "xo": null
+        },
+        "envelope": true,
+        "origin": "exact_empty_prefix_diagnostic",
+        "strict": {
+          "exact": null,
+          "full": null,
+          "observed": null,
+          "valid": false,
+          "xo": null
+        }
+      },
+      "prior_dispatch_id": "AB273-04"
+    },
+    {
+      "dispatch_id": "AB276-03",
+      "id": "B270-07",
+      "mode": "B_exact",
+      "old_raw_sha256": "99c4bcfe14d25e554381a9a109ccbf4c4245f0a975e6cf2186b57ecf1d0a0665",
+      "prior": {
+        "body": {
+          "exact": false,
+          "full": null,
+          "observed": [
+            "0",
+            "6"
+          ],
+          "valid": true,
+          "xo": null
+        },
+        "comparable": {
+          "exact": false,
+          "full": null,
+          "observed": [
+            "0",
+            "6"
+          ],
+          "valid": true,
+          "xo": null
+        },
+        "envelope": true,
+        "origin": "exact_empty_prefix_diagnostic",
+        "strict": {
+          "exact": null,
+          "full": null,
+          "observed": null,
+          "valid": false,
+          "xo": null
+        }
+      },
+      "prior_dispatch_id": "AB273-07"
+    },
+    {
+      "dispatch_id": "AB276-04",
+      "id": "B270-10",
+      "mode": "B_exact",
+      "old_raw_sha256": "cdc445317e06dd3f11b0d7b0c43a88851c3a99211ca351d5f2cf0e220d0c6c67",
+      "prior": {
+        "body": {
+          "exact": false,
+          "full": null,
+          "observed": [
+            "735",
+            "745"
+          ],
+          "valid": true,
+          "xo": null
+        },
+        "comparable": {
+          "exact": false,
+          "full": null,
+          "observed": [
+            "735",
+            "745"
+          ],
+          "valid": true,
+          "xo": null
+        },
+        "envelope": true,
+        "origin": "exact_empty_prefix_diagnostic",
+        "strict": {
+          "exact": null,
+          "full": null,
+          "observed": null,
+          "valid": false,
+          "xo": null
+        }
+      },
+      "prior_dispatch_id": "AB273-10"
+    },
+    {
+      "dispatch_id": "AB276-05",
+      "id": "NE-K7",
+      "mode": "A_annotation",
+      "old_raw_sha256": "5c6f0b8d2534a1b48e113ad6e294d3c42013f18e7900aa233b125365ca49de72",
+      "prior": {
+        "body": {
+          "exact": null,
+          "full": true,
+          "observed": {
+            "O": false,
+            "Q": false,
+            "U": true,
+            "X": false
+          },
+          "valid": true,
+          "xo": true
+        },
+        "comparable": {
+          "exact": null,
+          "full": true,
+          "observed": {
+            "O": false,
+            "Q": false,
+            "U": true,
+            "X": false
+          },
+          "valid": true,
+          "xo": true
+        },
+        "envelope": true,
+        "origin": "exact_empty_prefix_diagnostic",
+        "strict": {
+          "exact": null,
+          "full": null,
+          "observed": null,
+          "valid": false,
+          "xo": null
+        }
+      },
+      "prior_dispatch_id": "AB273-17"
+    },
+    {
+      "dispatch_id": "AB276-06",
+      "id": "RP-H3",
+      "mode": "A_annotation",
+      "old_raw_sha256": "95bb6672c7e7c54e8475d35eb683f8cc56fb77fc6748a977ea5dc0328adc33b0",
+      "prior": {
+        "body": {
+          "exact": null,
+          "full": false,
+          "observed": {
+            "O": true,
+            "Q": false,
+            "U": true,
+            "X": false
+          },
+          "valid": true,
+          "xo": false
+        },
+        "comparable": {
+          "exact": null,
+          "full": false,
+          "observed": {
+            "O": true,
+            "Q": false,
+            "U": true,
+            "X": false
+          },
+          "valid": true,
+          "xo": false
+        },
+        "envelope": true,
+        "origin": "exact_empty_prefix_diagnostic",
+        "strict": {
+          "exact": null,
+          "full": null,
+          "observed": null,
+          "valid": false,
+          "xo": null
+        }
+      },
+      "prior_dispatch_id": "AB273-21"
+    },
+    {
+      "dispatch_id": "AB276-07",
+      "id": "AC-Q5",
+      "mode": "A_annotation",
+      "old_raw_sha256": "5c6f0b8d2534a1b48e113ad6e294d3c42013f18e7900aa233b125365ca49de72",
+      "prior": {
+        "body": {
+          "exact": null,
+          "full": false,
+          "observed": {
+            "O": false,
+            "Q": false,
+            "U": true,
+            "X": false
+          },
+          "valid": true,
+          "xo": true
+        },
+        "comparable": {
+          "exact": null,
+          "full": false,
+          "observed": {
+            "O": false,
+            "Q": false,
+            "U": true,
+            "X": false
+          },
+          "valid": true,
+          "xo": true
+        },
+        "envelope": true,
+        "origin": "exact_empty_prefix_diagnostic",
+        "strict": {
+          "exact": null,
+          "full": null,
+          "observed": null,
+          "valid": false,
+          "xo": null
+        }
+      },
+      "prior_dispatch_id": "AB273-25"
+    },
+    {
+      "dispatch_id": "AB276-08",
+      "id": "IZ-R1",
+      "mode": "A_annotation",
+      "old_raw_sha256": "5c6f0b8d2534a1b48e113ad6e294d3c42013f18e7900aa233b125365ca49de72",
+      "prior": {
+        "body": {
+          "exact": null,
+          "full": false,
+          "observed": {
+            "O": false,
+            "Q": false,
+            "U": true,
+            "X": false
+          },
+          "valid": true,
+          "xo": true
+        },
+        "comparable": {
+          "exact": null,
+          "full": false,
+          "observed": {
+            "O": false,
+            "Q": false,
+            "U": true,
+            "X": false
+          },
+          "valid": true,
+          "xo": true
+        },
+        "envelope": true,
+        "origin": "exact_empty_prefix_diagnostic",
+        "strict": {
+          "exact": null,
+          "full": null,
+          "observed": null,
+          "valid": false,
+          "xo": null
+        }
+      },
+      "prior_dispatch_id": "AB273-29"
+    }
+  ],
+  "partition": "method-development/evaluation",
+  "plan_sha256": "fd06c708ea07a9459c59d9ac44d09d6f0ef9b57985793c62ee6020c9be99bf29",
+  "schema": "v37_dev279_template_pair_baseline",
+  "scientific_admission": false,
+  "scope": "Precommitted comparison, no live calls; strict and auxiliary diagnostic outcomes separate; not independent scientific observations."
+}
