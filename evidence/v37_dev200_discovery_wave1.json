@@ -1,0 +1,77 @@
+{
+  "schema": "v37_dev200_prospective_discovery_wave1_v1",
+  "observed_date": "2026-12-24",
+  "parent_roster_sha256": "bf44060bafbf02567dada1238b109a2dfcb8dc2c71f34bd465198626a346266a",
+  "query_batch": [
+    "site:gsa.gov \"General Services Administration\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+    "site:sba.gov \"Small Business Administration\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")",
+    "site:americorps.gov \"AmeriCorps\" \"2024\" (\"annual performance report\" OR \"performance and accountability report\" OR \"annual report\")"
+  ],
+  "results_in_provider_order": [
+    {
+      "slot": "S01",
+      "url": "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=3",
+      "scope_observation": "potential priority genre"
+    },
+    {
+      "slot": "S02",
+      "url": "https://www.sba.gov/document/report--congressional-budget-justification-annual-performance-report/",
+      "scope_observation": "landing page; actual FY2024 outcomes vs budget/plan unresolved"
+    },
+    {
+      "slot": "S01",
+      "url": "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=21",
+      "scope_observation": "same document locator"
+    },
+    {
+      "slot": "S01",
+      "url": "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=2",
+      "scope_observation": "same document locator"
+    },
+    {
+      "slot": "S01",
+      "url": "https://www.gsa.gov/system/files/GSA-FY-2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=8",
+      "scope_observation": "same document locator"
+    },
+    {
+      "slot": "S03",
+      "url": "https://americorps.gov/sites/default/files/document/AmeriCorps-FY-2024-CBJ-508.pdf#page=78",
+      "scope_observation": "budget justification; actual FY2024 report unresolved"
+    },
+    {
+      "slot": "S01",
+      "url": "https://www.gsa.gov/system/files/GSA-FY2024-Annual-Performance-Report-Final-508-Jan-2025.pdf#page=25",
+      "scope_observation": "alternate filename; equality/version unresolved"
+    },
+    {
+      "slot": "S03",
+      "url": "https://www.americorps.gov/about/agency-overview/foia-privacy-act",
+      "scope_observation": "FOIA topic-specific portal; not agency-wide report"
+    },
+    {
+      "slot": "S02",
+      "url": "https://www.sba.gov/document/support-investment-capital-advisory-committee-icac-annual-report/",
+      "scope_observation": "committee-specific report; not agency-wide performance"
+    },
+    {
+      "slot": "S01",
+      "url": "https://itvmo.gsa.gov/about/",
+      "scope_observation": "collaborative office; not agency-wide performance"
+    }
+  ],
+  "provider_return": "combined results; domain identifies tentative slot, per-query ranks not available; snippets displayed, no raw document retrieval or fact extraction",
+  "slot_status": {
+    "S01": "priority genre surfaced; alternate path identity and version unresolved",
+    "S02": "possible landing page; report actuals versus plan unresolved",
+    "S03": "no qualifying agency-wide actuals report confirmed by these results"
+  },
+  "other_slots": "not queried",
+  "candidate_count": 0,
+  "scientific_actual_n": 0,
+  "independence_verified": false,
+  "rights_verified": false,
+  "model_training": false,
+  "holdout_access": false,
+  "calibration_access": false,
+  "source_dispatch": false
+}
